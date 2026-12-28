@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooster Island — Step Into the Cartoon | Radio Free Rooster 93.7 KRFT</title>
+<meta name="description" content="Rooster Island — an island-noir cartoon. Rockford Files meets Raiders of the Lost Ark: brawls, chases, quadruple crosses, and in the end the winner never wins big.">
+<style>
+@font-face{
+  font-family:'Luckiest Guy';
+  src:url('assets/fonts/LuckiestGuy.ttf') format('truetype');
+  font-display:swap;
+}
+:root{
+  --cream:#F7EED6;
+  --cream-light:#FFF9EC;
+  --cream-deep:#EADAB4;
+  --ink:#1A1A1A;
+  --ink-soft:#3A352E;
+  --gold:#FFBE3C;
+  --gold-deep:#D99014;
+  --zero-red:#C33B2E;
+  --dig-blue:#1B5EC9;
+  --brine-green:#2F5D46;
+  --tragedy-maroon:#7A1818;
+  --navy:#14283C;
+  --teal:#1F7A6D;
+  --shadow:4px 4px 0 var(--ink);
+  --shadow-lg:7px 7px 0 var(--ink);
+  --border:3px solid var(--ink);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Trebuchet MS','Helvetica Neue',Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.5;
+  overflow-x:hidden;
+  padding-bottom:96px; /* room for persistent radio deck */
+}
+img{max-width:100%;display:block}
+h1,h2,h3,.disp{
+  font-family:'Luckiest Guy','Arial Black',Impact,sans-serif;
+  font-weight:400;
+  letter-spacing:.03em;
+  line-height:1.05;
+}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+/* ---------- CHALK-JUMP ENTRY OVERLAY ---------- */
+#chalk-portal{
+  position:fixed;inset:0;z-index:9999;
+  background:
+    radial-gradient(circle at 50% 42%, #FFE49E 0%, #FFBE3C 38%, #E58C1E 75%, #C33B2E 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:24px;text-align:center;
+  border:8px solid var(--ink);
+  transition:transform .72s cubic-bezier(.7,-0.2,.25,1.2), opacity .55s ease, clip-path .72s ease;
+  clip-path:circle(150% at 50% 50%);
+}
+#chalk-portal.jumped{
+  clip-path:circle(0% at 50% 50%);
+  opacity:0;
+  pointer-events:none;
+}
+.portal-ring{
+  position:relative;
+  width:min(280px,64vw);
+  aspect-ratio:1/1;
+  border-radius:50%;
+  border:5px solid var(--ink);
+  background:var(--cream-light);
+  box-shadow:var(--shadow-lg);
+  padding:8px;
+  animation:portalBob 3.2s ease-in-out infinite;
+}
+.portal-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid var(--ink)}
+@keyframes portalBob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1.5deg)}}
+#chalk-portal h1{
+  font-size:clamp(2.8rem,11vw,5.4rem);
+  color:var(--cream-light);
+  -webkit-text-stroke:3px var(--ink);
+  text-shadow:6px 6px 0 var(--ink);
+  margin-top:20px;
+}
+#chalk-portal .p-sub{
+  font-family:'Luckiest Guy',sans-serif;
+  font-size:clamp(1rem,3.6vw,1.35rem);
+  letter-spacing:.12em;
+  color:var(--ink);
+  background:var(--cream-light);
+  border:var(--border);
+  padding:5px 14px 3px;
+  margin-top:8px;
+  box-shadow:var(--shadow);
+}
+#chalk-portal .p-line{
+  max-width:540px;margin:14px auto 22px;
+  font-weight:700;font-size:1rem;color:var(--ink);
+}
+.jump-btn{
+  background:var(--zero-red);
+  color:var(--cream-light);
+  border:4px solid var(--ink);
+  font-family:'Luckiest Guy',sans-serif;
+  font-size:clamp(1.2rem,4vw,1.65rem);
+  letter-spacing:.06em;
+  padding:15px 34px 11px;
+  border-radius:14px;
+  box-shadow:var(--shadow-lg);
+  transition:transform .14s ease, box-shadow .14s ease;
+}
+.jump-btn:hover{transform:translate(-2px,-3px) rotate(-1deg);box-shadow:9px 9px 0 var(--ink)}
+.jump-btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.portal-sound-note{margin-top:12px;font-size:.82rem;font-weight:700;opacity:.85}
+
+/* ---------- STICKY TOP STRIP ---------- */
+.topbar{
+  position:sticky;top:0;z-index:400;
+  background:var(--ink);
+  border-bottom:4px solid var(--gold);
+  padding:8px 12px;
+}
+.topbar-inner{
+  max-width:1120px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.brand-mini{
+  display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--gold);
+  font-family:'Luckiest Guy',sans-serif;font-size:1.15rem;letter-spacing:.05em;
+}
+.brand-mini img{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.nav-links{display:flex;gap:6px;flex-wrap:wrap}
+.nav-links a{
+  color:var(--cream-light);text-decoration:none;
+  font-family:'Luckiest Guy',sans-serif;font-size:.82rem;letter-spacing:.08em;
+  padding:6px 10px 4px;border-radius:8px;border:2px solid transparent;
+}
+.nav-links a:hover{background:var(--gold);color:var(--ink);border-color:var(--ink)}
+.sfx-toggle{
+  background:var(--cream-light);color:var(--ink);
+  border:2px solid var(--gold);border-radius:8px;
+  font-family:'Luckiest Guy',sans-serif;font-size:.78rem;letter-spacing:.06em;
+  padding:6px 10px 4px;
+}
+.sfx-toggle.on{background:var(--gold);color:var(--ink)}
+
+/* ---------- ISLAND HERO (POST-JUMP) ---------- */
+.hero{
+  background:
+    repeating-linear-gradient(-45deg, rgba(26,26,26,.04) 0 12px, transparent 12px 24px),
+    var(--cream);
+  border-bottom:4px solid var(--ink);
+  padding:34px 0 38px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center;
+}
+.hero-kicker{
+  display:inline-block;background:var(--zero-red);color:var(--cream-light);
+  border:var(--border);box-shadow:var(--shadow);
+  font-family:'Luckiest Guy',sans-serif;font-size:.85rem;letter-spacing:.12em;
+  padding:5px 12px 3px;margin-bottom:12px;transform:rotate(-1deg);
+}
+.hero h2{
+  font-size:clamp(2.3rem,6.5vw,4.2rem);
+  color:var(--ink);
+  text-shadow:4px 4px 0 var(--gold);
+}
+.hero p{margin-top:12px;font-size:1.05rem;font-weight:600;max-width:560px;color:var(--ink-soft)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{
+  display:inline-block;text-decoration:none;
+  background:var(--gold);color:var(--ink);
+  border:var(--border);border-radius:10px;
+  font-family:'Luckiest Guy',sans-serif;font-size:1rem;letter-spacing:.06em;
+  padding:11px 18px 8px;box-shadow:var(--shadow);
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.btn.red{background:var(--zero-red);color:var(--cream-light)}
+.btn.blue{background:var(--dig-blue);color:var(--cream-light)}
+.btn.dark{background:var(--ink);color:var(--gold)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.hero-badge-card{
+  background:var(--cream-light);border:4px solid var(--ink);border-radius:18px;
+  box-shadow:var(--shadow-lg);padding:16px;text-align:center;transform:rotate(1.5deg);
+}
+.hero-badge-card img{
+  width:210px;height:210px;margin:0 auto;border-radius:50%;
+  border:4px solid var(--ink);object-fit:cover;
+  transition:transform .3s ease;
+}
+body.is-playing .hero-badge-card img{animation:beatBob .58s ease-in-out infinite alternate}
+@keyframes beatBob{from{transform:scale(1) rotate(-1deg)}to{transform:scale(1.045) rotate(1.5deg)}}
+.hero-badge-card .now-strip{
+  margin-top:12px;background:var(--ink);color:var(--gold);
+  font-family:'Luckiest Guy',sans-serif;letter-spacing:.1em;font-size:.82rem;
+  padding:6px 10px 4px;border-radius:8px;
+}
+
+/* ---------- SECTION CHROME ---------- */
+section{padding:48px 0;border-bottom:4px solid var(--ink);position:relative}
+section.alt{background:var(--cream-deep)}
+.sec-head{margin-bottom:26px}
+.sec-tag{
+  display:inline-block;background:var(--ink);color:var(--gold);
+  font-family:'Luckiest Guy',sans-serif;font-size:.78rem;letter-spacing:.14em;
+  padding:4px 12px 2px;border-radius:6px;margin-bottom:8px;
+}
+.sec-head h2{font-size:clamp(2rem,5vw,3.1rem);color:var(--ink)}
+.sec-head p{margin-top:6px;font-weight:600;color:var(--ink-soft);max-width:680px}
+
+/* ---------- 1. INTERACTIVE CAST WALL ---------- */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filter-btn{
+  background:var(--cream-light);color:var(--ink);
+  border:var(--border);border-radius:999px;
+  font-family:'Luckiest Guy',sans-serif;font-size:.84rem;letter-spacing:.08em;
+  padding:7px 14px 5px;box-shadow:3px 3px 0 var(--ink);
+}
+.filter-btn.active{background:var(--zero-red);color:var(--cream-light)}
+.cast-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;
+}
+.cast-card{
+  position:relative;
+  background:var(--cream-light);
+  border:4px solid var(--ink);border-radius:16px;
+  box-shadow:var(--shadow);
+  padding:12px;cursor:pointer;
+  transition:transform .18s cubic-bezier(.34,1.56,.64,1), box-shadow .18s ease;
+  user-select:none;
+}
+.cast-card:hover{transform:translate(-3px,-5px) rotate(-1.5deg);box-shadow:8px 8px 0 var(--ink)}
+.cast-card.hidden{display:none}
+.cast-art{
+  position:relative;aspect-ratio:1/1;border:3px solid var(--ink);border-radius:12px;
+  overflow:hidden;background:var(--cream);
+  display:flex;align-items:center;justify-content:center;
+}
+.cast-art img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.cast-art .art-fallback{
+  display:none;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:12px;width:100%;height:100%;
+  font-family:'Luckiest Guy',sans-serif;color:var(--cream-light);
+}
+.cast-art .art-fallback span{font-size:1.7rem;text-shadow:2px 2px 0 var(--ink)}
+.cast-art .art-fallback small{font-family:'Trebuchet MS',sans-serif;font-size:.75rem;margin-top:6px;opacity:.92}
+.cast-card .c-name{font-family:'Luckiest Guy',sans-serif;font-size:1.4rem;margin-top:10px}
+.cast-card .c-role{
+  display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--cream-light);background:var(--ink);padding:2px 8px;border-radius:4px;margin:2px 0 6px;
+}
+.cast-card .c-desc{font-size:.88rem;color:var(--ink-soft);font-weight:600}
+.speech-bubble{
+  display:none;position:absolute;left:10px;right:10px;top:10px;z-index:20;
+  background:var(--cream-light);color:var(--ink);
+  border:3px solid var(--ink);border-radius:12px;
+  padding:9px 11px;font-size:.85rem;font-weight:800;line-height:1.3;
+  box-shadow:4px 4px 0 var(--ink);
+  animation:popIn .22s cubic-bezier(.34,1.56,.64,1);
+}
+.cast-card.speaking .speech-bubble{display:block}
+@keyframes popIn{from{transform:scale(.6) translateY(10px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+/* Character-specific squash/jitter reactions */
+.cast-card.react-jitter{animation:jitter .35s linear}
+.cast-card.react-bounce{animation:bounceCard .45s cubic-bezier(.34,1.56,.64,1)}
+.cast-card.react-bob{animation:bobCard .45s ease-in-out}
+@keyframes jitter{0%,100%{transform:translate(0,0)}20%{transform:translate(-4px,2px) rotate(-2deg)}40%{transform:translate(4px,-2px) rotate(2deg)}60%{transform:translate(-3px,-1px)}80%{transform:translate(3px,2px)}}
+@keyframes bounceCard{0%{transform:scale(1)}35%{transform:scale(1.06,.92)}65%{transform:scale(.96,1.05)}100%{transform:scale(1)}}
+@keyframes bobCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px) rotate(2deg)}}
+
+/* ---------- 2. EXPLORABLE ISLAND MAP ---------- */
+.map-shell{
+  display:grid;grid-template-columns:1.35fr .65fr;gap:20px;align-items:start;
+}
+.map-stage{
+  position:relative;
+  border:4px solid var(--ink);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow-lg);background:var(--cream-light);
+}
+.map-stage img{width:100%;height:auto;display:block}
+.map-pin{
+  position:absolute;transform:translate(-50%,-50%);
+  width:28px;height:28px;border-radius:50%;
+  background:var(--zero-red);color:var(--cream-light);
+  border:3px solid var(--ink);
+  font-family:'Luckiest Guy',sans-serif;font-size:.8rem;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:3px 3px 0 var(--ink);
+  animation:pinPulse 2.2s infinite;
+  z-index:5;
+}
+.map-pin.active{background:var(--gold);color:var(--ink);transform:translate(-50%,-50%) scale(1.22);animation:none}
+@keyframes pinPulse{0%,100%{box-shadow:0 0 0 0 rgba(195,59,46,.65), 3px 3px 0 var(--ink)}60%{box-shadow:0 0 0 11px rgba(195,59,46,0), 3px 3px 0 var(--ink)}}
+.case-file{
+  background:#FFF5D6;
+  border:4px solid var(--ink);border-radius:14px;
+  box-shadow:var(--shadow-lg);
+  padding:18px;position:relative;
+}
+.case-tab{
+  display:inline-block;background:var(--gold);border:3px solid var(--ink);border-bottom:none;
+  font-family:'Luckiest Guy',sans-serif;font-size:.78rem;letter-spacing:.1em;
+  padding:4px 12px 2px;border-radius:8px 8px 0 0;margin-bottom:-4px;position:relative;z-index:2;
+}
+.case-file h3{font-size:1.75rem;margin-top:8px}
+.case-file .cf-who{font-size:.82rem;font-weight:800;color:var(--zero-red);letter-spacing:.08em;text-transform:uppercase;margin:4px 0 10px}
+.case-file p{font-size:.94rem;font-weight:600;color:var(--ink-soft);margin-bottom:14px}
+
+/* ---------- 3. RECORD CRATE & RADIO FREE ROOSTER ---------- */
+.crate-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:24px;
+}
+.sleeve-card{
+  background:var(--ink);color:var(--cream-light);
+  border:4px solid var(--ink);border-radius:18px;
+  box-shadow:var(--shadow-lg);padding:18px;
+  display:grid;grid-template-columns:145px 1fr;gap:16px;align-items:center;
+}
+.vinyl-wrap{
+  position:relative;width:145px;height:145px;cursor:pointer;
+}
+.vinyl-wrap img{
+  position:relative;z-index:2;width:100%;height:100%;object-fit:cover;
+  border:3px solid var(--gold);border-radius:8px;
+  transition:transform .35s cubic-bezier(.34,1.56,.64,1);
+}
+.vinyl-disc{
+  position:absolute;top:6px;right:-26px;width:132px;height:132px;border-radius:50%;
+  background:repeating-radial-gradient(circle,#111 0 4px,#222 4px 7px);
+  border:3px solid var(--gold);z-index:1;
+  transition:right .35s cubic-bezier(.34,1.56,.64,1);
+}
+.sleeve-card:hover .vinyl-disc,.sleeve-card.playing .vinyl-disc{right:-42px}
+.sleeve-card.playing .vinyl-disc{animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sleeve-meta .s-badge{
+  display:inline-block;background:var(--gold);color:var(--ink);
+  font-family:'Luckiest Guy',sans-serif;font-size:.72rem;letter-spacing:.1em;
+  padding:3px 9px 1px;border-radius:4px;margin-bottom:6px;
+}
+.sleeve-meta .s-badge.teal{background:var(--teal);color:var(--cream-light)}
+.sleeve-meta h3{font-size:1.5rem;color:var(--gold)}
+.sleeve-meta p{font-size:.86rem;color:#E6DCC2;margin:6px 0 10px}
+.track-list{display:grid;gap:7px;margin-top:8px}
+.trk-btn{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  width:100%;text-align:left;
+  background:rgba(255,249,236,.1);color:var(--cream-light);
+  border:2px solid rgba(255,190,60,.45);border-radius:8px;
+  padding:8px 10px;font-weight:700;font-size:.86rem;
+}
+.trk-btn:hover{background:var(--gold);color:var(--ink)}
+.trk-btn.active{background:var(--zero-red);color:var(--cream-light);border-color:var(--cream-light)}
+.trk-btn.pending{opacity:.65;border-style:dashed;cursor:default}
+.trk-btn.pending:hover{background:rgba(255,249,236,.1);color:var(--cream-light)}
+
+.dj-banner{
+  display:grid;grid-template-columns:1.2fr .8fr;gap:18px;
+  background:var(--cream-light);border:4px solid var(--ink);border-radius:16px;
+  box-shadow:var(--shadow);padding:20px;align-items:center;
+}
+.napkin{
+  background:#FFFDF5;border:3px dashed var(--ink);border-radius:10px;
+  padding:16px;transform:rotate(-1deg);
+}
+.napkin h4{font-family:'Luckiest Guy',sans-serif;font-size:1.2rem;margin-bottom:6px}
+.napkin input,.napkin textarea{
+  width:100%;border:2.5px solid var(--ink);border-radius:7px;
+  padding:8px 10px;font-family:inherit;font-size:.9rem;margin-bottom:8px;background:var(--cream);
+}
+.stamp-ok{
+  display:none;margin-top:10px;text-align:center;
+  border:4px solid var(--zero-red);color:var(--zero-red);
+  font-family:'Luckiest Guy',sans-serif;letter-spacing:.08em;font-size:1rem;
+  padding:6px;transform:rotate(-3deg);
+}
+
+/* ---------- 4. MEAN ROOSTERS SHOWCASE + SHORTS ---------- */
+.showcase-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+.cabinet{
+  background:var(--navy);color:var(--cream-light);
+  border:4px solid var(--ink);border-radius:18px;box-shadow:var(--shadow-lg);
+  overflow:hidden;
+}
+.cabinet-screen{
+  position:relative;background:var(--cream);border-bottom:4px solid var(--ink);
+  padding:14px;text-align:center;
+}
+.cabinet-screen img{width:100%;max-height:240px;object-fit:contain;margin:0 auto;transition:transform .2s ease}
+.pow-burst{
+  position:absolute;top:12px;right:14px;
+  background:var(--gold);color:var(--ink);border:3px solid var(--ink);
+  font-family:'Luckiest Guy',sans-serif;font-size:1.1rem;padding:4px 10px 2px;
+  transform:rotate(8deg) scale(0);transition:transform .16s cubic-bezier(.34,1.56,.64,1);
+}
+.pow-burst.show{transform:rotate(8deg) scale(1)}
+.cabinet-body{padding:18px}
+.cabinet-body h3{font-size:1.85rem;color:var(--gold)}
+.move-pad{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.move-btn{
+  background:var(--cream-light);color:var(--ink);border:3px solid var(--ink);
+  font-family:'Luckiest Guy',sans-serif;font-size:.82rem;letter-spacing:.06em;
+  padding:7px 12px 5px;border-radius:8px;box-shadow:3px 3px 0 #000;
+}
+.move-btn.active{background:var(--zero-red);color:var(--cream-light)}
+.video-box{
+  background:var(--ink);border:4px solid var(--ink);border-radius:16px;
+  box-shadow:var(--shadow-lg);overflow:hidden;max-width:320px;margin:0 auto;
+}
+.video-box video{width:100%;display:block}
+
+/* ---------- 5. TRADING CO. & MERCH ---------- */
+.flip-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:22px}
+.flip-card{
+  background:var(--cream-light);border:4px solid var(--ink);border-radius:16px;
+  box-shadow:var(--shadow);overflow:hidden;cursor:pointer;
+}
+.flip-card img{width:100%;height:210px;object-fit:cover;border-bottom:3px solid var(--ink)}
+.flip-body{padding:16px}
+.flip-body h3{font-size:1.5rem}
+.flip-extra{
+  display:none;margin-top:10px;padding:10px;border:2.5px dashed var(--ink);
+  border-radius:8px;background:var(--cream);font-size:.88rem;font-weight:700;
+}
+.flip-card.open .flip-extra{display:block}
+.farm-row{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:26px}
+.farm-tile{
+  border:3px solid var(--ink);border-radius:10px;overflow:hidden;background:var(--cream-light);
+  box-shadow:3px 3px 0 var(--ink);
+}
+.farm-tile img{width:100%;height:110px;object-fit:cover}
+.farm-tile span{
+  display:block;text-align:center;font-family:'Luckiest Guy',sans-serif;
+  font-size:.76rem;padding:5px 4px 3px;
+}
+.merch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.merch-card{
+  background:var(--cream-light);border:4px solid var(--ink);border-radius:16px;
+  box-shadow:var(--shadow);padding:18px;text-align:center;
+}
+.merch-card h3{font-size:1.35rem;margin-bottom:6px}
+.merch-soon{
+  display:inline-block;margin-top:10px;border:2.5px dashed var(--ink);
+  padding:4px 12px 2px;border-radius:999px;font-family:'Luckiest Guy',sans-serif;font-size:.78rem;
+}
+
+/* ---------- 6. STAMPED QUIZ ---------- */
+.quiz-wrap{
+  max-width:720px;margin:0 auto;
+  background:var(--cream-light);border:4px solid var(--ink);border-radius:18px;
+  box-shadow:var(--shadow-lg);padding:24px;position:relative;
+}
+.dial-progress{
+  height:14px;background:var(--cream-deep);border:3px solid var(--ink);
+  border-radius:999px;overflow:hidden;margin:10px 0 18px;
+}
+.dial-fill{height:100%;width:20%;background:var(--zero-red);transition:width .3s ease}
+.q-opts{display:grid;gap:10px;margin-top:14px}
+.q-opt{
+  text-align:left;background:var(--cream);border:3px solid var(--ink);border-radius:10px;
+  padding:12px 14px;font-size:.98rem;font-weight:700;box-shadow:3px 3px 0 var(--ink);
+}
+.q-opt:hover{background:var(--gold);transform:translate(-1px,-2px)}
+.quiz-result{display:none;text-align:center}
+.rubber-stamp{
+  display:inline-block;margin:12px 0;
+  border:6px solid var(--zero-red);color:var(--zero-red);
+  font-family:'Luckiest Guy',sans-serif;font-size:clamp(1.7rem,6vw,2.6rem);
+  padding:8px 20px 4px;transform:rotate(-6deg);
+  box-shadow:4px 4px 0 rgba(26,26,26,.15);
+  animation:stampSlam .35s cubic-bezier(.18,.89,.32,1.28);
+}
+@keyframes stampSlam{from{transform:scale(2.2) rotate(-14deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}
+
+/* ---------- PERSISTENT 93.7 KRFT TABLETOP RADIO DECK ---------- */
+#radio-deck{
+  position:fixed;left:0;right:0;bottom:0;z-index:500;
+  background:var(--ink);color:var(--cream-light);
+  border-top:4px solid var(--gold);
+  padding:10px 14px;
+}
+.deck-inner{
+  max-width:1120px;margin:0 auto;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.deck-play{
+  width:46px;height:46px;border-radius:10px;flex:none;
+  background:var(--zero-red);color:var(--cream-light);
+  border:3px solid var(--gold);font-family:'Luckiest Guy',sans-serif;font-size:1.1rem;
+}
+.deck-info{flex:1;min-width:180px}
+.deck-title{font-family:'Luckiest Guy',sans-serif;color:var(--gold);font-size:1rem;letter-spacing:.04em}
+.deck-artist{font-size:.8rem;color:#E6DCC2}
+.vu{display:flex;align-items:flex-end;gap:3px;height:28px;flex:none}
+.vu i{display:block;width:5px;height:6px;background:var(--gold);border-radius:2px}
+body.is-playing .vu i{animation:vuBounce .55s ease-in-out infinite alternate}
+.vu i:nth-child(2){animation-delay:.12s}
+.vu i:nth-child(3){animation-delay:.24s}
+.vu i:nth-child(4){animation-delay:.08s}
+.vu i:nth-child(5){animation-delay:.3s}
+@keyframes vuBounce{from{height:5px}to{height:26px}}
+.deck-controls{display:flex;align-items:center;gap:8px}
+.deck-btn{
+  background:var(--cream-light);color:var(--ink);
+  border:2px solid var(--gold);border-radius:8px;
+  font-family:'Luckiest Guy',sans-serif;font-size:.78rem;padding:6px 10px 4px;
+}
+footer{
+  background:var(--ink);color:#D6CBB0;text-align:center;
+  padding:28px 16px 34px;border-top:4px solid var(--gold);
+}
+footer .f-title{font-family:'Luckiest Guy',sans-serif;color:var(--gold);font-size:1.4rem;letter-spacing:.08em}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:860px){
+  .hero-grid,.map-shell,.crate-grid,.dj-banner,.showcase-grid,.flip-grid{grid-template-columns:1fr}
+  .sleeve-card{grid-template-columns:1fr;text-align:center}
+  .vinyl-wrap{margin:0 auto}
+  .farm-row{grid-template-columns:repeat(2,1fr)}
+  .merch-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= CHALK-DRAWING ENTRY PORTAL ================= -->
+<div id="chalk-portal" role="dialog" aria-label="Enter Rooster Island">
+  <div class="portal-ring">
+    <img src="assets/img/badge-cartoon.jpg" alt="Radio Free Rooster 93.7 KRFT">
+  </div>
+  <h1>ROOSTER ISLAND</h1>
+  <div class="p-sub">93.7 KRFT · AN ISLAND-NOIR CARTOON</div>
+  <p class="p-line">Rockford Files meets Raiders of the Lost Ark: brawls, chases, quadruple crosses — and in the end, the winner never wins big.</p>
+  <button class="jump-btn" id="jump-btn" type="button">STEP ONTO THE ISLAND</button>
+  <div class="portal-sound-note">Jump in silent — flip sound on anytime from the top bar.</div>
+</div>
+
+<!-- ================= STICKY TOP STRIP ================= -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand-mini" href="#top">
+      <img src="assets/img/badge-cartoon.jpg" alt="">
+      <span>ROOSTER ISLAND</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#cast">CAST</a>
+      <a href="#map">MAP</a>
+      <a href="#radio">RECORD CRATE</a>
+      <a href="#arcade">ARCADE & SHORTS</a>
+      <a href="#trading">TRADING CO.</a>
+      <a href="#quiz">QUIZ</a>
+    </nav>
+    <button class="sfx-toggle" id="sfx-toggle" type="button" aria-pressed="false">SFX: OFF</button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-kicker">ON AIR · 93.7 KRFT</span>
+      <h2>YOU'RE INSIDE THE CARTOON NOW.</h2>
+      <p>Poke the cast to hear them talk back. Pin the 2021 map to pull case files. Flip the vinyl sleeves in the record crate to spin Toaster Alton &amp; the Gold Stars or the YNI Guyz while you roam the island.</p>
+      <div class="hero-actions">
+        <a class="btn red" href="#radio">SPIN A RECORD</a>
+        <a class="btn blue" href="#cast">POKE THE CAST</a>
+        <a class="btn" href="#map">OPEN THE MAP</a>
+      </div>
+    </div>
+    <div class="hero-badge-card">
+      <img src="assets/img/badge-cartoon.jpg" alt="Radio Free Rooster badge — 93.7 KRFT">
+      <div class="now-strip" id="hero-now-strip">RADIO FREE ROOSTER — STANDBY</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1. INTERACTIVE CAST WALL ================= -->
+<section id="cast" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">CANON LINE LOCK · TAP ANY CHARACTER</span>
+      <h2>THE CAST WALL</h2>
+      <p>Ink line, Jonny Quest meets Futurama, flat color, minimal clothing. Tap a card to make them react and drop a line.</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="Filter cast">
+      <button class="filter-btn active" data-filter="all" type="button">ALL</button>
+      <button class="filter-btn" data-filter="hut" type="button">HUT X CHANGE</button>
+      <button class="filter-btn" data-filter="antagonists" type="button">ANTAGONISTS</button>
+      <button class="filter-btn" data-filter="boxers" type="button">BOXERS</button>
+      <button class="filter-btn" data-filter="music" type="button">MUSIC</button>
+    </div>
+
+    <div class="cast-grid" id="cast-grid">
+      <!-- Populated by JS from verified Bible & attached card specs -->
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. EXPLORABLE 2021 ISLAND MAP ================= -->
+<section id="map">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">INVESTIGATE THE 2021 MAP</span>
+      <h2>THE ISLAND</h2>
+      <p>Tap any red pin to pull the Case File for that location — who runs it, what usually goes sideways, and where to jump next.</p>
+    </div>
+
+    <div class="map-shell">
+      <div class="map-stage">
+        <img src="assets/img/island-map-2021.jpg" alt="Hand-drawn 2021 map of Rooster Island">
+        <button class="map-pin active" data-loc="hut" style="left:36%;top:72%" type="button" title="Hut X Change">1</button>
+        <button class="map-pin" data-loc="mangos" style="left:28%;top:56%" type="button" title="Mango's Bar">2</button>
+        <button class="map-pin" data-loc="mtakala" style="left:51%;top:42%" type="button" title="Mt Akala">3</button>
+        <button class="map-pin" data-loc="ookala" style="left:70%;top:58%" type="button" title="Ookala Reaches">4</button>
+        <button class="map-pin" data-loc="radio" style="left:60%;top:28%" type="button" title="Radio Free Rooster 93.7 KRFT">5</button>
+      </div>
+
+      <div>
+        <span class="case-tab">CASE FILE</span>
+        <div class="case-file" id="case-file">
+          <h3 id="cf-title">HUT X CHANGE</h3>
+          <div class="cf-who" id="cf-who">ZERO &amp; DIG · SOUTHWEST SHORE</div>
+          <p id="cf-desc">Zero and Dig's home base. Zero lost the shop title to Paka in loaded-dice backgammon and got it back. If Brine walks in with a crossword clue, everybody's day is about to get worse.</p>
+          <a class="btn red" id="cf-cta" href="#cast">JUMP TO ZERO &amp; DIG</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. RECORD CRATE & RADIO FREE ROOSTER ================= -->
+<section id="radio" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">93.7 KRFT · FLIP A SLEEVE, DROP THE NEEDLE</span>
+      <h2>THE RECORD CRATE</h2>
+      <p>Credited in-show bands stay distinct from DJ Medium Rare's ambient mixes. Click any master to load the persistent radio deck below — it keeps playing as you explore.</p>
+    </div>
+
+    <div class="crate-grid">
+      <!-- GOLD STARS SLEEVE -->
+      <article class="sleeve-card" id="sleeve-goldstars">
+        <div class="vinyl-wrap" data-play-index="0" title="Spin Rooster Island Theme">
+          <img src="assets/img/goldstars-goated.jpg" alt="Toaster Alton &amp; The Gold Stars — GOATED album cover">
+          <div class="vinyl-disc"></div>
+        </div>
+        <div class="sleeve-meta">
+          <span class="s-badge">HOUSE BAND · SKA</span>
+          <h3>TOASTER ALTON &amp; THE GOLD STARS</h3>
+          <p>Album: <em>GOATED</em>. Toaster Alton sings the theme song. Seven strong — goats, a red rooster drummer, and three rams on horns.</p>
+          <div class="track-list" id="goldstars-tracks"></div>
+        </div>
+      </article>
+
+      <!-- YNI GUYZ SLEEVE -->
+      <article class="sleeve-card" id="sleeve-yni">
+        <div class="vinyl-wrap" data-play-index="1" title="Spin A Love Note">
+          <img src="assets/img/yni-island-wide.jpg" alt="YNI Guyz — ISLAND WIDE album cover">
+          <div class="vinyl-disc"></div>
+        </div>
+        <div class="sleeve-meta">
+          <span class="s-badge teal">HOTEL RESIDENCY · SHOW BAND</span>
+          <h3>THE YNI GUYZ</h3>
+          <p>Album: <em>Island Wide</em>. Keone, Ku, Kimo &amp; Kainoa — four mongooses, one lounge act, zero shame.</p>
+          <div class="track-list" id="yni-tracks"></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DJ MEDIUM RARE + BAR-NAPKIN REQUEST LINE -->
+    <div class="dj-banner">
+      <div>
+        <span class="sec-tag">THE STATION'S AIR</span>
+        <h3 style="font-size:1.9rem;margin:6px 0">DJ MEDIUM RARE</h3>
+        <p style="font-weight:600;color:var(--ink-soft);margin-bottom:12px">He isn't a band — he's the weather. Low, slow, and always three steps into the next record. His 9 Radio Free Rooster mixes (Feb–Aug 2021) run the island's ambient air on Mixcloud.</p>
+        <a class="btn dark" href="https://www.mixcloud.com/ryan-mckenzie/" target="_blank" rel="noopener">HEAR THE 9 MIXES ON MIXCLOUD</a>
+      </div>
+
+      <form class="napkin" id="reqform">
+        <h4>REQUEST LINE NAPKIN</h4>
+        <input id="rq-name" type="text" placeholder="Your name" required>
+        <input id="rq-song" type="text" placeholder="Song request" required>
+        <textarea id="rq-msg" rows="2" placeholder="Message for Medium Rare"></textarea>
+        <button class="btn red" type="submit" style="width:100%">STAMP REQUEST</button>
+        <div class="stamp-ok" id="req-stamp">QUEUED — LINE OPENS WITH THE DROP</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. ARCADE SHOWCASE & SHORTS ================= -->
+<section id="arcade">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">PIER-SIDE BRAWLER &amp; OPENER</span>
+      <h2>MEAN ROOSTERS &amp; SHORTS</h2>
+      <p>The game is a separate build — test Zero's fight poses right here inside the cabinet while you watch the master opener.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <article class="cabinet">
+        <div class="cabinet-screen">
+          <img id="sprite-preview" src="assets/img/zero-sprites.webp" alt="Zero the cockatoo — Mean Roosters fight poses">
+          <div class="pow-burst" id="pow-burst">POW!</div>
+        </div>
+        <div class="cabinet-body">
+          <span class="sec-tag" style="background:var(--gold);color:var(--ink)">SHOWCASE CARD · SEPARATE BUILD</span>
+          <h3>MEAN ROOSTERS</h3>
+          <p style="margin:6px 0 10px;font-weight:600">Paka has stolen the Golden Conch. Are you a bad enough rooster to get it back?</p>
+          <div class="move-pad">
+            <button class="move-btn active" data-move="IDLE" data-sfx="READY" type="button">IDLE</button>
+            <button class="move-btn" data-move="PUNCH" data-sfx="WHACK!" type="button">PUNCH</button>
+            <button class="move-btn" data-move="KICK" data-sfx="POW!" type="button">KICK</button>
+            <button class="move-btn" data-move="JUMP" data-sfx="WHOOSH!" type="button">JUMP</button>
+            <button class="move-btn" data-move="DUCK" data-sfx="ZIP!" type="button">DUCK</button>
+          </div>
+          <p style="font-size:.86rem;color:#D6CBB0">Three lives; continues allowed, and each one costs you more than the last.</p>
+        </div>
+      </article>
+
+      <div class="video-box">
+        <video controls preload="none" poster="assets/img/opener-poster.jpg" playsinline>
+          <source src="assets/video/opener-vertical.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. TRADING CO. & MERCH ================= -->
+<section id="trading" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">FROM THE FARM · STOREFRONT-READY</span>
+      <h2>TRADING COMPANY &amp; MERCH</h2>
+      <p>Tap either product card to flip open its farm-to-bottle note. Outlet Mall checkout links attach cleanly when live.</p>
+    </div>
+
+    <div class="flip-grid">
+      <article class="flip-card" tabindex="0">
+        <img src="assets/img/fruity-puppy-label.jpg" alt="Fruity Puppy Skin Cream label">
+        <div class="flip-body">
+          <h3>FRUITY PUPPY SKIN CREAM</h3>
+          <p style="font-weight:600;color:var(--ink-soft)">Small batch, real fruit, supplied by Rooster Island Farms. Tap to peek inside.</p>
+          <div class="flip-extra">Green tea, Meyer lemon, mint, aloe, and whatever else the island is growing. Co-created by Ryan McKenzie.</div>
+        </div>
+      </article>
+
+      <article class="flip-card" tabindex="0">
+        <img src="assets/img/thorny-toad-bottle.jpg" alt="Thorny Toad Face Juice bottle">
+        <div class="flip-body">
+          <h3>THORNY TOAD FACE JUICE</h3>
+          <p style="font-weight:600;color:var(--ink-soft)">Botanical toner fronted by Erv the cane toad. Tap to peek inside.</p>
+          <div class="flip-extra">Same farm, same ingredients, considerably more attitude. Erv says you need it.</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="farm-row">
+      <div class="farm-tile"><img src="assets/img/green-tea-fruit.jpg" alt="Green tea fruit"><span>GREEN TEA</span></div>
+      <div class="farm-tile"><img src="assets/img/green-tea-flower.jpg" alt="Green tea flower"><span>TEA FLOWER</span></div>
+      <div class="farm-tile"><img src="assets/img/meyer-lemon.jpg" alt="Meyer lemon"><span>MEYER LEMON</span></div>
+      <div class="farm-tile"><img src="assets/img/amaryllis.jpg" alt="Amaryllis"><span>THE GARDEN</span></div>
+      <div class="farm-tile"><img src="assets/img/greenhouse.jpg" alt="Greenhouse"><span>GREENHOUSE</span></div>
+    </div>
+
+    <div class="merch-grid">
+      <article class="merch-card">
+        <h3>THE BADGE TEE</h3>
+        <p>"Wear the station."</p>
+        <span class="merch-soon">COMING WITH THE DROP</span>
+      </article>
+      <article class="merch-card">
+        <h3>YNI GUYZ ISLAND WIDE TOUR SHIRT</h3>
+        <p>"The act never stopped."</p>
+        <span class="merch-soon">COMING WITH THE DROP</span>
+      </article>
+      <article class="merch-card">
+        <h3>GOLD STARS SKA SHIRT</h3>
+        <p>"No slow dancing."</p>
+        <span class="merch-soon">COMING WITH THE DROP</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. STAMPED QUIZ ================= -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center">
+      <span class="sec-tag">5 QUESTIONS · STAMPED VERDICT</span>
+      <h2>WHICH BAND ARE YOU?</h2>
+    </div>
+
+    <div class="quiz-wrap">
+      <div id="q-count" style="font-family:'Luckiest Guy',sans-serif;letter-spacing:.08em;font-size:.9rem">QUESTION 1 OF 5</div>
+      <div class="dial-progress"><div class="dial-fill" id="dial-fill"></div></div>
+      <div id="q-stage">
+        <p id="q-text" style="font-size:1.15rem;font-weight:800"></p>
+        <div class="q-opts" id="q-opts"></div>
+      </div>
+      <div class="quiz-result" id="q-result">
+        <div class="rubber-stamp" id="r-band"></div>
+        <p id="r-text" style="max-width:520px;margin:8px auto 16px;font-weight:600"></p>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <button class="btn red" id="r-spin" type="button">SPIN THEIR RECORD</button>
+          <button class="btn" id="q-again" type="button">RUN IT AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-title">ROOSTER ISLAND</div>
+  <p>Radio Free Rooster — 93.7 KRFT · roosterisland.space</p>
+  <p>The winner never wins big. · Hosted by Jessie Sponberg</p>
+</footer>
+
+<!-- ================= PERSISTENT TABLETOP RADIO DECK ================= -->
+<div id="radio-deck" aria-label="Radio Free Rooster player">
+  <div class="deck-inner">
+    <button class="deck-play" id="deck-play" type="button" title="Play / Pause">▶</button>
+    <div class="deck-info">
+      <div class="deck-title" id="deck-title">93.7 KRFT — READY TO SPIN</div>
+      <div class="deck-artist" id="deck-artist">Pick a master from the Record Crate</div>
+    </div>
+    <div class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="deck-controls">
+      <button class="deck-btn" id="deck-prev" type="button">PREV</button>
+      <button class="deck-btn" id="deck-next" type="button">NEXT</button>
+    </div>
+  </div>
+  <audio id="audio-el" preload="none"></audio>
+</div>
+
+<script>
+/* ---------- Lightweight Web Audio SFX (only when SFX toggle is ON) ---------- */
+var sfxOn = false, actx = null;
+var sfxBtn = document.getElementById('sfx-toggle');
+sfxBtn.addEventListener('click', function(){
+  sfxOn = !sfxOn;
+  sfxBtn.textContent = sfxOn ? 'SFX: ON' : 'SFX: OFF';
+  sfxBtn.classList.toggle('on', sfxOn);
+  sfxBtn.setAttribute('aria-pressed', String(sfxOn));
+  if (sfxOn) playPop(520, 0.08);
+});
+function playPop(freq, dur){
+  if (!sfxOn) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    var o = actx.createOscillator(), g = actx.createGain();
+    o.type = 'triangle'; o.frequency.setValueAtTime(freq, actx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(freq * 1.4, actx.currentTime + dur);
+    g.gain.setValueAtTime(0.08, actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, actx.currentTime + dur);
+    o.connect(g); g.connect(actx.destination);
+    o.start(); o.stop(actx.currentTime + dur);
+  } catch(e){}
+}
+
+/* ---------- Chalk-Jump Entry Portal ---------- */
+document.getElementById('jump-btn').addEventListener('click', function(){
+  document.getElementById('chalk-portal').classList.add('jumped');
+  playPop(340, 0.14);
+});
+
+/* ---------- Cast Wall Data (Strict Bible + Attached Cards) ---------- */
+var CAST = [
+  { name:'ZERO', role:'Hut X Change', cat:'hut', color:'#C33B2E', img:'assets/img/zero-cockatoo.jpg', react:'react-bob',
+    desc:'Cockatoo, Holmes figure. Red open shirt, shell necklace, orange-yellow crest.',
+    line:'"Yeah, I know who took it. I just gotta figure out who\'s gonna punch me for asking."' },
+  { name:'DIG', role:'Hut X Change', cat:'hut', color:'#1B5EC9', img:'assets/img/dig-concept-v2.webp', react:'react-bounce',
+    desc:'Bigger younger brother. Hot pink crest, open royal blue shirt, shell necklace.',
+    line:'"Zero, remember last Tuesday? Yeah. Let\'s not do last Tuesday again."' },
+  { name:'BRINE', role:'Unwitting Plot Magnet', cat:'hut', color:'#2F5D46', img:'assets/img/brine-pelican.jpg', react:'react-bob',
+    desc:'Pelican. Green board shorts, half-lidded lazy grin.',
+    line:'"Eh, what\'s a four-letter word for trouble? Asking for a friend."' },
+  { name:'PAKA', role:'Antagonist · Moriarty', cat:'antagonists', color:'#333333', img:'assets/img/paka-female-mynah.jpg', react:'react-bob',
+    desc:'Female mynah. Flower over her left eye, smooth cream lei. Polished, precise, amused.',
+    line:'"Do try to keep up, darling. The shop was much tidier when I owned it."' },
+  { name:'RON RICO', role:'Loose Cannon', cat:'antagonists', color:'#D9681C', img:'assets/img/ron-rico-mynah-eyepatch.jpg', react:'react-jitter',
+    desc:'Paka\'s brother. Eyepatch, orange aloha shirt, ankle monitor.',
+    line:'"*BZZT!* That\'s my monitor. Ignore it. Watch this kick!"' },
+  { name:'TRAGEDY', role:'Boxer · White-Legged Claret', cat:'boxers', color:'#7A1818', img:'assets/img/tragedy-card-v2.webp', react:'react-bounce',
+    desc:'Fighting rooster, taped fists, navy shorts with white trim.',
+    line:'"Junior Pilau wants me to go down in the third. Zero\'s got money on me."' },
+  { name:'TOASTER ALTON', role:'Gold Stars Frontman', cat:'music', color:'#1A1A1A', img:'assets/img/toaster-alton-card-v3-CANDIDATE.webp', react:'react-bounce',
+    desc:'Goat. Black pork pie hat, slim black tie. Sings the theme song.',
+    line:'"No slow dancing on this pier. Hit the horns!"' },
+  { name:'ERV', role:'Fish Fry & Face Juice', cat:'hut', color:'#4E6E2D', img:'assets/img/erv-card.jpg', react:'react-bounce',
+    desc:'Cane toad. Face of Thorny Toad Face Juice.',
+    line:'"Buy the bottle, mon. Harmony\'s watching."' }
+];
+var castGrid = document.getElementById('cast-grid');
+CAST.forEach(function(c){
+  var el = document.createElement('article');
+  el.className = 'cast-card';
+  el.dataset.cat = c.cat;
+  el.innerHTML =
+    '<div class="speech-bubble">' + c.line + '</div>' +
+    '<div class="cast-art">' +
+      '<img src="' + c.img + '" alt="' + c.name + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';">' +
+      '<div class="art-fallback" style="background:' + c.color + '"><span>' + c.name + '</span><small>Drop ' + c.img.split('/').pop() + ' into assets/img/</small></div>' +
+    '</div>' +
+    '<div class="c-name">' + c.name + '</div>' +
+    '<span class="c-role">' + c.role + '</span>' +
+    '<div class="c-desc">' + c.desc + '</div>';
+  el.addEventListener('click', function(){
+    document.querySelectorAll('.cast-card.speaking').forEach(function(o){ if (o !== el) o.classList.remove('speaking'); });
+    el.classList.toggle('speaking');
+    el.classList.remove(c.react);
+    void el.offsetWidth;
+    el.classList.add(c.react);
+    playPop(420, 0.09);
+  });
+  castGrid.appendChild(el);
+});
+document.querySelectorAll('.filter-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.dataset.filter;
+    document.querySelectorAll('.cast-card').forEach(function(card){
+      card.classList.toggle('hidden', f !== 'all' && card.dataset.cat !== f);
+    });
+    playPop(600, 0.06);
+  });
+});
+
+/* ---------- Explorable 2021 Island Map ---------- */
+var LOCS = {
+  hut: { title:'HUT X CHANGE', who:'ZERO & DIG · SOUTHWEST SHORE', cta:'JUMP TO ZERO & DIG', href:'#cast',
+    desc:'Zero and Dig\'s home base. Zero lost the shop title to Paka in loaded-dice backgammon and got it back. If Brine walks in with a crossword clue, everybody\'s day is about to get worse.' },
+  mangos: { title:"MANGO'S BAR", who:'LULU + BLOCK & TACKLE', cta:'PEEK AT THE CAST', href:'#cast',
+    desc:'Lulu (blonde Lab in a green-and-white aloha shirt) runs the house with her two Rottweiler bouncers, Block and Tackle (green tank tops). She hears everything and pieces stories together behind the bar.' },
+  mtakala: { title:'MT AKALA', who:'CENTRAL RIDGE · AKALA BELT', cta:'SPIN A RECORD', href:'#radio',
+    desc:'The volcanic spine overlooking the whole island. Good vantage point if you\'re running from Unka Rhamen or trying to see who anchored in Limu Cove.' },
+  ookala: { title:'OOKALA REACHES', who:'OPEN WATER · EAST SIDE', cta:'TEST MEAN ROOSTERS', href:'#arcade',
+    desc:'Where the water gets interesting. Drift lines, missing conches, and deals that never end the way anybody promised.' },
+  radio: { title:'RADIO FREE ROOSTER', who:'93.7 KRFT · DJ MEDIUM RARE', cta:'OPEN THE RECORD CRATE', href:'#radio',
+    desc:'If it\'s happening on Rooster Island, it\'s already been on the radio. Spin Toaster Alton & the Gold Stars or the YNI Guyz straight from the crate.' }
+};
+document.querySelectorAll('.map-pin').forEach(function(pin){
+  pin.addEventListener('click', function(){
+    document.querySelectorAll('.map-pin').forEach(function(p){ p.classList.remove('active'); });
+    pin.classList.add('active');
+    var d = LOCS[pin.dataset.loc];
+    document.getElementById('cf-title').textContent = d.title;
+    document.getElementById('cf-who').textContent = d.who;
+    document.getElementById('cf-desc').textContent = d.desc;
+    document.getElementById('cf-cta').textContent = d.cta;
+    document.getElementById('cf-cta').href = d.href;
+    playPop(500, 0.08);
+  });
+});
+
+/* ---------- Record Crate + Persistent Tabletop Radio Deck ---------- */
+var TRACKS = [
+  { band:'goldstars', title:'Rooster Island Theme', artist:'Toaster Alton & The Gold Stars (GOATED)', src:'assets/audio/theme.m4a', status:'live' },
+  { band:'yni', title:'A Love Note', artist:'YNI Guyz (Island Wide)', src:'assets/audio/a-love-note.mp3', status:'live' },
+  { band:'yni', title:"Shipwreck'd", artist:'YNI Guyz (Island Wide)', src:'assets/audio/shipwreckd.mp3', status:'live' },
+  { band:'yni', title:'Haole Tourist', artist:'YNI Guyz (Island Wide)', src:'assets/audio/haole-tourist-MASTER.mp3', status:'live' },
+  { band:'yni', title:'What Is Time', artist:'YNI Guyz (Island Wide)', src:'assets/audio/what-is-time-MASTER.mp3', status:'live' },
+  { band:'yni', title:'Showstopper Medley', artist:'YNI Guyz (Island Wide)', src:'', status:'pending', note:'Jan 25' },
+  { band:'yni', title:"The Rooster's Crow", artist:'YNI Guyz (Island Wide)', src:'assets/audio/roosters-crow.mp3', status:'live' },
+  { band:'yni', title:'Swashbuckler', artist:'YNI Guyz (Island Wide)', src:'assets/audio/swashbuckler.mp3', status:'live' }
+];
+var audio = document.getElementById('audio-el');
+var deckPlay = document.getElementById('deck-play');
+var deckTitle = document.getElementById('deck-title');
+var deckArtist = document.getElementById('deck-artist');
+var heroStrip = document.getElementById('hero-now-strip');
+var curIdx = -1;
+
+function renderTracks(){
+  var gs = document.getElementById('goldstars-tracks');
+  var yni = document.getElementById('yni-tracks');
+  TRACKS.forEach(function(t, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'trk-btn' + (t.status === 'pending' ? ' pending' : '');
+    b.dataset.idx = i;
+    b.innerHTML = '<span>' + t.title + '</span><span>' + (t.status === 'pending' ? 'AWAITING ' + t.note : 'PLAY ▶') + '</span>';
+    if (t.status === 'live') {
+      b.addEventListener('click', function(){ loadTrack(i, true); });
+    }
+    (t.band === 'goldstars' ? gs : yni).appendChild(b);
+  });
+}
+function loadTrack(idx, auto){
+  var t = TRACKS[idx];
+  if (!t || t.status !== 'live') return;
+  curIdx = idx;
+  audio.src = t.src;
+  deckTitle.textContent = t.title;
+  deckArtist.textContent = t.artist;
+  heroStrip.textContent = 'NOW SPINNING: ' + t.title.toUpperCase();
+  document.querySelectorAll('.trk-btn').forEach(function(b){ b.classList.toggle('active', Number(b.dataset.idx) === idx); });
+  document.getElementById('sleeve-goldstars').classList.toggle('playing', t.band === 'goldstars');
+  document.getElementById('sleeve-yni').classList.toggle('playing', t.band === 'yni');
+  if (auto) {
+    audio.play().catch(function(){});
+  }
+}
+audio.addEventListener('play', function(){ document.body.classList.add('is-playing'); deckPlay.textContent = '❚❚'; });
+audio.addEventListener('pause', function(){ document.body.classList.remove('is-playing'); deckPlay.textContent = '▶'; });
+audio.addEventListener('ended', function(){ stepTrack(1); });
+deckPlay.addEventListener('click', function(){
+  if (curIdx === -1) { loadTrack(0, true); return; }
+  if (audio.paused) audio.play().catch(function(){}); else audio.pause();
+});
+function stepTrack(dir){
+  var next = curIdx;
+  for (var k = 0; k < TRACKS.length; k++) {
+    next = (next + dir + TRACKS.length) % TRACKS.length;
+    if (TRACKS[next].status === 'live') { loadTrack(next, true); return; }
+  }
+}
+document.getElementById('deck-prev').addEventListener('click', function(){ stepTrack(-1); });
+document.getElementById('deck-next').addEventListener('click', function(){ stepTrack(1); });
+document.querySelectorAll('.vinyl-wrap').forEach(function(v){
+  v.addEventListener('click', function(){ loadTrack(Number(v.dataset.playIndex), true); });
+});
+renderTracks();
+
+/* ---------- Request Line Napkin ---------- */
+document.getElementById('reqform').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('req-stamp').style.display = 'block';
+  playPop(220, 0.14);
+});
+
+/* ---------- Mean Roosters Pose Pad ---------- */
+var spriteImg = document.getElementById('sprite-preview');
+var powBurst = document.getElementById('pow-burst');
+document.querySelectorAll('.move-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.move-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    powBurst.textContent = btn.dataset.sfx;
+    powBurst.classList.remove('show');
+    void powBurst.offsetWidth;
+    powBurst.classList.add('show');
+    spriteImg.style.transform = btn.dataset.move === 'JUMP' ? 'translateY(-14px)' :
+      btn.dataset.move === 'DUCK' ? 'scaleY(.88) translateY(8px)' :
+      btn.dataset.move === 'PUNCH' || btn.dataset.move === 'KICK' ? 'translateX(8px) scale(1.04)' : 'none';
+    playPop(300, 0.08);
+  });
+});
+
+/* ---------- Trading Company Flip Cards ---------- */
+document.querySelectorAll('.flip-card').forEach(function(fc){
+  fc.addEventListener('click', function(){ fc.classList.toggle('open'); playPop(480, 0.07); });
+});
+
+/* ---------- Stamped Quiz ---------- */
+var QUIZ = [
+  { q: "It's dawn on the pier and the conch is about to show itself. Where are you?",
+    a: [ ["Front row, horn in hand, ready before the sun is.", "s"],
+         ["Close enough to work the crowd — and the odds.", "g"],
+         ["Nowhere near. You're already three steps into the next record.", "r"] ] },
+  { q: "Pick a uniform.",
+    a: [ ["Matching jackets, and a getaway car idling outside.", "g"],
+         ["Pork pie, ties, and spangling where it counts.", "s"],
+         ["No uniform. A voice and a stack of records.", "r"] ] },
+  { q: "The dance floor is filling up. Your move?",
+    a: [ ["Play it bright and tight, and be done before they've decided whether to dance.", "s"],
+         ["Work the room. Tight harmonies loosen wallets.", "g"],
+         ["Drop the needle. The floor is the island's problem now.", "r"] ] },
+  { q: "Somebody asks what you do on the island.",
+    a: [ ["You're the weather. You knew the answer before the question.", "r"],
+         ["You sing the theme song. You've been hearing me all along.", "s"],
+         ["Hardest-working show band on the island. The act never stopped.", "g"] ] },
+  { q: "Last call at the lounge. How does your night end?",
+    a: [ ["One sincere moment, then out the back before the check comes.", "g"],
+         ["No slow songs. You leave them dancing.", "s"],
+         ["You know what happened before anybody tells you. You play records.", "r"] ] }
+];
+var RESULTS = {
+  g: { band: "THE YNI GUYZ", track: 1,
+       text: "Four mongooses, one lounge act, zero shame — and you're the fifth harmony. Tight harmonies, matching jackets, and a getaway car idling outside." },
+  s: { band: "GOLD STARS", track: 0,
+       text: "You're the house band. Ska bright, tight, and over before anybody's decided whether to dance. And yes — that's you singing the theme song." },
+  r: { band: "STRICTLY RADIO", track: 0,
+       text: "You're not a band at all — you're the weather. Low, slow, and always three steps into the next record. Radio Free Rooster." }
+};
+var qi = 0, score = { g:0, s:0, r:0 }, winTrack = 0;
+function renderQ(){
+  document.getElementById('q-count').textContent = 'QUESTION ' + (qi + 1) + ' OF ' + QUIZ.length;
+  document.getElementById('dial-fill').style.width = (((qi + 1) / QUIZ.length) * 100) + '%';
+  document.getElementById('q-text').textContent = QUIZ[qi].q;
+  var opts = document.getElementById('q-opts');
+  opts.innerHTML = '';
+  QUIZ[qi].a.forEach(function(pair){
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'q-opt'; b.textContent = pair[0];
+    b.addEventListener('click', function(){
+      score[pair[1]]++; qi++; playPop(520, 0.06);
+      if (qi < QUIZ.length) renderQ(); else showResult();
+    });
+    opts.appendChild(b);
+  });
+}
+function showResult(){
+  var best = 'g';
+  if (score.s > score[best]) best = 's';
+  if (score.r > score[best]) best = 'r';
+  winTrack = RESULTS[best].track;
+  document.getElementById('q-stage').style.display = 'none';
+  document.getElementById('q-count').textContent = 'STAMPED & APPROVED';
+  document.getElementById('r-band').textContent = RESULTS[best].band;
+  document.getElementById('r-text').textContent = RESULTS[best].text;
+  document.getElementById('q-result').style.display = 'block';
+  playPop(180, 0.16);
+}
+document.getElementById('r-spin').addEventListener('click', function(){ loadTrack(winTrack, true); });
+document.getElementById('q-again').addEventListener('click', function(){
+  qi = 0; score = { g:0, s:0, r:0 };
+  document.getElementById('q-result').style.display = 'none';
+  document.getElementById('q-stage').style.display = 'block';
+  renderQ();
+});
+renderQ();
+</script>
+</body>
+</html>
