@@ -1,47 +1,26 @@
-# A Love Note — Grok Packet (written 2026-12-27, for Ryan to relay)
+# A Love Note — Grok Packet v2 (UPDATED 2026-12-28, for Ryan to relay)
+
+## What changed since v1 — read this first
+Flow has already animated **10 of the 12 shots**, and a full draft of the video is assembled (Draft v1, 2:04, master track muxed) with placeholder stills sitting in exactly two slots. **Grok's job is now just those two clips — 2 clips, 3 renders total:**
+
+1. **G-LN-02 — blue verse close-up, 16 seconds** (2 renders: main + extension from last frame)
+2. **G-LN-04 — red bridge close-up, 11 seconds** (1 render)
+
+Why these two are Grok's: Flow drifted LN-02 into a glossy off-model style twice, and Flow's content filter refused LN-04 three times. Everything else — LN-00, LN-01 (+ext), LN-03, LN-05, LN-06, LN-07, LN-08, LN-09, LN-10, LN-12 — is DONE, frame-checked, and already in the draft. The Negron superimposition is also done, edit-side. When these two land, they drop straight into the placeholders and the video is complete.
+
+## Lineup slot — LOCKED by Ryan 2026-12-27
+**LAST in the Mon Dec 28 post-reset lineup**, after the Ep1 story clips: G-17 seam attempt (one only) → G-18 → Ep1 story clips in board order → then this packet.
 
 ## Master instruction (paste once, at the top)
-Image-to-video on each still below, in order. Use each still as the FIRST FRAME. Motion only, slow ballad tempo throughout. Every singer's mouth moves in lip-sync to the song "A Love Note" (audio track: a-love-note-MASTER.mp3, supplied separately — voices and music live on their own track). Characters stay exactly as drawn: same faces, same shirts, same hats, same positions. Camera moves are slow and smooth, 1970s TV performance style. Output 16:9 for every clip.
+Image-to-video on each still below, in order. Use each still as the FIRST FRAME. Motion only, slow ballad tempo throughout. Every singer's mouth moves in lip-sync to the song "A Love Note" (audio track: a-love-note-MASTER.mp3, supplied separately — voices and music live on their own track; mouths move as singing, fine sync happens in our edit). Characters stay exactly as drawn: same faces, same shirts, same hats, same positions. Camera moves are slow and smooth, 1970s TV performance style. Output 16:9 for every clip. Stills are in this repo under `assets/love-note-video/` — use the exact filenames below; they are the approved versions.
 
-## The clips (timings = edit targets for the 2:04 song)
+## The clips
 
-**G-LN-00 — Stage plate (0:00–0:05, 5s)** · still: LN-00-stage-plate.webp
-The empty stage breathes: warm stage light gently brightens, a slow drift across the blue and green geometric backdrop, drum kit and organ still, four microphone stands waiting. Slow camera drift right to left.
+**G-LN-02 — Verse 1 close-up, blue (song position ~0:30–0:46, 16s total)** · still: LN-02-closeup-blue.webp
+The blue-shirt singer sings verse one in close-up, eyes closing and opening with the lines, mouth opening and closing with the vocal, small nods on the phrasing, fringe hair and straw boater hat steady. Slow push-in, handheld warmth. Render at maximum length, then extend from the last frame with the same prompt until the combined clip covers 16 seconds.
 
-**G-LN-01 — Wide chorus open (0:05–0:23, 18s)** · still: LN-01-wide-chorus.webp
-Four mongoose singers at their microphones sing the chorus together, gentle sway in time, mouths opening and closing on the harmony. Slow push-in toward the group for the whole clip.
+**G-LN-04 — Bridge lead close-up, red (song position ~1:30–1:41, 11s)** · still: LN-04-closeup-red.webp
+The red-shirt singer sings the bridge in close-up, half-lidded and sincere, round face earnest, mouth opening and closing with the vocal, gentle sway in time. Slow push-in. One render at 11 seconds (or maximum length, extended from the last frame if short).
 
-**G-LN-12 — Front face, lead one (0:23–0:31, 8s)** · still: LN-12-front-face-blue.webp
-The blue-shirt singer faces the camera, eyes closed, singing straight to the viewer, mouth moving with the vocal, head swaying slightly with the feeling. Camera holds steady, very slow push-in. (This clip is also the overlay source for the edit-layer superimposition.)
-
-**G-LN-02 — Verse 1 close-up, blue (0:31–0:47, 16s)** · still: LN-02-closeup-blue.webp
-The blue-shirt singer sings verse one in close-up, eyes closing and opening with the lines, mouth moving with the vocal, small nods on the phrasing. Slow push-in, handheld warmth.
-
-**G-LN-07 — Two-shot harmony, blue + tall (0:47–0:56, 9s)** · still: LN-07-twoshot-blue-tall.webp
-Blue-shirt and tall green-shirt singers lean toward their shared microphone and sing the harmony swell together, mouths moving in unison. Camera holds, slight sway.
-
-**G-LN-03 — Verse 2 close-up, tall green (0:56–1:12, 16s)** · still: LN-03-closeup-tall-green.webp
-The tall green-shirt singer sings verse two in profile close-up, long neck swaying gently, mouth moving with the vocal, eyes soft. Slow tracking move keeping his face centered.
-
-**G-LN-08 — Two-shot harmony, red + yellow (1:12–1:21, 9s)** · still: LN-08-twoshot-red-yellow.webp
-Red-shirt and yellow-shirt singers lean toward their shared microphone and sing harmony together, mouths moving in unison, yellow-shirt's long back hair swaying slightly. Camera holds, slight sway.
-
-**G-LN-10 — Silhouette chorus (1:21–1:31, 10s)** · still: LN-10-silhouette-over-band.webp
-The four singers perform the chorus swell in full color while the giant dark profile silhouette looms in the arch behind them, its mouth opening and closing in song with them. Slow push-in.
-
-**G-LN-04 — Bridge lead close-up, red (1:31–1:42, 11s)** · still: LN-04-closeup-red.webp
-The red-shirt singer sings the bridge in close-up, half-lidded and sincere, mouth moving with the vocal, gentle sway. Slow push-in.
-
-**G-LN-06 — Bridge harmony peak (1:42–1:50, 8s)** · still: LN-06-bridge-harmony.webp
-All four singers gathered tight around one central microphone sing the harmony peak together, mouths moving as one, leaning in on the swell. Camera holds steady.
-
-**G-LN-05 — Outro lead close-up, yellow (1:50–1:58, 8s)** · still: LN-05-closeup-yellow.webp
-The yellow-shirt singer carries the outro line in close-up, grumpy brows softened, mouth moving with the vocal, eyes closing on the last phrase. Slow push-in.
-
-**G-LN-09 — Outro wide, fade (1:58–2:04, 6s + fade)** · still: LN-09-outro-wide.webp
-The four singers hold the final note together on the dim warm stage, mouths open on the held harmony, easing still as the note ends. Camera holds, picture fades to black at the end.
-
-## Edit notes (not Grok's job)
-- Negron superimposition: in the edit, fade G-LN-12 (or G-LN-02) over a wide chorus clip at ~50% opacity on a chorus, in and out like a 70s TV switcher.
-- Clips longer than Grok's single-render length: generate the first segment from the still, then extend from its last frame with the same prompt.
-- Song audio stays its own track; Grok renders motion only.
+## Already done — do NOT re-render (Flow, in the draft)
+LN-00 stage plate · LN-01 wide chorus + extension · LN-12 front face · LN-03 tall verse · LN-07 blue+tall two-shot · LN-08 red+yellow two-shot · LN-10 silhouette chorus · LN-06 bridge harmony · LN-05 yellow outro · LN-09 outro wide. Negron overlay: done in the edit (LN-12 faded over the chorus wide). Song audio stays its own track; Grok renders motion only.
