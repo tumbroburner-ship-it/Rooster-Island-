@@ -2,7 +2,9 @@
 
 This folder holds the one-page sheets sent to voice donors. The protocol of record is [voice-cloner/CLONER-PROTOCOL.md](../../../voice-cloner/CLONER-PROTOCOL.md).
 
-[generic-voice-read.md](generic-voice-read.md) works for any character. A clean sample matters more than character lines (Ryan's decision, Dec 29, 2026). Use that sheet as-is.
+[generic-voice-read.md](generic-voice-read.md) and [generic-voice-read-b.md](generic-voice-read-b.md) work for any character. A clean sample matters more than character lines (Ryan's decision, Dec 29, 2026). Use those sheets as-is.
+
+Generic sheets can also build a library of voices for minor characters before a role is assigned. Until a role is assigned, name the file `firstname-voice`.
 
 The original per-character sheets are still in Muse's workspace and can be added here later.
 
