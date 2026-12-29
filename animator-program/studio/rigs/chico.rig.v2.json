@@ -29,7 +29,80 @@
    "head",
    "comb"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "jab_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "comb"
+    ],
+    "crossing": null,
+    "angles": "test_poses['jab_R']"
+   },
+   "guard": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "comb"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['guard']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "comb"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -149,7 +222,8 @@
   "flat_max_diff": 58
  },
  "notes": [
-  "THE rooster skeleton: all roosters build on Chico's design (canon). His hands are BOXING GLOVES (hand parts include the gloves). Tail feathers are one part on the back."
+  "THE rooster skeleton: all roosters build on Chico's design (canon). His hands are BOXING GLOVES (hand parts include the gloves). Tail feathers are one part on the back.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -170,7 +244,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 14772
   },
   "torso": {
@@ -191,7 +265,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 5,
    "pixels": 12243
   },
   "tank": {
@@ -212,7 +286,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 12,
+   "z": 7,
    "pixels": 19677
   },
   "shorts": {
@@ -233,7 +307,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 11,
+   "z": 6,
    "pixels": 13424
   },
   "thigh_R": {
@@ -254,7 +328,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 5615
   },
   "thigh_L": {
@@ -275,7 +349,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 2,
    "pixels": 5454
   },
   "shin_R": {
@@ -296,7 +370,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 7957
   },
   "shin_L": {
@@ -317,7 +391,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 4,
    "pixels": 8219
   },
   "upperarm_R": {
@@ -338,7 +412,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 8,
    "pixels": 15032
   },
   "forearm_R": {
@@ -359,7 +433,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 10,
    "pixels": 7275
   },
   "hand_R": {
@@ -380,7 +454,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 12,
    "pixels": 5484,
    "grip_point_master": [
     222,
@@ -405,7 +479,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 9,
    "pixels": 13271
   },
   "forearm_L": {
@@ -426,7 +500,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 11,
    "pixels": 6628
   },
   "hand_L": {
@@ -447,7 +521,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 13,
    "pixels": 1734,
    "grip_point_master": [
     552,
@@ -472,7 +546,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 14,
    "pixels": 45664
   },
   "comb": {
@@ -493,7 +567,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 33,
+   "z": 15,
    "pixels": 8202
   }
  }

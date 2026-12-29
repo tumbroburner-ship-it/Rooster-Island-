@@ -1,0 +1,553 @@
+{
+ "character": "Paka",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/paka-female-mynah.jpg (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  375,
+  440
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "lei",
+   "head",
+   "flower"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "lei",
+     "head",
+     "flower"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "lei",
+     "head",
+     "flower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "lei",
+     "head",
+     "flower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "lei"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ]
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     295,
+     265
+    ],
+    [
+     225,
+     340
+    ],
+    [
+     262,
+     420
+    ],
+    [
+     278,
+     442
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 10095,
+    "hand_R": 3061
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     455,
+     265
+    ],
+    [
+     522,
+     340
+    ],
+    [
+     490,
+     418
+    ],
+    [
+     470,
+     442
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 7253,
+    "hand_L": 2857
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     330,
+     448
+    ],
+    [
+     322,
+     542
+    ],
+    [
+     302,
+     648
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 904,
+    "shin_R": 2264
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     448,
+     448
+    ],
+    [
+     455,
+     542
+    ],
+    [
+     468,
+     648
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 769
+   }
+  }
+ },
+ "neck_skirt_px": 4513,
+ "completion_px": 33253,
+ "gate1": {
+  "part_pixels_sum": 165203,
+  "missed_silhouette_px": 0,
+  "coverage_px": 150201,
+  "silhouette_px": 150201,
+  "flat_diff_px": 851,
+  "flat_diff_gt8_px": 509,
+  "flat_max_diff": 54
+ },
+ "notes": [
+  "RAISE BAND LIMIT: her wing roots are thin where they hug the torso; beyond ~35 deg at the shoulder a background wedge opens at the wing root. Program fix = a drawn wing-root cap substitution part (drawing job, catalogued).",
+  "Flower sits over her LEFT eye (viewer-left in the front card) - verified in-card and against canon.",
+  "Lei is the SMOOTH CREAM BAND (canon); it is its own part over the torso so the head can tilt without dragging it.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "paka-parts-v2/tail.png",
+   "bbox_master": [
+    341,
+    426,
+    452,
+    514
+   ],
+   "pivot_master": [
+    410,
+    430
+   ],
+   "pivot_part": [
+    69,
+    4
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 1502
+  },
+  "torso": {
+   "file": "paka-parts-v2/torso.png",
+   "bbox_master": [
+    161,
+    237,
+    549,
+    542
+   ],
+   "pivot_master": [
+    375,
+    440
+   ],
+   "pivot_part": [
+    214,
+    203
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 24231
+  },
+  "thigh_R": {
+   "file": "paka-parts-v2/thigh_R.png",
+   "bbox_master": [
+    199,
+    436,
+    390,
+    549
+   ],
+   "pivot_master": [
+    330,
+    448
+   ],
+   "pivot_part": [
+    131,
+    12
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 11276
+  },
+  "thigh_L": {
+   "file": "paka-parts-v2/thigh_L.png",
+   "bbox_master": [
+    386,
+    436,
+    476,
+    554
+   ],
+   "pivot_master": [
+    448,
+    448
+   ],
+   "pivot_part": [
+    62,
+    12
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 6355
+  },
+  "shin_R": {
+   "file": "paka-parts-v2/shin_R.png",
+   "bbox_master": [
+    164,
+    502,
+    395,
+    714
+   ],
+   "pivot_master": [
+    322,
+    542
+   ],
+   "pivot_part": [
+    158,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 15699
+  },
+  "shin_L": {
+   "file": "paka-parts-v2/shin_L.png",
+   "bbox_master": [
+    385,
+    503,
+    560,
+    677
+   ],
+   "pivot_master": [
+    455,
+    542
+   ],
+   "pivot_part": [
+    70,
+    39
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 9365
+  },
+  "upperarm_R": {
+   "file": "paka-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    159,
+    234,
+    317,
+    365
+   ],
+   "pivot_master": [
+    295,
+    265
+   ],
+   "pivot_part": [
+    136,
+    31
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 12866
+  },
+  "forearm_R": {
+   "file": "paka-parts-v2/forearm_R.png",
+   "bbox_master": [
+    177,
+    292,
+    317,
+    418
+   ],
+   "pivot_master": [
+    225,
+    340
+   ],
+   "pivot_part": [
+    48,
+    48
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 10095
+  },
+  "hand_R": {
+   "file": "paka-parts-v2/hand_R.png",
+   "bbox_master": [
+    231,
+    380,
+    317,
+    463
+   ],
+   "pivot_master": [
+    262,
+    420
+   ],
+   "pivot_part": [
+    31,
+    40
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 3061
+  },
+  "upperarm_L": {
+   "file": "paka-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    444,
+    244,
+    551,
+    357
+   ],
+   "pivot_master": [
+    455,
+    265
+   ],
+   "pivot_part": [
+    11,
+    21
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 7143
+  },
+  "forearm_L": {
+   "file": "paka-parts-v2/forearm_L.png",
+   "bbox_master": [
+    444,
+    292,
+    551,
+    419
+   ],
+   "pivot_master": [
+    522,
+    340
+   ],
+   "pivot_part": [
+    78,
+    48
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 7253
+  },
+  "hand_L": {
+   "file": "paka-parts-v2/hand_L.png",
+   "bbox_master": [
+    444,
+    378,
+    522,
+    463
+   ],
+   "pivot_master": [
+    490,
+    418
+   ],
+   "pivot_part": [
+    46,
+    40
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 2857
+  },
+  "head": {
+   "file": "paka-parts-v2/head.png",
+   "bbox_master": [
+    236,
+    17,
+    530,
+    264
+   ],
+   "pivot_master": [
+    375,
+    238
+   ],
+   "pivot_part": [
+    139,
+    221
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 43156
+  },
+  "lei": {
+   "file": "paka-parts-v2/lei.png",
+   "bbox_master": [
+    267,
+    191,
+    475,
+    295
+   ],
+   "pivot_master": [
+    375,
+    300
+   ],
+   "pivot_part": [
+    108,
+    109
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 6656,
+   "below_head": true
+  },
+  "flower": {
+   "file": "paka-parts-v2/flower.png",
+   "bbox_master": [
+    260,
+    16,
+    345,
+    110
+   ],
+   "pivot_master": [
+    375,
+    238
+   ],
+   "pivot_part": [
+    115,
+    222
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 3688
+  }
+ }
+}

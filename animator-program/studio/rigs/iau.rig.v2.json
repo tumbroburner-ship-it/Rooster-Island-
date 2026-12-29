@@ -24,10 +24,86 @@
    "forearm_L",
    "hand_R",
    "hand_L",
-   "head",
-   "necklace"
+   "necklace",
+   "head"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "necklace",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "necklace",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "necklace",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "necklace"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ]
  },
  "chains": {
   "arm_R": {
@@ -147,7 +223,8 @@
   "flat_max_diff": 56
  },
  "notes": [
-  "Shell necklace is its own part over the torso (rides the chest, not the head). Tusks are part of the head art."
+  "Shell necklace is its own part over the torso (rides the chest, not the head). Tusks are part of the head art.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -168,7 +245,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 1873
   },
   "torso": {
@@ -189,7 +266,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 5,
    "pixels": 51771
   },
   "thigh_R": {
@@ -210,7 +287,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 8952
   },
   "thigh_L": {
@@ -231,7 +308,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 2,
    "pixels": 8877
   },
   "shin_R": {
@@ -252,7 +329,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 8231
   },
   "shin_L": {
@@ -273,7 +350,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 4,
    "pixels": 7527
   },
   "upperarm_R": {
@@ -294,7 +371,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 6,
    "pixels": 20736
   },
   "forearm_R": {
@@ -315,7 +392,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 8,
    "pixels": 12876
   },
   "hand_R": {
@@ -336,7 +413,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 10,
    "pixels": 4980
   },
   "upperarm_L": {
@@ -357,7 +434,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 7,
    "pixels": 19456
   },
   "forearm_L": {
@@ -378,7 +455,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 9,
    "pixels": 9948
   },
   "hand_L": {
@@ -399,7 +476,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 11,
    "pixels": 3567
   },
   "head": {
@@ -420,7 +497,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 13,
    "pixels": 99341
   },
   "necklace": {
@@ -441,8 +518,9 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 32,
-   "pixels": 835
+   "z": 12,
+   "pixels": 835,
+   "below_head": true
   }
  }
 }

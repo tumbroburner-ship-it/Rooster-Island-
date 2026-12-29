@@ -1,0 +1,541 @@
+{
+ "character": "Unka Rhamen",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/unka-rhamen-concept-v2.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  490
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shorts",
+   "tank",
+   "belt",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "belt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "belt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "belt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     272,
+     275
+    ],
+    [
+     228,
+     392
+    ],
+    [
+     224,
+     508
+    ],
+    [
+     228,
+     552
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_R": 55,
+    "forearm_R": 3181,
+    "hand_R": 2495
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     442,
+     275
+    ],
+    [
+     488,
+     392
+    ],
+    [
+     492,
+     508
+    ],
+    [
+     488,
+     552
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 2669,
+    "hand_L": 2163
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     314,
+     556
+    ],
+    [
+     310,
+     624
+    ],
+    [
+     304,
+     686
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1821
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     408,
+     556
+    ],
+    [
+     412,
+     624
+    ],
+    [
+     418,
+     686
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2001
+   }
+  }
+ },
+ "neck_skirt_px": 2095,
+ "completion_px": 17439,
+ "gate1": {
+  "part_pixels_sum": 161888,
+  "missed_silhouette_px": 0,
+  "coverage_px": 148530,
+  "silhouette_px": 148530,
+  "flat_diff_px": 430,
+  "flat_diff_gt8_px": 343,
+  "flat_max_diff": 59
+ },
+ "notes": [
+  "Human rig; belt is its own part over the shorts. Grey-streak hair and bun ride the head part.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "torso": {
+   "file": "unka-parts-v2/torso.png",
+   "bbox_master": [
+    220,
+    240,
+    500,
+    535
+   ],
+   "pivot_master": [
+    360,
+    490
+   ],
+   "pivot_part": [
+    140,
+    250
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 6583
+  },
+  "tank": {
+   "file": "unka-parts-v2/tank.png",
+   "bbox_master": [
+    266,
+    236,
+    465,
+    450
+   ],
+   "pivot_master": [
+    360,
+    490
+   ],
+   "pivot_part": [
+    94,
+    254
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 28912
+  },
+  "belt": {
+   "file": "unka-parts-v2/belt.png",
+   "bbox_master": [
+    427,
+    442,
+    441,
+    455
+   ],
+   "pivot_master": [
+    360,
+    490
+   ],
+   "pivot_part": [
+    -67,
+    48
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 9
+  },
+  "shorts": {
+   "file": "unka-parts-v2/shorts.png",
+   "bbox_master": [
+    256,
+    461,
+    475,
+    570
+   ],
+   "pivot_master": [
+    360,
+    490
+   ],
+   "pivot_part": [
+    104,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 14637
+  },
+  "thigh_R": {
+   "file": "unka-parts-v2/thigh_R.png",
+   "bbox_master": [
+    256,
+    537,
+    348,
+    629
+   ],
+   "pivot_master": [
+    314,
+    556
+   ],
+   "pivot_part": [
+    58,
+    19
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 4442
+  },
+  "thigh_L": {
+   "file": "unka-parts-v2/thigh_L.png",
+   "bbox_master": [
+    379,
+    539,
+    454,
+    630
+   ],
+   "pivot_master": [
+    408,
+    556
+   ],
+   "pivot_part": [
+    29,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 4052
+  },
+  "shin_R": {
+   "file": "unka-parts-v2/shin_R.png",
+   "bbox_master": [
+    226,
+    584,
+    335,
+    714
+   ],
+   "pivot_master": [
+    310,
+    624
+   ],
+   "pivot_part": [
+    84,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 7450
+  },
+  "shin_L": {
+   "file": "unka-parts-v2/shin_L.png",
+   "bbox_master": [
+    381,
+    584,
+    514,
+    704
+   ],
+   "pivot_master": [
+    412,
+    624
+   ],
+   "pivot_part": [
+    31,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 8146
+  },
+  "upperarm_R": {
+   "file": "unka-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    191,
+    238,
+    305,
+    410
+   ],
+   "pivot_master": [
+    272,
+    275
+   ],
+   "pivot_part": [
+    81,
+    37
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 12277
+  },
+  "forearm_R": {
+   "file": "unka-parts-v2/forearm_R.png",
+   "bbox_master": [
+    191,
+    346,
+    299,
+    515
+   ],
+   "pivot_master": [
+    228,
+    392
+   ],
+   "pivot_part": [
+    37,
+    46
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 12489
+  },
+  "hand_R": {
+   "file": "unka-parts-v2/hand_R.png",
+   "bbox_master": [
+    194,
+    470,
+    298,
+    589
+   ],
+   "pivot_master": [
+    224,
+    508
+   ],
+   "pivot_part": [
+    30,
+    38
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 4174
+  },
+  "upperarm_L": {
+   "file": "unka-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    411,
+    243,
+    521,
+    405
+   ],
+   "pivot_master": [
+    442,
+    275
+   ],
+   "pivot_part": [
+    31,
+    32
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 6680
+  },
+  "forearm_L": {
+   "file": "unka-parts-v2/forearm_L.png",
+   "bbox_master": [
+    418,
+    346,
+    528,
+    515
+   ],
+   "pivot_master": [
+    488,
+    392
+   ],
+   "pivot_part": [
+    70,
+    46
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 9042
+  },
+  "hand_L": {
+   "file": "unka-parts-v2/hand_L.png",
+   "bbox_master": [
+    422,
+    470,
+    528,
+    580
+   ],
+   "pivot_master": [
+    492,
+    508
+   ],
+   "pivot_part": [
+    70,
+    38
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 3550
+  },
+  "head": {
+   "file": "unka-parts-v2/head.png",
+   "bbox_master": [
+    234,
+    16,
+    477,
+    262
+   ],
+   "pivot_master": [
+    355,
+    238
+   ],
+   "pivot_part": [
+    121,
+    222
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 39445
+  }
+ }
+}

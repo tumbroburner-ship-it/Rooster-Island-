@@ -1,0 +1,514 @@
+{
+ "character": "Harmony",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/harmony-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  480
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "tank",
+   "upperarm_L",
+   "forearm_L",
+   "upperarm_R",
+   "forearm_R",
+   "hand_L",
+   "hand_R",
+   "head"
+  ],
+  "pose_overrides": {
+   "sway": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['sway']"
+   },
+   "uncross_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_R']"
+   },
+   "uncross_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_L']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     300,
+     285
+    ],
+    [
+     330,
+     345
+    ],
+    [
+     440,
+     368
+    ],
+    [
+     478,
+     375
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_R": 568,
+    "forearm_R": 6636,
+    "hand_R": 4402
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     445,
+     285
+    ],
+    [
+     415,
+     352
+    ],
+    [
+     305,
+     382
+    ],
+    [
+     268,
+     388
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_L": 417,
+    "forearm_L": 966,
+    "hand_L": 363
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     315,
+     482
+    ],
+    [
+     310,
+     572
+    ],
+    [
+     300,
+     668
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 2185
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     425,
+     482
+    ],
+    [
+     428,
+     572
+    ],
+    [
+     434,
+     668
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1880
+   }
+  }
+ },
+ "neck_skirt_px": 0,
+ "completion_px": 7661,
+ "gate1": {
+  "part_pixels_sum": 133074,
+  "missed_silhouette_px": 0,
+  "coverage_px": 125147,
+  "silhouette_px": 125147,
+  "flat_diff_px": 216,
+  "flat_diff_gt8_px": 177,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "REST POSE IS ARMS-CROSSED: the chains are cut along the folded paths (R arm passes over L at the chest - see the layer manifest: R chain z 20-24 sits above L chain z 18-23 at the crossing). Uncrossing rotates the folded chains out; torso completion (fill_reach 220) rebuilds the tank top behind them.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "torso": {
+   "file": "harmony-parts-v2/torso.png",
+   "bbox_master": [
+    266,
+    300,
+    521,
+    495
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    94,
+    180
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 9045
+  },
+  "tank": {
+   "file": "harmony-parts-v2/tank.png",
+   "bbox_master": [
+    362,
+    296,
+    416,
+    317
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    -2,
+    184
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 317
+  },
+  "thigh_R": {
+   "file": "harmony-parts-v2/thigh_R.png",
+   "bbox_master": [
+    255,
+    466,
+    373,
+    578
+   ],
+   "pivot_master": [
+    315,
+    482
+   ],
+   "pivot_part": [
+    60,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 8208
+  },
+  "thigh_L": {
+   "file": "harmony-parts-v2/thigh_L.png",
+   "bbox_master": [
+    365,
+    466,
+    475,
+    580
+   ],
+   "pivot_master": [
+    425,
+    482
+   ],
+   "pivot_part": [
+    60,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 7656
+  },
+  "shin_R": {
+   "file": "harmony-parts-v2/shin_R.png",
+   "bbox_master": [
+    181,
+    532,
+    338,
+    714
+   ],
+   "pivot_master": [
+    310,
+    572
+   ],
+   "pivot_part": [
+    129,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 10884
+  },
+  "shin_L": {
+   "file": "harmony-parts-v2/shin_L.png",
+   "bbox_master": [
+    377,
+    532,
+    538,
+    695
+   ],
+   "pivot_master": [
+    428,
+    572
+   ],
+   "pivot_part": [
+    51,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 10352
+  },
+  "upperarm_R": {
+   "file": "harmony-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    260,
+    256,
+    380,
+    420
+   ],
+   "pivot_master": [
+    300,
+    285
+   ],
+   "pivot_part": [
+    40,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 9040
+  },
+  "forearm_R": {
+   "file": "harmony-parts-v2/forearm_R.png",
+   "bbox_master": [
+    289,
+    283,
+    452,
+    420
+   ],
+   "pivot_master": [
+    330,
+    345
+   ],
+   "pivot_part": [
+    41,
+    62
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 13001
+  },
+  "hand_R": {
+   "file": "harmony-parts-v2/hand_R.png",
+   "bbox_master": [
+    404,
+    320,
+    523,
+    420
+   ],
+   "pivot_master": [
+    440,
+    368
+   ],
+   "pivot_part": [
+    36,
+    48
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 5140
+  },
+  "upperarm_L": {
+   "file": "harmony-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    372,
+    256,
+    522,
+    430
+   ],
+   "pivot_master": [
+    445,
+    285
+   ],
+   "pivot_part": [
+    73,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 8958
+  },
+  "forearm_L": {
+   "file": "harmony-parts-v2/forearm_L.png",
+   "bbox_master": [
+    307,
+    306,
+    452,
+    430
+   ],
+   "pivot_master": [
+    415,
+    352
+   ],
+   "pivot_part": [
+    108,
+    46
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 2191
+  },
+  "hand_L": {
+   "file": "harmony-parts-v2/hand_L.png",
+   "bbox_master": [
+    270,
+    412,
+    316,
+    430
+   ],
+   "pivot_master": [
+    305,
+    382
+   ],
+   "pivot_part": [
+    35,
+    -30
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 363
+  },
+  "head": {
+   "file": "harmony-parts-v2/head.png",
+   "bbox_master": [
+    234,
+    16,
+    510,
+    264
+   ],
+   "pivot_master": [
+    362,
+    258
+   ],
+   "pivot_part": [
+    128,
+    242
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 47919
+  }
+ }
+}

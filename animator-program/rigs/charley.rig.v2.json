@@ -1,0 +1,288 @@
+{
+ "character": "Toothpick Charley",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/charley-johnny-concept-v2.webp (shared card; Charley separated)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  430
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "fin_dorsal",
+   "tail_fin",
+   "body_lower",
+   "body_upper",
+   "fin_pec_R",
+   "fin_pec_L",
+   "head",
+   "hat"
+  ],
+  "pose_overrides": {
+   "bend_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bend_R']"
+   },
+   "bend_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bend_L']"
+   },
+   "fin_wave": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['fin_wave']"
+   }
+  }
+ },
+ "chains": {
+  "body": {
+   "joints": [
+    [
+     348,
+     600
+    ],
+    [
+     350,
+     495
+    ],
+    [
+     360,
+     320
+    ],
+    [
+     365,
+     180
+    ]
+   ],
+   "radii": [
+    70,
+    60
+   ],
+   "overlap_px": {
+    "body_lower": 2544,
+    "body_upper": 10794
+   }
+  }
+ },
+ "neck_skirt_px": 1810,
+ "completion_px": 0,
+ "gate1": {
+  "part_pixels_sum": 177777,
+  "missed_silhouette_px": 0,
+  "coverage_px": 163637,
+  "silhouette_px": 163637,
+  "flat_diff_px": 403,
+  "flat_diff_gt8_px": 292,
+  "flat_max_diff": 58
+ },
+ "notes": [
+  "BEND BAND LIMIT: rigid-part FK on a wide two-segment body holds to about +/-6 deg at the waist; beyond that a corner wedge opens (the professional fix is a mesh deformer or drawn bend substitutions - named program requirement in CUTOUT-PROGRAM). His screen business is upright posturing and fin gestures, inside the band.",
+  "FISH RIG: no arms/legs - the body is a two-segment chain (upper/lower) with the tail fin as the base segment's tip, pectoral fins as flappers, dorsal fin fixed to the back. The fedora is its own part on the head. The toothpick in his mouth is part of the head art (too thin to separate).",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "fin_dorsal": {
+   "file": "charley-parts-v2/fin_dorsal.png",
+   "bbox_master": [
+    149,
+    189,
+    295,
+    464
+   ],
+   "pivot_master": [
+    280,
+    320
+   ],
+   "pivot_part": [
+    131,
+    131
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 26522
+  },
+  "body_lower": {
+   "file": "charley-parts-v2/body_lower.png",
+   "bbox_master": [
+    139,
+    480,
+    407,
+    645
+   ],
+   "pivot_master": [
+    348,
+    600
+   ],
+   "pivot_part": [
+    209,
+    120
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 24078
+  },
+  "body_upper": {
+   "file": "charley-parts-v2/body_upper.png",
+   "bbox_master": [
+    139,
+    327,
+    485,
+    570
+   ],
+   "pivot_master": [
+    350,
+    495
+   ],
+   "pivot_part": [
+    211,
+    168
+   ],
+   "parent": "body_lower",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 30441
+  },
+  "tail_fin": {
+   "file": "charley-parts-v2/tail_fin.png",
+   "bbox_master": [
+    161,
+    637,
+    390,
+    714
+   ],
+   "pivot_master": [
+    348,
+    600
+   ],
+   "pivot_part": [
+    187,
+    -37
+   ],
+   "parent": "body_lower",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 8450
+  },
+  "fin_pec_R": {
+   "file": "charley-parts-v2/fin_pec_R.png",
+   "bbox_master": [
+    251,
+    326,
+    365,
+    475
+   ],
+   "pivot_master": [
+    300,
+    350
+   ],
+   "pivot_part": [
+    49,
+    24
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 11310
+  },
+  "fin_pec_L": {
+   "file": "charley-parts-v2/fin_pec_L.png",
+   "bbox_master": [
+    411,
+    356,
+    490,
+    475
+   ],
+   "pivot_master": [
+    445,
+    380
+   ],
+   "pivot_part": [
+    34,
+    24
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 5818
+  },
+  "head": {
+   "file": "charley-parts-v2/head.png",
+   "bbox_master": [
+    238,
+    101,
+    580,
+    351
+   ],
+   "pivot_master": [
+    370,
+    322
+   ],
+   "pivot_part": [
+    132,
+    221
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 49399
+  },
+  "hat": {
+   "file": "charley-parts-v2/hat.png",
+   "bbox_master": [
+    282,
+    16,
+    529,
+    170
+   ],
+   "pivot_master": [
+    370,
+    322
+   ],
+   "pivot_part": [
+    88,
+    306
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 21759
+  }
+ }
+}

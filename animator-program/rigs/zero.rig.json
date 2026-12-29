@@ -1,0 +1,421 @@
+{
+ "character": "Zero",
+ "format": "layered PNG parts + JSON rig (v1)",
+ "source_art": "art/zero-cockatoo.jpg (approved card of record, bible/characters/zero.md)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  350,
+  515
+ ],
+ "notes": [
+  "Angles are screen-clockwise-positive degrees in the renderer.",
+  "Viewer-left = Zero's RIGHT (front 3/4 card).",
+  "Shirt and necklace are accessory parts parented to torso.",
+  "Tail is a copy-layer of the rear feather skirt: the front card occludes the true tail.",
+  "Sleeves stay with the shirt (torso) and act as shoulder caps over the wing pivots."
+ ],
+ "parts": {
+  "tail": {
+   "file": "zero-parts/tail.png",
+   "bbox_master": [
+    284,
+    544,
+    434,
+    619
+   ],
+   "pivot_master": [
+    350,
+    548
+   ],
+   "pivot_part": [
+    66,
+    4
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 5786
+  },
+  "thigh_L": {
+   "file": "zero-parts/thigh_L.png",
+   "bbox_master": [
+    359,
+    481,
+    443,
+    565
+   ],
+   "pivot_master": [
+    405,
+    544
+   ],
+   "pivot_part": [
+    46,
+    63
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 4598
+  },
+  "shin_L": {
+   "file": "zero-parts/shin_L.png",
+   "bbox_master": [
+    368,
+    551,
+    439,
+    621
+   ],
+   "pivot_master": [
+    404,
+    602
+   ],
+   "pivot_part": [
+    36,
+    51
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 1988
+  },
+  "foot_L": {
+   "file": "zero-parts/foot_L.png",
+   "bbox_master": [
+    365,
+    595,
+    522,
+    681
+   ],
+   "pivot_master": [
+    405,
+    638
+   ],
+   "pivot_part": [
+    40,
+    43
+   ],
+   "parent": "shin_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 6007
+  },
+  "torso": {
+   "file": "zero-parts/torso.png",
+   "bbox_master": [
+    185,
+    269,
+    511,
+    490
+   ],
+   "pivot_master": [
+    350,
+    515
+   ],
+   "pivot_part": [
+    165,
+    246
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 14110
+  },
+  "upperarm_L": {
+   "file": "zero-parts/upperarm_L.png",
+   "bbox_master": [
+    434,
+    377,
+    527,
+    442
+   ],
+   "pivot_master": [
+    461,
+    378
+   ],
+   "pivot_part": [
+    27,
+    1
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 1962
+  },
+  "forearm_L": {
+   "file": "zero-parts/forearm_L.png",
+   "bbox_master": [
+    435,
+    428,
+    532,
+    510
+   ],
+   "pivot_master": [
+    474,
+    480
+   ],
+   "pivot_part": [
+    39,
+    52
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 3194
+  },
+  "hand_L": {
+   "file": "zero-parts/hand_L.png",
+   "bbox_master": [
+    420,
+    484,
+    531,
+    583
+   ],
+   "pivot_master": [
+    466,
+    534
+   ],
+   "pivot_part": [
+    46,
+    50
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 6377
+  },
+  "thigh_R": {
+   "file": "zero-parts/thigh_R.png",
+   "bbox_master": [
+    269,
+    472,
+    368,
+    585
+   ],
+   "pivot_master": [
+    302,
+    540
+   ],
+   "pivot_part": [
+    33,
+    68
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 5704
+  },
+  "shin_R": {
+   "file": "zero-parts/shin_R.png",
+   "bbox_master": [
+    253,
+    554,
+    338,
+    637
+   ],
+   "pivot_master": [
+    297,
+    600
+   ],
+   "pivot_part": [
+    44,
+    46
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 2905
+  },
+  "foot_R": {
+   "file": "zero-parts/foot_R.png",
+   "bbox_master": [
+    235,
+    611,
+    377,
+    704
+   ],
+   "pivot_master": [
+    296,
+    642
+   ],
+   "pivot_part": [
+    61,
+    31
+   ],
+   "parent": "shin_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 6195
+  },
+  "upperarm_R": {
+   "file": "zero-parts/upperarm_R.png",
+   "bbox_master": [
+    178,
+    383,
+    280,
+    461
+   ],
+   "pivot_master": [
+    226,
+    368
+   ],
+   "pivot_part": [
+    48,
+    -15
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 4398
+  },
+  "forearm_R": {
+   "file": "zero-parts/forearm_R.png",
+   "bbox_master": [
+    178,
+    436,
+    281,
+    525
+   ],
+   "pivot_master": [
+    218,
+    470
+   ],
+   "pivot_part": [
+    40,
+    34
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 4774
+  },
+  "hand_R": {
+   "file": "zero-parts/hand_R.png",
+   "bbox_master": [
+    129,
+    488,
+    283,
+    629
+   ],
+   "pivot_master": [
+    202,
+    550
+   ],
+   "pivot_part": [
+    73,
+    62
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 13471
+  },
+  "shirt": {
+   "file": "zero-parts/shirt.png",
+   "bbox_master": [
+    196,
+    247,
+    529,
+    507
+   ],
+   "pivot_master": [
+    350,
+    300
+   ],
+   "pivot_part": [
+    154,
+    53
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 30177
+  },
+  "necklace": {
+   "file": "zero-parts/necklace.png",
+   "bbox_master": [
+    291,
+    278,
+    455,
+    363
+   ],
+   "pivot_master": [
+    368,
+    318
+   ],
+   "pivot_part": [
+    77,
+    40
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 5621
+  },
+  "crest": {
+   "file": "zero-parts/crest.png",
+   "bbox_master": [
+    208,
+    9,
+    315,
+    146
+   ],
+   "pivot_master": [
+    268,
+    132
+   ],
+   "pivot_part": [
+    60,
+    123
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 16,
+   "pixels": 4945
+  },
+  "head": {
+   "file": "zero-parts/head.png",
+   "bbox_master": [
+    213,
+    43,
+    496,
+    350
+   ],
+   "pivot_master": [
+    350,
+    312
+   ],
+   "pivot_part": [
+    137,
+    269
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 17,
+   "pixels": 37142
+  },
+  "beak": {
+   "file": "zero-parts/beak.png",
+   "bbox_master": [
+    354,
+    114,
+    495,
+    271
+   ],
+   "pivot_master": [
+    388,
+    172
+   ],
+   "pivot_part": [
+    34,
+    58
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 10587
+  }
+ }
+}

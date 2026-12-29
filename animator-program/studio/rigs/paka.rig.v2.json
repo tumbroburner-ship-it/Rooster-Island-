@@ -24,11 +24,90 @@
    "forearm_L",
    "hand_R",
    "hand_L",
-   "head",
    "lei",
+   "head",
    "flower"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "lei",
+     "head",
+     "flower"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "lei",
+     "head",
+     "flower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "lei",
+     "head",
+     "flower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "lei"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ]
  },
  "chains": {
   "arm_R": {
@@ -150,7 +229,8 @@
  "notes": [
   "RAISE BAND LIMIT: her wing roots are thin where they hug the torso; beyond ~35 deg at the shoulder a background wedge opens at the wing root. Program fix = a drawn wing-root cap substitution part (drawing job, catalogued).",
   "Flower sits over her LEFT eye (viewer-left in the front card) - verified in-card and against canon.",
-  "Lei is the SMOOTH CREAM BAND (canon); it is its own part over the torso so the head can tilt without dragging it."
+  "Lei is the SMOOTH CREAM BAND (canon); it is its own part over the torso so the head can tilt without dragging it.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -171,7 +251,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 1502
   },
   "torso": {
@@ -192,7 +272,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 5,
    "pixels": 24231
   },
   "thigh_R": {
@@ -213,7 +293,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 11276
   },
   "thigh_L": {
@@ -234,7 +314,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 2,
    "pixels": 6355
   },
   "shin_R": {
@@ -255,7 +335,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 15699
   },
   "shin_L": {
@@ -276,7 +356,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 4,
    "pixels": 9365
   },
   "upperarm_R": {
@@ -297,7 +377,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 6,
    "pixels": 12866
   },
   "forearm_R": {
@@ -318,7 +398,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 8,
    "pixels": 10095
   },
   "hand_R": {
@@ -339,7 +419,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 10,
    "pixels": 3061
   },
   "upperarm_L": {
@@ -360,7 +440,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 7,
    "pixels": 7143
   },
   "forearm_L": {
@@ -381,7 +461,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 9,
    "pixels": 7253
   },
   "hand_L": {
@@ -402,7 +482,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 11,
    "pixels": 2857
   },
   "head": {
@@ -423,7 +503,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 13,
    "pixels": 43156
   },
   "lei": {
@@ -444,8 +524,9 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 33,
-   "pixels": 6656
+   "z": 12,
+   "pixels": 6656,
+   "below_head": true
   },
   "flower": {
    "file": "paka-parts-v2/flower.png",
@@ -465,7 +546,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 34,
+   "z": 14,
    "pixels": 3688
   }
  }

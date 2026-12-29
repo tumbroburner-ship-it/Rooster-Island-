@@ -1,0 +1,567 @@
+{
+ "character": "Ron Rico",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/ron-rico-mynah-eyepatch.jpg (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  370,
+  500
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "monitor",
+   "torso",
+   "shirt",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "eyepatch"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "monitor",
+     "torso",
+     "shirt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "eyepatch"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "monitor",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "eyepatch"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "monitor",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "eyepatch"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     256,
+     288
+    ],
+    [
+     176,
+     378
+    ],
+    [
+     218,
+     462
+    ],
+    [
+     240,
+     482
+    ]
+   ],
+   "radii": [
+    46,
+    38
+   ],
+   "overlap_px": {
+    "upperarm_R": 146,
+    "forearm_R": 4572,
+    "hand_R": 2660
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     464,
+     288
+    ],
+    [
+     554,
+     376
+    ],
+    [
+     518,
+     458
+    ],
+    [
+     498,
+     478
+    ]
+   ],
+   "radii": [
+    46,
+    38
+   ],
+   "overlap_px": {
+    "upperarm_L": 85,
+    "forearm_L": 3958,
+    "hand_L": 2700
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     338,
+     508
+    ],
+    [
+     334,
+     592
+    ],
+    [
+     330,
+     668
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1060
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     452,
+     508
+    ],
+    [
+     456,
+     592
+    ],
+    [
+     462,
+     668
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_L": 102,
+    "shin_L": 2825
+   }
+  }
+ },
+ "neck_skirt_px": 3600,
+ "completion_px": 24975,
+ "gate1": {
+  "part_pixels_sum": 187662,
+  "missed_silhouette_px": 0,
+  "coverage_px": 170969,
+  "silhouette_px": 170969,
+  "flat_diff_px": 960,
+  "flat_diff_gt8_px": 593,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "SHOULDER WEDGE: at raises beyond ~45 deg a small background wedge opens under the shirt sleeve (the sleeve is shirt art; the arm rotates out from under it). Program fix = drawn shoulder-cap substitution (catalogued).",
+  "SIDEDNESS (canon locks): eyepatch over HIS LEFT eye - in the front card it sits viewer-right, verified. Ankle monitor on HIS LEFT leg (viewer-right), claimed as its own part parented to shin_L so it can never migrate.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "ronrico-parts-v2/tail.png",
+   "bbox_master": [
+    316,
+    466,
+    489,
+    610
+   ],
+   "pivot_master": [
+    405,
+    480
+   ],
+   "pivot_part": [
+    89,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 3667
+  },
+  "torso": {
+   "file": "ronrico-parts-v2/torso.png",
+   "bbox_master": [
+    169,
+    257,
+    575,
+    536
+   ],
+   "pivot_master": [
+    370,
+    500
+   ],
+   "pivot_part": [
+    201,
+    243
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 24513
+  },
+  "shirt": {
+   "file": "ronrico-parts-v2/shirt.png",
+   "bbox_master": [
+    232,
+    256,
+    527,
+    513
+   ],
+   "pivot_master": [
+    370,
+    500
+   ],
+   "pivot_part": [
+    138,
+    244
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 29975
+  },
+  "thigh_R": {
+   "file": "ronrico-parts-v2/thigh_R.png",
+   "bbox_master": [
+    266,
+    496,
+    405,
+    600
+   ],
+   "pivot_master": [
+    338,
+    508
+   ],
+   "pivot_part": [
+    72,
+    12
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 7360
+  },
+  "thigh_L": {
+   "file": "ronrico-parts-v2/thigh_L.png",
+   "bbox_master": [
+    397,
+    496,
+    543,
+    601
+   ],
+   "pivot_master": [
+    452,
+    508
+   ],
+   "pivot_part": [
+    55,
+    12
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 10085
+  },
+  "shin_R": {
+   "file": "ronrico-parts-v2/shin_R.png",
+   "bbox_master": [
+    173,
+    551,
+    405,
+    696
+   ],
+   "pivot_master": [
+    334,
+    592
+   ],
+   "pivot_part": [
+    161,
+    41
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 9004
+  },
+  "shin_L": {
+   "file": "ronrico-parts-v2/shin_L.png",
+   "bbox_master": [
+    394,
+    550,
+    530,
+    714
+   ],
+   "pivot_master": [
+    456,
+    592
+   ],
+   "pivot_part": [
+    62,
+    42
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 9898
+  },
+  "monitor": {
+   "file": "ronrico-parts-v2/monitor.png",
+   "bbox_master": [
+    411,
+    601,
+    500,
+    685
+   ],
+   "pivot_master": [
+    462,
+    668
+   ],
+   "pivot_part": [
+    51,
+    67
+   ],
+   "parent": "shin_L",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 252
+  },
+  "upperarm_R": {
+   "file": "ronrico-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    119,
+    255,
+    274,
+    404
+   ],
+   "pivot_master": [
+    256,
+    288
+   ],
+   "pivot_part": [
+    137,
+    33
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 10491
+  },
+  "forearm_R": {
+   "file": "ronrico-parts-v2/forearm_R.png",
+   "bbox_master": [
+    126,
+    328,
+    266,
+    497
+   ],
+   "pivot_master": [
+    176,
+    378
+   ],
+   "pivot_part": [
+    50,
+    50
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 9919
+  },
+  "hand_R": {
+   "file": "ronrico-parts-v2/hand_R.png",
+   "bbox_master": [
+    177,
+    420,
+    280,
+    507
+   ],
+   "pivot_master": [
+    218,
+    462
+   ],
+   "pivot_part": [
+    41,
+    42
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 4178
+  },
+  "upperarm_L": {
+   "file": "ronrico-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    460,
+    266,
+    601,
+    397
+   ],
+   "pivot_master": [
+    464,
+    288
+   ],
+   "pivot_part": [
+    4,
+    22
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 7463
+  },
+  "forearm_L": {
+   "file": "ronrico-parts-v2/forearm_L.png",
+   "bbox_master": [
+    463,
+    326,
+    601,
+    471
+   ],
+   "pivot_master": [
+    554,
+    376
+   ],
+   "pivot_part": [
+    91,
+    50
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 8553
+  },
+  "hand_L": {
+   "file": "ronrico-parts-v2/hand_L.png",
+   "bbox_master": [
+    466,
+    416,
+    550,
+    505
+   ],
+   "pivot_master": [
+    518,
+    458
+   ],
+   "pivot_part": [
+    52,
+    42
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 3557
+  },
+  "head": {
+   "file": "ronrico-parts-v2/head.png",
+   "bbox_master": [
+    210,
+    16,
+    503,
+    279
+   ],
+   "pivot_master": [
+    352,
+    252
+   ],
+   "pivot_part": [
+    142,
+    236
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 46855
+  },
+  "eyepatch": {
+   "file": "ronrico-parts-v2/eyepatch.png",
+   "bbox_master": [
+    411,
+    81,
+    484,
+    185
+   ],
+   "pivot_master": [
+    352,
+    252
+   ],
+   "pivot_part": [
+    -59,
+    171
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 1892
+  }
+ }
+}

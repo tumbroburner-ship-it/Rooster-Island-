@@ -1,0 +1,516 @@
+{
+ "character": "Tackle",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/tackle-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  480
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "tank",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "tank",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     288,
+     275
+    ],
+    [
+     215,
+     382
+    ],
+    [
+     248,
+     462
+    ],
+    [
+     272,
+     482
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_R": 180,
+    "forearm_R": 3777,
+    "hand_R": 4284
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     455,
+     275
+    ],
+    [
+     535,
+     382
+    ],
+    [
+     502,
+     462
+    ],
+    [
+     478,
+     482
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_L": 9,
+    "forearm_L": 3217,
+    "hand_L": 2893
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     300,
+     478
+    ],
+    [
+     296,
+     572
+    ],
+    [
+     292,
+     668
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 2714
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     435,
+     478
+    ],
+    [
+     438,
+     572
+    ],
+    [
+     444,
+     668
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2479
+   }
+  }
+ },
+ "neck_skirt_px": 1400,
+ "completion_px": 34729,
+ "gate1": {
+  "part_pixels_sum": 164426,
+  "missed_silhouette_px": 0,
+  "coverage_px": 150424,
+  "silhouette_px": 150424,
+  "flat_diff_px": 358,
+  "flat_diff_gt8_px": 295,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "Dog skeleton unit 2 (leaner build) on the shared Block & Tackle skeleton.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "tackle-parts-v2/tail.png",
+   "bbox_master": [
+    149,
+    324,
+    181,
+    407
+   ],
+   "pivot_master": [
+    230,
+    350
+   ],
+   "pivot_part": [
+    81,
+    26
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 934
+  },
+  "torso": {
+   "file": "tackle-parts-v2/torso.png",
+   "bbox_master": [
+    208,
+    242,
+    550,
+    506
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    152,
+    238
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 4945
+  },
+  "tank": {
+   "file": "tackle-parts-v2/tank.png",
+   "bbox_master": [
+    272,
+    261,
+    495,
+    473
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    88,
+    219
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 27821
+  },
+  "thigh_R": {
+   "file": "tackle-parts-v2/thigh_R.png",
+   "bbox_master": [
+    230,
+    461,
+    370,
+    578
+   ],
+   "pivot_master": [
+    300,
+    478
+   ],
+   "pivot_part": [
+    70,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 7473
+  },
+  "thigh_L": {
+   "file": "tackle-parts-v2/thigh_L.png",
+   "bbox_master": [
+    362,
+    461,
+    466,
+    579
+   ],
+   "pivot_master": [
+    435,
+    478
+   ],
+   "pivot_part": [
+    73,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 7684
+  },
+  "shin_R": {
+   "file": "tackle-parts-v2/shin_R.png",
+   "bbox_master": [
+    199,
+    530,
+    338,
+    714
+   ],
+   "pivot_master": [
+    296,
+    572
+   ],
+   "pivot_part": [
+    97,
+    42
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 12838
+  },
+  "shin_L": {
+   "file": "tackle-parts-v2/shin_L.png",
+   "bbox_master": [
+    391,
+    530,
+    526,
+    703
+   ],
+   "pivot_master": [
+    438,
+    572
+   ],
+   "pivot_part": [
+    47,
+    42
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 12084
+  },
+  "upperarm_R": {
+   "file": "tackle-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    166,
+    240,
+    325,
+    404
+   ],
+   "pivot_master": [
+    288,
+    275
+   ],
+   "pivot_part": [
+    122,
+    35
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 15558
+  },
+  "forearm_R": {
+   "file": "tackle-parts-v2/forearm_R.png",
+   "bbox_master": [
+    167,
+    334,
+    317,
+    469
+   ],
+   "pivot_master": [
+    215,
+    382
+   ],
+   "pivot_part": [
+    48,
+    48
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 9894
+  },
+  "hand_R": {
+   "file": "tackle-parts-v2/hand_R.png",
+   "bbox_master": [
+    215,
+    411,
+    330,
+    513
+   ],
+   "pivot_master": [
+    248,
+    462
+   ],
+   "pivot_part": [
+    33,
+    51
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 6806
+  },
+  "upperarm_L": {
+   "file": "tackle-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    416,
+    246,
+    570,
+    397
+   ],
+   "pivot_master": [
+    455,
+    275
+   ],
+   "pivot_part": [
+    39,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 9667
+  },
+  "forearm_L": {
+   "file": "tackle-parts-v2/forearm_L.png",
+   "bbox_master": [
+    450,
+    334,
+    570,
+    462
+   ],
+   "pivot_master": [
+    535,
+    382
+   ],
+   "pivot_part": [
+    85,
+    48
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 7810
+  },
+  "hand_L": {
+   "file": "tackle-parts-v2/hand_L.png",
+   "bbox_master": [
+    422,
+    422,
+    530,
+    510
+   ],
+   "pivot_master": [
+    502,
+    462
+   ],
+   "pivot_part": [
+    80,
+    40
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 3854
+  },
+  "head": {
+   "file": "tackle-parts-v2/head.png",
+   "bbox_master": [
+    246,
+    16,
+    487,
+    269
+   ],
+   "pivot_master": [
+    375,
+    245
+   ],
+   "pivot_part": [
+    129,
+    229
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 37058
+  }
+ }
+}

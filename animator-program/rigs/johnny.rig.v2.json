@@ -1,0 +1,330 @@
+{
+ "character": "Johnny Conure",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/charley-johnny-concept-v2.webp (shared card; Johnny separated)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  470
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "wing_R",
+   "head",
+   "pompadour"
+  ],
+  "pose_overrides": {
+   "wing_flap": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['wing_flap']"
+   },
+   "wing_raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['wing_raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "leg_R": {
+   "joints": [
+    [
+     380,
+     572
+    ],
+    [
+     378,
+     632
+    ],
+    [
+     376,
+     692
+    ]
+   ],
+   "radii": [
+    30
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 2224
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     482,
+     572
+    ],
+    [
+     484,
+     632
+    ],
+    [
+     486,
+     692
+    ]
+   ],
+   "radii": [
+    30
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 0
+   }
+  }
+ },
+ "neck_skirt_px": 2864,
+ "completion_px": 5592,
+ "gate1": {
+  "part_pixels_sum": 169043,
+  "missed_silhouette_px": 0,
+  "coverage_px": 164768,
+  "silhouette_px": 164768,
+  "flat_diff_px": 223,
+  "flat_diff_gt8_px": 143,
+  "flat_max_diff": 58
+ },
+ "notes": [
+  "His folded wing is ONE part (it lies flat along the body in the card; a split wing chain needs a drawn open-wing substitution - catalogued). Red chest patch rides the torso.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "johnny-parts-v2/tail.png",
+   "bbox_master": [
+    131,
+    474,
+    338,
+    713
+   ],
+   "pivot_master": [
+    300,
+    500
+   ],
+   "pivot_part": [
+    169,
+    26
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 25144
+  },
+  "torso": {
+   "file": "johnny-parts-v2/torso.png",
+   "bbox_master": [
+    227,
+    327,
+    530,
+    596
+   ],
+   "pivot_master": [
+    360,
+    470
+   ],
+   "pivot_part": [
+    133,
+    143
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 45772
+  },
+  "thigh_R": {
+   "file": "johnny-parts-v2/thigh_R.png",
+   "bbox_master": [
+    326,
+    556,
+    436,
+    638
+   ],
+   "pivot_master": [
+    380,
+    572
+   ],
+   "pivot_part": [
+    54,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 7114
+  },
+  "thigh_L": {
+   "file": "johnny-parts-v2/thigh_L.png",
+   "bbox_master": [
+    427,
+    556,
+    462,
+    620
+   ],
+   "pivot_master": [
+    482,
+    572
+   ],
+   "pivot_part": [
+    55,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 874
+  },
+  "shin_R": {
+   "file": "johnny-parts-v2/shin_R.png",
+   "bbox_master": [
+    285,
+    598,
+    437,
+    714
+   ],
+   "pivot_master": [
+    378,
+    632
+   ],
+   "pivot_part": [
+    93,
+    34
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 9312
+  },
+  "shin_L": {
+   "file": "johnny-parts-v2/shin_L.png",
+   "bbox_master": [
+    427,
+    647,
+    518,
+    707
+   ],
+   "pivot_master": [
+    484,
+    632
+   ],
+   "pivot_part": [
+    57,
+    -15
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 2584
+  },
+  "wing_R": {
+   "file": "johnny-parts-v2/wing_R.png",
+   "bbox_master": [
+    225,
+    339,
+    304,
+    484
+   ],
+   "pivot_master": [
+    330,
+    330
+   ],
+   "pivot_part": [
+    105,
+    -9
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 6002
+  },
+  "head": {
+   "file": "johnny-parts-v2/head.png",
+   "bbox_master": [
+    301,
+    76,
+    589,
+    349
+   ],
+   "pivot_master": [
+    420,
+    322
+   ],
+   "pivot_part": [
+    119,
+    246
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 48990
+  },
+  "pompadour": {
+   "file": "johnny-parts-v2/pompadour.png",
+   "bbox_master": [
+    371,
+    16,
+    589,
+    165
+   ],
+   "pivot_master": [
+    420,
+    322
+   ],
+   "pivot_part": [
+    49,
+    306
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 23251
+  }
+ }
+}

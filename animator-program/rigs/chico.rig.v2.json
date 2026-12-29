@@ -1,0 +1,574 @@
+{
+ "character": "Chico (rooster rig)",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/chico-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  390,
+  520
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shorts",
+   "tank",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "comb"
+  ],
+  "pose_overrides": {
+   "jab_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "comb"
+    ],
+    "crossing": null,
+    "angles": "test_poses['jab_R']"
+   },
+   "guard": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "comb"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['guard']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "comb"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     312,
+     322
+    ],
+    [
+     225,
+     418
+    ],
+    [
+     222,
+     472
+    ],
+    [
+     224,
+     505
+    ]
+   ],
+   "radii": [
+    46,
+    38
+   ],
+   "overlap_px": {
+    "upperarm_R": 739,
+    "forearm_R": 3258,
+    "hand_R": 5093
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     492,
+     322
+    ],
+    [
+     548,
+     415
+    ],
+    [
+     552,
+     465
+    ],
+    [
+     555,
+     495
+    ]
+   ],
+   "radii": [
+    46,
+    38
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 4601,
+    "hand_L": 1729
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     345,
+     548
+    ],
+    [
+     342,
+     620
+    ],
+    [
+     338,
+     688
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1212
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     458,
+     548
+    ],
+    [
+     462,
+     620
+    ],
+    [
+     468,
+     688
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1775
+   }
+  }
+ },
+ "neck_skirt_px": 2077,
+ "completion_px": 33162,
+ "gate1": {
+  "part_pixels_sum": 190651,
+  "missed_silhouette_px": 0,
+  "coverage_px": 176804,
+  "silhouette_px": 176804,
+  "flat_diff_px": 303,
+  "flat_diff_gt8_px": 238,
+  "flat_max_diff": 58
+ },
+ "notes": [
+  "THE rooster skeleton: all roosters build on Chico's design (canon). His hands are BOXING GLOVES (hand parts include the gloves). Tail feathers are one part on the back.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "chico-parts-v2/tail.png",
+   "bbox_master": [
+    97,
+    284,
+    305,
+    519
+   ],
+   "pivot_master": [
+    285,
+    330
+   ],
+   "pivot_part": [
+    188,
+    46
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 14772
+  },
+  "torso": {
+   "file": "chico-parts-v2/torso.png",
+   "bbox_master": [
+    196,
+    292,
+    620,
+    555
+   ],
+   "pivot_master": [
+    390,
+    520
+   ],
+   "pivot_part": [
+    194,
+    228
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 12243
+  },
+  "tank": {
+   "file": "chico-parts-v2/tank.png",
+   "bbox_master": [
+    301,
+    286,
+    515,
+    485
+   ],
+   "pivot_master": [
+    390,
+    520
+   ],
+   "pivot_part": [
+    89,
+    234
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 19677
+  },
+  "shorts": {
+   "file": "chico-parts-v2/shorts.png",
+   "bbox_master": [
+    281,
+    456,
+    504,
+    557
+   ],
+   "pivot_master": [
+    390,
+    520
+   ],
+   "pivot_part": [
+    109,
+    64
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 13424
+  },
+  "thigh_R": {
+   "file": "chico-parts-v2/thigh_R.png",
+   "bbox_master": [
+    274,
+    531,
+    405,
+    624
+   ],
+   "pivot_master": [
+    345,
+    548
+   ],
+   "pivot_part": [
+    71,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 5615
+  },
+  "thigh_L": {
+   "file": "chico-parts-v2/thigh_L.png",
+   "bbox_master": [
+    396,
+    531,
+    516,
+    626
+   ],
+   "pivot_master": [
+    458,
+    548
+   ],
+   "pivot_part": [
+    62,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 5454
+  },
+  "shin_R": {
+   "file": "chico-parts-v2/shin_R.png",
+   "bbox_master": [
+    203,
+    580,
+    365,
+    714
+   ],
+   "pivot_master": [
+    342,
+    620
+   ],
+   "pivot_part": [
+    139,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 7957
+  },
+  "shin_L": {
+   "file": "chico-parts-v2/shin_L.png",
+   "bbox_master": [
+    409,
+    580,
+    580,
+    696
+   ],
+   "pivot_master": [
+    462,
+    620
+   ],
+   "pivot_part": [
+    53,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 8219
+  },
+  "upperarm_R": {
+   "file": "chico-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    196,
+    296,
+    335,
+    463
+   ],
+   "pivot_master": [
+    312,
+    322
+   ],
+   "pivot_part": [
+    116,
+    26
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 15032
+  },
+  "forearm_R": {
+   "file": "chico-parts-v2/forearm_R.png",
+   "bbox_master": [
+    196,
+    368,
+    328,
+    478
+   ],
+   "pivot_master": [
+    225,
+    418
+   ],
+   "pivot_part": [
+    29,
+    50
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 7275
+  },
+  "hand_R": {
+   "file": "chico-parts-v2/hand_R.png",
+   "bbox_master": [
+    172,
+    430,
+    327,
+    551
+   ],
+   "pivot_master": [
+    222,
+    472
+   ],
+   "pivot_part": [
+    50,
+    42
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 5484,
+   "grip_point_master": [
+    222,
+    478
+   ]
+  },
+  "upperarm_L": {
+   "file": "chico-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    466,
+    280,
+    622,
+    434
+   ],
+   "pivot_master": [
+    492,
+    322
+   ],
+   "pivot_part": [
+    26,
+    42
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 13271
+  },
+  "forearm_L": {
+   "file": "chico-parts-v2/forearm_L.png",
+   "bbox_master": [
+    473,
+    365,
+    606,
+    476
+   ],
+   "pivot_master": [
+    548,
+    415
+   ],
+   "pivot_part": [
+    75,
+    50
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 6628
+  },
+  "hand_L": {
+   "file": "chico-parts-v2/hand_L.png",
+   "bbox_master": [
+    474,
+    423,
+    587,
+    530
+   ],
+   "pivot_master": [
+    552,
+    465
+   ],
+   "pivot_part": [
+    78,
+    42
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 1734,
+   "grip_point_master": [
+    552,
+    470
+   ]
+  },
+  "head": {
+   "file": "chico-parts-v2/head.png",
+   "bbox_master": [
+    297,
+    47,
+    570,
+    319
+   ],
+   "pivot_master": [
+    400,
+    292
+   ],
+   "pivot_part": [
+    103,
+    245
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 45664
+  },
+  "comb": {
+   "file": "chico-parts-v2/comb.png",
+   "bbox_master": [
+    338,
+    16,
+    475,
+    115
+   ],
+   "pivot_master": [
+    400,
+    292
+   ],
+   "pivot_part": [
+    62,
+    276
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 8202
+  }
+ }
+}

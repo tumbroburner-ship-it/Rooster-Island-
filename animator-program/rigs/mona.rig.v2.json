@@ -1,0 +1,567 @@
+{
+ "character": "Mona",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/mona-ika-concept-v3.webp (shared card; Mona separated, map = prop)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  350,
+  520
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shorts",
+   "top",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "flower"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "flower"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "flower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "flower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     295,
+     300
+    ],
+    [
+     190,
+     395
+    ],
+    [
+     252,
+     478
+    ],
+    [
+     275,
+     498
+    ]
+   ],
+   "radii": [
+    46,
+    38
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 9780,
+    "hand_R": 4623
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     425,
+     300
+    ],
+    [
+     455,
+     385
+    ],
+    [
+     470,
+     448
+    ],
+    [
+     478,
+     468
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 364,
+    "hand_L": 517
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     315,
+     528
+    ],
+    [
+     308,
+     615
+    ],
+    [
+     302,
+     682
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 271
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     420,
+     528
+    ],
+    [
+     428,
+     615
+    ],
+    [
+     438,
+     682
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_L": 67,
+    "shin_L": 80
+   }
+  }
+ },
+ "neck_skirt_px": 1134,
+ "completion_px": 24101,
+ "gate1": {
+  "part_pixels_sum": 114158,
+  "missed_silhouette_px": 0,
+  "coverage_px": 109079,
+  "silhouette_px": 109079,
+  "flat_diff_px": 260,
+  "flat_diff_gt8_px": 181,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "Separated from the shared Mona+Ika card. The map is a PROP (excluded); her left hand rests at the map's edge - fingertips that were behind the map are completed, flagged here.",
+  "Flower is RED hibiscus over her right side of head (card of record).",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "mona-parts-v2/tail.png",
+   "bbox_master": [
+    141,
+    509,
+    277,
+    597
+   ],
+   "pivot_master": [
+    255,
+    460
+   ],
+   "pivot_part": [
+    114,
+    -49
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 3643
+  },
+  "torso": {
+   "file": "mona-parts-v2/torso.png",
+   "bbox_master": [
+    149,
+    292,
+    443,
+    551
+   ],
+   "pivot_master": [
+    350,
+    520
+   ],
+   "pivot_part": [
+    201,
+    228
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 4329
+  },
+  "top": {
+   "file": "mona-parts-v2/top.png",
+   "bbox_master": [
+    266,
+    291,
+    419,
+    438
+   ],
+   "pivot_master": [
+    350,
+    520
+   ],
+   "pivot_part": [
+    84,
+    229
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 8697
+  },
+  "shorts": {
+   "file": "mona-parts-v2/shorts.png",
+   "bbox_master": [
+    256,
+    421,
+    407,
+    550
+   ],
+   "pivot_master": [
+    350,
+    520
+   ],
+   "pivot_part": [
+    94,
+    99
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 7716
+  },
+  "thigh_R": {
+   "file": "mona-parts-v2/thigh_R.png",
+   "bbox_master": [
+    245,
+    511,
+    373,
+    617
+   ],
+   "pivot_master": [
+    315,
+    528
+   ],
+   "pivot_part": [
+    70,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 2632
+  },
+  "thigh_L": {
+   "file": "mona-parts-v2/thigh_L.png",
+   "bbox_master": [
+    363,
+    511,
+    405,
+    627
+   ],
+   "pivot_master": [
+    420,
+    528
+   ],
+   "pivot_part": [
+    57,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 1442
+  },
+  "shin_R": {
+   "file": "mona-parts-v2/shin_R.png",
+   "bbox_master": [
+    164,
+    595,
+    288,
+    714
+   ],
+   "pivot_master": [
+    308,
+    615
+   ],
+   "pivot_part": [
+    144,
+    20
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 5355
+  },
+  "shin_L": {
+   "file": "mona-parts-v2/shin_L.png",
+   "bbox_master": [
+    372,
+    599,
+    490,
+    698
+   ],
+   "pivot_master": [
+    428,
+    615
+   ],
+   "pivot_part": [
+    56,
+    16
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 4544
+  },
+  "upperarm_R": {
+   "file": "mona-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    147,
+    250,
+    337,
+    413
+   ],
+   "pivot_master": [
+    295,
+    300
+   ],
+   "pivot_part": [
+    148,
+    50
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 16340
+  },
+  "forearm_R": {
+   "file": "mona-parts-v2/forearm_R.png",
+   "bbox_master": [
+    153,
+    345,
+    331,
+    517
+   ],
+   "pivot_master": [
+    190,
+    395
+   ],
+   "pivot_part": [
+    37,
+    50
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 9780
+  },
+  "hand_R": {
+   "file": "mona-parts-v2/hand_R.png",
+   "bbox_master": [
+    210,
+    405,
+    337,
+    517
+   ],
+   "pivot_master": [
+    252,
+    478
+   ],
+   "pivot_part": [
+    42,
+    73
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 4623
+  },
+  "upperarm_L": {
+   "file": "mona-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    394,
+    281,
+    490,
+    380
+   ],
+   "pivot_master": [
+    425,
+    300
+   ],
+   "pivot_part": [
+    31,
+    19
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 1554
+  },
+  "forearm_L": {
+   "file": "mona-parts-v2/forearm_L.png",
+   "bbox_master": [
+    394,
+    372,
+    419,
+    444
+   ],
+   "pivot_master": [
+    455,
+    385
+   ],
+   "pivot_part": [
+    61,
+    13
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 364
+  },
+  "hand_L": {
+   "file": "mona-parts-v2/hand_L.png",
+   "bbox_master": [
+    394,
+    360,
+    419,
+    406
+   ],
+   "pivot_master": [
+    470,
+    448
+   ],
+   "pivot_part": [
+    76,
+    88
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 517
+  },
+  "head": {
+   "file": "mona-parts-v2/head.png",
+   "bbox_master": [
+    216,
+    16,
+    490,
+    316
+   ],
+   "pivot_master": [
+    355,
+    288
+   ],
+   "pivot_part": [
+    139,
+    272
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 41067
+  },
+  "flower": {
+   "file": "mona-parts-v2/flower.png",
+   "bbox_master": [
+    260,
+    51,
+    310,
+    122
+   ],
+   "pivot_master": [
+    355,
+    288
+   ],
+   "pivot_part": [
+    95,
+    237
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 1555
+  }
+ }
+}

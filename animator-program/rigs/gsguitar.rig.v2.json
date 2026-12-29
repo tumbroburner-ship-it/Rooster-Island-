@@ -1,0 +1,546 @@
+{
+ "character": "Gold Stars - Guitar",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/goldstars-guitar-card-v2-CANDIDATE.webp (CANDIDATE card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  355,
+  490
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "prop",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "tie",
+   "head"
+  ],
+  "pose_overrides": {
+   "strum": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['strum']"
+   },
+   "bob": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bob']"
+   },
+   "step": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['step']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "tie"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ],
+  "prop_parenting": {
+   "prop": {
+    "parent": "hand_L",
+    "follows": [
+     "hand_L"
+    ],
+    "grip_hands": [
+     "hand_L",
+     "hand_R"
+    ],
+    "note": "hand_L on the neck (the position-defining hand); hand_R strums at the body"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     272,
+     292
+    ],
+    [
+     255,
+     385
+    ],
+    [
+     345,
+     442
+    ],
+    [
+     392,
+     452
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 3431,
+    "hand_R": 5480
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     438,
+     272
+    ],
+    [
+     505,
+     285
+    ],
+    [
+     545,
+     282
+    ],
+    [
+     572,
+     285
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 166,
+    "hand_L": 125
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     300,
+     505
+    ],
+    [
+     300,
+     600
+    ],
+    [
+     300,
+     690
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     425,
+     505
+    ],
+    [
+     425,
+     600
+    ],
+    [
+     425,
+     690
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1093
+   }
+  }
+ },
+ "neck_skirt_px": 1800,
+ "completion_px": 35097,
+ "gate1": {
+  "part_pixels_sum": 168441,
+  "missed_silhouette_px": 0,
+  "coverage_px": 162885,
+  "silhouette_px": 162885,
+  "flat_diff_px": 133,
+  "flat_diff_gt8_px": 113,
+  "flat_max_diff": 58
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The red guitar is a PROP (excluded); body behind it completed. Grip: hand_L on the neck, hand_R strums at the body.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "torso": {
+   "file": "gsguitar-parts-v2/torso.png",
+   "bbox_master": [
+    112,
+    257,
+    527,
+    539
+   ],
+   "pivot_master": [
+    355,
+    490
+   ],
+   "pivot_part": [
+    243,
+    233
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 20446
+  },
+  "thigh_R": {
+   "file": "gsguitar-parts-v2/thigh_R.png",
+   "bbox_master": [
+    147,
+    491,
+    355,
+    605
+   ],
+   "pivot_master": [
+    300,
+    505
+   ],
+   "pivot_part": [
+    153,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 10812
+  },
+  "thigh_L": {
+   "file": "gsguitar-parts-v2/thigh_L.png",
+   "bbox_master": [
+    347,
+    542,
+    437,
+    605
+   ],
+   "pivot_master": [
+    425,
+    505
+   ],
+   "pivot_part": [
+    78,
+    -37
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 4279
+  },
+  "shin_R": {
+   "file": "gsguitar-parts-v2/shin_R.png",
+   "bbox_master": [
+    132,
+    596,
+    355,
+    714
+   ],
+   "pivot_master": [
+    300,
+    600
+   ],
+   "pivot_part": [
+    168,
+    4
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 8225
+  },
+  "shin_L": {
+   "file": "gsguitar-parts-v2/shin_L.png",
+   "bbox_master": [
+    347,
+    560,
+    470,
+    713
+   ],
+   "pivot_master": [
+    425,
+    600
+   ],
+   "pivot_part": [
+    78,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 8744
+  },
+  "upperarm_R": {
+   "file": "gsguitar-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    110,
+    263,
+    315,
+    464
+   ],
+   "pivot_master": [
+    272,
+    292
+   ],
+   "pivot_part": [
+    162,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 16420
+  },
+  "forearm_R": {
+   "file": "gsguitar-parts-v2/forearm_R.png",
+   "bbox_master": [
+    211,
+    341,
+    296,
+    485
+   ],
+   "pivot_master": [
+    255,
+    385
+   ],
+   "pivot_part": [
+    44,
+    44
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 3703
+  },
+  "hand_R": {
+   "file": "gsguitar-parts-v2/hand_R.png",
+   "bbox_master": [
+    196,
+    294,
+    313,
+    415
+   ],
+   "pivot_master": [
+    345,
+    442
+   ],
+   "pivot_part": [
+    149,
+    148
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 5480
+  },
+  "upperarm_L": {
+   "file": "gsguitar-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    398,
+    246,
+    429,
+    309
+   ],
+   "pivot_master": [
+    438,
+    272
+   ],
+   "pivot_part": [
+    40,
+    26
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 397
+  },
+  "forearm_L": {
+   "file": "gsguitar-parts-v2/forearm_L.png",
+   "bbox_master": [
+    435,
+    246,
+    466,
+    263
+   ],
+   "pivot_master": [
+    505,
+    285
+   ],
+   "pivot_part": [
+    70,
+    39
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 166
+  },
+  "hand_L": {
+   "file": "gsguitar-parts-v2/hand_L.png",
+   "bbox_master": [
+    420,
+    246,
+    446,
+    262
+   ],
+   "pivot_master": [
+    545,
+    282
+   ],
+   "pivot_part": [
+    125,
+    36
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 98
+  },
+  "head": {
+   "file": "gsguitar-parts-v2/head.png",
+   "bbox_master": [
+    138,
+    16,
+    469,
+    279
+   ],
+   "pivot_master": [
+    330,
+    252
+   ],
+   "pivot_part": [
+    192,
+    236
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 46555
+  },
+  "tie": {
+   "file": "gsguitar-parts-v2/tie.png",
+   "bbox_master": [
+    291,
+    263,
+    343,
+    345
+   ],
+   "pivot_master": [
+    330,
+    300
+   ],
+   "pivot_part": [
+    39,
+    37
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 240,
+   "below_head": true
+  },
+  "prop": {
+   "file": "gsguitar-parts-v2/prop.png",
+   "bbox_master": [
+    281,
+    243,
+    609,
+    550
+   ],
+   "pivot_master": [
+    545,
+    282
+   ],
+   "pivot_part": [
+    264,
+    39
+   ],
+   "parent": "hand_L",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 42876,
+   "role": "instrument",
+   "follows": [
+    "hand_L"
+   ],
+   "grip_hands": [
+    "hand_L",
+    "hand_R"
+   ]
+  }
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "character": "Jackson",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/jackson-chameleon-unnamed.jpg (solo card, CROPPED at the wrap)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  500
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "torso",
+   "wrap",
+   "upperarm_L",
+   "forearm_L",
+   "upperarm_R",
+   "forearm_R",
+   "hand_L",
+   "hand_R",
+   "head"
+  ],
+  "pose_overrides": {
+   "sway": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "wrap",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['sway']"
+   },
+   "uncross_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "wrap",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_R']"
+   },
+   "uncross_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "wrap",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_L']"
+   },
+   "tail_sway": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "wrap",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['tail_sway']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     318,
+     355
+    ],
+    [
+     345,
+     415
+    ],
+    [
+     448,
+     432
+    ],
+    [
+     485,
+     435
+    ]
+   ],
+   "radii": [
+    38,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_R": 1071,
+    "forearm_R": 5666,
+    "hand_R": 5829
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     462,
+     355
+    ],
+    [
+     432,
+     422
+    ],
+    [
+     325,
+     445
+    ],
+    [
+     288,
+     448
+    ]
+   ],
+   "radii": [
+    38,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_L": 615,
+    "forearm_L": 266,
+    "hand_L": 1059
+   }
+  }
+ },
+ "neck_skirt_px": 8,
+ "completion_px": 36569,
+ "gate1": {
+  "part_pixels_sum": 185556,
+  "missed_silhouette_px": 0,
+  "coverage_px": 181328,
+  "silhouette_px": 181328,
+  "flat_diff_px": 23,
+  "flat_diff_gt8_px": 11,
+  "flat_max_diff": 35
+ },
+ "notes": [
+  "PARTIAL BY SOURCE: the card is cropped at the wrap - no leg art exists below it. The rig is head/torso/crossed arms/curled tail; legs cannot be built or gated until a full-body card exists. Do NOT invent legs.",
+  "REST POSE IS ARMS-CROSSED (R over L - see layer manifest). His casque horns ride the head part.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "jackson-parts-v2/tail.png",
+   "bbox_master": [
+    103,
+    464,
+    295,
+    709
+   ],
+   "pivot_master": [
+    270,
+    520
+   ],
+   "pivot_part": [
+    167,
+    56
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 26628
+  },
+  "torso": {
+   "file": "jackson-parts-v2/torso.png",
+   "bbox_master": [
+    239,
+    320,
+    599,
+    610
+   ],
+   "pivot_master": [
+    360,
+    500
+   ],
+   "pivot_part": [
+    121,
+    180
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 31288
+  },
+  "wrap": {
+   "file": "jackson-parts-v2/wrap.png",
+   "bbox_master": [
+    245,
+    556,
+    549,
+    714
+   ],
+   "pivot_master": [
+    360,
+    500
+   ],
+   "pivot_part": [
+    115,
+    -56
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 9563
+  },
+  "upperarm_R": {
+   "file": "jackson-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    266,
+    326,
+    395,
+    475
+   ],
+   "pivot_master": [
+    318,
+    355
+   ],
+   "pivot_part": [
+    52,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 12539
+  },
+  "forearm_R": {
+   "file": "jackson-parts-v2/forearm_R.png",
+   "bbox_master": [
+    303,
+    353,
+    458,
+    475
+   ],
+   "pivot_master": [
+    345,
+    415
+   ],
+   "pivot_part": [
+    42,
+    62
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 11444
+  },
+  "hand_R": {
+   "file": "jackson-parts-v2/hand_R.png",
+   "bbox_master": [
+    414,
+    386,
+    545,
+    475
+   ],
+   "pivot_master": [
+    448,
+    432
+   ],
+   "pivot_part": [
+    34,
+    46
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 8669
+  },
+  "upperarm_L": {
+   "file": "jackson-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    387,
+    326,
+    525,
+    490
+   ],
+   "pivot_master": [
+    462,
+    355
+   ],
+   "pivot_part": [
+    75,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 8023
+  },
+  "forearm_L": {
+   "file": "jackson-parts-v2/forearm_L.png",
+   "bbox_master": [
+    324,
+    369,
+    455,
+    490
+   ],
+   "pivot_master": [
+    432,
+    422
+   ],
+   "pivot_part": [
+    108,
+    53
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 2011
+  },
+  "hand_L": {
+   "file": "jackson-parts-v2/hand_L.png",
+   "bbox_master": [
+    252,
+    406,
+    344,
+    490
+   ],
+   "pivot_master": [
+    325,
+    445
+   ],
+   "pivot_part": [
+    73,
+    39
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 1964
+  },
+  "head": {
+   "file": "jackson-parts-v2/head.png",
+   "bbox_master": [
+    264,
+    16,
+    617,
+    334
+   ],
+   "pivot_master": [
+    400,
+    322
+   ],
+   "pivot_part": [
+    136,
+    306
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 73427
+  }
+ }
+}

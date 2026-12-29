@@ -22,7 +22,56 @@
    "head",
    "pompadour"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "wing_flap": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['wing_flap']"
+   },
+   "wing_raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['wing_raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
  },
  "chains": {
   "leg_R": {
@@ -84,7 +133,8 @@
   "flat_max_diff": 58
  },
  "notes": [
-  "His folded wing is ONE part (it lies flat along the body in the card; a split wing chain needs a drawn open-wing substitution - catalogued). Red chest patch rides the torso."
+  "His folded wing is ONE part (it lies flat along the body in the card; a split wing chain needs a drawn open-wing substitution - catalogued). Red chest patch rides the torso.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -105,7 +155,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 25144
   },
   "torso": {
@@ -126,7 +176,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 5,
    "pixels": 45772
   },
   "thigh_R": {
@@ -147,7 +197,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 7114
   },
   "thigh_L": {
@@ -168,7 +218,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 2,
    "pixels": 874
   },
   "shin_R": {
@@ -189,7 +239,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 9312
   },
   "shin_L": {
@@ -210,7 +260,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 4,
    "pixels": 2584
   },
   "wing_R": {
@@ -231,7 +281,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 6,
    "pixels": 6002
   },
   "head": {
@@ -252,7 +302,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 7,
    "pixels": 48990
   },
   "pompadour": {
@@ -273,7 +323,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 33,
+   "z": 8,
    "pixels": 23251
   }
  }

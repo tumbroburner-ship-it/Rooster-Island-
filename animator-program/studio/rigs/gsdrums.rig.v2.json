@@ -23,7 +23,68 @@
    "hand_L",
    "head"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "hit_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['hit_R']"
+   },
+   "hit_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['hit_L']"
+   },
+   "bounce": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bounce']"
+   }
+  },
+  "prop_parenting": {
+   "prop": {
+    "parent": "torso",
+    "role": "scenery",
+    "follows": [],
+    "grip_hands": [],
+    "note": "the prop part is the drum KIT \u2014 scenery the drummer sits at; it follows no hand. Drumsticks ride the hand parts (spec note)."
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -99,7 +160,8 @@
  "notes": [
   "CANDIDATE card - approval is Ryan's call; rig built ready.",
   "The drum KIT is scenery (excluded). His LEGS are behind the kit in the card and are NOT built (no leg art exists in the open; he performs seated at the kit, so the rig is upper-body by design of the source). Drumsticks ride the hand parts. This is the chicken-skeleton drummer per RIG-PLAN.",
-  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character."
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -120,7 +182,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 35743
   },
   "torso": {
@@ -141,7 +203,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 1,
    "pixels": 20666
   },
   "upperarm_R": {
@@ -162,7 +224,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 3,
    "pixels": 8250
   },
   "forearm_R": {
@@ -183,7 +245,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 5,
    "pixels": 8037
   },
   "hand_R": {
@@ -204,7 +266,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 7,
    "pixels": 6734
   },
   "upperarm_L": {
@@ -225,7 +287,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 4,
    "pixels": 574
   },
   "forearm_L": {
@@ -246,7 +308,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 6,
    "pixels": 549
   },
   "hand_L": {
@@ -267,7 +329,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 8,
    "pixels": 442
   },
   "head": {
@@ -288,7 +350,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 9,
    "pixels": 38736
   },
   "prop": {
@@ -309,8 +371,11 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 15,
-   "pixels": 90336
+   "z": 2,
+   "pixels": 90336,
+   "role": "scenery",
+   "follows": [],
+   "grip_hands": []
   }
  }
 }

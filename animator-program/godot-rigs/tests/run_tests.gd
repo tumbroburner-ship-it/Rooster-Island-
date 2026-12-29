@@ -75,7 +75,16 @@ func test_all_rigs_load() -> void:
 				check(rig.textures[pn].get_width() == int(rig.parts[pn].bbox.size.x), f + " tex width " + pn)
 	check(n == 30, "found 30 manifests, got %d" % n)
 	var r2 := Rig.load_rig(rigs_dir, "iau", false)
-	check(not r2.ok and "missing art" in r2.error, "missing art is an error without --placeholder")
+	check(r2.ok, "iau loads with real part art" + ("" if r2.ok else ": " + r2.error))
+	# missing art is still an error: load the iau manifest from a folder with no parts
+	var missing_dir := work.path_join("no-art")
+	DirAccess.make_dir_recursive_absolute(missing_dir)
+	var iau_txt := FileAccess.get_file_as_string(rigs_dir.path_join("iau.rig.v2.json"))
+	var mf := FileAccess.open(missing_dir.path_join("iau.rig.v2.json"), FileAccess.WRITE)
+	mf.store_string(iau_txt)
+	mf.close()
+	var r3 := Rig.load_rig(missing_dir, "iau", false)
+	check(not r3.ok and "missing art" in r3.error, "missing art is an error without --placeholder")
 
 
 func test_rotation_sign() -> void:
@@ -131,7 +140,7 @@ func test_layer_order() -> void:
 	# order independent of z ties: manifest order is kept verbatim even if z disagrees
 	var d: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(rigs_dir.path_join("iau.rig.v2.json")))
 	var o: Array = d.layer_manifest.rest_z_order_back_to_front
-	check(o.find("necklace") > o.find("head"), "iau necklace declared above head")
+	check(o.find("necklace") < o.find("head"), "iau necklace declared below head (post-audit kit order)")
 
 
 func _mutated_rig(mutate: Callable) -> String:

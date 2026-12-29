@@ -27,7 +27,98 @@
    "hand_R",
    "head"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "sway": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['sway']"
+   },
+   "uncross_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_R']"
+   },
+   "uncross_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_L']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -147,7 +238,8 @@
   "flat_max_diff": 59
  },
  "notes": [
-  "Human rig. REST POSE IS ARMS-CROSSED (R over L at the chest - see layer manifest). Hair bun rides the head part."
+  "Human rig. REST POSE IS ARMS-CROSSED (R over L at the chest - see layer manifest). Hair bun rides the head part.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "torso": {
@@ -168,7 +260,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 4,
    "pixels": 608
   },
   "top": {
@@ -189,7 +281,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 12,
+   "z": 6,
    "pixels": 24732
   },
   "shorts": {
@@ -210,7 +302,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 11,
+   "z": 5,
    "pixels": 13915
   },
   "thigh_R": {
@@ -231,7 +323,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 0,
    "pixels": 4632
   },
   "thigh_L": {
@@ -252,7 +344,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 4213
   },
   "shin_R": {
@@ -273,7 +365,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 2,
    "pixels": 7368
   },
   "shin_L": {
@@ -294,7 +386,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 7639
   },
   "upperarm_R": {
@@ -315,7 +407,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 9,
    "pixels": 2273
   },
   "forearm_R": {
@@ -336,7 +428,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 10,
    "pixels": 5674
   },
   "hand_R": {
@@ -357,7 +449,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 24,
+   "z": 12,
    "pixels": 3935
   },
   "upperarm_L": {
@@ -378,7 +470,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 18,
+   "z": 7,
    "pixels": 93
   },
   "forearm_L": {
@@ -399,7 +491,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 19,
+   "z": 8,
    "pixels": 4
   },
   "hand_L": {
@@ -420,7 +512,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 23,
+   "z": 11,
    "pixels": 88
   },
   "head": {
@@ -441,7 +533,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 13,
    "pixels": 29833
   }
  }
