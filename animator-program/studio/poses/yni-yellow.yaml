@@ -1,0 +1,222 @@
+# Action library for rig 'yni-yellow'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the YNI Guyz starter poses.
+
+rig: yni-yellow
+source: studio/rig-sources/yni-guyz/yni-starter-poses.json
+layer_states:
+  rest:
+    order:
+    - tail
+    - thigh_R
+    - thigh_L
+    - shin_R
+    - shin_L
+    - torso
+    - upperarm_R
+    - upperarm_L
+    - forearm_R
+    - forearm_L
+    - head
+  sing:
+    order:
+    - tail
+    - thigh_R
+    - thigh_L
+    - shin_R
+    - shin_L
+    - torso
+    - upperarm_R
+    - upperarm_L
+    - forearm_R
+    - forearm_L
+    - head
+    - head_sing
+    props:
+    - name: head_sing
+      after: head
+      parent: head
+      file: yni-yellow-parts-v2/head_sing.png
+      bbox_master:
+      - 257
+      - 100
+      - 462
+      - 306
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+  arms_wide:
+    keys:
+    - t: 0.0
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+      ease: smooth
+    - t: 0.4
+      name: arms_wide
+      pose:
+        upperarm_R: -52
+        forearm_R: -14
+        upperarm_L: 52
+        forearm_L: 14
+        torso: 0
+        head: 4
+        tail: 14
+        thigh_R: 6
+        shin_R: -6
+        thigh_L: -6
+        shin_L: 6
+        __dy: -8
+      ease: hold
+  sway_left:
+    keys:
+    - t: 0.0
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+      ease: smooth
+    - t: 0.4
+      name: sway_left
+      pose:
+        torso: 7
+        head: -5
+        tail: -16
+        upperarm_R: 16
+        forearm_R: 26
+        upperarm_L: -10
+        forearm_L: -18
+        thigh_R: 12
+        shin_R: -14
+        thigh_L: 6
+        shin_L: -8
+        __dx: -14
+        __dy: 6
+      ease: hold
+  sway_right:
+    keys:
+    - t: 0.0
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+      ease: smooth
+    - t: 0.4
+      name: sway_right
+      pose:
+        torso: -7
+        head: 5
+        tail: 16
+        upperarm_R: 10
+        forearm_R: 18
+        upperarm_L: -16
+        forearm_L: -26
+        thigh_R: -6
+        shin_R: 8
+        thigh_L: -12
+        shin_L: 14
+        __dx: 14
+        __dy: 6
+      ease: hold
+  sing:
+    keys:
+    - t: 0.0
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+      ease: smooth
+    - t: 0.4
+      name: sing
+      pose:
+        torso: -4
+        head: 7
+        tail: 10
+        upperarm_R: -14
+        forearm_R: -48
+        upperarm_L: -18
+        forearm_L: 24
+        thigh_R: 5
+        shin_R: -8
+        thigh_L: -5
+        shin_L: 8
+        __dy: -4
+      ease: hold
+      layers: sing
+    layers: sing
+  wave:
+    keys:
+    - t: 0.0
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+      ease: smooth
+    - t: 0.4
+      name: wave
+      pose:
+        torso: 4
+        head: -4
+        tail: -14
+        upperarm_R: 26
+        forearm_R: 10
+        upperarm_L: 56
+        forearm_L: 28
+        thigh_R: 4
+        shin_R: -4
+        thigh_L: -4
+        shin_L: 4
+      ease: hold

@@ -1,0 +1,282 @@
+{
+ "character": "YNI Guyz - Red (round build, open red-orange hibiscus shirt)",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "Built from yni-mongooses.jpg + Love Note closeups (LN-02..LN-05) via clean A-pose sheets",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  520
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "head"
+  ],
+  "pose_overrides": {}
+ },
+ "variants": {
+  "head_sing": {
+   "file": "yni-red-parts-v2/head_sing.png",
+   "replaces_or_overlays": "head",
+   "parent": "head",
+   "bbox_master": [
+    251,
+    125,
+    466,
+    308
+   ],
+   "usage": "Attach as a layer_states prop with parent='head', after='head', and the same bbox_master for open-mouth singing."
+  }
+ },
+ "notes": [
+  "Newly built 2D cutout rig for yni-red from group and closeup references.",
+  "Joints include circular overlap caps around shoulders, elbows, knees, neck, hips, and tail base.",
+  "Forearm parts include hands (forearm+hand); shin parts include feet (shin+foot).",
+  "Angle convention: degrees, positive = counter-clockwise on screen (Godot rig.gd / PIL convention)."
+ ],
+ "parts": {
+  "tail": {
+   "file": "yni-red-parts-v2/tail.png",
+   "bbox_master": [
+    132,
+    520,
+    307,
+    640
+   ],
+   "pivot_master": [
+    284,
+    565
+   ],
+   "pivot_part": [
+    152,
+    45
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 7400
+  },
+  "thigh_R": {
+   "file": "yni-red-parts-v2/thigh_R.png",
+   "bbox_master": [
+    271,
+    502,
+    367,
+    637
+   ],
+   "pivot_master": [
+    314,
+    540
+   ],
+   "pivot_part": [
+    43,
+    38
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 8929
+  },
+  "thigh_L": {
+   "file": "yni-red-parts-v2/thigh_L.png",
+   "bbox_master": [
+    354,
+    502,
+    468,
+    637
+   ],
+   "pivot_master": [
+    406,
+    540
+   ],
+   "pivot_part": [
+    52,
+    38
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 9347
+  },
+  "shin_R": {
+   "file": "yni-red-parts-v2/shin_R.png",
+   "bbox_master": [
+    242,
+    584,
+    336,
+    685
+   ],
+   "pivot_master": [
+    310,
+    610
+   ],
+   "pivot_part": [
+    68,
+    26
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 5596
+  },
+  "shin_L": {
+   "file": "yni-red-parts-v2/shin_L.png",
+   "bbox_master": [
+    387,
+    584,
+    483,
+    685
+   ],
+   "pivot_master": [
+    410,
+    610
+   ],
+   "pivot_part": [
+    23,
+    26
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 5541
+  },
+  "torso": {
+   "file": "yni-red-parts-v2/torso.png",
+   "bbox_master": [
+    246,
+    257,
+    475,
+    559
+   ],
+   "pivot_master": [
+    360,
+    520
+   ],
+   "pivot_part": [
+    114,
+    263
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 62360
+  },
+  "upperarm_R": {
+   "file": "yni-red-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    180,
+    293,
+    311,
+    402
+   ],
+   "pivot_master": [
+    278,
+    325
+   ],
+   "pivot_part": [
+    98,
+    32
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 8065
+  },
+  "upperarm_L": {
+   "file": "yni-red-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    410,
+    293,
+    541,
+    402
+   ],
+   "pivot_master": [
+    442,
+    325
+   ],
+   "pivot_part": [
+    32,
+    32
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 8016
+  },
+  "forearm_R": {
+   "file": "yni-red-parts-v2/forearm_R.png",
+   "bbox_master": [
+    111,
+    356,
+    225,
+    456
+   ],
+   "pivot_master": [
+    202,
+    378
+   ],
+   "pivot_part": [
+    91,
+    22
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 5486
+  },
+  "forearm_L": {
+   "file": "yni-red-parts-v2/forearm_L.png",
+   "bbox_master": [
+    496,
+    356,
+    609,
+    456
+   ],
+   "pivot_master": [
+    518,
+    378
+   ],
+   "pivot_part": [
+    22,
+    22
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 5437
+  },
+  "head": {
+   "file": "yni-red-parts-v2/head.png",
+   "bbox_master": [
+    251,
+    125,
+    466,
+    308
+   ],
+   "pivot_master": [
+    360,
+    285
+   ],
+   "pivot_part": [
+    109,
+    160
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 24289
+  }
+ }
+}

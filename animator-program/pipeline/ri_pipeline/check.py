@@ -108,10 +108,10 @@ def run_check() -> int:
             missing += 1
 
     manifests = sorted(RIGS_DIR.glob("*.rig.v2.json")) if RIGS_DIR.exists() else []
-    if len(manifests) == 30:
-        lines.append(_ok("rig manifests", "30"))
+    if len(manifests) == 34:
+        lines.append(_ok("rig manifests", "34"))
     elif manifests:
-        lines.append(_note("rig manifests", f"{len(manifests)} found (expected 30)"))
+        lines.append(_note("rig manifests", f"{len(manifests)} found (expected 34)"))
     else:
         lines.append(_miss("rig manifests", "copy <name>.rig.v2.json into studio/rigs/"))
         missing += 1
@@ -129,10 +129,10 @@ def run_check() -> int:
 
     poses = sorted(POSES_DIR.glob("*.yaml")) if POSES_DIR.exists() else []
     pose_rigs = {p.stem for p in poses if p.name != "README.md"}
-    if len(pose_rigs) >= 30:
+    if len(pose_rigs) >= 34:
         lines.append(_ok("pose libraries", f"{len(pose_rigs)}"))
     elif pose_rigs:
-        lines.append(_note("pose libraries", f"{len(pose_rigs)} of 30"))
+        lines.append(_note("pose libraries", f"{len(pose_rigs)} of 34"))
     else:
         lines.append(_miss("pose libraries", "run pipeline/tools/seed_library.py"))
         missing += 1
