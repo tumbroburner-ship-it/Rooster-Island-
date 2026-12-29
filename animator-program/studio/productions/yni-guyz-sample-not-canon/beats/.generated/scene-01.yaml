@@ -31,6 +31,6 @@ shots:
     line: Sample line, not canon.
     voice_only: false
     audio: null
-  formation: line-4
+  formation: line-4-close
   camera: hold
 unresolved: []

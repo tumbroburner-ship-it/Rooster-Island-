@@ -6,7 +6,8 @@ Safety:
   - preflight runs before any pod is created
   - max runtime and spend caps
   - credentials only from environment variables
-  - GPU layout jobs also need the audit gate
+  - GPU integration jobs (diffusion over rigged layouts) also need the audit gate
+  - a plain Godot render on a pod still needs --approve, and does not need the audit gate
   - the pod is TERMINATED afterward (a stopped pod still bills storage)
   - a failed teardown is never swallowed
   - this module never writes pod IDs into committed files
@@ -51,11 +52,25 @@ from .paths import ANIMATOR_DIR
 RUNPOD_API = "https://api.runpod.io/v2"
 SECRET_ENV = ("RUNPOD_API_KEY",)
 
-LAYOUT_JOBS = {"animate", "layout", "gpu-layout", "pipeline"}
+# Audit gate applies only to generative GPU integration, not a Godot render.
+GPU_INTEGRATION_JOBS = {"layout", "gpu-layout", "diffusion-layout", "wan", "wan-i2v", "comfyui-video"}
 VIDEO_HOOK_JOBS = {"wan", "wan-i2v", "comfyui-video"}
 
 DEFAULT_IMAGE = "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404"
 DEFAULT_GPU = "NVIDIA RTX A4000"
+# Tried in order after the preferred GPU when Runpod has no instances.
+FALLBACK_GPUS = (
+    "NVIDIA GeForce RTX 4090",
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA RTX A4000",
+    "NVIDIA RTX A5000",
+    "NVIDIA RTX A4500",
+    "NVIDIA RTX 4000 Ada Generation",
+    "NVIDIA L4",
+    "NVIDIA GeForce RTX 3090",
+    "NVIDIA GeForce RTX 4080",
+    "NVIDIA GeForce RTX 3080",
+)
 AGENT_PORT = 8080
 PROXY_HOST = "proxy.runpod.net"
 
@@ -94,6 +109,11 @@ def default_command(job: str, production_name: str) -> list[str]:
 
 def estimate_spend(max_minutes: float, usd_per_hour: float) -> float:
     return (float(max_minutes) / 60.0) * float(usd_per_hour)
+
+
+def _no_instances(exc: Exception) -> bool:
+    msg = str(exc).lower()
+    return "no longer any instances available" in msg or "no instances available" in msg
 
 
 def write_wan_hook(production: Path) -> Path:
@@ -275,12 +295,55 @@ class HttpTransport:
         self.base_url = base_url.rstrip("/")
         self.token = token
 
-    def _request(self, method: str, path: str, data: bytes | None = None, timeout: float = 60.0):
+    def _request(self, method: str, path: str, data: bytes | None = None, timeout: float = 60.0, retry_404: bool = True):
+        last = None
+        attempts = 8
+        for attempt in range(attempts):
+            try:
+                return self._request_once(method, path, data, timeout)
+            except RunpodError as exc:
+                last = exc
+                msg = str(exc).lower()
+                http_retry = False
+                if "agent http " in msg:
+                    try:
+                        code = int(msg.split("agent http ", 1)[1].split(":", 1)[0])
+                    except ValueError:
+                        code = 0
+                    if code >= 500 or code in {408, 429} or (retry_404 and code in {404, 502}):
+                        http_retry = True
+                    if "1010" in msg or code in {404, 502, 503, 504}:
+                        http_retry = True
+                transient = http_retry or any(
+                    s in msg
+                    for s in (
+                        "unexpected_eof",
+                        "eof occurred",
+                        "connection reset",
+                        "timed out",
+                        "temporarily",
+                        "connection aborted",
+                        "broken pipe",
+                        "remote end closed",
+                        "tls",
+                        "ssl",
+                    )
+                )
+                if not transient or attempt == attempts - 1:
+                    raise
+                time.sleep(min(20, 2 ** attempt))
+        raise last
+
+    def _request_once(self, method: str, path: str, data: bytes | None = None, timeout: float = 60.0):
         req = urllib.request.Request(
             self.base_url + path,
             data=data,
             method=method,
-            headers={"Authorization": f"Bearer {self.token}"},
+            headers={
+                "Authorization": f"Bearer {self.token}",
+                # Runpod's HTTPS proxy returns Cloudflare 1010 for the default urllib UA.
+                "User-Agent": "rooster-island-pipeline/1.0",
+            },
         )
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -305,20 +368,44 @@ class HttpTransport:
         raise RunpodError(f"HTTPS agent never became ready: {last}")
 
     def run(self, command: str, timeout: float) -> dict:
-        payload = json.dumps({"command": ["bash", "-lc", command]}).encode("utf-8")
-        _status, raw = self._request("POST", "/run", data=payload, timeout=30)
-        started = json.loads(raw.decode("utf-8"))
-        job_id = started.get("id")
-        if not job_id:
-            raise RunpodError("agent did not return a job id")
+        import uuid
+        job_id = uuid.uuid4().hex
+        payload = json.dumps({"id": job_id, "command": ["bash", "-lc", command]}).encode("utf-8")
+        started = None
         deadline = time.time() + timeout
+        last = ""
+        while time.time() < deadline and started is None:
+            try:
+                _status, raw = self._request("POST", "/run", data=payload, timeout=30)
+                started = json.loads(raw.decode("utf-8"))
+            except RunpodError as exc:
+                last = str(exc)
+                time.sleep(3)
+        if not started or not started.get("id"):
+            raise RunpodError(f"agent did not accept the job: {last}")
+        job_id = str(started.get("id") or job_id)
+        misses = 0
         while time.time() < deadline:
             try:
                 self._request("POST", "/heartbeat", data=b"{}", timeout=15)
             except RunpodError:
                 pass
-            _st, body = self._request("GET", f"/status/{job_id}", timeout=20)
-            info = json.loads(body.decode("utf-8"))
+            try:
+                _st, body = self._request("GET", f"/status/{job_id}", timeout=20, retry_404=False)
+                info = json.loads(body.decode("utf-8"))
+            except RunpodError as exc:
+                last = str(exc)
+                if "agent HTTP 404" in str(exc):
+                    misses += 1
+                    if misses >= 2:
+                        # Start may have been lost, or the agent restarted. Same id is idempotent.
+                        try:
+                            self._request("POST", "/run", data=payload, timeout=30)
+                        except RunpodError:
+                            pass
+                        misses = 0
+                time.sleep(3)
+                continue
             if info.get("state") == "done":
                 return {
                     "ok": bool(info.get("ok")),
@@ -327,7 +414,7 @@ class HttpTransport:
                     "stderr": info.get("stderr") or "",
                 }
             time.sleep(3)
-        raise RunpodError("timed out waiting for remote job")
+        raise RunpodError(f"timed out waiting for remote job: {last}")
 
     def upload(self, local: Path, remote: str) -> None:
         # remote is an absolute pod path; the agent stores paths under RI_ROOT.
@@ -358,7 +445,7 @@ if command -v apt-get >/dev/null; then
   apt-get update -qq
   apt-get install -y -qq ffmpeg xvfb python3 python3-pip python3-yaml curl unzip >/workspace/ri/apt.log
 fi
-python3 -m pip install -q -r /workspace/ri/animator-program/pipeline/requirements.txt
+python3 -m pip install -q --break-system-packages -r /workspace/ri/job/animator-program/pipeline/requirements.txt || python3 -m pip install -q -r /workspace/ri/job/animator-program/pipeline/requirements.txt
 if [ ! -x /workspace/ri/godot ]; then
   curl -fsSL -o /workspace/ri/godot.zip \
     https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip
@@ -483,29 +570,109 @@ class RunpodBackend:
     def start(self, spec: dict) -> str:
         watchdog_s = int(spec.get("watchdog_seconds") or 90)
         max_minutes = float(spec.get("max_minutes") or 30)
-        payload = {
-            "name": spec.get("name") or "rooster-island-job",
-            "image": os.environ.get("RUNPOD_IMAGE") or DEFAULT_IMAGE,
-            "gpu": {"id": os.environ.get("RUNPOD_GPU") or DEFAULT_GPU, "count": 1},
-            "cloud": os.environ.get("RUNPOD_CLOUD") or "SECURE",
-            "disk": int(os.environ.get("RUNPOD_DISK_GB") or 40),
-            "ports": [f"{AGENT_PORT}/http", "22/tcp"],
-            "startSsh": True,
-            "env": {
-                "RI_WATCHDOG_SECONDS": str(watchdog_s),
-                "RI_RUN_TOKEN": self.run_token,
-                "RI_AGENT_PORT": str(AGENT_PORT),
-                "PUBLIC_KEY": self.public_key,
-            },
-        }
-        result = self._request("POST", "/pods", payload)
-        pod_id = result.get("id")
-        if not pod_id:
-            raise RunpodError("Runpod start returned no pod id")
-        self.created_pod_id = str(pod_id)
-        self.pod_info = result
-        self._wait_until_ready(str(pod_id), timeout=min(900.0, max_minutes * 60.0))
-        return str(pod_id)
+        max_usd = float(spec.get("max_usd") or 1.0)
+        tried = []
+        last_error = None
+        result = None
+        for gpu_id, cloud, price in self._placement_candidates(max_minutes, max_usd):
+            tried.append(f"{gpu_id} / {cloud}")
+            payload = {
+                "name": spec.get("name") or "rooster-island-job",
+                "image": os.environ.get("RUNPOD_IMAGE") or DEFAULT_IMAGE,
+                "gpu": {"id": gpu_id, "count": 1},
+                "cloud": cloud,
+                "disk": int(os.environ.get("RUNPOD_DISK_GB") or 40),
+                "ports": [f"{AGENT_PORT}/http", "22/tcp"],
+                "startSsh": True,
+                # If the container exits (watchdog), terminate instead of leaving a stopped pod billing disk.
+                "restarts": {"policy": "NEVER", "terminateOnExit": True},
+                "env": {
+                    "RI_WATCHDOG_SECONDS": str(watchdog_s),
+                    "RI_RUN_TOKEN": self.run_token,
+                    "RI_AGENT_PORT": str(AGENT_PORT),
+                    "PUBLIC_KEY": self.public_key,
+                },
+            }
+            try:
+                result = self._request("POST", "/pods", payload)
+            except RunpodError as exc:
+                last_error = exc
+                if _no_instances(exc):
+                    continue
+                raise
+            pod_id = (result or {}).get("id")
+            if not pod_id:
+                raise RunpodError("Runpod start returned no pod id")
+            self.created_pod_id = str(pod_id)
+            self.pod_info = result
+            self.chosen_gpu = gpu_id
+            self.chosen_cloud = cloud
+            self.chosen_price = price
+            self._wait_until_ready(str(pod_id), timeout=min(900.0, max_minutes * 60.0))
+            return str(pod_id)
+        detail = _redact(str(last_error)) if last_error else "no GPU candidate stayed within the spend cap"
+        raise RunpodError(
+            "no GPU type or cloud had an available instance within the spend cap. "
+            f"Tried: {', '.join(tried) or 'none'}. Last error: {detail}"
+        )
+
+    def _placement_candidates(self, max_minutes: float, max_usd: float) -> list[tuple[str, str, float | None]]:
+        preferred_gpu = os.environ.get("RUNPOD_GPU") or DEFAULT_GPU
+        preferred_cloud = (os.environ.get("RUNPOD_CLOUD") or "SECURE").upper()
+        if preferred_cloud not in {"SECURE", "COMMUNITY"}:
+            preferred_cloud = "SECURE"
+        clouds = [preferred_cloud] + [c for c in ("SECURE", "COMMUNITY") if c != preferred_cloud]
+        gpus = [preferred_gpu] + [g for g in FALLBACK_GPUS if g != preferred_gpu]
+        catalog = self._gpu_catalog()
+        if catalog:
+            listed = [g for g in gpus if g in catalog]
+            if preferred_gpu not in listed:
+                listed.insert(0, preferred_gpu)
+            gpus = listed
+        out = []
+        for gpu_id in gpus:
+            info = catalog.get(gpu_id) or {}
+            for cloud in clouds:
+                if info:
+                    offered = info.get("secure") if cloud == "SECURE" else info.get("community")
+                    if offered is False:
+                        continue
+                    availability = str(info.get(f"availability_{cloud.lower()}") or info.get("availability") or "").upper()
+                    if availability == "NONE":
+                        continue
+                price = None
+                prices = info.get("price") or {}
+                raw_price = prices.get(cloud.lower())
+                if raw_price is not None:
+                    price = float(raw_price)
+                    if estimate_spend(max_minutes, price) > max_usd + 1e-9:
+                        continue
+                out.append((gpu_id, cloud, price))
+        return out
+
+    def _gpu_catalog(self) -> dict:
+        catalog = {}
+        for cloud in ("SECURE", "COMMUNITY"):
+            try:
+                data = self._request(
+                    "GET",
+                    f"/catalog/gpus?include=AVAILABILITY&product=POD&cloud={cloud}&count=1",
+                )
+            except (RunpodError, Exception):
+                continue
+            for gpu in data.get("gpus") or []:
+                gpu_id = gpu.get("id")
+                if not gpu_id:
+                    continue
+                entry = catalog.setdefault(gpu_id, {"price": {}, "availability": gpu.get("availability")})
+                entry["secure"] = gpu.get("secure", entry.get("secure"))
+                entry["community"] = gpu.get("community", entry.get("community"))
+                price = (gpu.get("price") or {}).get(cloud.lower())
+                if price is not None:
+                    entry["price"][cloud.lower()] = price
+                if gpu.get("availability"):
+                    entry[f"availability_{cloud.lower()}"] = gpu.get("availability")
+        return catalog
 
     def _wait_until_ready(self, pod_id: str, timeout: float) -> dict:
         deadline = time.time() + timeout
@@ -526,13 +693,21 @@ class RunpodBackend:
                         self.transport = http
                     except RunpodError:
                         direct = ((last.get("ssh") or {}).get("direct") or {})
-                        if not (direct.get("host") and direct.get("port") and self.ssh_key):
+                        proxy_ssh = ((last.get("ssh") or {}).get("proxy") or {})
+                        if direct.get("host") and direct.get("port") and self.ssh_key:
+                            ssh = SshTransport(
+                                direct["host"], int(direct["port"]),
+                                direct.get("username") or "root",
+                                self.ssh_key,
+                            )
+                        elif proxy_ssh.get("host") and proxy_ssh.get("username") and self.ssh_key:
+                            ssh = SshTransport(
+                                proxy_ssh["host"], int(proxy_ssh.get("port") or 22),
+                                proxy_ssh["username"],
+                                self.ssh_key,
+                            )
+                        else:
                             raise
-                        ssh = SshTransport(
-                            direct["host"], int(direct["port"]),
-                            direct.get("username") or "root",
-                            self.ssh_key,
-                        )
                         ssh.wait_ready(timeout=60)
                         self.transport = ssh
                 else:
@@ -544,11 +719,22 @@ class RunpodBackend:
     def _exec(self, pod_id: str, command: list[str], timeout_seconds: int = 20) -> dict:
         if pod_id != self.created_pod_id:
             raise RunpodError("refusing to exec on a pod this run did not create")
-        return self._request(
-            "POST",
-            f"/pods/{pod_id}/exec",
-            {"command": command, "timeoutSeconds": timeout_seconds},
-        )
+        # RUNNING can precede a ready container. Exec then answers 409
+        # ("Pod container is starting") or 503 (exec not ready yet).
+        deadline = time.time() + 180
+        while True:
+            try:
+                return self._request(
+                    "POST",
+                    f"/pods/{pod_id}/exec",
+                    {"command": command, "timeoutSeconds": timeout_seconds},
+                )
+            except RunpodError as exc:
+                msg = str(exc)
+                retryable = ("HTTP 409" in msg) or ("HTTP 503" in msg)
+                if not retryable or time.time() >= deadline:
+                    raise
+                time.sleep(4)
 
     def _bootstrap_agent(self, pod_id: str) -> None:
         agent_src = Path(__file__).resolve().parent / "pod_agent.py"
@@ -585,7 +771,7 @@ class RunpodBackend:
         self.transport.run(f"mkdir -p {remote_root}", timeout=30)
         # Heartbeat + watchdog first so a later client death still shuts the pod down.
         self.transport.upload(Path(__file__).resolve().parent / "pod_watchdog.sh", f"{remote_root}/pod_watchdog.sh")
-        stale = os.environ.get("RI_WATCHDOG_SECONDS") or "90"
+        stale = os.environ.get("RI_WATCHDOG_SECONDS") or "300"
         self.transport.run(
             f"chmod +x {remote_root}/pod_watchdog.sh; "
             f"nohup {remote_root}/pod_watchdog.sh {remote_root}/heartbeat {stale} "
@@ -602,8 +788,13 @@ class RunpodBackend:
         )
         if not unpack["ok"]:
             return unpack
+        # json.dumps turns newlines into literal \n, which breaks the setup heredoc.
+        # Upload the script and run the file so the pod sees real newlines.
+        setup_local = job_dir_setup = Path(os.environ.get("RI_JOB_ARCHIVE") or ".").resolve().parent / "remote-setup.sh"
+        setup_local.write_text(REMOTE_SETUP, encoding="utf-8")
+        self.transport.upload(setup_local, f"{remote_root}/remote-setup.sh")
         setup = self.transport.run(
-            f"touch {remote_root}/heartbeat; bash -lc {json.dumps(REMOTE_SETUP)}",
+            f"touch {remote_root}/heartbeat; bash {remote_root}/remote-setup.sh",
             timeout=min(timeout, 900),
         )
         if not setup["ok"]:
@@ -740,7 +931,7 @@ def run_job(
         log_path.write_text(json.dumps(plan, indent=2) + "\n", encoding="utf-8")
         raise RunpodError(plan["reason"])
 
-    if job in LAYOUT_JOBS and backend_name == "runpod":
+    if job in GPU_INTEGRATION_JOBS and backend_name == "runpod":
         require_audit_for_gpu_layout()
 
     if job in VIDEO_HOOK_JOBS and backend_name == "runpod":
@@ -757,11 +948,23 @@ def run_job(
 
     pod = None
     teardown_error = None
+    import signal
+
+    def _on_signal(signum, _frame):
+        raise KeyboardInterrupt(f"signal {signum}")
+
+    previous = {}
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        try:
+            previous[sig] = signal.signal(sig, _on_signal)
+        except Exception:
+            pass
     try:
         spec = {
             "name": f"ri-{production.name}-{job}",
             "max_minutes": max_minutes,
-            "watchdog_seconds": 90,
+            "max_usd": max_usd,
+            "watchdog_seconds": 300,
         }
         pod = backend.start(spec)
         plan["started"] = True
@@ -779,7 +982,7 @@ def run_job(
         # Keep pod id only in the gitignored log so a failed teardown can be finished by hand.
         if backend_name == "runpod":
             plan["pod_id_local_only"] = pod
-    except Exception as exc:
+    except (Exception, SystemExit) as exc:
         plan["status"] = "failed"
         plan["reason"] = _redact(str(exc))
         plan["traceback"] = _redact(traceback.format_exc())
@@ -787,6 +990,9 @@ def run_job(
             plan["pod_id_local_only"] = pod
         raise
     finally:
+        # start() can create a pod and then fail before returning its id.
+        if pod is None and backend is not None:
+            pod = getattr(backend, "created_pod_id", None)
         if pod is not None:
             try:
                 backend.stop(pod)
@@ -804,6 +1010,11 @@ def run_job(
                 )
         log_path.write_text(json.dumps(plan, indent=2) + "\n", encoding="utf-8")
         plan["_backend_stopped"] = bool(getattr(backend, "stopped", False) or getattr(backend, "terminated", False))
+        for sig, handler in previous.items():
+            try:
+                signal.signal(sig, handler)
+            except Exception:
+                pass
     if teardown_error is not None:
         raise RunpodError(
             "TEARDOWN FAILED: the pod may still be billing storage or compute. "

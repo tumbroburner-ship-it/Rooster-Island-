@@ -21,6 +21,14 @@ formations:
       slot-3: {scale: 0.40, offset: [780, 460], mirror: false}
       slot-4: {scale: 0.40, offset: [1160, 460], mirror: false}
       slot-5: {scale: 0.40, offset: [1540, 460], mirror: false}
+  line-4-close:
+    label: Four performers, larger in frame (YNI sample framing)
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.78, offset: [10, 250], mirror: false}
+      slot-2: {scale: 0.78, offset: [490, 250], mirror: false}
+      slot-3: {scale: 0.78, offset: [970, 250], mirror: false}
+      slot-4: {scale: 0.78, offset: [1450, 250], mirror: false}
   diamond-4:
     label: Four performers, one forward
     size: [1920, 1080]

@@ -92,6 +92,105 @@ class HttpStandinTests(unittest.TestCase):
             backend.stop("pod-created-by-this-run")
         self.assertIn("TEARDOWN FAILED", str(ctx.exception))
 
+    def test_falls_back_when_gpu_has_no_instances(self):
+        calls = []
+
+        def api(method, path, body=None):
+            calls.append((method, path, body))
+            if method == "GET" and str(path).startswith("/catalog/gpus"):
+                cloud = "secure" if "SECURE" in str(path) else "community"
+                return {
+                    "gpus": [
+                        {
+                            "id": "NVIDIA RTX A4000",
+                            "secure": True,
+                            "community": True,
+                            "availability": "HIGH",
+                            "price": {cloud: 0.20},
+                        },
+                        {
+                            "id": "NVIDIA GeForce RTX 4090",
+                            "secure": True,
+                            "community": True,
+                            "availability": "HIGH",
+                            "price": {cloud: 0.40},
+                        },
+                    ]
+                }
+            if method == "POST" and path == "/pods":
+                gpu = ((body or {}).get("gpu") or {}).get("id")
+                if gpu == "NVIDIA RTX A4000":
+                    raise RunpodError(
+                        "Runpod HTTP 400: There are no longer any instances available"
+                    )
+                return {"id": "pod-fallback"}
+            if method == "GET":
+                return {"status": "RUNNING"}
+            return {}
+
+        class Ready:
+            def wait_ready(self, timeout=60):
+                return None
+
+        old_gpu = os.environ.pop("RUNPOD_GPU", None)
+        old_cloud = os.environ.pop("RUNPOD_CLOUD", None)
+        try:
+            backend = RunpodBackend(transport=Ready(), api_request=api)
+            pod = backend.start({"max_minutes": 30, "max_usd": 1.0, "watchdog_seconds": 300})
+        finally:
+            if old_gpu is not None:
+                os.environ["RUNPOD_GPU"] = old_gpu
+            if old_cloud is not None:
+                os.environ["RUNPOD_CLOUD"] = old_cloud
+        self.assertEqual(pod, "pod-fallback")
+        self.assertEqual(backend.chosen_gpu, "NVIDIA GeForce RTX 4090")
+        created = [body for method, path, body in calls if method == "POST" and path == "/pods"]
+        self.assertGreaterEqual(len(created), 2)
+        self.assertEqual(created[0]["gpu"]["id"], "NVIDIA RTX A4000")
+
+    def test_fallback_skips_gpus_over_the_spend_cap(self):
+        def api(method, path, body=None):
+            if method == "GET" and str(path).startswith("/catalog/gpus"):
+                cloud = "secure" if "SECURE" in str(path) else "community"
+                return {
+                    "gpus": [
+                        {
+                            "id": "NVIDIA RTX A4000",
+                            "secure": True,
+                            "community": True,
+                            "availability": "NONE",
+                            "price": {cloud: 0.20},
+                        },
+                        {
+                            "id": "NVIDIA GeForce RTX 4090",
+                            "secure": True,
+                            "community": True,
+                            "availability": "HIGH",
+                            "price": {cloud: 4.00},
+                        },
+                    ]
+                }
+            if method == "POST" and path == "/pods":
+                raise AssertionError("should not create a pod over the spend cap")
+            return {"status": "RUNNING"}
+
+        class Ready:
+            def wait_ready(self, timeout=60):
+                return None
+
+        backend = RunpodBackend(transport=Ready(), api_request=api)
+        with self.assertRaises(RunpodError) as ctx:
+            backend.start({"max_minutes": 30, "max_usd": 1.0})
+        self.assertIn("spend cap", str(ctx.exception))
+
+    def test_plain_animate_does_not_need_the_audit_gate(self):
+        from ri_pipeline.runpod import GPU_INTEGRATION_JOBS
+
+        self.assertNotIn("animate", GPU_INTEGRATION_JOBS)
+        self.assertNotIn("pipeline", GPU_INTEGRATION_JOBS)
+        self.assertIn("gpu-layout", GPU_INTEGRATION_JOBS)
+        self.assertIn("diffusion-layout", GPU_INTEGRATION_JOBS)
+
     def test_refuses_to_terminate_a_pod_it_did_not_create(self):
         backend = RunpodBackend(api_request=lambda *a, **k: {})
         backend.created_pod_id = "ours"

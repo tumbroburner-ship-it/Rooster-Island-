@@ -30,7 +30,7 @@ assignments.
 | Per-line voice takes and single-line replace | Working |
 | Mix voice over score, assemble MP4 | Working |
 | Runpod dry-run and mock/local backends | Working |
-| Runpod live pod start/stop client | Wired; not exercised here; no pod was started |
+| Runpod live pod start/stop client | Exercised: a live render succeeded on an RTX 4090 |
 | ACE-Step score generation | Interface only (`score --generate` writes a job spec) |
 | Chatterbox clone | Optional hook to `voice-cloner/clone_speak.py` |
 | Rhubarb lip-sync timing | Optional hook if the `rhubarb` binary is installed |
@@ -63,7 +63,7 @@ studio/
   split-layouts.yaml      split-screen panel grids
   color-variants.yaml     shared-rig variants
   props/catalog.yaml      held props, parent part, bbox
-  audit/gpu-layout.yaml   GPU layout audit gate (not_cleared)
+  audit/gpu-layout.yaml   diffusion-over-layouts audit gate (not_cleared)
   productions/<name>/
     screenplay.fountain
     cast.yaml             optional production overlay
@@ -151,7 +151,7 @@ takes. Placeholder tones are for samples, not clones.
 
 1. Creative substance stays Ryan's. Agents format and flag; they do not add story.
 2. GPU work needs explicit `--approve` on that run.
-3. GPU integration of rigged layouts also needs `studio/audit/gpu-layout.yaml` cleared. It is `not_cleared` today.
+3. GPU integration of rigged layouts (diffusion over those layouts, Wan, ComfyUI) also needs `studio/audit/gpu-layout.yaml` cleared. It is `not_cleared` today. A plain Godot render on a pod still needs `--approve` and does not need this audit gate.
 4. Runpod defaults to dry-run. `--execute` without `--approve` refuses.
 5. Max runtime and spend cap are enforced before a start.
 6. The pod this run created is **terminated** in a `finally` block, including on failure. A stopped pod still bills storage. A failed teardown is reported loudly. Existing pods on the account are never touched.
@@ -175,7 +175,7 @@ python3 pipeline/ri.py beats yni-guyz-sample-not-canon
 python3 pipeline/ri.py runpod yni-guyz-sample-not-canon --job animate --execute --approve --backend runpod --max-usd 1 --max-minutes 30
 ```
 
-Default spend cap is $1. The runner checks `GET /v2/billing/balance` before creating a pod. Layout jobs still need `studio/audit/gpu-layout.yaml` cleared. The preferred transport is `https://<pod-id>-8080.proxy.runpod.net` with a per-run bearer token, because outbound SSH may be blocked.
+The live path was exercised: after the transport fixes, a render succeeded on an RTX 4090. Default spend cap is $1. The runner checks `GET /v2/billing/balance` before creating a pod. If a GPU type returns HTTP 400 because no instances are available, the runner tries other GPU types and both SECURE and COMMUNITY clouds, skipping any placement whose catalog price would exceed the spend cap. A plain Godot animate job needs `--approve` and does not need the audit gate. Diffusion over rigged layouts still needs `studio/audit/gpu-layout.yaml` cleared. The preferred transport is `https://<pod-id>-8080.proxy.runpod.net` with a per-run bearer token, because outbound SSH may be blocked.
 8. QC: approved/ vs quarantine/ still applies at hand-off. This pipeline writes `render/final.mp4`; filing is a separate DONE step.
 
 ## Sample

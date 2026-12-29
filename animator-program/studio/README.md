@@ -14,7 +14,7 @@ so a clone of the repo is enough to run.
 | `camera-moves.yaml` | Authored camera moves. |
 | `split-layouts.yaml` | Split-screen layouts. Each panel frames its own performer. |
 | `color-variants.yaml` | Shared-rig color variants. |
-| `audit/gpu-layout.yaml` | GPU layout audit gate. |
+| `audit/gpu-layout.yaml` | Audit gate for diffusion over rigged layouts. A plain Godot render does not use it. |
 | `cast.yaml` | Screenplay names → rigs, aliases, shared rigs. Medium Rare is voice only. |
 | `locations.yaml` | Known locations. Unknown ones are reported, not invented. |
 | `BOARD.md` | Shared studio job board. |

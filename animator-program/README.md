@@ -116,10 +116,14 @@ set `GODOT=/path/to/godot` if it is not on your PATH as `godot`.
    python3 pipeline/ri.py runpod <name> --job animate --execute --approve --backend mock
    ```
 
-   First live render needs only `RUNPOD_API_KEY` in the environment.
+   The live path was exercised and a render succeeded on an RTX 4090.
+   A live render needs only `RUNPOD_API_KEY` in the environment.
    REST API v1 is retired; the runner uses `https://api.runpod.io/v2`.
-   Default spend cap is $1. HTTPS proxy transport is preferred when
-   outbound SSH is blocked.
+   Default spend cap is $1. If a GPU type has no instances, the runner
+   falls back through other GPU types and clouds within that cap.
+   HTTPS proxy transport is preferred when outbound SSH is blocked.
+   A plain Godot render needs `--approve`. The audit gate applies to
+   diffusion over rigged layouts.
 
    ```bash
    python3 pipeline/ri.py beats yni-guyz-sample-not-canon

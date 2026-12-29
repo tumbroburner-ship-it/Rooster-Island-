@@ -121,8 +121,17 @@ class Handler(BaseHTTPRequestHandler):
         if not isinstance(command, list) or not command:
             self._json(400, {"ok": False, "error": "command must be a list"})
             return
-        job_id = uuid.uuid4().hex
+        requested = body.get("id")
+        if isinstance(requested, str) and requested.strip():
+            job_id = requested.strip()[:80]
+        else:
+            job_id = uuid.uuid4().hex
         with LOCK:
+            existing = JOBS.get(job_id)
+            if existing:
+                # Same client id: do not start the command again.
+                self._json(200, dict(existing))
+                return
             JOBS[job_id] = {"ok": False, "state": "running", "id": job_id}
 
         def worker():

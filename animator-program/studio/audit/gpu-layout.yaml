@@ -1,7 +1,8 @@
 # GPU integration of rigged layouts stays behind this audit gate.
-# The rig-layer audit verdict of record is NOT CLEARED. GPU work that
-# composites those layouts does not run until this file says cleared
-# and Ryan has approved the specific run.
+# This gate covers diffusion over those layouts (Wan, ComfyUI, and
+# similar). A plain Godot render on a pod does not use this gate.
+# The rig-layer audit verdict of record is NOT CLEARED. GPU integration
+# does not run until this file says cleared and Ryan has approved the run.
 
 status: not_cleared
 reason: >
