@@ -183,10 +183,16 @@ class CompileTests(unittest.TestCase):
 class StudioLayoutTests(unittest.TestCase):
     def test_default_paths_exist(self):
         self.assertTrue(RIGS_DIR.is_dir())
-        self.assertEqual(len(list(RIGS_DIR.glob("*.rig.v2.json"))), 30)
+        self.assertEqual(len(list(RIGS_DIR.glob("*.rig.v2.json"))), 34)
+        cast = load_cast()
+        for color, rig in (("BLUE", "yni-blue"), ("GREEN", "yni-green"),
+                           ("RED", "yni-red"), ("YELLOW", "yni-yellow")):
+            entry = cast.lookup(color)
+            self.assertIsNotNone(entry)
+            self.assertEqual(entry.rig, rig)
+            self.assertTrue((POSES_DIR / f"{rig}.yaml").exists())
         self.assertTrue((POSES_DIR / "dig.yaml").exists())
         self.assertTrue((PRODUCTIONS_DIR / "sample-not-canon" / "screenplay.fountain").exists())
-        cast = load_cast()
         mr = cast.lookup("MEDIUM RARE")
         self.assertIsNotNone(mr)
         self.assertTrue(mr.voice_only)

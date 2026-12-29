@@ -4,6 +4,7 @@ studio/productions/*/render/
 **/.*-frames/
 **/frames/
 *.mp4
+!studio/rig-sources/**/*.mp4
 *.srt
 
 # Godot

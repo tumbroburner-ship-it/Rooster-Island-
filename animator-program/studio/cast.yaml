@@ -58,6 +58,26 @@ characters:
     shared: true
     aliases: [KAINOA]
     notes: YNI Guy; rides the shared mongoose rig.
+  BLUE:
+    display: BLUE
+    rig: yni-blue
+    aliases: [BLUE]
+    notes: YNI Guy by shirt color; dedicated cutout rig yni-blue.
+  GREEN:
+    display: GREEN
+    rig: yni-green
+    aliases: [GREEN]
+    notes: YNI Guy by shirt color; dedicated cutout rig yni-green.
+  RED:
+    display: RED
+    rig: yni-red
+    aliases: [RED]
+    notes: YNI Guy by shirt color; dedicated cutout rig yni-red.
+  YELLOW:
+    display: YELLOW
+    rig: yni-yellow
+    aliases: [YELLOW]
+    notes: YNI Guy by shirt color; dedicated cutout rig yni-yellow.
   Manx:
     display: The Great Manx
     rig: manx
