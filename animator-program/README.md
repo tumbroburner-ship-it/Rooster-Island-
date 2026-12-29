@@ -22,6 +22,7 @@ animator-program/
     poses/                action library, one YAML per rig
     cast.yaml             screenplay names → rigs
     locations.yaml        known locations
+    BOARD.md              shared job board
     productions/<name>/
       screenplay.fountain
       beats/              editable beat sheets
@@ -121,3 +122,6 @@ cd godot-rigs && ./run_tests.sh
 See `godot-rigs/README.md`. Several characters can share one shot.
 Camera framings (`wide`, `two-shot`, `medium`, `close`) are authored
 in `godot-rigs/camera-kit.json`.
+
+Studio protocol: `../STUDIO-PROTOCOL.md`. Tool research (not installed):
+`STUDIO-TOOL-RESEARCH.md`.

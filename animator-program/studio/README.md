@@ -11,6 +11,7 @@ so a clone of the repo is enough to run.
 | `poses/` | Authored action library, one YAML per rig. |
 | `cast.yaml` | Screenplay names → rigs, aliases, shared rigs. Medium Rare is voice only. |
 | `locations.yaml` | Known locations. Unknown ones are reported, not invented. |
+| `BOARD.md` | Shared studio job board. |
 | `productions/<name>/` | Screenplay, beat sheets, optional audio. |
 
 Empty folders keep a README that says what belongs there. Render
