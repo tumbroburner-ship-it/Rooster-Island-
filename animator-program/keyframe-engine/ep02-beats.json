@@ -1,0 +1,670 @@
+{
+  "format": "rooster-island/beats@1",
+  "episode": "EP02 \u2014 The Witch Doctor Wore a Muumuu",
+  "run_label": "FULL SET v2 \u2014 every script beat mapped; durations estimated from dialogue + action; gaps rendered as MISSING SHOT slates",
+  "script": "/home/hatch/workspace/rooster-island/scenes/ep02-witch-doctor-muumuu.md",
+  "presentation": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "stills_dir": "/home/hatch/workspace/rooster-island/scenes/ep02-stills",
+    "font": "/home/hatch/workspace/rooster-island/bible/music/title-font/LuckiestGuy.ttf",
+    "font_color": "0xFFBE3C",
+    "outline_color": "0x14283C",
+    "slate_bg": "0x14283C"
+  },
+  "timing": {
+    "words_per_sec": 2.5,
+    "floor_sec": 3.0,
+    "pass_cap_sec": 6.5,
+    "note": "Dialogue at ~2.5 words/sec + scripted action time, floor 3s; beats over the pass cap split into two camera passes on the same still."
+  },
+  "music": {
+    "file": "/home/hatch/workspace/rooster-island/bible/music/theme-instrumental-suno.mp3",
+    "pick": "Rooster Island theme instrumental (theme-instrumental-suno.mp3)",
+    "why": "Same bed as the animatic test. The file runs 131s; the full-set picture runs longer, so the renderer LOOPS the bed (stream_loop) and fades the tail. Scene-level shifts the script implies are recorded as cue_note data on the first block of each scene; the render itself keeps one bed.",
+    "loop": true,
+    "target_mean_db": -19.0
+  },
+  "cue_notes": {
+    "1": "Bed low under dawn; radio-static flavor at the head (script opens on static and a gull).",
+    "2": "Revival energy implied: organ/gospel swell under the sermon beats \u2014 bed only in this run; swell is a mix-pass note.",
+    "3": "A low hum motif should creep in under beat 3.2 (the device) \u2014 noted, not rendered; bed only.",
+    "4": "Bar room: bed dips under the dialogue exchanges; glass-crack beat (4.6) wants a hard sound-design accent in the mix pass.",
+    "5": "Bed thins toward near-silence under Zero's deduction (5.4) \u2014 let the thinking sit.",
+    "6": "Bed builds through the night tent; on the shatter (6.4) the bed should cut OUT with the feedback squeal \u2014 the single biggest mix move in the episode, recorded here as data.",
+    "7": "Dawn reprise: bed warm and unhurried under the tag; sign-off rides the last of it."
+  },
+  "skeleton": {
+    "title": {
+      "still": "W01-tent-plate.webp",
+      "duration": 4.0,
+      "camera": "push_in",
+      "title_lines": [
+        "THE WITCH DOCTOR",
+        "WORE A MUUMUU"
+      ],
+      "note": "Episode title card over the Ep2 tent plate (text is an overlay, never a render)."
+    },
+    "signon": {
+      "voice_line": "This is Radio Free Rooster \u2014 Medium Rare, bringing you just the fat.",
+      "slate_lines": [
+        "RADIO FREE ROOSTER",
+        "This is Radio Free Rooster -",
+        "Medium Rare, bringing you",
+        "just the fat."
+      ],
+      "font_size": 44,
+      "break_type": "MIC",
+      "note": "Opening break: Medium Rare sign-on slate (silent stand-in for the voiced sign-on; Ryan's clone voices it in the voice pass).",
+      "type_justification": "MIC \u2014 the sign-on explains who is talking and foretells the episode (three miracles before breakfast)."
+    },
+    "seams": [
+      {
+        "scene": 2,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Foretelling: the break points the audience at the tent \u2014 whatever Brine saw lives in there."
+      },
+      {
+        "scene": 3,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: the con is mid-stride and Iau's confrontation is pending."
+      },
+      {
+        "scene": 4,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Explaining: word travels to Mango's; the break explains the fallout (a blessed watch, lighter wallets)."
+      },
+      {
+        "scene": 5,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Foretelling: Zero starts thinking; the break foretells the deduction at the Hut."
+      },
+      {
+        "scene": 6,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: Zero's plan is set ('the one he couldn't tune') and the night showdown is pending."
+      },
+      {
+        "scene": 7,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: night resolves into dawn, but one hook \u2014 the watch \u2014 is still ticking."
+      }
+    ],
+    "seam_slate": {
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note_template": "Medium Rare break slate \u2014 seam into Scene {scene} (silent test slate, no voice)."
+    },
+    "signoff": {
+      "scene": 7,
+      "voice_line": "Radio Free Rooster. Miracles daily. Refunds never. Clear skies \u2014 conch at dawn, same time tomorrow.",
+      "slate_lines": [
+        "RADIO FREE ROOSTER",
+        "Miracles daily. Refunds never."
+      ],
+      "font_size": 48,
+      "break_type": "MIC",
+      "note": "Closing tag slate: Medium Rare's sign-off stands here (silent stand-in; voiced in the voice pass).",
+      "type_justification": "MIC \u2014 the sign-off explains the terms (miracles daily, refunds never) and closes the episode."
+    }
+  },
+  "characters": [
+    {
+      "id": "MEDIUM RARE",
+      "aliases": [
+        "Medium Rare"
+      ],
+      "depicted": false,
+      "rig": null,
+      "note": "Voice only \u2014 never depicted (Ryan's ruling). The engine never attributes a pose to him."
+    },
+    {
+      "id": "ZERO",
+      "aliases": [
+        "Zero"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "DIG",
+      "aliases": [
+        "Dig"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "BRINE",
+      "aliases": [
+        "Brine"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "MANX",
+      "aliases": [
+        "Manx",
+        "The Great Manx",
+        "Reverend"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "HARMONY",
+      "aliases": [
+        "Harmony"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "ERV",
+      "aliases": [
+        "Erv"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "IAU",
+      "aliases": [
+        "Iau"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "LULU",
+      "aliases": [
+        "Lulu"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "RON RICO",
+      "aliases": [
+        "Ron Rico",
+        "Ron"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "BLOCK & TACKLE",
+      "aliases": [
+        "Block",
+        "Tackle"
+      ],
+      "depicted": true,
+      "rig": null
+    },
+    {
+      "id": "ENSEMBLE",
+      "aliases": [
+        "congregation",
+        "crowd",
+        "every head"
+      ],
+      "depicted": true,
+      "rig": null,
+      "note": "Pseudo-character for crowd/congregation action; a rig pass would pose the group, not an individual."
+    }
+  ],
+  "beats": [
+    {
+      "scene": 1,
+      "beat": "1.1",
+      "kind": "still",
+      "still": "W05-pier-coffee.webp",
+      "cameras": [
+        "pan_left",
+        "push_in"
+      ],
+      "dialogue": "Radio Free Rooster. Tent went up by the banyan last night. Three miracles before breakfast, and I haven't even had coffee.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "Opening VO over the pier wide: radio on the crate, tent far across the water. Long beat splits into two passes on W05."
+    },
+    {
+      "scene": 1,
+      "beat": "1.2",
+      "kind": "still",
+      "still": "W04-brine-mirage.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Okay. Okay okay. Holy\u2014",
+      "speaker": "BRINE",
+      "action": 3.0,
+      "note": "Brine squints at the glow over the water, goes very still, fumbles the crossword (action) into his line."
+    },
+    {
+      "scene": 1,
+      "beat": "1.3",
+      "kind": "still",
+      "still": "W04-brine-mirage.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Seven letters. Seen over water, not believed. I just saw it an' I no believe it.",
+      "speaker": "BRINE",
+      "note": "The crossword clue lands. W04 second pass, different move (hold) \u2014 repeat logged."
+    },
+    {
+      "scene": 2,
+      "beat": "2.1",
+      "kind": "still",
+      "still": "W01-tent-plate.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "action": 4.0,
+      "note": "Exterior establish: tent under the banyan, banner, device-vane on the peak."
+    },
+    {
+      "scene": 2,
+      "beat": "2.2",
+      "kind": "gap",
+      "gap": "Miracle montage inside the tent - a hen's limp vanishes, a rooster crows for the first time in years, the collection hat moving fast",
+      "cameras": [],
+      "action": 6.0,
+      "note": "Script describes three quick miracle beats; no still covers any of them. Manx's sweep-in folds into this block."
+    },
+    {
+      "scene": 2,
+      "beat": "2.3",
+      "kind": "still",
+      "still": "W02-manx-sermon-v3.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Brothers and sisters, I don't heal. I just remind the body who's in charge.",
+      "speaker": "MANX",
+      "note": "Manx mid-sermon, congregation packed."
+    },
+    {
+      "scene": 2,
+      "beat": "2.4",
+      "kind": "gap",
+      "gap": "Erv at the edge of the tent, arms crossed, holding a fish, watching the Manx",
+      "cameras": [],
+      "dialogue": "I fry fish twenty years. I know when something's cooked before it's caught.",
+      "speaker": "ERV",
+      "note": "Erv's only Scene 2 coverage is W11 \u2014 which is the Mango's bar scene. No tent-edge Erv still exists."
+    },
+    {
+      "scene": 2,
+      "beat": "2.5",
+      "kind": "still",
+      "still": "W03-harmony-glass-v3.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Then don't eat, toad. / For you, I'd fast. / That was almost sweet. Do less.",
+      "speaker": "HARMONY / ERV / HARMONY",
+      "action": 0.5,
+      "note": "The dry exchange plays over W03. Continuity wrinkle: W03 shows the cracked glass, whose gag belongs to Scene 4 \u2014 see KNOWN-RISKS."
+    },
+    {
+      "scene": 3,
+      "beat": "3.1",
+      "kind": "still",
+      "still": "W06-iau-sniffs.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "Cat. This is my street. We don't buy miracles here.",
+      "speaker": "IAU",
+      "action": 1.0,
+      "note": "W06 reassigned from the test's Scene 2 placement: in the script Iau's confrontation is the street scene. Sniffing entry into the line."
+    },
+    {
+      "scene": 3,
+      "beat": "3.2",
+      "kind": "still",
+      "still": "W07-device-closeup.webp",
+      "cameras": [
+        "push_in_deep"
+      ],
+      "dialogue": "Then the first one's free, big man.",
+      "speaker": "MANX",
+      "action": 3.0,
+      "note": "Manx's line plays over his own device close-up \u2014 the audience sees the paw in the muumuu, Iau can't. Hum rises, dogs down the street sit (action)."
+    },
+    {
+      "scene": 3,
+      "beat": "3.3",
+      "kind": "still",
+      "still": "W08-iau-preaching.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "I can feel my ancestors applauding.",
+      "speaker": "IAU",
+      "action": 1.5,
+      "note": "Eyes go soft. The turn."
+    },
+    {
+      "scene": 3,
+      "beat": "3.4",
+      "kind": "still",
+      "still": "W08-iau-preaching.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "dialogue": "BROTHERS. I WAS BLIND AND NOW I CAN SEE THE PARKING WAS ALWAYS FINE.",
+      "speaker": "IAU",
+      "note": "Bellowing, arms wide. W08 second pass, different move \u2014 repeat logged."
+    },
+    {
+      "scene": 3,
+      "beat": "3.5",
+      "kind": "gap",
+      "gap": "Iau in the street handing his own money to strangers, beaming",
+      "cameras": [],
+      "action": 3.0,
+      "note": "Scripted action gag after the bellowing; W08 shows folded hands, no money beat."
+    },
+    {
+      "scene": 4,
+      "beat": "4.1",
+      "kind": "still",
+      "still": "W10-mangos-bar.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "Zero. Your brother's watch got blessed this morning.",
+      "speaker": "LULU",
+      "action": 1.5,
+      "note": "Bar wide establish (Lulu, Block & Tackle at the door, Zero and Dig entering) into Lulu's opener."
+    },
+    {
+      "scene": 4,
+      "beat": "4.2",
+      "kind": "gap",
+      "gap": "Iau preaching to a bar stool at Mango's, stool unmoved",
+      "cameras": [],
+      "action": 3.0,
+      "note": "Scripted set-dressing gag in the scene description; W10 does not include Iau."
+    },
+    {
+      "scene": 4,
+      "beat": "4.3",
+      "kind": "still",
+      "still": "W10-mangos-bar.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "My watch? / The gold one. Dig gave it to the cat. For blessing. It's being blessed somewhere else now.",
+      "speaker": "ZERO / LULU",
+      "note": "W10 second pass, different move \u2014 repeat logged."
+    },
+    {
+      "scene": 4,
+      "beat": "4.4",
+      "kind": "gap",
+      "gap": "Zero and Dig at the bar - Dig defensive, Zero flat - the hat exchange",
+      "cameras": [],
+      "dialogue": "He said the hat was a safe place! / The hat is never a safe place, Dig. The hat is the whole business model.",
+      "speaker": "DIG / ZERO",
+      "note": "The scene's biggest laugh has no still: no Dig-at-the-bar coverage exists (W09 is Dig with the hat in the street, Scene 3's beat)."
+    },
+    {
+      "scene": 4,
+      "beat": "4.5",
+      "kind": "gap",
+      "gap": "Ron Rico dreamy at the bar, lighter in the wallet, Lulu's aside over the bar",
+      "cameras": [],
+      "dialogue": "He touched my forehead. I feel lighter. / That's the money leaving, Ron.",
+      "speaker": "RON RICO / LULU",
+      "note": "Ron Rico appears in no Ep2 still at all."
+    },
+    {
+      "scene": 4,
+      "beat": "4.6",
+      "kind": "still",
+      "still": "W11-harmony-bar.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "I'll have a\u2014",
+      "speaker": "HARMONY",
+      "action": 3.5,
+      "note": "Harmony slides in and opens her mouth; a glass on the shelf cracks clean in half; silence. W11 is the pre-crack frame \u2014 the crack lands inside this block's hold."
+    },
+    {
+      "scene": 4,
+      "beat": "4.7",
+      "kind": "still",
+      "still": "W11-harmony-bar.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "I got it. I got it. The lady doesn't talk, I handle everything. Chivalry. Write that down.",
+      "speaker": "ERV",
+      "note": "Erv with the broom, proud. W11 second pass \u2014 repeat logged."
+    },
+    {
+      "scene": 4,
+      "beat": "4.8",
+      "kind": "still",
+      "still": "W11-harmony-bar.webp",
+      "cameras": [
+        "push_in_deep"
+      ],
+      "dialogue": "She's overwhelmed. It's the gratitude.",
+      "speaker": "ERV",
+      "action": 2.0,
+      "note": "Harmony mouthing, furious (action) under Erv's button line. W11 third pass \u2014 repeat logged."
+    },
+    {
+      "scene": 5,
+      "beat": "5.1",
+      "kind": "gap",
+      "gap": "Brine arriving at the Hut X Change counter with the crossword, Zero behind it",
+      "cameras": [],
+      "dialogue": "The clue, brah. Seen over water, not believed. Seven letters. / And?",
+      "speaker": "BRINE / ZERO",
+      "note": "No Brine-at-the-Hut still exists; W12/W13 cover Zero and Dig only."
+    },
+    {
+      "scene": 5,
+      "beat": "5.2",
+      "kind": "gap",
+      "gap": "Brine at the Hut counter explaining the mirage - it was over the tent first, shining, humming",
+      "cameras": [],
+      "dialogue": "M-I-R-A-G-E. Mirage. What I saw wasn't over the lagoon, Zero. It was over the tent first. Shining. Like heat, but humming. / Humming.",
+      "speaker": "BRINE / ZERO",
+      "note": "The episode's deduction hinge is a dialogue beat with no picture. Same missing shot family as 5.1."
+    },
+    {
+      "scene": 5,
+      "beat": "5.3",
+      "kind": "still",
+      "still": "W01-tent-plate.webp",
+      "cameras": [
+        "push_in_deep"
+      ],
+      "dialogue": "And the tent's got a new weather vane that ain't a weather vane.",
+      "speaker": "BRINE",
+      "note": "Cutaway insert: W01's plate carries the device-vane on the tent peak \u2014 Brine names it, picture shows it. W01 second use (first in Scene 2)."
+    },
+    {
+      "scene": 5,
+      "beat": "5.4",
+      "kind": "still",
+      "still": "W12-zero-wine-glass.webp",
+      "cameras": [
+        "push_in",
+        "hold"
+      ],
+      "dialogue": "Everyone in that tent hears the same sermon. One frog hears it wrong enough to break glass. I don't need the hundred he fooled. I need the one he couldn't tune.",
+      "speaker": "ZERO",
+      "action": 0.5,
+      "note": "Zero thinking at the counter (the USS Conch picture beat folds in), distant glass breaking at Mango's. Longest dialogue beat in the episode \u2014 splits into two passes on W12."
+    },
+    {
+      "scene": 6,
+      "beat": "6.1",
+      "kind": "still",
+      "still": "W14-night-tent-iau-sings.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "action": 5.0,
+      "note": "Full tent at night: Iau front row singing off-key, Manx working the crowd."
+    },
+    {
+      "scene": 6,
+      "beat": "6.2",
+      "kind": "still",
+      "still": "W15-zero-aisle-wine-glass.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "One more miracle, Reverend. For the frog.",
+      "speaker": "ZERO",
+      "action": 2.0,
+      "note": "Zero steps into the aisle, wine glass like a communion cup."
+    },
+    {
+      "scene": 6,
+      "beat": "6.3",
+      "kind": "gap",
+      "gap": "Harmony brought forward in the night tent - the Manx's paw slipping into the muumuu, every head bowing, Harmony opening her mouth",
+      "cameras": [],
+      "action": 5.0,
+      "note": "The trigger beat of the climax has no still: W15 is Zero, W14 is the wide. Harmony's forward moment was never drawn."
+    },
+    {
+      "scene": 6,
+      "beat": "6.4",
+      "kind": "still",
+      "still": "W16-every-glass-shatters.webp",
+      "cameras": [
+        "push_in_deep"
+      ],
+      "action": 5.0,
+      "note": "EVERY glass shatters at once; the hum dies in the feedback squeal."
+    },
+    {
+      "scene": 6,
+      "beat": "6.5",
+      "kind": "still",
+      "still": "W17-device-floorboards.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "action": 4.0,
+      "note": "The device skitters loose across the floorboards; crowd staring."
+    },
+    {
+      "scene": 6,
+      "beat": "6.6",
+      "kind": "still",
+      "still": "W14-night-tent-iau-sings.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "That frog is out of warranty.",
+      "speaker": "MANX",
+      "note": "Manx drops the holy voice. W14 second pass \u2014 repeat logged."
+    },
+    {
+      "scene": 6,
+      "beat": "6.7",
+      "kind": "still",
+      "still": "W15-zero-aisle-wine-glass.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "No sermon. A speaker. You weren't healing anybody. You were tuning them.",
+      "speaker": "ZERO",
+      "note": "The accusation. W15 second pass \u2014 repeat logged."
+    },
+    {
+      "scene": 6,
+      "beat": "6.8",
+      "kind": "still",
+      "still": "W14-night-tent-iau-sings.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Did I give away my boat money?",
+      "speaker": "IAU",
+      "action": 1.0,
+      "note": "Iau blinks awake, front row. W14 third pass \u2014 repeat logged."
+    },
+    {
+      "scene": 6,
+      "beat": "6.9",
+      "kind": "gap",
+      "gap": "Lulu in the tent doorway, Block and Tackle filling it behind her, collection hat by the door",
+      "cameras": [],
+      "dialogue": "You gave away everybody's, Iau. Hat's by the door, folks. Take back what you put in. Slowly. My boys are watching.",
+      "speaker": "LULU",
+      "note": "The scene's closer has no still: W10 puts Lulu and the boys at Mango's, not in the tent door."
+    },
+    {
+      "scene": 7,
+      "beat": "7.1",
+      "kind": "still",
+      "still": "W18-manx-suitcase-pier.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "action": 5.0,
+      "note": "The tent is gone. Manx on his suitcase by the morning boat, muumuu folded, device in pieces in the tip hat."
+    },
+    {
+      "scene": 7,
+      "beat": "7.2",
+      "kind": "still",
+      "still": "W19-zero-returns-rolex.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "It feels heavier. / It's the blessing. Blessings are lead.",
+      "speaker": "DIG / ZERO",
+      "action": 2.0,
+      "note": "Zero returns the Rolex to Dig on the dawn pier."
+    },
+    {
+      "scene": 7,
+      "beat": "7.3",
+      "kind": "still",
+      "still": "W19-zero-returns-rolex.webp",
+      "cameras": [
+        "push_in_deep"
+      ],
+      "dialogue": "Zero. Zero, the watch\u2014",
+      "speaker": "DIG",
+      "action": 2.0,
+      "note": "The Rolex starts to tick backward (Muse invention in script v1 \u2014 Ryan's to rule on; the beat is in the script, so it is in the run). W19 second pass \u2014 repeat logged."
+    },
+    {
+      "scene": 7,
+      "beat": "7.4",
+      "kind": "still",
+      "still": "W19-zero-returns-rolex.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "He gets one. Everybody gets one.",
+      "speaker": "ZERO",
+      "note": "The button. W19 third pass \u2014 repeat logged."
+    }
+  ]
+}
