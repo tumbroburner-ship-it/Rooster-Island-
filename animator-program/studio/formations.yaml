@@ -29,6 +29,14 @@ formations:
       slot-2: {scale: 0.78, offset: [490, 250], mirror: false}
       slot-3: {scale: 0.78, offset: [970, 250], mirror: false}
       slot-4: {scale: 0.78, offset: [1450, 250], mirror: false}
+  showband-4:
+    label: Four showband performers on the Love Note stage plate
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.62, offset: [150, 530], mirror: false}
+      slot-2: {scale: 0.62, offset: [560, 530], mirror: false}
+      slot-3: {scale: 0.62, offset: [970, 530], mirror: false}
+      slot-4: {scale: 0.62, offset: [1380, 530], mirror: false}
   diamond-4:
     label: Four performers, one forward
     size: [1920, 1080]

@@ -1,0 +1,686 @@
+[
+  {
+    "start": 6.54,
+    "end": 14.44,
+    "text": " I don't want to be your man Just your favorite artist",
+    "avg_logprob": -0.491,
+    "no_speech_prob": 0.633,
+    "words": [
+      {
+        "word": " I",
+        "start": 6.54,
+        "end": 7.54,
+        "p": 0.014
+      },
+      {
+        "word": " don't",
+        "start": 7.54,
+        "end": 8.54,
+        "p": 0.663
+      },
+      {
+        "word": " want",
+        "start": 8.54,
+        "end": 8.9,
+        "p": 0.46
+      },
+      {
+        "word": " to",
+        "start": 8.9,
+        "end": 9.4,
+        "p": 0.976
+      },
+      {
+        "word": " be",
+        "start": 9.4,
+        "end": 9.6,
+        "p": 0.981
+      },
+      {
+        "word": " your",
+        "start": 9.6,
+        "end": 10.1,
+        "p": 0.949
+      },
+      {
+        "word": " man",
+        "start": 10.1,
+        "end": 10.68,
+        "p": 0.964
+      },
+      {
+        "word": " Just",
+        "start": 10.68,
+        "end": 12.28,
+        "p": 0.317
+      },
+      {
+        "word": " your",
+        "start": 12.28,
+        "end": 12.78,
+        "p": 0.979
+      },
+      {
+        "word": " favorite",
+        "start": 12.78,
+        "end": 13.5,
+        "p": 0.895
+      },
+      {
+        "word": " artist",
+        "start": 13.5,
+        "end": 14.44,
+        "p": 0.972
+      }
+    ]
+  },
+  {
+    "start": 18.4,
+    "end": 23.98,
+    "text": " And what began as a tear Ended up the river",
+    "avg_logprob": -0.491,
+    "no_speech_prob": 0.633,
+    "words": [
+      {
+        "word": " And",
+        "start": 18.16,
+        "end": 18.66,
+        "p": 0.71
+      },
+      {
+        "word": " what",
+        "start": 18.66,
+        "end": 18.86,
+        "p": 0.991
+      },
+      {
+        "word": " began",
+        "start": 18.86,
+        "end": 19.34,
+        "p": 0.948
+      },
+      {
+        "word": " as",
+        "start": 19.34,
+        "end": 19.62,
+        "p": 0.937
+      },
+      {
+        "word": " a",
+        "start": 19.62,
+        "end": 19.74,
+        "p": 0.934
+      },
+      {
+        "word": " tear",
+        "start": 19.74,
+        "end": 20.18,
+        "p": 0.848
+      },
+      {
+        "word": " Ended",
+        "start": 20.18,
+        "end": 22.64,
+        "p": 0.749
+      },
+      {
+        "word": " up",
+        "start": 22.64,
+        "end": 22.92,
+        "p": 0.986
+      },
+      {
+        "word": " the",
+        "start": 22.92,
+        "end": 23.34,
+        "p": 0.549
+      },
+      {
+        "word": " river",
+        "start": 23.34,
+        "end": 23.98,
+        "p": 0.933
+      }
+    ]
+  },
+  {
+    "start": 23.98,
+    "end": 30.84,
+    "text": " a confession's folly the night took love but left melancholy",
+    "avg_logprob": -0.548,
+    "no_speech_prob": 0.687,
+    "words": [
+      {
+        "word": " a",
+        "start": 23.98,
+        "end": 24.78,
+        "p": 0.05
+      },
+      {
+        "word": " confession's",
+        "start": 24.78,
+        "end": 26.92,
+        "p": 0.433
+      },
+      {
+        "word": " folly",
+        "start": 26.92,
+        "end": 27.46,
+        "p": 0.955
+      },
+      {
+        "word": " the",
+        "start": 27.46,
+        "end": 27.82,
+        "p": 0.44
+      },
+      {
+        "word": " night",
+        "start": 27.82,
+        "end": 28.06,
+        "p": 0.916
+      },
+      {
+        "word": " took",
+        "start": 28.06,
+        "end": 28.42,
+        "p": 0.956
+      },
+      {
+        "word": " love",
+        "start": 28.42,
+        "end": 28.98,
+        "p": 0.991
+      },
+      {
+        "word": " but",
+        "start": 28.98,
+        "end": 29.38,
+        "p": 0.828
+      },
+      {
+        "word": " left",
+        "start": 29.38,
+        "end": 29.74,
+        "p": 0.98
+      },
+      {
+        "word": " melancholy",
+        "start": 29.74,
+        "end": 30.84,
+        "p": 0.972
+      }
+    ]
+  },
+  {
+    "start": 30.84,
+    "end": 36.32,
+    "text": " In affairs to Cur one shouldn't muddle",
+    "avg_logprob": -0.548,
+    "no_speech_prob": 0.687,
+    "words": [
+      {
+        "word": " In",
+        "start": 30.84,
+        "end": 32.68,
+        "p": 0.107
+      },
+      {
+        "word": " affairs",
+        "start": 32.68,
+        "end": 33.3,
+        "p": 0.976
+      },
+      {
+        "word": " to",
+        "start": 33.3,
+        "end": 33.68,
+        "p": 0.844
+      },
+      {
+        "word": " Cur",
+        "start": 33.68,
+        "end": 34.04,
+        "p": 0.062
+      },
+      {
+        "word": " one",
+        "start": 34.04,
+        "end": 34.72,
+        "p": 0.602
+      },
+      {
+        "word": " shouldn't",
+        "start": 34.72,
+        "end": 35.56,
+        "p": 0.899
+      },
+      {
+        "word": " muddle",
+        "start": 35.56,
+        "end": 36.32,
+        "p": 0.988
+      }
+    ]
+  },
+  {
+    "start": 37.66,
+    "end": 43.3,
+    "text": " When the sky has become an upside down puddle",
+    "avg_logprob": -0.548,
+    "no_speech_prob": 0.687,
+    "words": [
+      {
+        "word": " When",
+        "start": 37.66,
+        "end": 38.76,
+        "p": 0.643
+      },
+      {
+        "word": " the",
+        "start": 38.76,
+        "end": 38.96,
+        "p": 0.997
+      },
+      {
+        "word": " sky",
+        "start": 38.96,
+        "end": 39.24,
+        "p": 0.992
+      },
+      {
+        "word": " has",
+        "start": 39.24,
+        "end": 39.66,
+        "p": 0.99
+      },
+      {
+        "word": " become",
+        "start": 39.66,
+        "end": 40.08,
+        "p": 0.991
+      },
+      {
+        "word": " an",
+        "start": 40.08,
+        "end": 40.82,
+        "p": 0.929
+      },
+      {
+        "word": " upside",
+        "start": 40.82,
+        "end": 41.24,
+        "p": 0.974
+      },
+      {
+        "word": " down",
+        "start": 41.24,
+        "end": 42.26,
+        "p": 0.678
+      },
+      {
+        "word": " puddle",
+        "start": 42.26,
+        "end": 43.3,
+        "p": 0.995
+      }
+    ]
+  },
+  {
+    "start": 43.3,
+    "end": 50.42,
+    "text": " When the sky coming upside down puddle",
+    "avg_logprob": -0.317,
+    "no_speech_prob": 0.778,
+    "words": [
+      {
+        "word": " When",
+        "start": 43.3,
+        "end": 45.74,
+        "p": 0.067
+      },
+      {
+        "word": " the",
+        "start": 45.74,
+        "end": 45.96,
+        "p": 0.92
+      },
+      {
+        "word": " sky",
+        "start": 45.96,
+        "end": 46.2,
+        "p": 0.977
+      },
+      {
+        "word": " coming",
+        "start": 46.2,
+        "end": 47.7,
+        "p": 0.692
+      },
+      {
+        "word": " upside",
+        "start": 47.7,
+        "end": 48.42,
+        "p": 0.823
+      },
+      {
+        "word": " down",
+        "start": 48.42,
+        "end": 49.5,
+        "p": 0.948
+      },
+      {
+        "word": " puddle",
+        "start": 49.5,
+        "end": 50.42,
+        "p": 0.448
+      }
+    ]
+  },
+  {
+    "start": 52.9,
+    "end": 55.38,
+    "text": " What is time?",
+    "avg_logprob": -0.317,
+    "no_speech_prob": 0.778,
+    "words": [
+      {
+        "word": " What",
+        "start": 52.9,
+        "end": 54.3,
+        "p": 0.705
+      },
+      {
+        "word": " is",
+        "start": 54.3,
+        "end": 54.68,
+        "p": 0.976
+      },
+      {
+        "word": " time?",
+        "start": 54.68,
+        "end": 55.38,
+        "p": 0.904
+      }
+    ]
+  },
+  {
+    "start": 56.56,
+    "end": 59.76,
+    "text": " A thousand yesterdays",
+    "avg_logprob": -0.317,
+    "no_speech_prob": 0.778,
+    "words": [
+      {
+        "word": " A",
+        "start": 56.56,
+        "end": 56.66,
+        "p": 0.783
+      },
+      {
+        "word": " thousand",
+        "start": 56.66,
+        "end": 57.2,
+        "p": 0.975
+      },
+      {
+        "word": " yesterdays",
+        "start": 57.2,
+        "end": 59.76,
+        "p": 0.851
+      }
+    ]
+  },
+  {
+    "start": 59.76,
+    "end": 61.3,
+    "text": " Moments I thought",
+    "avg_logprob": -0.317,
+    "no_speech_prob": 0.778,
+    "words": [
+      {
+        "word": " Moments",
+        "start": 59.76,
+        "end": 60.74,
+        "p": 0.662
+      },
+      {
+        "word": " I",
+        "start": 60.74,
+        "end": 61.0,
+        "p": 0.885
+      },
+      {
+        "word": " thought",
+        "start": 61.0,
+        "end": 61.3,
+        "p": 0.987
+      }
+    ]
+  },
+  {
+    "start": 73.3,
+    "end": 77.26,
+    "text": " I'm masked on the night, the sky capsized",
+    "avg_logprob": -0.405,
+    "no_speech_prob": 0.8,
+    "words": [
+      {
+        "word": " I'm",
+        "start": 73.3,
+        "end": 74.08,
+        "p": 0.339
+      },
+      {
+        "word": " masked",
+        "start": 74.08,
+        "end": 74.54,
+        "p": 0.264
+      },
+      {
+        "word": " on",
+        "start": 74.54,
+        "end": 74.9,
+        "p": 0.993
+      },
+      {
+        "word": " the",
+        "start": 74.9,
+        "end": 75.06,
+        "p": 0.994
+      },
+      {
+        "word": " night,",
+        "start": 75.06,
+        "end": 75.32,
+        "p": 0.988
+      },
+      {
+        "word": " the",
+        "start": 75.48,
+        "end": 75.94,
+        "p": 0.309
+      },
+      {
+        "word": " sky",
+        "start": 75.94,
+        "end": 76.12,
+        "p": 0.988
+      },
+      {
+        "word": " capsized",
+        "start": 76.12,
+        "end": 77.26,
+        "p": 0.715
+      }
+    ]
+  },
+  {
+    "start": 77.26,
+    "end": 80.72,
+    "text": " The buckets of what this illusion denies",
+    "avg_logprob": -0.405,
+    "no_speech_prob": 0.8,
+    "words": [
+      {
+        "word": " The",
+        "start": 77.26,
+        "end": 77.8,
+        "p": 0.088
+      },
+      {
+        "word": " buckets",
+        "start": 77.8,
+        "end": 78.1,
+        "p": 0.951
+      },
+      {
+        "word": " of",
+        "start": 78.1,
+        "end": 78.4,
+        "p": 0.996
+      },
+      {
+        "word": " what",
+        "start": 78.4,
+        "end": 78.72,
+        "p": 0.983
+      },
+      {
+        "word": " this",
+        "start": 78.72,
+        "end": 79.12,
+        "p": 0.934
+      },
+      {
+        "word": " illusion",
+        "start": 79.12,
+        "end": 79.78,
+        "p": 0.992
+      },
+      {
+        "word": " denies",
+        "start": 79.78,
+        "end": 80.72,
+        "p": 0.99
+      }
+    ]
+  },
+  {
+    "start": 80.72,
+    "end": 85.36,
+    "text": " The sea saw and checked mood",
+    "avg_logprob": -0.405,
+    "no_speech_prob": 0.8,
+    "words": [
+      {
+        "word": " The",
+        "start": 80.72,
+        "end": 81.3,
+        "p": 0.678
+      },
+      {
+        "word": " sea",
+        "start": 81.3,
+        "end": 81.88,
+        "p": 0.783
+      },
+      {
+        "word": " saw",
+        "start": 81.88,
+        "end": 83.4,
+        "p": 0.538
+      },
+      {
+        "word": " and",
+        "start": 83.4,
+        "end": 84.18,
+        "p": 0.895
+      },
+      {
+        "word": " checked",
+        "start": 84.18,
+        "end": 84.4,
+        "p": 0.634
+      },
+      {
+        "word": " mood",
+        "start": 84.4,
+        "end": 85.36,
+        "p": 0.358
+      }
+    ]
+  },
+  {
+    "start": 88.02,
+    "end": 94.06,
+    "text": " Author a good story, a righteous story",
+    "avg_logprob": -0.405,
+    "no_speech_prob": 0.8,
+    "words": [
+      {
+        "word": " Author",
+        "start": 88.02,
+        "end": 89.14,
+        "p": 0.851
+      },
+      {
+        "word": " a",
+        "start": 89.14,
+        "end": 89.54,
+        "p": 0.464
+      },
+      {
+        "word": " good",
+        "start": 89.54,
+        "end": 89.7,
+        "p": 0.996
+      },
+      {
+        "word": " story,",
+        "start": 89.7,
+        "end": 90.54,
+        "p": 0.998
+      },
+      {
+        "word": " a",
+        "start": 91.32,
+        "end": 92.86,
+        "p": 0.929
+      },
+      {
+        "word": " righteous",
+        "start": 92.86,
+        "end": 93.12,
+        "p": 0.994
+      },
+      {
+        "word": " story",
+        "start": 93.12,
+        "end": 94.06,
+        "p": 0.997
+      }
+    ]
+  },
+  {
+    "start": 95.74,
+    "end": 97.82,
+    "text": " Deadless options",
+    "avg_logprob": -0.405,
+    "no_speech_prob": 0.8,
+    "words": [
+      {
+        "word": " Deadless",
+        "start": 95.74,
+        "end": 96.86,
+        "p": 0.271
+      },
+      {
+        "word": " options",
+        "start": 96.86,
+        "end": 97.82,
+        "p": 0.972
+      }
+    ]
+  }
+]

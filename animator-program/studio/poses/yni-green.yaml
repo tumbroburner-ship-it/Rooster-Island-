@@ -131,6 +131,166 @@ actions:
         thigh_L: -4
         shin_L: 4
       ease: hold
+
+  play_guitar:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: strum
+      pose:
+        upperarm_R: -28
+        forearm_R: -36
+        upperarm_L: 18
+        forearm_L: 22
+        torso: 3
+        head: 2
+      ease: smooth
+    - t: 0.88
+      name: strum-back
+      pose:
+        upperarm_R: -18
+        forearm_R: -20
+        upperarm_L: 12
+        forearm_L: 16
+        torso: 0
+      ease: smooth
+  play_ukulele:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: strum
+      pose:
+        upperarm_R: -22
+        forearm_R: -30
+        upperarm_L: 16
+        forearm_L: 18
+        head: 3
+      ease: smooth
+    - t: 0.88
+      name: strum-back
+      pose:
+        upperarm_R: -12
+        forearm_R: -16
+        upperarm_L: 10
+        forearm_L: 12
+      ease: smooth
+  play_bass:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: pluck
+      pose:
+        upperarm_R: -16
+        forearm_R: -40
+        upperarm_L: 24
+        forearm_L: 10
+        torso: -2
+      ease: smooth
+    - t: 0.88
+      name: pluck-back
+      pose:
+        upperarm_R: -10
+        forearm_R: -24
+        upperarm_L: 18
+        forearm_L: 6
+      ease: smooth
+  play_rhodes:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: keys
+      pose:
+        upperarm_R: -34
+        forearm_R: -48
+        upperarm_L: 34
+        forearm_L: 48
+        torso: 4
+        head: -2
+      ease: smooth
+    - t: 0.88
+      name: keys-back
+      pose:
+        upperarm_R: -26
+        forearm_R: -36
+        upperarm_L: 26
+        forearm_L: 36
+        torso: 2
+      ease: smooth
+  play_drums:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: hit
+      pose:
+        upperarm_R: -40
+        forearm_R: -20
+        upperarm_L: 36
+        forearm_L: 18
+        torso: 2
+      ease: smooth
+    - t: 0.88
+      name: hit-back
+      pose:
+        upperarm_R: -24
+        forearm_R: -8
+        upperarm_L: 20
+        forearm_L: 8
+      ease: smooth
+  play_tambourine:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: shake
+      pose:
+        upperarm_R: -48
+        forearm_R: -30
+        upperarm_L: 12
+        forearm_L: 8
+        head: 4
+      ease: smooth
+    - t: 0.88
+      name: shake-back
+      pose:
+        upperarm_R: -36
+        forearm_R: -16
+        upperarm_L: 8
+        forearm_L: 4
+      ease: smooth
+  play_trumpet:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: stab
+      pose:
+        upperarm_R: -56
+        forearm_R: -42
+        upperarm_L: 20
+        forearm_L: 16
+        head: -4
+      ease: smooth
+    - t: 0.88
+      name: stab-back
+      pose:
+        upperarm_R: -40
+        forearm_R: -28
+        upperarm_L: 14
+        forearm_L: 10
+      ease: smooth
+
 layer_states:
   rest:
     order:

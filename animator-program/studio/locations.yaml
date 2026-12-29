@@ -11,3 +11,8 @@ locations:
     aliases: [SAMPLE STAGE, SAMPLE-STAGE, INT. SAMPLE STAGE - DAY, INT. SAMPLE STAGE]
     background_color: "#d9c7a3"
     background: null
+  love-note-stage:
+    label: Love Note stage plate used for the Showstopper test
+    aliases: [LOVE NOTE STAGE, SHOWSTOPPER STAGE, INT. LOVE NOTE STAGE]
+    background_color: "#1d4f78"
+    background: ln-00-stage-plate.png

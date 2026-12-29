@@ -118,6 +118,18 @@ def _loop_keys(action: dict, duration: float, loop: bool, beat_len: float | None
     return _hold_keys({"keys": out}, duration)
 
 
+def _insert_prop(order: list, prop: dict) -> list:
+    name = prop.get("name")
+    if not name or name in order:
+        return order
+    after = prop.get("after")
+    if after and after in order:
+        order.insert(order.index(after) + 1, name)
+    else:
+        order.append(name)
+    return order
+
+
 def _prop_state(prop_name: str, catalog: dict) -> dict:
     info = catalog.get(prop_name)
     if info is None:
@@ -271,25 +283,56 @@ def compile_animate_shot(
             sing_states = _head_sing_states(rig)
             if sing_states:
                 layer_states.update(sing_states)
+                mouth_step = (beat_len or 0.44) * 0.5
+                closed = "hold" if held else "rest"
                 for k in piece["keys"]:
-                    # Open the mouth once the singing pose is reached.
-                    if float(k.get("t") or 0) > 0:
-                        k["layers"] = "sing"
+                    # Mouths open and close through a sung passage. "rest" clears
+                    # props in the Godot animator, so a held instrument uses "hold"
+                    # while the mouth is closed.
+                    t = float(k.get("t") or 0)
+                    if t <= 0:
+                        k["layers"] = closed
+                    else:
+                        k["layers"] = "sing" if int(t / mouth_step) % 2 else closed
             elif action_name.strip().lower() in SING_ACTIONS:
                 issues.append(Issue(
                     "action",
                     f"{name} action '{action_name}' needs a head_sing variant on rig {rig}",
                     scene, sid, action_name,
                 ))
+        held_prop = None
         if held:
             try:
-                layer_states.update(_prop_state(str(held), props))
+                held_state = _prop_state(str(held), props)
             except SystemExit as exc:
                 issues.append(Issue("prop", str(exc), scene, sid, str(held)))
             else:
-                for k in piece["keys"]:
-                    k["layers"] = "hold"
-                    k["name"] = k.get("name") or "hold"
+                held_prop = (held_state.get("hold") or {}).get("props") or []
+                if singing and held_prop:
+                    # Keep the instrument on while the mouth opens and closes.
+                    for state_name, state in list(layer_states.items()):
+                        merged = dict(state)
+                        props_here = list(merged.get("props") or [])
+                        props_here.extend(held_prop)
+                        order = list(merged.get("order") or [])
+                        for prop in held_prop:
+                            _insert_prop(order, prop)
+                        merged["props"] = props_here
+                        merged["order"] = order
+                        layer_states[state_name] = merged
+                    hold = dict(layer_states.get("rest") or {})
+                    hold_order = [name for name in list(hold.get("order") or []) if name != "head_sing"]
+                    for prop in held_prop:
+                        _insert_prop(hold_order, prop)
+                    # Closed-mouth hold keeps the instrument and drops head_sing.
+                    hold["props"] = list(held_prop)
+                    hold["order"] = hold_order
+                    layer_states["hold"] = hold
+                else:
+                    layer_states.update(held_state)
+                    for k in piece["keys"]:
+                        k["layers"] = "hold"
+                        k["name"] = k.get("name") or "hold"
         if layer_states:
             piece["layer_states"] = layer_states
         characters.append(piece)
@@ -547,9 +590,21 @@ def _concat(clips: list[Path], dest: Path) -> None:
         raise SystemExit(f"concat failed:\n{proc.stdout}\n{proc.stderr}")
 
 
+def _shot_file_order(path: Path) -> tuple:
+    """Sort scene-01-shot-1-2 before scene-01-shot-1-10."""
+    import re
+    match = re.search(r"scene-(\d+)-shot-(.+)\.json$", path.name)
+    if not match:
+        return (9999, path.name)
+    parts = []
+    for bit in match.group(2).split("-"):
+        parts.append(int(bit) if bit.isdigit() else bit)
+    return (int(match.group(1)), parts)
+
+
 def render_animate(production: Path, placeholder: bool = True, draft: bool = False) -> Path:
     shots_dir = production / "render" / "shots"
-    shot_files = sorted(shots_dir.glob("*.json"))
+    shot_files = sorted(shots_dir.glob("*.json"), key=_shot_file_order)
     if not shot_files:
         raise SystemExit(f"No compiled shots in {shots_dir}. Run animate compile first.")
 

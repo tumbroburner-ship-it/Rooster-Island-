@@ -11,6 +11,12 @@ moves:
   push-in:
     start: {zoom: 1.0, x: 0.50, y: 0.50}
     end: {zoom: 1.38, x: 0.50, y: 0.48}
+  push-in-soft:
+    start: {zoom: 1.0, x: 0.50, y: 0.50}
+    end: {zoom: 1.14, x: 0.50, y: 0.50}
+  push-in-deep:
+    start: {zoom: 1.08, x: 0.50, y: 0.50}
+    end: {zoom: 1.22, x: 0.50, y: 0.49}
   pull-out:
     start: {zoom: 1.38, x: 0.50, y: 0.48}
     end: {zoom: 1.0, x: 0.50, y: 0.50}
