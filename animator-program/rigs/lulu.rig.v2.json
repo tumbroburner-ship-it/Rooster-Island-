@@ -1,0 +1,516 @@
+{
+ "character": "Lulu",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/lulu-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  365,
+  490
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shirt",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     310,
+     292
+    ],
+    [
+     240,
+     392
+    ],
+    [
+     268,
+     465
+    ],
+    [
+     292,
+     485
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_R": 4,
+    "forearm_R": 2446,
+    "hand_R": 31
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     472,
+     292
+    ],
+    [
+     538,
+     392
+    ],
+    [
+     510,
+     465
+    ],
+    [
+     486,
+     485
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 1129,
+    "hand_L": 221
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     335,
+     498
+    ],
+    [
+     330,
+     588
+    ],
+    [
+     326,
+     678
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 2724
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     455,
+     498
+    ],
+    [
+     458,
+     588
+    ],
+    [
+     464,
+     678
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2679
+   }
+  }
+ },
+ "neck_skirt_px": 2896,
+ "completion_px": 1333,
+ "gate1": {
+  "part_pixels_sum": 179289,
+  "missed_silhouette_px": 0,
+  "coverage_px": 168939,
+  "silhouette_px": 168939,
+  "flat_diff_px": 295,
+  "flat_diff_gt8_px": 240,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "Dog skeleton with Lulu's own masks (floral shirt, tail out).",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "lulu-parts-v2/tail.png",
+   "bbox_master": [
+    155,
+    507,
+    283,
+    588
+   ],
+   "pivot_master": [
+    275,
+    520
+   ],
+   "pivot_part": [
+    120,
+    13
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 5694
+  },
+  "torso": {
+   "file": "lulu-parts-v2/torso.png",
+   "bbox_master": [
+    266,
+    497,
+    560,
+    526
+   ],
+   "pivot_master": [
+    365,
+    490
+   ],
+   "pivot_part": [
+    99,
+    -7
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 5
+  },
+  "shirt": {
+   "file": "lulu-parts-v2/shirt.png",
+   "bbox_master": [
+    258,
+    244,
+    543,
+    510
+   ],
+   "pivot_master": [
+    365,
+    490
+   ],
+   "pivot_part": [
+    107,
+    246
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 68743
+  },
+  "thigh_R": {
+   "file": "lulu-parts-v2/thigh_R.png",
+   "bbox_master": [
+    272,
+    502,
+    401,
+    594
+   ],
+   "pivot_master": [
+    335,
+    498
+   ],
+   "pivot_part": [
+    63,
+    -4
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 8325
+  },
+  "thigh_L": {
+   "file": "lulu-parts-v2/thigh_L.png",
+   "bbox_master": [
+    392,
+    502,
+    551,
+    595
+   ],
+   "pivot_master": [
+    455,
+    498
+   ],
+   "pivot_part": [
+    63,
+    -4
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 8699
+  },
+  "shin_R": {
+   "file": "lulu-parts-v2/shin_R.png",
+   "bbox_master": [
+    246,
+    546,
+    373,
+    714
+   ],
+   "pivot_master": [
+    330,
+    588
+   ],
+   "pivot_part": [
+    84,
+    42
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 11249
+  },
+  "shin_L": {
+   "file": "lulu-parts-v2/shin_L.png",
+   "bbox_master": [
+    406,
+    546,
+    535,
+    702
+   ],
+   "pivot_master": [
+    458,
+    588
+   ],
+   "pivot_part": [
+    52,
+    42
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 10880
+  },
+  "upperarm_R": {
+   "file": "lulu-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    201,
+    279,
+    266,
+    403
+   ],
+   "pivot_master": [
+    310,
+    292
+   ],
+   "pivot_part": [
+    109,
+    13
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 4360
+  },
+  "forearm_R": {
+   "file": "lulu-parts-v2/forearm_R.png",
+   "bbox_master": [
+    201,
+    344,
+    266,
+    442
+   ],
+   "pivot_master": [
+    240,
+    392
+   ],
+   "pivot_part": [
+    39,
+    48
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 3179
+  },
+  "hand_R": {
+   "file": "lulu-parts-v2/hand_R.png",
+   "bbox_master": [
+    251,
+    426,
+    355,
+    515
+   ],
+   "pivot_master": [
+    268,
+    465
+   ],
+   "pivot_part": [
+    17,
+    39
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 444
+  },
+  "upperarm_L": {
+   "file": "lulu-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    535,
+    283,
+    565,
+    400
+   ],
+   "pivot_master": [
+    472,
+    292
+   ],
+   "pivot_part": [
+    -63,
+    9
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 1234
+  },
+  "forearm_L": {
+   "file": "lulu-parts-v2/forearm_L.png",
+   "bbox_master": [
+    535,
+    345,
+    565,
+    525
+   ],
+   "pivot_master": [
+    538,
+    392
+   ],
+   "pivot_part": [
+    3,
+    47
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 2332
+  },
+  "hand_L": {
+   "file": "lulu-parts-v2/hand_L.png",
+   "bbox_master": [
+    451,
+    440,
+    561,
+    543
+   ],
+   "pivot_master": [
+    510,
+    465
+   ],
+   "pivot_part": [
+    59,
+    25
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 1272
+  },
+  "head": {
+   "file": "lulu-parts-v2/head.png",
+   "bbox_master": [
+    253,
+    16,
+    549,
+    266
+   ],
+   "pivot_master": [
+    400,
+    250
+   ],
+   "pivot_part": [
+    147,
+    234
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 52873
+  }
+ }
+}

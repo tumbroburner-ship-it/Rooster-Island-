@@ -27,7 +27,74 @@
    "hand_L",
    "head"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -148,7 +215,8 @@
  },
  "notes": [
   "The solo card is HATLESS (the straw hat lives on the group card's leftmost mongoose - a variant accessory, not part of this rig).",
-  "ONE mongoose rig serves all four YNI Guyz (Keone, Ku, Kimo, Kainoa) with shirt-color overlays - built from the blue-shirt solo card. Name<->color mapping is Ryan's open call; the rig itself is color-agnostic below the shirt overlay."
+  "ONE mongoose rig serves all four YNI Guyz (Keone, Ku, Kimo, Kainoa) with shirt-color overlays - built from the blue-shirt solo card. Name<->color mapping is Ryan's open call; the rig itself is color-agnostic below the shirt overlay.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -169,7 +237,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 5188
   },
   "torso": {
@@ -190,7 +258,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 5,
    "pixels": 8591
   },
   "shirt": {
@@ -211,7 +279,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 11,
+   "z": 6,
    "pixels": 45362
   },
   "thigh_R": {
@@ -232,7 +300,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 6894
   },
   "thigh_L": {
@@ -253,7 +321,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 2,
    "pixels": 6058
   },
   "shin_R": {
@@ -274,7 +342,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 9651
   },
   "shin_L": {
@@ -295,7 +363,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 4,
    "pixels": 8605
   },
   "upperarm_R": {
@@ -316,7 +384,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 7,
    "pixels": 11193
   },
   "forearm_R": {
@@ -337,7 +405,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 9,
    "pixels": 7696
   },
   "hand_R": {
@@ -358,7 +426,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 11,
    "pixels": 8743
   },
   "upperarm_L": {
@@ -379,7 +447,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 8,
    "pixels": 8127
   },
   "forearm_L": {
@@ -400,7 +468,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 10,
    "pixels": 5258
   },
   "hand_L": {
@@ -421,7 +489,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 12,
    "pixels": 2865
   },
   "head": {
@@ -442,7 +510,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 13,
    "pixels": 64269
   }
  }

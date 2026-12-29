@@ -1,0 +1,517 @@
+{
+ "character": "YNI mongoose (shared rig)",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/yni-mongoose-blue-shirt.jpg (solo card, blue shirt)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  390,
+  545
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shirt",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     288,
+     300
+    ],
+    [
+     250,
+     396
+    ],
+    [
+     262,
+     464
+    ],
+    [
+     276,
+     492
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 7696,
+    "hand_R": 6079
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     476,
+     300
+    ],
+    [
+     520,
+     396
+    ],
+    [
+     508,
+     464
+    ],
+    [
+     494,
+     492
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 5258,
+    "hand_L": 2666
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     342,
+     552
+    ],
+    [
+     338,
+     622
+    ],
+    [
+     330,
+     684
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 2411
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     450,
+     552
+    ],
+    [
+     456,
+     622
+    ],
+    [
+     466,
+     684
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2314
+   }
+  }
+ },
+ "neck_skirt_px": 3424,
+ "completion_px": 32246,
+ "gate1": {
+  "part_pixels_sum": 198500,
+  "missed_silhouette_px": 0,
+  "coverage_px": 183925,
+  "silhouette_px": 183925,
+  "flat_diff_px": 649,
+  "flat_diff_gt8_px": 378,
+  "flat_max_diff": 45
+ },
+ "notes": [
+  "The solo card is HATLESS (the straw hat lives on the group card's leftmost mongoose - a variant accessory, not part of this rig).",
+  "ONE mongoose rig serves all four YNI Guyz (Keone, Ku, Kimo, Kainoa) with shirt-color overlays - built from the blue-shirt solo card. Name<->color mapping is Ryan's open call; the rig itself is color-agnostic below the shirt overlay.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "yni-parts-v2/tail.png",
+   "bbox_master": [
+    126,
+    492,
+    277,
+    613
+   ],
+   "pivot_master": [
+    255,
+    490
+   ],
+   "pivot_part": [
+    129,
+    -2
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 5188
+  },
+  "torso": {
+   "file": "yni-parts-v2/torso.png",
+   "bbox_master": [
+    184,
+    270,
+    592,
+    570
+   ],
+   "pivot_master": [
+    390,
+    545
+   ],
+   "pivot_part": [
+    206,
+    275
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 8591
+  },
+  "shirt": {
+   "file": "yni-parts-v2/shirt.png",
+   "bbox_master": [
+    276,
+    271,
+    525,
+    558
+   ],
+   "pivot_master": [
+    390,
+    545
+   ],
+   "pivot_part": [
+    114,
+    274
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 45362
+  },
+  "thigh_R": {
+   "file": "yni-parts-v2/thigh_R.png",
+   "bbox_master": [
+    286,
+    536,
+    400,
+    629
+   ],
+   "pivot_master": [
+    342,
+    552
+   ],
+   "pivot_part": [
+    56,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 6894
+  },
+  "thigh_L": {
+   "file": "yni-parts-v2/thigh_L.png",
+   "bbox_master": [
+    392,
+    536,
+    495,
+    633
+   ],
+   "pivot_master": [
+    450,
+    552
+   ],
+   "pivot_part": [
+    58,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 6058
+  },
+  "shin_R": {
+   "file": "yni-parts-v2/shin_R.png",
+   "bbox_master": [
+    227,
+    582,
+    374,
+    714
+   ],
+   "pivot_master": [
+    338,
+    622
+   ],
+   "pivot_part": [
+    111,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 9651
+  },
+  "shin_L": {
+   "file": "yni-parts-v2/shin_L.png",
+   "bbox_master": [
+    405,
+    582,
+    538,
+    698
+   ],
+   "pivot_master": [
+    456,
+    622
+   ],
+   "pivot_part": [
+    51,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 8605
+  },
+  "upperarm_R": {
+   "file": "yni-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    182,
+    268,
+    325,
+    406
+   ],
+   "pivot_master": [
+    288,
+    300
+   ],
+   "pivot_part": [
+    106,
+    32
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 11193
+  },
+  "forearm_R": {
+   "file": "yni-parts-v2/forearm_R.png",
+   "bbox_master": [
+    207,
+    352,
+    323,
+    479
+   ],
+   "pivot_master": [
+    250,
+    396
+   ],
+   "pivot_part": [
+    43,
+    44
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 7696
+  },
+  "hand_R": {
+   "file": "yni-parts-v2/hand_R.png",
+   "bbox_master": [
+    183,
+    428,
+    325,
+    593
+   ],
+   "pivot_master": [
+    262,
+    464
+   ],
+   "pivot_part": [
+    79,
+    36
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 8743
+  },
+  "upperarm_L": {
+   "file": "yni-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    490,
+    274,
+    594,
+    408
+   ],
+   "pivot_master": [
+    476,
+    300
+   ],
+   "pivot_part": [
+    -14,
+    26
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 8127
+  },
+  "forearm_L": {
+   "file": "yni-parts-v2/forearm_L.png",
+   "bbox_master": [
+    498,
+    352,
+    565,
+    481
+   ],
+   "pivot_master": [
+    520,
+    396
+   ],
+   "pivot_part": [
+    22,
+    44
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 5258
+  },
+  "hand_L": {
+   "file": "yni-parts-v2/hand_L.png",
+   "bbox_master": [
+    474,
+    429,
+    545,
+    590
+   ],
+   "pivot_master": [
+    508,
+    464
+   ],
+   "pivot_part": [
+    34,
+    35
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 2865
+  },
+  "head": {
+   "file": "yni-parts-v2/head.png",
+   "bbox_master": [
+    228,
+    16,
+    563,
+    294
+   ],
+   "pivot_master": [
+    390,
+    268
+   ],
+   "pivot_part": [
+    162,
+    252
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 64269
+  }
+ }
+}

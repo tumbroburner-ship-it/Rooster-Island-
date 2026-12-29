@@ -21,7 +21,53 @@
    "head",
    "hat"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "bend_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bend_R']"
+   },
+   "bend_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bend_L']"
+   },
+   "fin_wave": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['fin_wave']"
+   }
+  }
  },
  "chains": {
   "body": {
@@ -66,7 +112,8 @@
  },
  "notes": [
   "BEND BAND LIMIT: rigid-part FK on a wide two-segment body holds to about +/-6 deg at the waist; beyond that a corner wedge opens (the professional fix is a mesh deformer or drawn bend substitutions - named program requirement in CUTOUT-PROGRAM). His screen business is upright posturing and fin gestures, inside the band.",
-  "FISH RIG: no arms/legs - the body is a two-segment chain (upper/lower) with the tail fin as the base segment's tip, pectoral fins as flappers, dorsal fin fixed to the back. The fedora is its own part on the head. The toothpick in his mouth is part of the head art (too thin to separate)."
+  "FISH RIG: no arms/legs - the body is a two-segment chain (upper/lower) with the tail fin as the base segment's tip, pectoral fins as flappers, dorsal fin fixed to the back. The fedora is its own part on the head. The toothpick in his mouth is part of the head art (too thin to separate).",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "fin_dorsal": {
@@ -87,7 +134,7 @@
    ],
    "parent": "body_upper",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 26522
   },
   "body_lower": {
@@ -108,7 +155,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 8,
+   "z": 2,
    "pixels": 24078
   },
   "body_upper": {
@@ -129,7 +176,7 @@
    ],
    "parent": "body_lower",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 3,
    "pixels": 30441
   },
   "tail_fin": {
@@ -150,7 +197,7 @@
    ],
    "parent": "body_lower",
    "rest_rotation_deg": 0,
-   "z": 4,
+   "z": 1,
    "pixels": 8450
   },
   "fin_pec_R": {
@@ -171,7 +218,7 @@
    ],
    "parent": "body_upper",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 4,
    "pixels": 11310
   },
   "fin_pec_L": {
@@ -192,7 +239,7 @@
    ],
    "parent": "body_upper",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 5,
    "pixels": 5818
   },
   "head": {
@@ -213,7 +260,7 @@
    ],
    "parent": "body_upper",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 6,
    "pixels": 49399
   },
   "hat": {
@@ -234,7 +281,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 33,
+   "z": 7,
    "pixels": 21759
   }
  }

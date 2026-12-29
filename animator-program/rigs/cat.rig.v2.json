@@ -1,0 +1,516 @@
+{
+ "character": "Meouii cat (shared rig, Country unit)",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/country-black-cat.jpg (solo card; shared cat skeleton)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  390,
+  545
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shorts",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     296,
+     288
+    ],
+    [
+     226,
+     388
+    ],
+    [
+     256,
+     468
+    ],
+    [
+     280,
+     490
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_R": 6,
+    "forearm_R": 3027,
+    "hand_R": 3448
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     480,
+     288
+    ],
+    [
+     548,
+     388
+    ],
+    [
+     518,
+     468
+    ],
+    [
+     494,
+     490
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 3811,
+    "hand_L": 2546
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     340,
+     552
+    ],
+    [
+     338,
+     626
+    ],
+    [
+     334,
+     692
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 2042
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     450,
+     552
+    ],
+    [
+     452,
+     626
+    ],
+    [
+     458,
+     692
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2372
+   }
+  }
+ },
+ "neck_skirt_px": 2677,
+ "completion_px": 37982,
+ "gate1": {
+  "part_pixels_sum": 190474,
+  "missed_silhouette_px": 0,
+  "coverage_px": 176077,
+  "silhouette_px": 176077,
+  "flat_diff_px": 997,
+  "flat_diff_gt8_px": 618,
+  "flat_max_diff": 56
+ },
+ "notes": [
+  "ONE cat rig serves all four Meouii Cats as colorway overlays (black/white shorts = Country unit of record, from his solo card). The group card's scenic background cannot be extracted cleanly, so the solo card is the anchor - per the Style Anchor Rule.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "tail": {
+   "file": "cat-parts-v2/tail.png",
+   "bbox_master": [
+    130,
+    403,
+    273,
+    564
+   ],
+   "pivot_master": [
+    255,
+    470
+   ],
+   "pivot_part": [
+    125,
+    67
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 8019
+  },
+  "torso": {
+   "file": "cat-parts-v2/torso.png",
+   "bbox_master": [
+    206,
+    265,
+    587,
+    563
+   ],
+   "pivot_master": [
+    390,
+    545
+   ],
+   "pivot_part": [
+    184,
+    280
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 28358
+  },
+  "shorts": {
+   "file": "cat-parts-v2/shorts.png",
+   "bbox_master": [
+    248,
+    448,
+    537,
+    579
+   ],
+   "pivot_master": [
+    390,
+    545
+   ],
+   "pivot_part": [
+    142,
+    97
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 18465
+  },
+  "thigh_R": {
+   "file": "cat-parts-v2/thigh_R.png",
+   "bbox_master": [
+    281,
+    536,
+    400,
+    633
+   ],
+   "pivot_master": [
+    340,
+    552
+   ],
+   "pivot_part": [
+    59,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 4577
+  },
+  "thigh_L": {
+   "file": "cat-parts-v2/thigh_L.png",
+   "bbox_master": [
+    392,
+    536,
+    511,
+    633
+   ],
+   "pivot_master": [
+    450,
+    552
+   ],
+   "pivot_part": [
+    58,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 4935
+  },
+  "shin_R": {
+   "file": "cat-parts-v2/shin_R.png",
+   "bbox_master": [
+    272,
+    586,
+    387,
+    714
+   ],
+   "pivot_master": [
+    338,
+    626
+   ],
+   "pivot_part": [
+    66,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 8547
+  },
+  "shin_L": {
+   "file": "cat-parts-v2/shin_L.png",
+   "bbox_master": [
+    415,
+    586,
+    559,
+    704
+   ],
+   "pivot_master": [
+    452,
+    626
+   ],
+   "pivot_part": [
+    37,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 9836
+  },
+  "upperarm_R": {
+   "file": "cat-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    204,
+    274,
+    335,
+    405
+   ],
+   "pivot_master": [
+    296,
+    288
+   ],
+   "pivot_part": [
+    92,
+    14
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 11582
+  },
+  "forearm_R": {
+   "file": "cat-parts-v2/forearm_R.png",
+   "bbox_master": [
+    196,
+    340,
+    327,
+    502
+   ],
+   "pivot_master": [
+    226,
+    388
+   ],
+   "pivot_part": [
+    30,
+    48
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 7596
+  },
+  "hand_R": {
+   "file": "cat-parts-v2/hand_R.png",
+   "bbox_master": [
+    216,
+    420,
+    335,
+    510
+   ],
+   "pivot_master": [
+    256,
+    468
+   ],
+   "pivot_part": [
+    40,
+    48
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 4762
+  },
+  "upperarm_L": {
+   "file": "cat-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    451,
+    274,
+    589,
+    403
+   ],
+   "pivot_master": [
+    480,
+    288
+   ],
+   "pivot_part": [
+    29,
+    14
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 12758
+  },
+  "forearm_L": {
+   "file": "cat-parts-v2/forearm_L.png",
+   "bbox_master": [
+    456,
+    340,
+    588,
+    483
+   ],
+   "pivot_master": [
+    548,
+    388
+   ],
+   "pivot_part": [
+    92,
+    48
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 9176
+  },
+  "hand_L": {
+   "file": "cat-parts-v2/hand_L.png",
+   "bbox_master": [
+    451,
+    427,
+    558,
+    510
+   ],
+   "pivot_master": [
+    518,
+    468
+   ],
+   "pivot_part": [
+    67,
+    41
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 2832
+  },
+  "head": {
+   "file": "cat-parts-v2/head.png",
+   "bbox_master": [
+    250,
+    16,
+    539,
+    287
+   ],
+   "pivot_master": [
+    390,
+    264
+   ],
+   "pivot_part": [
+    140,
+    248
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 59031
+  }
+ }
+}

@@ -17,17 +17,104 @@
    "shin_R",
    "shin_L",
    "torso",
-   "prop",
    "upperarm_R",
    "upperarm_L",
    "forearm_R",
    "forearm_L",
    "hand_R",
    "hand_L",
+   "tie",
    "head",
-   "tie"
+   "prop"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "play": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "prop"
+    ],
+    "crossing": null,
+    "angles": "test_poses['play']"
+   },
+   "bob": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "prop"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bob']"
+   },
+   "step": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "prop"
+    ],
+    "crossing": null,
+    "angles": "test_poses['step']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "tie"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ],
+  "prop_parenting": {
+   "prop": {
+    "parent": "hand_R",
+    "follows": [
+     "hand_R",
+     "hand_L"
+    ],
+    "grip_hands": [
+     "hand_R",
+     "hand_L"
+    ],
+    "note": "both hands grip at the valve cluster; primary parent hand_R. Front-most layer: mouthpiece stays visible at the head (B9)."
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -149,7 +236,8 @@
  "notes": [
   "CANDIDATE card - approval is Ryan's call; rig built ready.",
   "The trumpet is a PROP (excluded); both hands grip at the valve cluster. Ram skeleton unit 3 of 3.",
-  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character."
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "torso": {
@@ -170,7 +258,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 4,
    "pixels": 20057
   },
   "thigh_R": {
@@ -191,7 +279,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 0,
    "pixels": 8145
   },
   "thigh_L": {
@@ -212,7 +300,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 7585
   },
   "shin_R": {
@@ -233,7 +321,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 2,
    "pixels": 5282
   },
   "shin_L": {
@@ -254,7 +342,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 5825
   },
   "upperarm_R": {
@@ -275,7 +363,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 5,
    "pixels": 7260
   },
   "forearm_R": {
@@ -296,7 +384,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 7,
    "pixels": 7833
   },
   "hand_R": {
@@ -317,7 +405,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 9,
    "pixels": 3954
   },
   "upperarm_L": {
@@ -338,7 +426,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 6,
    "pixels": 1087
   },
   "forearm_L": {
@@ -359,7 +447,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 8,
    "pixels": 482
   },
   "hand_L": {
@@ -380,7 +468,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 10,
    "pixels": 362
   },
   "head": {
@@ -401,7 +489,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 12,
    "pixels": 74295
   },
   "tie": {
@@ -422,8 +510,9 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 32,
-   "pixels": 8211
+   "z": 11,
+   "pixels": 8211,
+   "below_head": true
   },
   "prop": {
    "file": "gstpt-parts-v2/prop.png",
@@ -434,17 +523,26 @@
     430
    ],
    "pivot_master": [
-    350,
-    470
+    365,
+    362
    ],
    "pivot_part": [
-    -41,
-    281
+    -26,
+    173
    ],
-   "parent": "torso",
+   "parent": "hand_R",
    "rest_rotation_deg": 0,
-   "z": 15,
-   "pixels": 21674
+   "z": 13,
+   "pixels": 21674,
+   "role": "instrument",
+   "follows": [
+    "hand_R",
+    "hand_L"
+   ],
+   "grip_hands": [
+    "hand_R",
+    "hand_L"
+   ]
   }
  }
 }

@@ -1,0 +1,10 @@
+{
+ "approvals": [
+  {
+   "file": "T1-01-layout-RIGGED.png",
+   "sha256": "c57c07eb17b9b59b9894e2d4b208445e5771108634a011421342143f3b701651",
+   "issued_by": "audit-fix process 2026-12-28 (frame rebuilt under the fixed manifest contract)",
+   "note": "Frame of record for Claude's re-audit (packet v2). Approval to RUN the GPU integration still waits on Claude's CLEARED verdict \u2014 this record binds the runner to this exact frame so no other composite can be substituted."
+  }
+ ]
+}

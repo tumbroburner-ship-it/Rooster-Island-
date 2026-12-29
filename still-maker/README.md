@@ -14,3 +14,5 @@ orchestrates/QCs only.
   the quality path; endgame: one LoRA per character, trained only on
   approved art.
 - Suite map: [../STUDIO-STACK.md](../STUDIO-STACK.md)
+- GPU integration kit (reference only, not run from this filing):
+  [still-maker-gpu/](still-maker-gpu/)

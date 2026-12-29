@@ -1,0 +1,540 @@
+{
+ "character": "Honu",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/honu-concept-v2.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  480
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shorts",
+   "top",
+   "upperarm_L",
+   "forearm_L",
+   "upperarm_R",
+   "forearm_R",
+   "hand_L",
+   "hand_R",
+   "head"
+  ],
+  "pose_overrides": {
+   "sway": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['sway']"
+   },
+   "uncross_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_R']"
+   },
+   "uncross_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "the rest stack IS the crossed stack (R chain over L at the chest); hand_L sits above forearm_R at the far side, as drawn in the card"
+    },
+    "angles": "test_poses['uncross_L']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "top",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     305,
+     258
+    ],
+    [
+     330,
+     305
+    ],
+    [
+     425,
+     322
+    ],
+    [
+     455,
+     328
+    ]
+   ],
+   "radii": [
+    36,
+    28
+   ],
+   "overlap_px": {
+    "upperarm_R": 15,
+    "forearm_R": 2620,
+    "hand_R": 3166
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     408,
+     258
+    ],
+    [
+     385,
+     312
+    ],
+    [
+     295,
+     338
+    ],
+    [
+     268,
+     342
+    ]
+   ],
+   "radii": [
+    36,
+    28
+   ],
+   "overlap_px": {
+    "upperarm_L": 16,
+    "forearm_L": 0,
+    "hand_L": 85
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     315,
+     512
+    ],
+    [
+     310,
+     592
+    ],
+    [
+     302,
+     678
+    ]
+   ],
+   "radii": [
+    34
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1826
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     405,
+     512
+    ],
+    [
+     408,
+     592
+    ],
+    [
+     414,
+     678
+    ]
+   ],
+   "radii": [
+    34
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1996
+   }
+  }
+ },
+ "neck_skirt_px": 1831,
+ "completion_px": 9379,
+ "gate1": {
+  "part_pixels_sum": 105007,
+  "missed_silhouette_px": 0,
+  "coverage_px": 97876,
+  "silhouette_px": 97876,
+  "flat_diff_px": 194,
+  "flat_diff_gt8_px": 157,
+  "flat_max_diff": 59
+ },
+ "notes": [
+  "Human rig. REST POSE IS ARMS-CROSSED (R over L at the chest - see layer manifest). Hair bun rides the head part.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "torso": {
+   "file": "honu-parts-v2/torso.png",
+   "bbox_master": [
+    257,
+    227,
+    487,
+    505
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    103,
+    253
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 608
+  },
+  "top": {
+   "file": "honu-parts-v2/top.png",
+   "bbox_master": [
+    258,
+    221,
+    460,
+    435
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    102,
+    259
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 24732
+  },
+  "shorts": {
+   "file": "honu-parts-v2/shorts.png",
+   "bbox_master": [
+    268,
+    427,
+    456,
+    552
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    92,
+    53
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 13915
+  },
+  "thigh_R": {
+   "file": "honu-parts-v2/thigh_R.png",
+   "bbox_master": [
+    259,
+    496,
+    363,
+    597
+   ],
+   "pivot_master": [
+    315,
+    512
+   ],
+   "pivot_part": [
+    56,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 4632
+  },
+  "thigh_L": {
+   "file": "honu-parts-v2/thigh_L.png",
+   "bbox_master": [
+    355,
+    496,
+    452,
+    599
+   ],
+   "pivot_master": [
+    405,
+    512
+   ],
+   "pivot_part": [
+    50,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 4213
+  },
+  "shin_R": {
+   "file": "honu-parts-v2/shin_R.png",
+   "bbox_master": [
+    231,
+    554,
+    332,
+    714
+   ],
+   "pivot_master": [
+    310,
+    592
+   ],
+   "pivot_part": [
+    79,
+    38
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 7368
+  },
+  "shin_L": {
+   "file": "honu-parts-v2/shin_L.png",
+   "bbox_master": [
+    371,
+    554,
+    485,
+    701
+   ],
+   "pivot_master": [
+    408,
+    592
+   ],
+   "pivot_part": [
+    37,
+    38
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 7639
+  },
+  "upperarm_R": {
+   "file": "honu-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    261,
+    257,
+    344,
+    363
+   ],
+   "pivot_master": [
+    305,
+    258
+   ],
+   "pivot_part": [
+    44,
+    1
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 2273
+  },
+  "forearm_R": {
+   "file": "honu-parts-v2/forearm_R.png",
+   "bbox_master": [
+    290,
+    270,
+    434,
+    364
+   ],
+   "pivot_master": [
+    330,
+    305
+   ],
+   "pivot_part": [
+    40,
+    35
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 5674
+  },
+  "hand_R": {
+   "file": "honu-parts-v2/hand_R.png",
+   "bbox_master": [
+    393,
+    278,
+    489,
+    365
+   ],
+   "pivot_master": [
+    425,
+    322
+   ],
+   "pivot_part": [
+    32,
+    44
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 3935
+  },
+  "upperarm_L": {
+   "file": "honu-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    437,
+    265,
+    460,
+    283
+   ],
+   "pivot_master": [
+    408,
+    258
+   ],
+   "pivot_part": [
+    -29,
+    -7
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 93
+  },
+  "forearm_L": {
+   "file": "honu-parts-v2/forearm_L.png",
+   "bbox_master": [
+    312,
+    365,
+    323,
+    375
+   ],
+   "pivot_master": [
+    385,
+    312
+   ],
+   "pivot_part": [
+    73,
+    -53
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 4
+  },
+  "hand_L": {
+   "file": "honu-parts-v2/hand_L.png",
+   "bbox_master": [
+    369,
+    231,
+    389,
+    254
+   ],
+   "pivot_master": [
+    295,
+    338
+   ],
+   "pivot_part": [
+    -74,
+    107
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 88
+  },
+  "head": {
+   "file": "honu-parts-v2/head.png",
+   "bbox_master": [
+    242,
+    16,
+    453,
+    245
+   ],
+   "pivot_master": [
+    352,
+    224
+   ],
+   "pivot_part": [
+    110,
+    208
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 29833
+  }
+ }
+}

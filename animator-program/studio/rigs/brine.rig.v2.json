@@ -23,7 +23,62 @@
    "beak_upper",
    "beak_lower"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "torso",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "beak_upper",
+     "beak_lower"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "beak_upper",
+     "beak_lower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "beak_open": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "beak_upper",
+     "beak_lower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['beak_open']"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -98,7 +153,8 @@
  },
  "notes": [
   "PARTIAL BY SOURCE: the approved card is cropped at mid-shorts - no leg/foot art exists. Leg chains cannot be built or gated; the rig is head/beak/wings/torso only until a full-body card exists. Do NOT invent legs.",
-  "Beak is two parts (upper/lower+pouch) per RIG-PLAN."
+  "Beak is two parts (upper/lower+pouch) per RIG-PLAN.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "torso": {
@@ -119,7 +175,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 0,
    "pixels": 101150
   },
   "upperarm_R": {
@@ -140,7 +196,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 1,
    "pixels": 24832
   },
   "forearm_R": {
@@ -161,7 +217,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 3,
    "pixels": 14930
   },
   "hand_R": {
@@ -182,7 +238,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 5,
    "pixels": 11799
   },
   "upperarm_L": {
@@ -203,7 +259,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 2,
    "pixels": 11787
   },
   "forearm_L": {
@@ -224,7 +280,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 4,
    "pixels": 9308
   },
   "hand_L": {
@@ -245,7 +301,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 6,
    "pixels": 5754
   },
   "head": {
@@ -266,7 +322,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 7,
    "pixels": 59256
   },
   "beak_upper": {
@@ -287,7 +343,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 31,
+   "z": 8,
    "pixels": 7710
   },
   "beak_lower": {
@@ -308,7 +364,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 32,
+   "z": 9,
    "pixels": 2854
   }
  }

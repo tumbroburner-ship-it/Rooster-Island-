@@ -24,10 +24,96 @@
    "forearm_L",
    "hand_R",
    "hand_L",
-   "head",
-   "tie"
+   "tie",
+   "head"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "strum": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['strum']"
+   },
+   "bob": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bob']"
+   },
+   "step": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['step']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "tie"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ],
+  "prop_parenting": {
+   "prop": {
+    "parent": "hand_L",
+    "follows": [
+     "hand_L"
+    ],
+    "grip_hands": [
+     "hand_L",
+     "hand_R"
+    ],
+    "note": "hand_L on the neck (the position-defining hand); hand_R strums at the body"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -149,7 +235,8 @@
  "notes": [
   "CANDIDATE card - approval is Ryan's call; rig built ready.",
   "The red guitar is a PROP (excluded); body behind it completed. Grip: hand_L on the neck, hand_R strums at the body.",
-  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character."
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "torso": {
@@ -170,7 +257,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 4,
    "pixels": 20446
   },
   "thigh_R": {
@@ -191,7 +278,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 0,
    "pixels": 10812
   },
   "thigh_L": {
@@ -212,7 +299,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 4279
   },
   "shin_R": {
@@ -233,7 +320,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 2,
    "pixels": 8225
   },
   "shin_L": {
@@ -254,7 +341,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 8744
   },
   "upperarm_R": {
@@ -275,7 +362,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 6,
    "pixels": 16420
   },
   "forearm_R": {
@@ -296,7 +383,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 8,
    "pixels": 3703
   },
   "hand_R": {
@@ -317,7 +404,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 10,
    "pixels": 5480
   },
   "upperarm_L": {
@@ -338,7 +425,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 7,
    "pixels": 397
   },
   "forearm_L": {
@@ -359,7 +446,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 9,
    "pixels": 166
   },
   "hand_L": {
@@ -380,7 +467,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 11,
    "pixels": 98
   },
   "head": {
@@ -401,7 +488,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 13,
    "pixels": 46555
   },
   "tie": {
@@ -422,8 +509,9 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 32,
-   "pixels": 240
+   "z": 12,
+   "pixels": 240,
+   "below_head": true
   },
   "prop": {
    "file": "gsguitar-parts-v2/prop.png",
@@ -434,17 +522,25 @@
     550
    ],
    "pivot_master": [
-    355,
-    490
+    545,
+    282
    ],
    "pivot_part": [
-    74,
-    247
+    264,
+    39
    ],
-   "parent": "torso",
+   "parent": "hand_L",
    "rest_rotation_deg": 0,
-   "z": 15,
-   "pixels": 42876
+   "z": 5,
+   "pixels": 42876,
+   "role": "instrument",
+   "follows": [
+    "hand_L"
+   ],
+   "grip_hands": [
+    "hand_L",
+    "hand_R"
+   ]
   }
  }
 }

@@ -23,12 +23,91 @@
    "forearm_L",
    "hand_R",
    "hand_L",
+   "tie",
    "head",
    "horns",
-   "tie",
    "hat"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "tie",
+     "head",
+     "horns",
+     "hat"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "horns",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "horns",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "tie"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ]
  },
  "chains": {
   "arm_R": {
@@ -149,7 +228,8 @@
  },
  "notes": [
   "Wardrobe lock: pork-pie hat + tie ONLY, no suit/shirt - the v3 CANDIDATE card matches the corrected spec. Card approval status is Ryan's to confirm (filename still says CANDIDATE); the rig is built so it is ready the moment he rules.",
-  "His left arm rests RAISED (hoof up, performing pose); the chain follows the raised path."
+  "His left arm rests RAISED (hoof up, performing pose); the chain follows the raised path.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "torso": {
@@ -170,7 +250,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 4,
    "pixels": 22879
   },
   "thigh_R": {
@@ -191,7 +271,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 0,
    "pixels": 3873
   },
   "thigh_L": {
@@ -212,7 +292,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 6687
   },
   "shin_R": {
@@ -233,7 +313,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 2,
    "pixels": 6015
   },
   "shin_L": {
@@ -254,7 +334,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 6738
   },
   "upperarm_R": {
@@ -275,7 +355,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 5,
    "pixels": 12409
   },
   "forearm_R": {
@@ -296,7 +376,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 7,
    "pixels": 8578
   },
   "hand_R": {
@@ -317,7 +397,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 9,
    "pixels": 3085
   },
   "upperarm_L": {
@@ -338,7 +418,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 6,
    "pixels": 11326
   },
   "forearm_L": {
@@ -359,7 +439,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 8,
    "pixels": 5900
   },
   "hand_L": {
@@ -380,7 +460,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 10,
    "pixels": 2133
   },
   "head": {
@@ -401,7 +481,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 12,
    "pixels": 38792
   },
   "horns": {
@@ -422,7 +502,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 31,
+   "z": 13,
    "pixels": 1297
   },
   "hat": {
@@ -443,7 +523,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 34,
+   "z": 14,
    "pixels": 21940
   },
   "tie": {
@@ -464,8 +544,9 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 32,
-   "pixels": 1943
+   "z": 11,
+   "pixels": 1943,
+   "below_head": true
   }
  }
 }

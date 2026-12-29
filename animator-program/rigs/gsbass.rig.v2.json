@@ -1,0 +1,546 @@
+{
+ "character": "Gold Stars - Bass",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/goldstars-bass-card-v2-CANDIDATE.webp (CANDIDATE card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  500
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "prop",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "tie",
+   "head"
+  ],
+  "pose_overrides": {
+   "strum": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['strum']"
+   },
+   "bob": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bob']"
+   },
+   "step": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "prop",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['step']"
+   }
+  },
+  "overlap_rules": [
+   {
+    "rule": "torso_accessory_below_head",
+    "parts": [
+     "tie"
+    ],
+    "detail": "torso-parented accessories stack below the head in every declared stack, so they can never paint over chin or face (audit B10)"
+   }
+  ],
+  "prop_parenting": {
+   "prop": {
+    "parent": "hand_L",
+    "follows": [
+     "hand_L"
+    ],
+    "grip_hands": [
+     "hand_R",
+     "hand_L"
+    ],
+    "note": "spec note: 'the prop parents to hand_L in layout' \u2014 hand_R on the neck, hand_L at the body"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     300,
+     295
+    ],
+    [
+     238,
+     322
+    ],
+    [
+     198,
+     285
+    ],
+    [
+     178,
+     258
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 162,
+    "hand_R": 469
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     455,
+     300
+    ],
+    [
+     478,
+     385
+    ],
+    [
+     462,
+     432
+    ],
+    [
+     455,
+     455
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 1331,
+    "hand_L": 2917
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     318,
+     515
+    ],
+    [
+     318,
+     610
+    ],
+    [
+     318,
+     700
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1895
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     442,
+     515
+    ],
+    [
+     442,
+     610
+    ],
+    [
+     442,
+     700
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1626
+   }
+  }
+ },
+ "neck_skirt_px": 2402,
+ "completion_px": 41982,
+ "gate1": {
+  "part_pixels_sum": 168403,
+  "missed_silhouette_px": 0,
+  "coverage_px": 160987,
+  "silhouette_px": 160987,
+  "flat_diff_px": 161,
+  "flat_diff_gt8_px": 129,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The bass guitar is a PROP (excluded by mask); the body behind it is completed and flagged. Grip points: hand_R on the neck, hand_L at the body - the prop parents to hand_L in layout.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "torso": {
+   "file": "gsbass-parts-v2/torso.png",
+   "bbox_master": [
+    184,
+    252,
+    577,
+    546
+   ],
+   "pivot_master": [
+    360,
+    500
+   ],
+   "pivot_part": [
+    176,
+    248
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 17838
+  },
+  "thigh_R": {
+   "file": "gsbass-parts-v2/thigh_R.png",
+   "bbox_master": [
+    255,
+    501,
+    385,
+    615
+   ],
+   "pivot_master": [
+    318,
+    515
+   ],
+   "pivot_part": [
+    63,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 8442
+  },
+  "thigh_L": {
+   "file": "gsbass-parts-v2/thigh_L.png",
+   "bbox_master": [
+    377,
+    501,
+    546,
+    615
+   ],
+   "pivot_master": [
+    442,
+    515
+   ],
+   "pivot_part": [
+    65,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 10854
+  },
+  "shin_R": {
+   "file": "gsbass-parts-v2/shin_R.png",
+   "bbox_master": [
+    236,
+    570,
+    358,
+    714
+   ],
+   "pivot_master": [
+    318,
+    610
+   ],
+   "pivot_part": [
+    82,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 8856
+  },
+  "shin_L": {
+   "file": "gsbass-parts-v2/shin_L.png",
+   "bbox_master": [
+    417,
+    570,
+    543,
+    710
+   ],
+   "pivot_master": [
+    442,
+    610
+   ],
+   "pivot_part": [
+    25,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 8176
+  },
+  "upperarm_R": {
+   "file": "gsbass-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    204,
+    360,
+    272,
+    424
+   ],
+   "pivot_master": [
+    300,
+    295
+   ],
+   "pivot_part": [
+    96,
+    -65
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 1407
+  },
+  "forearm_R": {
+   "file": "gsbass-parts-v2/forearm_R.png",
+   "bbox_master": [
+    214,
+    344,
+    246,
+    367
+   ],
+   "pivot_master": [
+    238,
+    322
+   ],
+   "pivot_part": [
+    24,
+    -22
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 162
+  },
+  "hand_R": {
+   "file": "gsbass-parts-v2/hand_R.png",
+   "bbox_master": [
+    208,
+    344,
+    249,
+    380
+   ],
+   "pivot_master": [
+    198,
+    285
+   ],
+   "pivot_part": [
+    -10,
+    -59
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 469
+  },
+  "upperarm_L": {
+   "file": "gsbass-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    416,
+    272,
+    576,
+    410
+   ],
+   "pivot_master": [
+    455,
+    300
+   ],
+   "pivot_part": [
+    39,
+    28
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 8744
+  },
+  "forearm_L": {
+   "file": "gsbass-parts-v2/forearm_L.png",
+   "bbox_master": [
+    452,
+    341,
+    547,
+    413
+   ],
+   "pivot_master": [
+    478,
+    385
+   ],
+   "pivot_part": [
+    26,
+    44
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 1341
+  },
+  "hand_L": {
+   "file": "gsbass-parts-v2/hand_L.png",
+   "bbox_master": [
+    436,
+    334,
+    557,
+    411
+   ],
+   "pivot_master": [
+    462,
+    432
+   ],
+   "pivot_part": [
+    26,
+    98
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 2917
+  },
+  "head": {
+   "file": "gsbass-parts-v2/head.png",
+   "bbox_master": [
+    255,
+    16,
+    553,
+    279
+   ],
+   "pivot_master": [
+    368,
+    252
+   ],
+   "pivot_part": [
+    113,
+    236
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 47051
+  },
+  "tie": {
+   "file": "gsbass-parts-v2/tie.png",
+   "bbox_master": [
+    361,
+    251,
+    370,
+    267
+   ],
+   "pivot_master": [
+    368,
+    300
+   ],
+   "pivot_part": [
+    7,
+    49
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 2,
+   "below_head": true
+  },
+  "prop": {
+   "file": "gsbass-parts-v2/prop.png",
+   "bbox_master": [
+    141,
+    205,
+    579,
+    553
+   ],
+   "pivot_master": [
+    462,
+    432
+   ],
+   "pivot_part": [
+    321,
+    227
+   ],
+   "parent": "hand_L",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 52144,
+   "role": "instrument",
+   "follows": [
+    "hand_L"
+   ],
+   "grip_hands": [
+    "hand_R",
+    "hand_L"
+   ]
+  }
+ }
+}

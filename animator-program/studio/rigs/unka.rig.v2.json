@@ -28,7 +28,77 @@
    "hand_L",
    "head"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "belt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "belt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "shorts",
+     "tank",
+     "belt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -148,7 +218,8 @@
   "flat_max_diff": 59
  },
  "notes": [
-  "Human rig; belt is its own part over the shorts. Grey-streak hair and bun ride the head part."
+  "Human rig; belt is its own part over the shorts. Grey-streak hair and bun ride the head part.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "torso": {
@@ -169,7 +240,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 4,
    "pixels": 6583
   },
   "tank": {
@@ -190,7 +261,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 12,
+   "z": 6,
    "pixels": 28912
   },
   "belt": {
@@ -211,7 +282,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 13,
+   "z": 7,
    "pixels": 9
   },
   "shorts": {
@@ -232,7 +303,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 11,
+   "z": 5,
    "pixels": 14637
   },
   "thigh_R": {
@@ -253,7 +324,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 0,
    "pixels": 4442
   },
   "thigh_L": {
@@ -274,7 +345,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 4052
   },
   "shin_R": {
@@ -295,7 +366,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 2,
    "pixels": 7450
   },
   "shin_L": {
@@ -316,7 +387,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 8146
   },
   "upperarm_R": {
@@ -337,7 +408,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 8,
    "pixels": 12277
   },
   "forearm_R": {
@@ -358,7 +429,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 10,
    "pixels": 12489
   },
   "hand_R": {
@@ -379,7 +450,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 12,
    "pixels": 4174
   },
   "upperarm_L": {
@@ -400,7 +471,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 9,
    "pixels": 6680
   },
   "forearm_L": {
@@ -421,7 +492,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 11,
    "pixels": 9042
   },
   "hand_L": {
@@ -442,7 +513,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 13,
    "pixels": 3550
   },
   "head": {
@@ -463,7 +534,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 14,
    "pixels": 39445
   }
  }

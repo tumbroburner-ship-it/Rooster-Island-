@@ -1,0 +1,371 @@
+{
+ "character": "Brine",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/brine-pelican.jpg (approved solo card, CROPPED at shorts)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  540
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "beak_upper",
+   "beak_lower"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "torso",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "beak_upper",
+     "beak_lower"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "beak_upper",
+     "beak_lower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "beak_open": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "beak_upper",
+     "beak_lower"
+    ],
+    "crossing": null,
+    "angles": "test_poses['beak_open']"
+   }
+  }
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     258,
+     398
+    ],
+    [
+     193,
+     518
+    ],
+    [
+     163,
+     598
+    ],
+    [
+     152,
+     648
+    ]
+   ],
+   "radii": [
+    52,
+    46
+   ],
+   "overlap_px": {
+    "upperarm_R": 3450,
+    "forearm_R": 3559,
+    "hand_R": 2785
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     492,
+     398
+    ],
+    [
+     553,
+     472
+    ],
+    [
+     583,
+     522
+    ],
+    [
+     593,
+     552
+    ]
+   ],
+   "radii": [
+    44,
+    38
+   ],
+   "overlap_px": {
+    "upperarm_L": 655,
+    "forearm_L": 4600,
+    "hand_L": 2845
+   }
+  }
+ },
+ "neck_skirt_px": 3438,
+ "completion_px": 38692,
+ "gate1": {
+  "part_pixels_sum": 249380,
+  "missed_silhouette_px": 0,
+  "coverage_px": 234236,
+  "silhouette_px": 234236,
+  "flat_diff_px": 592,
+  "flat_diff_gt8_px": 339,
+  "flat_max_diff": 58
+ },
+ "notes": [
+  "PARTIAL BY SOURCE: the approved card is cropped at mid-shorts - no leg/foot art exists. Leg chains cannot be built or gated; the rig is head/beak/wings/torso only until a full-body card exists. Do NOT invent legs.",
+  "Beak is two parts (upper/lower+pouch) per RIG-PLAN.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
+ ],
+ "parts": {
+  "torso": {
+   "file": "brine-parts-v2/torso.png",
+   "bbox_master": [
+    168,
+    237,
+    601,
+    714
+   ],
+   "pivot_master": [
+    360,
+    540
+   ],
+   "pivot_part": [
+    192,
+    303
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 101150
+  },
+  "upperarm_R": {
+   "file": "brine-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    101,
+    339,
+    305,
+    558
+   ],
+   "pivot_master": [
+    258,
+    398
+   ],
+   "pivot_part": [
+    157,
+    59
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 24832
+  },
+  "forearm_R": {
+   "file": "brine-parts-v2/forearm_R.png",
+   "bbox_master": [
+    101,
+    462,
+    275,
+    627
+   ],
+   "pivot_master": [
+    193,
+    518
+   ],
+   "pivot_part": [
+    92,
+    56
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 14930
+  },
+  "hand_R": {
+   "file": "brine-parts-v2/hand_R.png",
+   "bbox_master": [
+    109,
+    548,
+    252,
+    714
+   ],
+   "pivot_master": [
+    163,
+    598
+   ],
+   "pivot_part": [
+    54,
+    50
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 11799
+  },
+  "upperarm_L": {
+   "file": "brine-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    466,
+    356,
+    604,
+    520
+   ],
+   "pivot_master": [
+    492,
+    398
+   ],
+   "pivot_part": [
+    26,
+    42
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 11787
+  },
+  "forearm_L": {
+   "file": "brine-parts-v2/forearm_L.png",
+   "bbox_master": [
+    488,
+    424,
+    609,
+    557
+   ],
+   "pivot_master": [
+    553,
+    472
+   ],
+   "pivot_part": [
+    65,
+    48
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 9308
+  },
+  "hand_L": {
+   "file": "brine-parts-v2/hand_L.png",
+   "bbox_master": [
+    502,
+    480,
+    610,
+    604
+   ],
+   "pivot_master": [
+    583,
+    522
+   ],
+   "pivot_part": [
+    81,
+    42
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5754
+  },
+  "head": {
+   "file": "brine-parts-v2/head.png",
+   "bbox_master": [
+    208,
+    17,
+    499,
+    319
+   ],
+   "pivot_master": [
+    360,
+    295
+   ],
+   "pivot_part": [
+    152,
+    278
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 59256
+  },
+  "beak_upper": {
+   "file": "brine-parts-v2/beak_upper.png",
+   "bbox_master": [
+    477,
+    152,
+    618,
+    235
+   ],
+   "pivot_master": [
+    345,
+    175
+   ],
+   "pivot_part": [
+    -132,
+    23
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 7710
+  },
+  "beak_lower": {
+   "file": "brine-parts-v2/beak_lower.png",
+   "bbox_master": [
+    477,
+    227,
+    556,
+    290
+   ],
+   "pivot_master": [
+    345,
+    245
+   ],
+   "pivot_part": [
+    -132,
+    18
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 2854
+  }
+ }
+}

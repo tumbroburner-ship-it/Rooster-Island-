@@ -29,7 +29,80 @@
    "head",
    "eyepatch"
   ],
-  "pose_overrides": {}
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "monitor",
+     "torso",
+     "shirt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "eyepatch"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "monitor",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "eyepatch"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "monitor",
+     "torso",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "eyepatch"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   }
+  }
  },
  "chains": {
   "arm_R": {
@@ -150,7 +223,8 @@
  },
  "notes": [
   "SHOULDER WEDGE: at raises beyond ~45 deg a small background wedge opens under the shirt sleeve (the sleeve is shirt art; the arm rotates out from under it). Program fix = drawn shoulder-cap substitution (catalogued).",
-  "SIDEDNESS (canon locks): eyepatch over HIS LEFT eye - in the front card it sits viewer-right, verified. Ankle monitor on HIS LEFT leg (viewer-right), claimed as its own part parented to shin_L so it can never migrate."
+  "SIDEDNESS (canon locks): eyepatch over HIS LEFT eye - in the front card it sits viewer-right, verified. Ankle monitor on HIS LEFT leg (viewer-right), claimed as its own part parented to shin_L so it can never migrate.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md."
  ],
  "parts": {
   "tail": {
@@ -171,7 +245,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 2,
+   "z": 0,
    "pixels": 3667
   },
   "torso": {
@@ -192,7 +266,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 6,
    "pixels": 24513
   },
   "shirt": {
@@ -213,7 +287,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 11,
+   "z": 7,
    "pixels": 29975
   },
   "thigh_R": {
@@ -234,7 +308,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 1,
    "pixels": 7360
   },
   "thigh_L": {
@@ -255,7 +329,7 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 5,
+   "z": 2,
    "pixels": 10085
   },
   "shin_R": {
@@ -276,7 +350,7 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 3,
    "pixels": 9004
   },
   "shin_L": {
@@ -297,7 +371,7 @@
    ],
    "parent": "thigh_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 4,
    "pixels": 9898
   },
   "monitor": {
@@ -318,7 +392,7 @@
    ],
    "parent": "shin_L",
    "rest_rotation_deg": 0,
-   "z": 7,
+   "z": 5,
    "pixels": 252
   },
   "upperarm_R": {
@@ -339,7 +413,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 8,
    "pixels": 10491
   },
   "forearm_R": {
@@ -360,7 +434,7 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 10,
    "pixels": 9919
   },
   "hand_R": {
@@ -381,7 +455,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 12,
    "pixels": 4178
   },
   "upperarm_L": {
@@ -402,7 +476,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 20,
+   "z": 9,
    "pixels": 7463
   },
   "forearm_L": {
@@ -423,7 +497,7 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 21,
+   "z": 11,
    "pixels": 8553
   },
   "hand_L": {
@@ -444,7 +518,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 22,
+   "z": 13,
    "pixels": 3557
   },
   "head": {
@@ -465,7 +539,7 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 30,
+   "z": 14,
    "pixels": 46855
   },
   "eyepatch": {
@@ -486,7 +560,7 @@
    ],
    "parent": "head",
    "rest_rotation_deg": 0,
-   "z": 33,
+   "z": 15,
    "pixels": 1892
   }
  }
