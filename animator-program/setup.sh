@@ -6,8 +6,14 @@ set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$HERE"
 
-if ! python3 -c "import yaml" 2>/dev/null; then
-  echo "PyYAML is missing. Installing from pipeline/requirements.txt ..."
+need_pip=0
+python3 -c "import yaml" 2>/dev/null || need_pip=1
+python3 -c "import numpy" 2>/dev/null || need_pip=1
+python3 -c "from PIL import Image" 2>/dev/null || need_pip=1
+python3 -c "import librosa" 2>/dev/null || need_pip=1
+
+if [ "$need_pip" = 1 ]; then
+  echo "Python packages missing. Installing from pipeline/requirements.txt ..."
   python3 -m pip install --user -r pipeline/requirements.txt
 fi
 

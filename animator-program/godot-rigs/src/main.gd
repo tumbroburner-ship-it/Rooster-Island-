@@ -157,6 +157,11 @@ func _setup_stage() -> void:
 			s.visible = false
 			stage.add_child(s)
 			sprites[pn] = s
+		var tint := String(ch.get("tint", ""))
+		if tint != "":
+			var col := Color(tint)
+			for s in sprites.values():
+				s.modulate = col
 		actors.append({"stage": stage, "sprites": sprites, "anim": anim, "zbase": ci * 256})
 
 

@@ -1,0 +1,24 @@
+# Authored camera moves. A shot names a move; the animator does not
+# invent a lens. zoom 1.0 is the full rendered canvas. x/y are the
+# window centre as a fraction of the canvas (0.5, 0.5 = middle).
+
+output_size: [1280, 720]
+
+moves:
+  hold:
+    start: {zoom: 1.0, x: 0.50, y: 0.50}
+    end: {zoom: 1.0, x: 0.50, y: 0.50}
+  push-in:
+    start: {zoom: 1.0, x: 0.50, y: 0.50}
+    end: {zoom: 1.38, x: 0.50, y: 0.48}
+  pull-out:
+    start: {zoom: 1.38, x: 0.50, y: 0.48}
+    end: {zoom: 1.0, x: 0.50, y: 0.50}
+  pan-right:
+    start: {zoom: 1.22, x: 0.38, y: 0.50}
+    end: {zoom: 1.22, x: 0.62, y: 0.50}
+  pan-left:
+    start: {zoom: 1.22, x: 0.62, y: 0.50}
+    end: {zoom: 1.22, x: 0.38, y: 0.50}
+
+easing: [linear, smooth, in, out, hold]

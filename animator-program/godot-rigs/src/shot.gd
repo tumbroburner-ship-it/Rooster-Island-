@@ -85,6 +85,7 @@ func _build_single(rigs_dir: String, placeholder_flag: bool, label: String) -> S
 			"offset": pl.get("offset", [0, 0]),
 			"mirror": bool(pl.get("mirror", false)),
 		},
+		"tint": String(data.get("tint", "")),
 	}]
 	return ""
 
@@ -138,7 +139,8 @@ func _build_multi(rigs_dir: String, placeholder_flag: bool, label: String) -> St
 		var placed := _placement_for(c, framing, label, cid)
 		if placed.has("error"):
 			return placed.error
-		characters.append({"id": cid, "anim": anim, "placement": placed})
+		var tint := String(c.get("tint", ""))
+		characters.append({"id": cid, "anim": anim, "placement": placed, "tint": tint})
 
 	duration = float(d.get("duration", max_dur))
 	if duration < max_dur - 1e-6:

@@ -1,0 +1,14 @@
+# SAMPLE sections. Tempo changes between sections. Not canon.
+sections:
+  - id: sample-a
+    label: Sample section A
+    start: 0.0
+    end: 4.8
+    bpm: 100
+    beats_per_bar: 4
+  - id: sample-b
+    label: Sample section B
+    start: 4.8
+    end: 12.0
+    bpm: 120
+    beats_per_bar: 4

@@ -1,0 +1,31 @@
+# Authored formations. The engine never invents a slot.
+# Placements are scale + offset on the named canvas, same convention as
+# godot-rigs/camera-kit.json. Four-or-more performer layouts live here
+# so the original three-slot kit stays unchanged.
+
+formations:
+  line-4:
+    label: Four performers in a line (SAMPLE layout, not a Showstopper blocking)
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.46, offset: [40, 430], mirror: false}
+      slot-2: {scale: 0.46, offset: [500, 430], mirror: false}
+      slot-3: {scale: 0.46, offset: [960, 430], mirror: false}
+      slot-4: {scale: 0.46, offset: [1420, 430], mirror: false}
+  line-5:
+    label: Five performers in a line
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.40, offset: [20, 460], mirror: false}
+      slot-2: {scale: 0.40, offset: [400, 460], mirror: false}
+      slot-3: {scale: 0.40, offset: [780, 460], mirror: false}
+      slot-4: {scale: 0.40, offset: [1160, 460], mirror: false}
+      slot-5: {scale: 0.40, offset: [1540, 460], mirror: false}
+  diamond-4:
+    label: Four performers, one forward
+    size: [1920, 1080]
+    slots:
+      front: {scale: 0.52, offset: [730, 500], mirror: false}
+      slot-2: {scale: 0.42, offset: [80, 400], mirror: false}
+      slot-3: {scale: 0.42, offset: [1380, 400], mirror: false}
+      back: {scale: 0.38, offset: [740, 340], mirror: false}

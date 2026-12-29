@@ -63,7 +63,7 @@ class CastMap:
 
 
 def load_cast(path: Path = CAST_PATH) -> CastMap:
-    data = load_yaml(path)
+    data = load_yaml(path) if path.exists() else {}
     entries = []
     for key, raw in (data.get("characters") or {}).items():
         raw = raw or {}
@@ -80,3 +80,15 @@ def load_cast(path: Path = CAST_PATH) -> CastMap:
             )
         )
     return CastMap(entries)
+
+
+def load_cast_for(production: Path | None = None) -> CastMap:
+    """Studio cast, plus an optional production-local cast.yaml overlay."""
+    base = load_cast()
+    if production is None:
+        return base
+    local = production / "cast.yaml"
+    if not local.exists():
+        return base
+    extra = load_cast(local)
+    return CastMap(base.entries + extra.entries)

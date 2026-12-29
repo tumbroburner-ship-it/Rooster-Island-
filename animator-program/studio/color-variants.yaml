@@ -1,0 +1,25 @@
+# Color variants of a shared rig.
+#
+# Approved shirt overlays are not in the repo yet. Until those overlays
+# land, a variant may carry a `tint` used only as a SAMPLE stand-in so
+# four copies of one rig can be told apart. Tint is not a character
+# design. When overlay art is filed, point `overlay` at that file and
+# drop the tint.
+
+variants:
+  sample-blue:
+    rig: yni
+    tint: "#3d6cb3"
+    notes: SAMPLE stand-in, not canon. Not a YNI Guy color assignment.
+  sample-green:
+    rig: yni
+    tint: "#3d8a4a"
+    notes: SAMPLE stand-in, not canon. Not a YNI Guy color assignment.
+  sample-red:
+    rig: yni
+    tint: "#b33d3d"
+    notes: SAMPLE stand-in, not canon. Not a YNI Guy color assignment.
+  sample-gold:
+    rig: yni
+    tint: "#c4a035"
+    notes: SAMPLE stand-in, not canon. Not a YNI Guy color assignment.

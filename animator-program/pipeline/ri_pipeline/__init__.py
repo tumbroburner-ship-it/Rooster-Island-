@@ -3,4 +3,4 @@
 Deterministic and offline. The tools do not invent story or motion.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"

@@ -25,6 +25,12 @@ CAST_PATH = STUDIO_DIR / "cast.yaml"
 LOCATIONS_PATH = STUDIO_DIR / "locations.yaml"
 PRODUCTIONS_DIR = STUDIO_DIR / "productions"
 CAMERA_KIT = GODOT_RIGS / "camera-kit.json"
+BIBLE_DIR = STUDIO_DIR / "bible"
+FORMATIONS_PATH = STUDIO_DIR / "formations.yaml"
+CAMERA_MOVES_PATH = STUDIO_DIR / "camera-moves.yaml"
+VARIANTS_PATH = STUDIO_DIR / "color-variants.yaml"
+AUDIT_GATE = STUDIO_DIR / "audit" / "gpu-layout.yaml"
+SPLIT_LAYOUTS_PATH = STUDIO_DIR / "split-layouts.yaml"
 
 # Back-compat alias used by the library seeder.
 LIBRARY_DIR = POSES_DIR

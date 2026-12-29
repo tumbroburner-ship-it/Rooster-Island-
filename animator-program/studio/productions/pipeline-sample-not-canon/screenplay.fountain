@@ -1,0 +1,77 @@
+Title: PIPELINE SAMPLE — NOT CANON
+Credit: written as
+Author: Rooster Island pipeline sample
+Draft date: 2026-12-29
+Notes: SAMPLE only. Not canon. Not a Showstopper draft.
+
+INT. SAMPLE STAGE - DAY
+
+[[shot: wide]]
+[[location: sample-stage]]
+[[formation: line-4]]
+[[camera: push-in]]
+[[section: sample-a]]
+[[duration_beats: 8]]
+[[color: SAMPLE-A sample-blue]]
+[[color: SAMPLE-B sample-green]]
+[[color: SAMPLE-C sample-red]]
+[[color: SAMPLE-D sample-gold]]
+[[prop: SAMPLE-A sample-mic]]
+[[prop: SAMPLE-B sample-uke]]
+[[prop: SAMPLE-C sample-bass]]
+[[prop: SAMPLE-D sample-drum]]
+[[loop: SAMPLE-A]]
+[[action: SAMPLE-A raise]]
+[[action: SAMPLE-B fold]]
+[[action: SAMPLE-C crouch]]
+[[action: SAMPLE-D raise]]
+
+SAMPLE-A, SAMPLE-B, SAMPLE-C and SAMPLE-D stand on the sample stage.
+
+SAMPLE-A
+Sample line one, not canon.
+
+SAMPLE-B
+Sample line two, not canon.
+
+[[shot: wide]]
+[[location: sample-stage]]
+[[layout: split-2x2]]
+[[camera: hold]]
+[[section: sample-b]]
+[[duration_beats: 8]]
+[[color: SAMPLE-A sample-blue]]
+[[color: SAMPLE-B sample-green]]
+[[color: SAMPLE-C sample-red]]
+[[color: SAMPLE-D sample-gold]]
+[[action: SAMPLE-A raise]]
+[[action: SAMPLE-B fold]]
+[[action: SAMPLE-C crouch]]
+[[action: SAMPLE-D raise]]
+
+SAMPLE-A, SAMPLE-B, SAMPLE-C and SAMPLE-D share a split-screen.
+
+SAMPLE-C
+Sample line three, not canon.
+
+[[shot: wide]]
+[[location: sample-stage]]
+[[formation: line-4]]
+[[camera: pan-right]]
+[[section: sample-b]]
+[[duration_beats: 8]]
+[[freeze: at_beat 7 hold_beats 2]]
+[[fade: duration_beats 2]]
+[[color: SAMPLE-A sample-blue]]
+[[color: SAMPLE-B sample-green]]
+[[color: SAMPLE-C sample-red]]
+[[color: SAMPLE-D sample-gold]]
+[[action: SAMPLE-A raise]]
+[[action: SAMPLE-B raise]]
+[[action: SAMPLE-C raise]]
+[[action: SAMPLE-D raise]]
+
+SAMPLE-A, SAMPLE-B, SAMPLE-C and SAMPLE-D hold, then freeze and fade.
+
+SAMPLE-D
+Sample line four, not canon.

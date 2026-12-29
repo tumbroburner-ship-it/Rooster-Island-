@@ -36,9 +36,13 @@ def _directive_values(notes: list[Note], key: str) -> list[str]:
         if key in n.directives:
             out.extend(str(v) for v in _as_list(n.directives[key]))
         # aliases
-        aliases = {"shot": ["framing", "camera"], "framing": ["shot", "camera"],
+        aliases = {"shot": ["framing"], "framing": ["shot"],
                    "duration": ["timing"], "timing": ["duration"],
-                   "place": ["placement"], "placement": ["place"]}
+                   "place": ["placement"], "placement": ["place"],
+                   "prop": ["instrument"], "instrument": ["prop"],
+                   "color": ["variant"], "variant": ["color"],
+                   "duration_beats": ["beats"], "beats": ["duration_beats"],
+                   "duration_bars": ["bars"], "bars": ["duration_bars"]}
         for alt in aliases.get(key, []):
             if alt in n.directives:
                 out.extend(str(v) for v in _as_list(n.directives[alt]))
@@ -267,6 +271,82 @@ def generate_scene_beats(
                 issues.append(Issue("timing", f"could not read duration '{dur}'",
                                     scene.number, shot_id(), source))
 
+        for beats in list(dict.fromkeys(
+            _directive_values(notes, "duration_beats") + _directive_values(notes, "beats")
+        )):
+            try:
+                current["duration_beats"] = float(beats)
+            except ValueError:
+                issues.append(Issue("timing", f"could not read duration_beats '{beats}'",
+                                    scene.number, shot_id(), source))
+        for bars in list(dict.fromkeys(
+            _directive_values(notes, "duration_bars") + _directive_values(notes, "bars")
+        )):
+            try:
+                current["duration_bars"] = float(bars)
+            except ValueError:
+                issues.append(Issue("timing", f"could not read duration_bars '{bars}'",
+                                    scene.number, shot_id(), source))
+
+        for cam in _directive_values(notes, "camera"):
+            current["camera"] = cam
+            current["_had_content"] = True
+        for form in _directive_values(notes, "formation"):
+            current["formation"] = form
+            current["_had_content"] = True
+        for layout in _directive_values(notes, "layout") + _directive_values(notes, "split_screen") + _directive_values(notes, "split-screen"):
+            current["layout"] = layout
+            current["_had_content"] = True
+        for section in _directive_values(notes, "section"):
+            current["section"] = section
+            current["_had_content"] = True
+        for loop in _directive_values(notes, "loop"):
+            who, _rest = _parse_action_directive(loop) if " " in loop.strip() else (loop.strip(), "")
+            target_name = who or loop.strip()
+            entry = cast.lookup(target_name)
+            if entry and entry.key in on_stage:
+                on_stage[entry.key]["loop"] = True
+            elif len(on_stage) == 1 and loop.strip().lower() in {"true", "yes", "1", "loop"}:
+                next(iter(on_stage.values()))["loop"] = True
+            else:
+                current["loop"] = True
+        for color in _directive_values(notes, "color") + _directive_values(notes, "variant"):
+            who, variant = _parse_place_directive(color)
+            if who:
+                entry = cast.lookup(who)
+                if entry is None:
+                    issues.append(Issue("character", f"unknown character '{who}'",
+                                        scene.number, shot_id(), source))
+                else:
+                    ch = ensure_character(entry, source)
+                    if ch:
+                        ch["color"] = variant
+            elif len(on_stage) == 1:
+                next(iter(on_stage.values()))["color"] = variant
+            else:
+                issues.append(Issue("color", f"color '{variant}' needs a character name",
+                                    scene.number, shot_id(), source))
+        for prop in _directive_values(notes, "prop") + _directive_values(notes, "instrument"):
+            who, held = _parse_place_directive(prop)
+            if who:
+                entry = cast.lookup(who)
+                if entry is None:
+                    issues.append(Issue("character", f"unknown character '{who}'",
+                                        scene.number, shot_id(), source))
+                else:
+                    ch = ensure_character(entry, source)
+                    if ch:
+                        ch["prop"] = held
+            elif len(on_stage) == 1:
+                next(iter(on_stage.values()))["prop"] = held
+            else:
+                issues.append(Issue("prop", f"prop '{held}' needs a character name",
+                                    scene.number, shot_id(), source))
+        for freeze in _directive_values(notes, "freeze"):
+            current["freeze"] = _parse_freeze(freeze)
+        for fade in _directive_values(notes, "fade"):
+            current["fade"] = _parse_fade(fade)
+
         for place in _directive_values(notes, "place") + _directive_values(notes, "placement"):
             who, slot = _parse_place_directive(place)
             slot = slot.lower()
@@ -317,7 +397,11 @@ def generate_scene_beats(
         for n in notes:
             for key in n.directives:
                 if key in {"shot", "framing", "camera", "location", "action",
-                           "place", "placement", "duration", "timing", "_bare"}:
+                           "place", "placement", "duration", "timing", "_bare",
+                           "formation", "duration_beats", "beats", "duration_bars",
+                           "bars", "loop", "color", "variant", "prop", "instrument",
+                           "freeze", "fade", "start_beat", "start_bar",
+                           "layout", "split_screen", "split-screen", "section"}:
                     continue
                 issues.append(Issue(
                     "direction",
@@ -345,6 +429,65 @@ def generate_scene_beats(
         "unresolved": [i.as_dict() for i in issues],
     }
     return sheet, issues
+
+
+def _parse_freeze(value: str) -> dict:
+    """`at_beat 16 hold_beats 2` or `16 2`."""
+    parts = value.replace(",", " ").split()
+    out: dict = {}
+    i = 0
+    nums = []
+    while i < len(parts):
+        tok = parts[i]
+        if tok in {"at_beat", "at"} and i + 1 < len(parts):
+            try:
+                out["at_beat"] = float(parts[i + 1])
+            except ValueError:
+                pass
+            i += 2
+            continue
+        if tok in {"hold_beats", "hold"} and i + 1 < len(parts):
+            try:
+                out["hold_beats"] = float(parts[i + 1])
+            except ValueError:
+                pass
+            i += 2
+            continue
+        try:
+            nums.append(float(tok))
+        except ValueError:
+            pass
+        i += 1
+    if "at_beat" not in out and nums:
+        out["at_beat"] = nums[0]
+    if "hold_beats" not in out and len(nums) > 1:
+        out["hold_beats"] = nums[1]
+    return out
+
+
+def _parse_fade(value: str) -> dict:
+    parts = value.replace(",", " ").split()
+    out: dict = {}
+    nums = []
+    i = 0
+    while i < len(parts):
+        tok = parts[i]
+        if tok in {"duration_beats", "beats", "duration"} and i + 1 < len(parts):
+            try:
+                key = "duration_beats" if tok != "duration" else "duration"
+                out[key] = float(parts[i + 1])
+            except ValueError:
+                pass
+            i += 2
+            continue
+        try:
+            nums.append(float(tok))
+        except ValueError:
+            pass
+        i += 1
+    if "duration_beats" not in out and "duration" not in out and nums:
+        out["duration_beats"] = nums[0]
+    return out
 
 
 def _new_shot(scene_no: int, index: int) -> dict:
@@ -401,7 +544,12 @@ def generate_all(screenplay: Screenplay, cast=None, locations=None, library=None
 
 
 # ---------------------------------------------------------------- merge
-WRITER_SHOT_KEYS = ("framing", "duration", "location", "characters", "dialogue", "notes")
+WRITER_SHOT_KEYS = (
+    "framing", "duration", "location", "characters", "dialogue", "notes",
+    "camera", "formation", "duration_beats", "duration_bars",
+    "freeze", "fade", "loop", "start_beat", "start_bar",
+    "layout", "split_screen", "section",
+)
 
 
 def _shot_map(sheet: dict) -> dict:

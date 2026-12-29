@@ -239,9 +239,13 @@ and prop insertion, plus multi-character shots and authored framings.
 
 - Rigid parts only: no mesh deformation, no part translation other than the
   whole-rig offset. Camera framings are still placements from the authored
-  kit, not a moving camera.
+  kit. Moving camera (push-in, pan, hold), freeze, fade, and split-screen
+  compositing live in the animate stage (`pipeline/ri.py animate`), which
+  renders with this engine and then applies the authored move.
 - Shared-rig color overlays (YNI Guyz, Meouii Cats, and the other riders)
-  are not painted yet; those characters use the shared skeleton as-is.
+  are not painted yet. A shot may set `tint` on a character as a SAMPLE
+  stand-in so copies of one rig can be told apart. Tint is not a design.
+- A character may set `tint` (`#rrggbb`) to modulate its sprites.
 - Layer state changes are cuts at the key, not blends.
 - Placeholder shapes are stand-ins built from bounding boxes. They show
   pivots and motion, not the characters' designs.

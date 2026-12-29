@@ -55,6 +55,31 @@ def run_check() -> int:
         lines.append(_miss("PyYAML", "pip install -r pipeline/requirements.txt"))
         missing += 1
 
+    try:
+        import numpy  # noqa: F401
+        lines.append(_ok("numpy"))
+    except ImportError:
+        lines.append(_miss("numpy", "pip install -r pipeline/requirements.txt"))
+        missing += 1
+
+    try:
+        from PIL import Image  # noqa: F401
+        lines.append(_ok("Pillow"))
+    except ImportError:
+        lines.append(_miss("Pillow", "needed for camera moves and split-screen"))
+        missing += 1
+
+    try:
+        import librosa  # noqa: F401
+        lines.append(_ok("librosa", "beat grid"))
+    except ImportError:
+        lines.append(_note("librosa", "optional — manual --bpm still works"))
+
+    if shutil.which("rhubarb"):
+        lines.append(_ok("rhubarb", "lip-sync timing hook"))
+    else:
+        lines.append(_note("rhubarb", "optional lip-sync hook; not installed"))
+
     ffmpeg = shutil.which(os.environ.get("FFMPEG", "ffmpeg"))
     if ffmpeg:
         lines.append(_ok("ffmpeg", ffmpeg))
@@ -100,6 +125,12 @@ def run_check() -> int:
         (CAST_PATH, "studio/cast.yaml"),
         (LOCATIONS_PATH, "studio/locations.yaml"),
         (CAMERA_KIT, "godot-rigs/camera-kit.json"),
+        (STUDIO_DIR / "bible", "studio/bible"),
+        (STUDIO_DIR / "formations.yaml", "studio/formations.yaml"),
+        (STUDIO_DIR / "camera-moves.yaml", "studio/camera-moves.yaml"),
+        (STUDIO_DIR / "split-layouts.yaml", "studio/split-layouts.yaml"),
+        (STUDIO_DIR / "color-variants.yaml", "studio/color-variants.yaml"),
+        (STUDIO_DIR / "audit" / "gpu-layout.yaml", "studio/audit/gpu-layout.yaml"),
     ):
         if path.exists():
             lines.append(_ok(label))

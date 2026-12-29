@@ -1,0 +1,12 @@
+# GPU integration of rigged layouts stays behind this audit gate.
+# The rig-layer audit verdict of record is NOT CLEARED. GPU work that
+# composites those layouts does not run until this file says cleared
+# and Ryan has approved the specific run.
+
+status: not_cleared
+reason: >
+  Rig-layer audit verdict was NOT CLEARED. Compositing and layer order
+  must be checked before GPU integration of rigged layouts.
+checked: []
+cleared_by: null
+cleared_on: null

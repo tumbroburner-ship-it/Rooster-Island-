@@ -1,0 +1,601 @@
+"""Animate stage: compile richer shots and render picture.
+
+Working:
+  - formations for four or more performers
+  - color variants (tint stand-in until overlay art exists)
+  - held props via layer_states (layer-manifest rules unchanged)
+  - looping / beat-synced actions
+  - camera moves, freeze, fade
+  - split-screen layouts (several panels, each framing its own performer)
+
+Does not invent poses, formations, colors, or layouts. Missing library
+entries are reported.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+from .beats import Issue, collect_unresolved, load_beat_sheets
+from .camera import apply_camera_to_frames, load_moves
+from .cast import load_cast
+from .compile import _hold_keys
+from .library import ActionLibrary
+from .library_ext import formation_slots, load_formations, load_prop_catalog, load_variants
+from .locations import load_locations
+from .paths import PROPS_DIR, RIGS_DIR
+from .render import ffmpeg_bin, godot_bin, render_shot
+from .score import beat_to_time, grid_for_shot, load_grid
+from .split import composite_panel_frames, load_layouts, panel_boxes, resolve_layout
+from .yamlio import load_yaml
+
+
+def _loop_keys(action: dict, duration: float, loop: bool, beat_len: float | None) -> list:
+    keys = [dict(k) for k in (action.get("keys") or [{"t": 0.0, "pose": {}}])]
+    if not keys:
+        keys = [{"t": 0.0, "pose": {}}]
+    if not loop:
+        return _hold_keys({"keys": keys}, duration)
+
+    period = float(keys[-1].get("t") or 0.0)
+    if period <= 1e-6:
+        period = beat_len or 0.5
+        # two-key pulse: rest, action pose, rest
+        pose = dict(keys[-1].get("pose") or {})
+        keys = [
+            {"t": 0.0, "pose": {}, "ease": "smooth"},
+            {"t": round(period * 0.5, 4), "pose": pose, "ease": "smooth"},
+            {"t": round(period, 4), "pose": {}, "ease": "smooth"},
+        ]
+    out = []
+    t0 = 0.0
+    cycle = 0
+    while t0 < duration - 1e-6:
+        for k in keys:
+            nt = t0 + float(k.get("t") or 0.0)
+            if nt > duration + 1e-6:
+                break
+            item = dict(k)
+            item["t"] = round(nt, 4)
+            item["pose"] = dict(k.get("pose") or {})
+            out.append(item)
+        cycle += 1
+        t0 = cycle * period
+        if cycle > 10000:
+            break
+    if not out:
+        out = [{"t": 0.0, "pose": {}}]
+    return _hold_keys({"keys": out}, duration)
+
+
+def _prop_state(prop_name: str, catalog: dict) -> dict:
+    info = catalog.get(prop_name)
+    if info is None:
+        raise SystemExit(f"unknown prop '{prop_name}'. Add it to studio/props/catalog.yaml.")
+    file_name = info.get("file") or f"{prop_name}.png"
+    file_path = PROPS_DIR / file_name
+    prop = {
+        "name": prop_name,
+        "parent": info.get("parent") or "root",
+        "bbox_master": list(info.get("bbox_master") or [0, 0, 64, 64]),
+    }
+    if info.get("after"):
+        prop["after"] = info["after"]
+    if file_path.exists():
+        prop["file"] = str(file_path)
+    return {
+        "hold": {
+            "props": [prop],
+        }
+    }
+
+
+def compile_animate_shot(
+    shot: dict,
+    sheet: dict,
+    library: ActionLibrary,
+    locations,
+    cast,
+    formations: dict,
+    variants: dict,
+    props: dict,
+    grid: dict | None,
+    draft: bool = False,
+) -> tuple[dict | None, list[Issue]]:
+    issues: list[Issue] = []
+    scene = int(sheet.get("scene") or 0)
+    sid = str(shot.get("id"))
+    duration = float(shot.get("duration") or 2.0)
+    local_grid = grid_for_shot(grid, shot) if grid else None
+    loc_name = shot.get("location") or sheet.get("location")
+    loc_key = locations.lookup(str(loc_name)) if loc_name else None
+    if loc_name and loc_key is None:
+        issues.append(Issue("location", f"unknown location '{loc_name}'", scene, sid, str(loc_name)))
+
+    formation_name = shot.get("formation") or ""
+    formation = None
+    size = [1280, 720]
+    if formation_name:
+        if formation_name not in formations:
+            issues.append(Issue("formation", f"unknown formation '{formation_name}'", scene, sid, formation_name))
+        else:
+            formation = formations[formation_name]
+            size = list(formation.get("size") or size)
+
+    camera = shot.get("camera") or "hold"
+    if isinstance(camera, list) and camera:
+        camera = camera[0]
+    move_name = camera if isinstance(camera, str) else (camera.get("move") or camera.get("name") or "hold")
+    known_moves = (load_moves().get("moves") or {})
+    if move_name not in known_moves:
+        issues.append(Issue("camera", f"unknown camera move '{move_name}'", scene, sid, str(move_name)))
+
+    beat_len = None
+    bpm_src = local_grid or grid
+    if bpm_src and bpm_src.get("bpm"):
+        beat_len = 60.0 / float(bpm_src["bpm"])
+
+    characters = []
+    slot_names = list((formation or {}).get("slots") or {})
+    for i, ch in enumerate(shot.get("characters") or []):
+        name = ch.get("name") or ""
+        entry = cast.lookup(name)
+        if entry is None:
+            issues.append(Issue("character", f"unknown character '{name}'", scene, sid, name))
+            continue
+        if entry.voice_only:
+            issues.append(Issue(
+                "voice_only",
+                f"{entry.display} is voice only and must never be depicted",
+                scene, sid, name,
+            ))
+            continue
+        if entry.no_rig or not entry.rig:
+            issues.append(Issue("character", f"{entry.display} has no rig", scene, sid, name))
+            continue
+        rig = ch.get("rig") or entry.rig
+        action_name = ch.get("action") or "rest"
+        action = library.action(rig, action_name)
+        if action is None:
+            issues.append(Issue(
+                "action",
+                f"unknown action '{action_name}' for {name} (rig {rig})",
+                scene, sid, action_name,
+            ))
+            if draft:
+                action = library.action(rig, "rest") or {"keys": [{"t": 0.0, "pose": {}}]}
+            else:
+                continue
+        loop = bool(ch.get("loop") or shot.get("loop"))
+        keys = _loop_keys(action, duration, loop, beat_len)
+
+        piece = {
+            "id": f"{rig}-{i}" if any(c.get("rig") == rig for c in characters) or True else rig,
+            "rig": rig,
+            "keys": keys,
+        }
+        # unique ids
+        piece["id"] = f"{rig}-{i+1}"
+
+        slot = ch.get("placement") or ""
+        if formation:
+            slots = formation.get("slots") or {}
+            if slot not in slots:
+                # assign authored slot order; do not invent coordinates
+                ordered = list(slots.keys())
+                if i < len(ordered):
+                    slot = ordered[i]
+                else:
+                    issues.append(Issue(
+                        "formation",
+                        f"formation '{formation_name}' has no slot for {name}",
+                        scene, sid, name,
+                    ))
+                    continue
+            piece["placement"] = dict(slots[slot])
+            piece["slot"] = slot
+        else:
+            piece["slot"] = slot or "center"
+
+        color = ch.get("color") or ch.get("variant")
+        if color:
+            variant = variants.get(color)
+            if variant is None:
+                issues.append(Issue("color", f"unknown color variant '{color}'", scene, sid, color))
+            else:
+                if variant.get("rig") and variant["rig"] != rig:
+                    issues.append(Issue(
+                        "color",
+                        f"variant '{color}' is for rig {variant['rig']}, not {rig}",
+                        scene, sid, color,
+                    ))
+                if variant.get("tint"):
+                    piece["tint"] = variant["tint"]
+                if variant.get("overlay"):
+                    piece["overlay"] = variant["overlay"]
+
+        held = ch.get("prop") or ch.get("instrument")
+        layer_states = dict(library.layer_states(rig) or {})
+        if held:
+            try:
+                layer_states.update(_prop_state(str(held), props))
+            except SystemExit as exc:
+                issues.append(Issue("prop", str(exc), scene, sid, str(held)))
+            else:
+                for k in piece["keys"]:
+                    k["layers"] = "hold"
+                    k["name"] = k.get("name") or "hold"
+        if layer_states:
+            piece["layer_states"] = layer_states
+        characters.append(piece)
+
+    blocking_kinds = {
+        "character", "action", "location", "voice_only", "framing",
+        "formation", "camera", "color", "prop",
+    }
+    blocking = [i for i in issues if i.kind in blocking_kinds]
+    if blocking and not draft:
+        return None, issues
+    if not characters:
+        issues.append(Issue("character", "shot has no drawable characters", scene, sid, ""))
+        return None, issues
+
+    loc_info = locations.info(loc_key) if loc_key else {}
+    bg_color = loc_info.get("background_color") or "#d9c7a3"
+    bg_path = locations.background_path(loc_key) if loc_key else None
+
+    freeze = shot.get("freeze")
+    fade = shot.get("fade")
+    timing_grid = local_grid or grid
+    if isinstance(freeze, dict) and timing_grid:
+        if freeze.get("at_beat") is not None and freeze.get("at") is None:
+            freeze = dict(freeze)
+            start_beat = float(shot.get("start_beat") or 1.0)
+            freeze["at"] = beat_to_time(timing_grid, float(freeze["at_beat"])) - beat_to_time(timing_grid, start_beat)
+        if freeze.get("hold_beats") is not None and freeze.get("hold") is None:
+            freeze = dict(freeze)
+            freeze["hold"] = float(freeze["hold_beats"]) * (60.0 / float(timing_grid.get("bpm") or 120))
+    if isinstance(fade, dict) and timing_grid:
+        if fade.get("duration_beats") is not None and fade.get("duration") is None:
+            fade = dict(fade)
+            fade["duration"] = float(fade["duration_beats"]) * (60.0 / float(timing_grid.get("bpm") or 120))
+
+    doc = {
+        "fps": int(shot.get("fps") or 12),
+        "duration": duration,
+        "size": size,
+        "background_color": bg_color,
+        "placeholder": True,
+        "characters": characters,
+        "dialogue": shot.get("dialogue") or [],
+        "shot_id": sid,
+        "scene": scene,
+        "camera": camera,
+        "formation": formation_name or None,
+        "freeze": freeze,
+        "fade": fade,
+        "section": shot.get("section"),
+        "layout": shot.get("layout"),
+    }
+    if not formation:
+        doc["framing"] = shot.get("framing") or "wide"
+    if bg_path is not None:
+        doc["background"] = str(bg_path)
+
+    layout_name = shot.get("layout") or ""
+    split_spec = shot.get("split_screen")
+    if isinstance(split_spec, dict) and split_spec.get("layout"):
+        layout_name = split_spec.get("layout")
+    if layout_name and str(layout_name).startswith("split"):
+        layouts = load_layouts()
+        if layout_name not in layouts:
+            issues.append(Issue("layout", f"unknown split-screen layout '{layout_name}'", scene, sid, layout_name))
+            if not draft:
+                return None, issues
+        else:
+            layout = resolve_layout(layout_name, layouts)
+            boxes = panel_boxes(layout)
+            panels_spec = []
+            if isinstance(split_spec, dict):
+                panels_spec = list(split_spec.get("panels") or [])
+            panel_docs = []
+            chars = list(shot.get("characters") or [])
+            n_panels = int(layout.get("panels") or len(boxes))
+            if len(chars) < n_panels and not panels_spec:
+                issues.append(Issue(
+                    "layout",
+                    f"layout '{layout_name}' needs {n_panels} performers; shot has {len(chars)}",
+                    scene, sid, layout_name,
+                ))
+                if not draft:
+                    return None, issues
+            for pi in range(min(n_panels, max(len(chars), len(panels_spec) or len(chars)))):
+                panel = panels_spec[pi] if pi < len(panels_spec) else {}
+                who = panel.get("character")
+                src = None
+                if who:
+                    src = next((c for c in chars if str(c.get("name")) == str(who)), None)
+                    if src is None:
+                        issues.append(Issue("character", f"split panel names unknown character '{who}'", scene, sid, str(who)))
+                        continue
+                elif pi < len(chars):
+                    src = chars[pi]
+                else:
+                    continue
+                panel_shot = {
+                    **shot,
+                    "characters": [{
+                        **src,
+                        "placement": "center",
+                    }],
+                    "formation": "",
+                    "framing": panel.get("framing") or "close",
+                    "camera": panel.get("camera") or "hold",
+                    "layout": None,
+                    "split_screen": None,
+                    "id": f"{sid}.p{pi+1}",
+                }
+                # Compile the panel as a one-performer shot on the panel canvas.
+                panel_doc, panel_issues = compile_animate_shot(
+                    panel_shot, sheet, library, locations, cast, formations, variants, props, grid, draft=draft
+                )
+                issues.extend(panel_issues)
+                if panel_doc is None:
+                    continue
+                pw, ph = boxes[pi][2], boxes[pi][3]
+                panel_doc["size"] = [pw, ph]
+                panel_doc["framing"] = panel.get("framing") or "close"
+                # Place the single performer on the panel canvas. Kit offsets
+                # are authored for 1280x720, so panels use an explicit placement.
+                if panel_doc.get("characters"):
+                    canvas = 720.0
+                    scale = (ph * 0.92) / canvas
+                    ox = (pw - canvas * scale) / 2.0
+                    oy = (ph - canvas * scale) * 0.35
+                    tint = panel_doc["characters"][0].get("tint")
+                    panel_doc["characters"][0]["placement"] = {
+                        "scale": round(scale, 4),
+                        "offset": [round(ox, 2), round(oy, 2)],
+                        "mirror": False,
+                    }
+                    panel_doc["characters"][0].pop("slot", None)
+                    if tint:
+                        panel_doc["characters"][0]["tint"] = tint
+                panel_docs.append(panel_doc)
+            doc["split_screen"] = {
+                "layout": layout_name,
+                "panels": panel_docs,
+            }
+            doc["layout"] = layout_name
+            doc["size"] = list(layout.get("size") or [1280, 720])
+    return doc, issues
+
+
+def compile_animate(production: Path, draft: bool = False) -> tuple[list[Path], list[Issue]]:
+    sheets = load_beat_sheets(production)
+    if not sheets:
+        raise SystemExit(f"No beat sheets in {production / 'beats'}. Run the beats step first.")
+    # production-local cast overlay
+    cast = load_cast()
+    local_cast = production / "cast.yaml"
+    if local_cast.exists():
+        from .cast import CastMap, CastEntry, load_cast as _lc
+        extra = _lc(local_cast)
+        cast = CastMap(cast.entries + extra.entries)
+    locations = load_locations()
+    local_loc = production / "locations.yaml"
+    if local_loc.exists():
+        from .locations import LocationMap
+        base = load_yaml(locations_path())
+        extra = load_yaml(local_loc)
+        merged = {"locations": {**(base.get("locations") or {}), **(extra.get("locations") or {})}}
+        locations = LocationMap(merged)
+    library = ActionLibrary()
+    formations = load_formations()
+    variants = load_variants()
+    props = load_prop_catalog()
+    grid = load_grid(production) or None
+
+    issues = collect_unresolved(sheets, cast, locations, library)
+    # collect_unresolved flags unknown kit framings; animate may use camera moves
+    # and formations instead. Drop framing issues when a formation or camera is set.
+    filtered = []
+    shot_by_id = {}
+    for sheet in sheets:
+        for shot in sheet.get("shots") or []:
+            shot_by_id[str(shot.get("id"))] = shot
+    for issue in issues:
+        if issue.kind == "framing":
+            shot = shot_by_id.get(issue.shot) or {}
+            if shot.get("formation") or shot.get("camera"):
+                continue
+        filtered.append(issue)
+    issues = filtered
+
+    out_dir = production / "render" / "shots"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    written = []
+    blocking_kinds = {
+        "character", "action", "location", "voice_only", "framing",
+        "formation", "camera", "color", "prop", "layout",
+    }
+    blocking = [i for i in issues if i.kind in blocking_kinds]
+    if blocking and not draft:
+        return [], blocking
+
+    for sheet in sheets:
+        for shot in sheet.get("shots") or []:
+            doc, shot_issues = compile_animate_shot(
+                shot, sheet, library, locations, cast, formations, variants, props, grid, draft=draft
+            )
+            issues.extend(shot_issues)
+            if doc is None:
+                continue
+            path = out_dir / f"scene-{int(sheet['scene']):02d}-shot-{str(shot['id']).replace('.', '-')}.json"
+            path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
+            written.append(path)
+
+    uniq = []
+    seen = set()
+    for i in issues:
+        key = (i.kind, i.scene, i.shot, i.message)
+        if key not in seen:
+            seen.add(key)
+            uniq.append(i)
+    blocking = [i for i in uniq if i.kind in blocking_kinds]
+    if blocking and not draft:
+        return written if draft else [], uniq
+    return written, uniq
+
+
+def locations_path():
+    from .paths import LOCATIONS_PATH
+    return LOCATIONS_PATH
+
+
+def _encode_frames(frames_dir: Path, dest: Path, fps: float) -> None:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        ffmpeg_bin(), "-y", "-loglevel", "error",
+        "-framerate", str(fps),
+        "-i", str(frames_dir / "frame_%05d.png"),
+        "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p",
+        "-movflags", "+faststart",
+        str(dest),
+    ]
+    proc = subprocess.run(cmd, capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise SystemExit(f"ffmpeg encode failed:\n{proc.stdout}\n{proc.stderr}")
+
+
+def _concat(clips: list[Path], dest: Path) -> None:
+    lst = dest.with_suffix(".concat.txt")
+    lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips), encoding="utf-8")
+    proc = subprocess.run(
+        [ffmpeg_bin(), "-y", "-loglevel", "error",
+         "-f", "concat", "-safe", "0", "-i", str(lst),
+         "-c", "copy", str(dest)],
+        capture_output=True, text=True,
+    )
+    lst.unlink(missing_ok=True)
+    if proc.returncode != 0:
+        raise SystemExit(f"concat failed:\n{proc.stdout}\n{proc.stderr}")
+
+
+def render_animate(production: Path, placeholder: bool = True, draft: bool = False) -> Path:
+    shots_dir = production / "render" / "shots"
+    shot_files = sorted(shots_dir.glob("*.json"))
+    if not shot_files:
+        raise SystemExit(f"No compiled shots in {shots_dir}. Run animate compile first.")
+
+    clips_dir = production / "render" / "clips"
+    clips_dir.mkdir(parents=True, exist_ok=True)
+    catalog = load_moves()
+    clips = []
+    timeline = []
+    t = 0.0
+    for sj in shot_files:
+        doc = json.loads(sj.read_text(encoding="utf-8"))
+        raw_mp4 = clips_dir / (sj.stem + "-raw.mp4")
+        raw_frames = production / "render" / "frames" / (sj.stem + "-raw")
+        cam_frames = production / "render" / "frames" / (sj.stem + "-cam")
+        raw_frames.mkdir(parents=True, exist_ok=True)
+        fps = float(doc.get("fps") or 12)
+        duration = float(doc.get("duration") or 0)
+        split = doc.get("split_screen") if isinstance(doc.get("split_screen"), dict) else None
+        if split and split.get("panels"):
+            layout = resolve_layout(split.get("layout") or doc.get("layout"))
+            panel_dirs = []
+            panels_root = production / "render" / "shots" / "panels"
+            panels_root.mkdir(parents=True, exist_ok=True)
+            for pi, panel_doc in enumerate(split["panels"]):
+                panel_json = panels_root / f"{sj.stem}-panel-{pi+1}.json"
+                panel_json.write_text(json.dumps(panel_doc, indent=2) + "\n", encoding="utf-8")
+                panel_frames = production / "render" / "frames" / f"{sj.stem}-panel-{pi+1}"
+                panel_mp4 = clips_dir / f"{sj.stem}-panel-{pi+1}.mp4"
+                panel_frames.mkdir(parents=True, exist_ok=True)
+                render_shot_keep_frames(panel_json, panel_mp4, panel_frames, placeholder=placeholder)
+                panel_dirs.append(panel_frames)
+            composite_panel_frames(panel_dirs, raw_frames, layout)
+        else:
+            # Render through the existing Godot path, keeping frames in the production.
+            render_shot_keep_frames(sj, raw_mp4, raw_frames, placeholder=placeholder)
+        count, out_dur = apply_camera_to_frames(
+            raw_frames,
+            cam_frames,
+            doc.get("camera") or "hold",
+            fps=fps,
+            duration=duration,
+            freeze=doc.get("freeze") if isinstance(doc.get("freeze"), dict) else None,
+            fade=doc.get("fade") if isinstance(doc.get("fade"), dict) else None,
+            catalog=catalog,
+        )
+        out_mp4 = clips_dir / (sj.stem + ".mp4")
+        _encode_frames(cam_frames, out_mp4, fps)
+        clips.append(out_mp4)
+        timeline.append({
+            "shot_id": doc.get("shot_id"),
+            "start": round(t, 4),
+            "duration": round(out_dur, 4),
+            "frames": count,
+            "dialogue": doc.get("dialogue") or [],
+        })
+        t += out_dur
+
+    picture = production / "render" / "picture.mp4"
+    if len(clips) == 1:
+        shutil.copy2(clips[0], picture)
+    else:
+        _concat(clips, picture)
+    (production / "render" / "timeline.json").write_text(
+        json.dumps({"duration": round(t, 4), "shots": timeline}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return picture
+
+
+def render_shot_keep_frames(shot_json: Path, out_mp4: Path, frames_dir: Path, placeholder: bool = True) -> None:
+    from .paths import GODOT_RIGS
+    render_sh = GODOT_RIGS / "render.sh"
+    cmd = [
+        str(render_sh),
+        str(shot_json),
+        str(out_mp4),
+        "--rigs", str(RIGS_DIR),
+        "--frames", str(frames_dir),
+    ]
+    if placeholder:
+        cmd.append("--placeholder")
+    env = os.environ.copy()
+    env["GODOT"] = godot_bin()
+    proc = subprocess.run(cmd, capture_output=True, text=True, env=env)
+    if proc.returncode != 0:
+        raise SystemExit(
+            f"render failed for {shot_json.name}:\n{proc.stdout}\n{proc.stderr}"
+        )
+
+
+def run_animate(production: Path, placeholder: bool = True, draft: bool = False) -> Path:
+    written, issues = compile_animate(production, draft=draft)
+    blocking_kinds = {
+        "character", "action", "location", "voice_only", "framing",
+        "formation", "camera", "color", "prop", "layout",
+    }
+    blocking = [i for i in issues if i.kind in blocking_kinds]
+    if blocking:
+        print("Unresolved:")
+        for i in blocking:
+            print(" ", i)
+        if not draft:
+            raise SystemExit("Animate refused until these are resolved. Use --draft to skip them.")
+        print("Draft mode: skipped unresolved items.")
+    if not written:
+        raise SystemExit("No shots compiled.")
+    print(f"Compiled {len(written)} shot(s)")
+    picture = render_animate(production, placeholder=placeholder, draft=draft)
+    print(f"Wrote {picture}")
+    return picture

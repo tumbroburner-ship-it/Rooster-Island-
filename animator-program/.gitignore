@@ -1,5 +1,11 @@
 # Render caches and movie output — never commit these
 studio/productions/*/render/
+studio/productions/*/runpod/
+studio/productions/*/score/*.wav
+studio/productions/*/audio/**/*.wav
+studio/productions/*/audio/voice/
+studio/productions/_work/
+studio/productions/_test_*/
 **/*-frames/
 **/.*-frames/
 **/frames/

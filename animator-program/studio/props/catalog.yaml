@@ -1,0 +1,29 @@
+# Prop catalog. Files named here live in this folder when approved art
+# exists. Missing art draws a placeholder stand-in inside bbox_master.
+# These SAMPLE props are not canon and are not Showstopper instruments.
+
+props:
+  sample-mic:
+    label: Sample microphone stand-in (not canon)
+    parent: hand_R
+    after: hand_R
+    bbox_master: [250, 400, 310, 560]
+    file: sample-mic.png
+  sample-uke:
+    label: Sample ukulele stand-in (not canon)
+    parent: torso
+    after: shirt
+    bbox_master: [300, 430, 470, 560]
+    file: sample-uke.png
+  sample-drum:
+    label: Sample drum stand-in (not canon)
+    parent: root
+    after: thigh_L
+    bbox_master: [250, 500, 470, 680]
+    file: sample-drum.png
+  sample-bass:
+    label: Sample bass stand-in (not canon)
+    parent: torso
+    after: shirt
+    bbox_master: [220, 360, 500, 620]
+    file: sample-bass.png

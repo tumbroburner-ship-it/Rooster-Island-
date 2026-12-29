@@ -1,0 +1,37 @@
+# Authored split-screen layouts. Each panel frames its own performer.
+# The animate stage composites panels; it does not invent a layout.
+# Vintage-TV specials can use these as a beat-sheet option (`layout:`).
+
+layouts:
+  split-2x2:
+    label: Four panels, two by two
+    size: [1280, 720]
+    columns: 2
+    rows: 2
+    gap: 6
+    border: "#1a120c"
+    panels: 4
+  split-1x2:
+    label: Two panels, side by side
+    size: [1280, 720]
+    columns: 2
+    rows: 1
+    gap: 6
+    border: "#1a120c"
+    panels: 2
+  split-1x4:
+    label: Four panels in a row
+    size: [1280, 720]
+    columns: 4
+    rows: 1
+    gap: 4
+    border: "#1a120c"
+    panels: 4
+  split-2x1:
+    label: Two panels, stacked
+    size: [1280, 720]
+    columns: 1
+    rows: 2
+    gap: 6
+    border: "#1a120c"
+    panels: 2

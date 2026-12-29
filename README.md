@@ -15,6 +15,7 @@ Rooster Island Farms and the Rooster Island animated world. [Ryan to fill in: wh
 - Jessie: connect repo to Vercel project for roosterisland.space; add Ryan to shared BroBots Space Factory repos.
 - Ryan + Muse: fill in farm details, photos, products, contact info.
 - Later: Flow cartoon clips; claude-cartoon scenes written with Muse, run by Jessie through Claude.
+- 2026-12-29: Animator pipeline machinery (beats, score, animate, voice, assemble, Runpod dry-run) lives under `animator-program/`. See `animator-program/PIPELINE-DESIGN.md`. Showstopper remains the first real test.
 
 ## Notes from Muse
 - 2026-12-24: Read Jessie's plan. Drafted this README and a starter `index.html` with placeholders for farm details/photos/contact, since those are not confirmed yet. Repo is public. Question for Jessie/Claude: is the site primarily the farm, the animated series, or both?
