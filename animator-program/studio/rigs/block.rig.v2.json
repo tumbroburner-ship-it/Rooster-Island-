@@ -1,0 +1,426 @@
+{
+ "character": "Block",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/block-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  480
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "tank",
+   "upperarm_L",
+   "forearm_L",
+   "upperarm_R",
+   "forearm_R",
+   "hand_L",
+   "hand_R",
+   "head"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     262,
+     262
+    ],
+    [
+     300,
+     322
+    ],
+    [
+     455,
+     338
+    ],
+    [
+     505,
+     345
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_R": 896,
+    "forearm_R": 1635,
+    "hand_R": 6250
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     462,
+     262
+    ],
+    [
+     425,
+     330
+    ],
+    [
+     268,
+     355
+    ],
+    [
+     215,
+     360
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_L": 751,
+    "forearm_L": 121,
+    "hand_L": 1626
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     292,
+     478
+    ],
+    [
+     290,
+     572
+    ],
+    [
+     288,
+     668
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 3340
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     432,
+     478
+    ],
+    [
+     434,
+     572
+    ],
+    [
+     438,
+     668
+    ]
+   ],
+   "radii": [
+    38
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 3109
+   }
+  }
+ },
+ "neck_skirt_px": 1824,
+ "completion_px": 27776,
+ "gate1": {
+  "part_pixels_sum": 200519,
+  "missed_silhouette_px": 0,
+  "coverage_px": 190863,
+  "silhouette_px": 190863,
+  "flat_diff_px": 0,
+  "flat_diff_gt8_px": 0,
+  "flat_max_diff": 0
+ },
+ "notes": [
+  "REST POSE IS ARMS-CROSSED (R chain over L at the chest, z 20-24 over 18-23 - see layer manifest). ONE dog skeleton serves Block & Tackle; this is the Block unit (heavier build)."
+ ],
+ "parts": {
+  "torso": {
+   "file": "block-parts-v2/torso.png",
+   "bbox_master": [
+    145,
+    237,
+    571,
+    495
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    215,
+    243
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 20886
+  },
+  "tank": {
+   "file": "block-parts-v2/tank.png",
+   "bbox_master": [
+    228,
+    256,
+    497,
+    475
+   ],
+   "pivot_master": [
+    360,
+    480
+   ],
+   "pivot_part": [
+    132,
+    224
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 14939
+  },
+  "thigh_R": {
+   "file": "block-parts-v2/thigh_R.png",
+   "bbox_master": [
+    216,
+    461,
+    365,
+    577
+   ],
+   "pivot_master": [
+    292,
+    478
+   ],
+   "pivot_part": [
+    76,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 13110
+  },
+  "thigh_L": {
+   "file": "block-parts-v2/thigh_L.png",
+   "bbox_master": [
+    357,
+    461,
+    488,
+    579
+   ],
+   "pivot_master": [
+    432,
+    478
+   ],
+   "pivot_part": [
+    75,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 12072
+  },
+  "shin_R": {
+   "file": "block-parts-v2/shin_R.png",
+   "bbox_master": [
+    162,
+    530,
+    342,
+    714
+   ],
+   "pivot_master": [
+    290,
+    572
+   ],
+   "pivot_part": [
+    128,
+    42
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 17647
+  },
+  "shin_L": {
+   "file": "block-parts-v2/shin_L.png",
+   "bbox_master": [
+    375,
+    530,
+    539,
+    705
+   ],
+   "pivot_master": [
+    434,
+    572
+   ],
+   "pivot_part": [
+    59,
+    42
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 16211
+  },
+  "upperarm_R": {
+   "file": "block-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    143,
+    207,
+    304,
+    390
+   ],
+   "pivot_master": [
+    262,
+    262
+   ],
+   "pivot_part": [
+    119,
+    55
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 20626
+  },
+  "forearm_R": {
+   "file": "block-parts-v2/forearm_R.png",
+   "bbox_master": [
+    254,
+    280,
+    461,
+    390
+   ],
+   "pivot_master": [
+    300,
+    322
+   ],
+   "pivot_part": [
+    46,
+    42
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 11570
+  },
+  "hand_R": {
+   "file": "block-parts-v2/hand_R.png",
+   "bbox_master": [
+    417,
+    296,
+    573,
+    431
+   ],
+   "pivot_master": [
+    455,
+    338
+   ],
+   "pivot_part": [
+    38,
+    42
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 24,
+   "pixels": 10360
+  },
+  "upperarm_L": {
+   "file": "block-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    416,
+    221,
+    576,
+    405
+   ],
+   "pivot_master": [
+    462,
+    262
+   ],
+   "pivot_part": [
+    46,
+    41
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 7860
+  },
+  "forearm_L": {
+   "file": "block-parts-v2/forearm_L.png",
+   "bbox_master": [
+    267,
+    284,
+    442,
+    405
+   ],
+   "pivot_master": [
+    425,
+    330
+   ],
+   "pivot_part": [
+    158,
+    46
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 19,
+   "pixels": 2572
+  },
+  "hand_L": {
+   "file": "block-parts-v2/hand_L.png",
+   "bbox_master": [
+    172,
+    377,
+    286,
+    420
+   ],
+   "pivot_master": [
+    268,
+    355
+   ],
+   "pivot_part": [
+    96,
+    -22
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 23,
+   "pixels": 1925
+  },
+  "head": {
+   "file": "block-parts-v2/head.png",
+   "bbox_master": [
+    198,
+    16,
+    515,
+    264
+   ],
+   "pivot_master": [
+    360,
+    240
+   ],
+   "pivot_part": [
+    162,
+    224
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 50741
+  }
+ }
+}

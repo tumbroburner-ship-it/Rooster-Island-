@@ -1,0 +1,519 @@
+{
+ "character": "Zero",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout \u2014 CUTOUT-PROGRAM.md)",
+ "source_art": "art/zero-cockatoo.jpg (approved card of record, bible/characters/zero.md)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  350,
+  515
+ ],
+ "notes": [
+  "Angles are screen-clockwise-positive degrees in the renderer (PIL rotate is CCW-positive; the renderer negates).",
+  "Viewer-left = Zero's RIGHT (front 3/4 card).",
+  "Wing parts carry ball overlaps around their proximal joints (duplicated pixels, listed per side); boundaries follow the limb axis, not horizontal slices.",
+  "Torso includes synthesized hidden-area completion under both wing footprints (flat fill from his own torso/shirt pixels + re-inked contour); completion pixels are FLAGGED synthesized, they are not card pixels.",
+  "Shirt and necklace are accessory parts parented to torso; sleeves cap the shoulder pivots at rest z-order. Poses may override z (grip pose: forearms/hands above shirt, page between forearms and hands).",
+  "Tail is a copy-layer of the rear feather skirt (unchanged from v1)."
+ ],
+ "wing_chains": {
+  "R": {
+   "pivots": {
+    "S": [
+     230,
+     398
+    ],
+    "E": [
+     230,
+     480
+    ],
+    "W": [
+     226,
+     542
+    ]
+   },
+   "overlap_radii": {
+    "rS": 34,
+    "rE": 54,
+    "rW": 48
+   },
+   "overlap_px": {
+    "forearm_disc_px": 4285,
+    "hand_disc_px": 3840,
+    "upperarm_disc_px": 0
+   }
+  },
+  "L": {
+   "pivots": {
+    "S": [
+     486,
+     400
+    ],
+    "E": [
+     487,
+     464
+    ],
+    "W": [
+     480,
+     508
+    ]
+   },
+   "overlap_radii": {
+    "rS": 30,
+    "rE": 36,
+    "rW": 38
+   },
+   "overlap_px": {
+    "forearm_disc_px": 1110,
+    "hand_disc_px": 1568,
+    "upperarm_disc_px": 0
+   }
+  }
+ },
+ "torso_completion_px": 1704,
+ "gate1_rest_recomposite": {
+  "flattened_pixels_any_diff": 166,
+  "flattened_pixels_diff_gt8": 1,
+  "flattened_max_diff": 31,
+  "alpha_pixels_diff_gt8_inside": 706,
+  "alpha_max_diff_inside": 75,
+  "silhouette_px": 164155
+ },
+ "parts": {
+  "tail": {
+   "file": "zero-parts-v2/tail.png",
+   "bbox_master": [
+    284,
+    544,
+    434,
+    619
+   ],
+   "pivot_master": [
+    350,
+    548
+   ],
+   "pivot_part": [
+    66,
+    4
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 5786
+  },
+  "thigh_L": {
+   "file": "zero-parts-v2/thigh_L.png",
+   "bbox_master": [
+    359,
+    481,
+    443,
+    565
+   ],
+   "pivot_master": [
+    405,
+    544
+   ],
+   "pivot_part": [
+    46,
+    63
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 4598
+  },
+  "shin_L": {
+   "file": "zero-parts-v2/shin_L.png",
+   "bbox_master": [
+    368,
+    551,
+    439,
+    621
+   ],
+   "pivot_master": [
+    404,
+    602
+   ],
+   "pivot_part": [
+    36,
+    51
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 1988
+  },
+  "foot_L": {
+   "file": "zero-parts-v2/foot_L.png",
+   "bbox_master": [
+    365,
+    595,
+    522,
+    681
+   ],
+   "pivot_master": [
+    405,
+    638
+   ],
+   "pivot_part": [
+    40,
+    43
+   ],
+   "parent": "shin_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 6007
+  },
+  "torso": {
+   "file": "zero-parts-v2/torso.png",
+   "bbox_master": [
+    185,
+    269,
+    511,
+    506
+   ],
+   "pivot_master": [
+    350,
+    515
+   ],
+   "pivot_part": [
+    165,
+    246
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 14110
+  },
+  "upperarm_L": {
+   "file": "zero-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    434,
+    377,
+    531,
+    475
+   ],
+   "pivot_master": [
+    486,
+    400
+   ],
+   "pivot_part": [
+    52,
+    23
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 3576
+  },
+  "forearm_L": {
+   "file": "zero-parts-v2/forearm_L.png",
+   "bbox_master": [
+    435,
+    425,
+    532,
+    533
+   ],
+   "pivot_master": [
+    487,
+    464
+   ],
+   "pivot_part": [
+    52,
+    39
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 4002
+  },
+  "hand_L": {
+   "file": "zero-parts-v2/hand_L.png",
+   "bbox_master": [
+    420,
+    467,
+    528,
+    583
+   ],
+   "pivot_master": [
+    480,
+    508
+   ],
+   "pivot_part": [
+    60,
+    41
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 6633,
+   "grip_point_master": [
+    462,
+    530
+   ]
+  },
+  "thigh_R": {
+   "file": "zero-parts-v2/thigh_R.png",
+   "bbox_master": [
+    269,
+    472,
+    368,
+    585
+   ],
+   "pivot_master": [
+    302,
+    540
+   ],
+   "pivot_part": [
+    33,
+    68
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 5704
+  },
+  "shin_R": {
+   "file": "zero-parts-v2/shin_R.png",
+   "bbox_master": [
+    253,
+    554,
+    338,
+    637
+   ],
+   "pivot_master": [
+    297,
+    600
+   ],
+   "pivot_part": [
+    44,
+    46
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 2905
+  },
+  "foot_R": {
+   "file": "zero-parts-v2/foot_R.png",
+   "bbox_master": [
+    235,
+    611,
+    377,
+    704
+   ],
+   "pivot_master": [
+    296,
+    642
+   ],
+   "pivot_part": [
+    61,
+    31
+   ],
+   "parent": "shin_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 6195
+  },
+  "upperarm_R": {
+   "file": "zero-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    178,
+    383,
+    280,
+    487
+   ],
+   "pivot_master": [
+    230,
+    398
+   ],
+   "pivot_part": [
+    52,
+    15
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 7796
+  },
+  "forearm_R": {
+   "file": "zero-parts-v2/forearm_R.png",
+   "bbox_master": [
+    171,
+    422,
+    283,
+    571
+   ],
+   "pivot_master": [
+    230,
+    480
+   ],
+   "pivot_part": [
+    59,
+    58
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 10080
+  },
+  "hand_R": {
+   "file": "zero-parts-v2/hand_R.png",
+   "bbox_master": [
+    129,
+    490,
+    280,
+    629
+   ],
+   "pivot_master": [
+    226,
+    542
+   ],
+   "pivot_part": [
+    97,
+    52
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 12892,
+   "grip_point_master": [
+    206,
+    568
+   ]
+  },
+  "shirt": {
+   "file": "zero-parts-v2/shirt.png",
+   "bbox_master": [
+    196,
+    247,
+    529,
+    507
+   ],
+   "pivot_master": [
+    350,
+    300
+   ],
+   "pivot_part": [
+    154,
+    53
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 30177
+  },
+  "necklace": {
+   "file": "zero-parts-v2/necklace.png",
+   "bbox_master": [
+    291,
+    278,
+    455,
+    363
+   ],
+   "pivot_master": [
+    368,
+    318
+   ],
+   "pivot_part": [
+    77,
+    40
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 5621
+  },
+  "crest": {
+   "file": "zero-parts-v2/crest.png",
+   "bbox_master": [
+    208,
+    9,
+    315,
+    146
+   ],
+   "pivot_master": [
+    268,
+    132
+   ],
+   "pivot_part": [
+    60,
+    123
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 16,
+   "pixels": 4945
+  },
+  "head": {
+   "file": "zero-parts-v2/head.png",
+   "bbox_master": [
+    213,
+    43,
+    496,
+    364
+   ],
+   "pivot_master": [
+    350,
+    312
+   ],
+   "pivot_part": [
+    137,
+    269
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 17,
+   "pixels": 40478
+  },
+  "beak": {
+   "file": "zero-parts-v2/beak.png",
+   "bbox_master": [
+    354,
+    114,
+    495,
+    271
+   ],
+   "pivot_master": [
+    388,
+    172
+   ],
+   "pivot_part": [
+    34,
+    58
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 10587
+  }
+ },
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_L",
+   "shin_L",
+   "foot_L",
+   "torso",
+   "upperarm_L",
+   "forearm_L",
+   "hand_L",
+   "thigh_R",
+   "shin_R",
+   "foot_R",
+   "upperarm_R",
+   "forearm_R",
+   "hand_R",
+   "shirt",
+   "necklace",
+   "crest",
+   "head",
+   "beak"
+  ],
+  "pose_overrides": {
+   "T1-01 grip": "page (prop) renders above torso and below both hand parts; forearms above the page's side edges (fans drape over the edges) - as built in build_rigged_layout.py"
+  }
+ }
+}

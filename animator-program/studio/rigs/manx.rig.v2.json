@@ -1,0 +1,427 @@
+{
+ "character": "The Great Manx",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/great-manx-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  355,
+  615
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "muumuu",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     250,
+     242
+    ],
+    [
+     186,
+     332
+    ],
+    [
+     164,
+     422
+    ],
+    [
+     158,
+     462
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 5265,
+    "hand_R": 3930
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     542,
+     238
+    ],
+    [
+     586,
+     256
+    ],
+    [
+     598,
+     204
+    ],
+    [
+     604,
+     158
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_L": 443,
+    "forearm_L": 4877,
+    "hand_L": 6062
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     300,
+     622
+    ],
+    [
+     296,
+     664
+    ],
+    [
+     292,
+     698
+    ]
+   ],
+   "radii": [
+    30
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1547
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     432,
+     622
+    ],
+    [
+     436,
+     664
+    ],
+    [
+     442,
+     698
+    ]
+   ],
+   "radii": [
+    30
+   ],
+   "overlap_px": {
+    "thigh_L": 1,
+    "shin_L": 2041
+   }
+  }
+ },
+ "neck_skirt_px": 4063,
+ "completion_px": 15497,
+ "gate1": {
+  "part_pixels_sum": 266278,
+  "missed_silhouette_px": 0,
+  "coverage_px": 253435,
+  "silhouette_px": 253435,
+  "flat_diff_px": 205,
+  "flat_diff_gt8_px": 161,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "NO TAIL PART - the Manx is tailless; canon-correct, not a gap.",
+  "Muumuu is the completion surface (torso + dress as one garment system); her raised left paw carries the V-sign - fingers are part of hand_L."
+ ],
+ "parts": {
+  "torso": {
+   "file": "manx-parts-v2/torso.png",
+   "bbox_master": [
+    132,
+    184,
+    598,
+    713
+   ],
+   "pivot_master": [
+    355,
+    615
+   ],
+   "pivot_part": [
+    223,
+    431
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 71751
+  },
+  "muumuu": {
+   "file": "manx-parts-v2/muumuu.png",
+   "bbox_master": [
+    87,
+    219,
+    618,
+    650
+   ],
+   "pivot_master": [
+    355,
+    615
+   ],
+   "pivot_part": [
+    268,
+    396
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 103808
+  },
+  "thigh_R": {
+   "file": "manx-parts-v2/thigh_R.png",
+   "bbox_master": [
+    236,
+    596,
+    365,
+    672
+   ],
+   "pivot_master": [
+    300,
+    622
+   ],
+   "pivot_part": [
+    64,
+    26
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 2912
+  },
+  "thigh_L": {
+   "file": "manx-parts-v2/thigh_L.png",
+   "bbox_master": [
+    366,
+    596,
+    500,
+    675
+   ],
+   "pivot_master": [
+    432,
+    622
+   ],
+   "pivot_part": [
+    66,
+    26
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 4376
+  },
+  "shin_R": {
+   "file": "manx-parts-v2/shin_R.png",
+   "bbox_master": [
+    202,
+    642,
+    330,
+    714
+   ],
+   "pivot_master": [
+    296,
+    664
+   ],
+   "pivot_part": [
+    94,
+    22
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 3860
+  },
+  "shin_L": {
+   "file": "manx-parts-v2/shin_L.png",
+   "bbox_master": [
+    396,
+    634,
+    531,
+    710
+   ],
+   "pivot_master": [
+    436,
+    664
+   ],
+   "pivot_part": [
+    40,
+    30
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5368
+  },
+  "upperarm_R": {
+   "file": "manx-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    117,
+    226,
+    280,
+    370
+   ],
+   "pivot_master": [
+    250,
+    242
+   ],
+   "pivot_part": [
+    133,
+    16
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 2209
+  },
+  "forearm_R": {
+   "file": "manx-parts-v2/forearm_R.png",
+   "bbox_master": [
+    93,
+    285,
+    272,
+    440
+   ],
+   "pivot_master": [
+    186,
+    332
+   ],
+   "pivot_part": [
+    93,
+    47
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 5797
+  },
+  "hand_R": {
+   "file": "manx-parts-v2/hand_R.png",
+   "bbox_master": [
+    96,
+    383,
+    260,
+    515
+   ],
+   "pivot_master": [
+    164,
+    422
+   ],
+   "pivot_part": [
+    68,
+    39
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 4363
+  },
+  "upperarm_L": {
+   "file": "manx-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    496,
+    176,
+    619,
+    349
+   ],
+   "pivot_master": [
+    542,
+    238
+   ],
+   "pivot_part": [
+    46,
+    62
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 7956
+  },
+  "forearm_L": {
+   "file": "manx-parts-v2/forearm_L.png",
+   "bbox_master": [
+    542,
+    193,
+    632,
+    301
+   ],
+   "pivot_master": [
+    586,
+    256
+   ],
+   "pivot_part": [
+    44,
+    63
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 5661
+  },
+  "hand_L": {
+   "file": "manx-parts-v2/hand_L.png",
+   "bbox_master": [
+    536,
+    122,
+    632,
+    241
+   ],
+   "pivot_master": [
+    598,
+    204
+   ],
+   "pivot_part": [
+    62,
+    82
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 6112
+  },
+  "head": {
+   "file": "manx-parts-v2/head.png",
+   "bbox_master": [
+    209,
+    16,
+    500,
+    234
+   ],
+   "pivot_master": [
+    355,
+    208
+   ],
+   "pivot_part": [
+    146,
+    192
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 42105
+  }
+ }
+}

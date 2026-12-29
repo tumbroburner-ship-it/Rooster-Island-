@@ -19,6 +19,11 @@ Ryan's framing: *"We have a voice cloner, we just need the music regeneration pr
 - **Voice Cloner** voices the characters and the DJ, each line on its own track →
 - The edit assembles picture, song, and voice tracks — with the QC gate (approved/ only, rejects quarantined with reasons) applying at every hand-off.
 
+## Studio protocol and tool research
+
+- **[STUDIO-PROTOCOL.md](STUDIO-PROTOCOL.md)** — how any agent works the studio: commands, folder map, pipeline handoffs, and rules. Job board: `animator-program/studio/BOARD.md`. Clone check: `animator-program/setup.sh`.
+- **[animator-program/STUDIO-TOOL-RESEARCH.md](animator-program/STUDIO-TOOL-RESEARCH.md)** — open-source tools that fill remaining studio gaps. Research only; those tools are not installed.
+
 ## Shared rules across the stack
 
 - **Creative substance is Ryan's** — lyrics, story, canon, rulings. The tools do production; they don't invent.

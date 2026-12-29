@@ -1,0 +1,316 @@
+{
+ "character": "Gold Stars - Drums",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/goldstars-drums-card-v2-CANDIDATE.webp (CANDIDATE card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  430
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "torso",
+   "prop",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     300,
+     290
+    ],
+    [
+     272,
+     352
+    ],
+    [
+     292,
+     415
+    ],
+    [
+     308,
+     445
+    ]
+   ],
+   "radii": [
+    38,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_R": 183,
+    "forearm_R": 2748,
+    "hand_R": 2563
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     462,
+     288
+    ],
+    [
+     512,
+     292
+    ],
+    [
+     540,
+     295
+    ],
+    [
+     562,
+     298
+    ]
+   ],
+   "radii": [
+    38,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 244,
+    "hand_L": 442
+   }
+  }
+ },
+ "neck_skirt_px": 977,
+ "completion_px": 76408,
+ "gate1": {
+  "part_pixels_sum": 210067,
+  "missed_silhouette_px": 0,
+  "coverage_px": 205087,
+  "silhouette_px": 205087,
+  "flat_diff_px": 110,
+  "flat_diff_gt8_px": 88,
+  "flat_max_diff": 56
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The drum KIT is scenery (excluded). His LEGS are behind the kit in the card and are NOT built (no leg art exists in the open; he performs seated at the kit, so the rig is upper-body by design of the source). Drumsticks ride the hand parts. This is the chicken-skeleton drummer per RIG-PLAN.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character."
+ ],
+ "parts": {
+  "tail": {
+   "file": "gsdrums-parts-v2/tail.png",
+   "bbox_master": [
+    60,
+    251,
+    290,
+    547
+   ],
+   "pivot_master": [
+    270,
+    300
+   ],
+   "pivot_part": [
+    210,
+    49
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 35743
+  },
+  "torso": {
+   "file": "gsdrums-parts-v2/torso.png",
+   "bbox_master": [
+    196,
+    266,
+    573,
+    669
+   ],
+   "pivot_master": [
+    360,
+    430
+   ],
+   "pivot_part": [
+    164,
+    164
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 20666
+  },
+  "upperarm_R": {
+   "file": "gsdrums-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    241,
+    266,
+    356,
+    365
+   ],
+   "pivot_master": [
+    300,
+    290
+   ],
+   "pivot_part": [
+    59,
+    24
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 8250
+  },
+  "forearm_R": {
+   "file": "gsdrums-parts-v2/forearm_R.png",
+   "bbox_master": [
+    241,
+    310,
+    358,
+    438
+   ],
+   "pivot_master": [
+    272,
+    352
+   ],
+   "pivot_part": [
+    31,
+    42
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 8037
+  },
+  "hand_R": {
+   "file": "gsdrums-parts-v2/hand_R.png",
+   "bbox_master": [
+    254,
+    381,
+    365,
+    465
+   ],
+   "pivot_master": [
+    292,
+    415
+   ],
+   "pivot_part": [
+    38,
+    34
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 6734
+  },
+  "upperarm_L": {
+   "file": "gsdrums-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    416,
+    266,
+    449,
+    299
+   ],
+   "pivot_master": [
+    462,
+    288
+   ],
+   "pivot_part": [
+    46,
+    22
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 574
+  },
+  "forearm_L": {
+   "file": "gsdrums-parts-v2/forearm_L.png",
+   "bbox_master": [
+    513,
+    254,
+    547,
+    299
+   ],
+   "pivot_master": [
+    512,
+    292
+   ],
+   "pivot_part": [
+    -1,
+    38
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 549
+  },
+  "hand_L": {
+   "file": "gsdrums-parts-v2/hand_L.png",
+   "bbox_master": [
+    513,
+    261,
+    547,
+    299
+   ],
+   "pivot_master": [
+    540,
+    295
+   ],
+   "pivot_part": [
+    27,
+    34
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 442
+  },
+  "head": {
+   "file": "gsdrums-parts-v2/head.png",
+   "bbox_master": [
+    266,
+    16,
+    480,
+    289
+   ],
+   "pivot_master": [
+    375,
+    262
+   ],
+   "pivot_part": [
+    109,
+    246
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 38736
+  },
+  "prop": {
+   "file": "gsdrums-parts-v2/prop.png",
+   "bbox_master": [
+    253,
+    291,
+    660,
+    714
+   ],
+   "pivot_master": [
+    360,
+    430
+   ],
+   "pivot_part": [
+    107,
+    139
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 90336
+  }
+ }
+}

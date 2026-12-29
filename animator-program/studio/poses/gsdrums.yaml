@@ -1,0 +1,44 @@
+# Action library for rig 'gsdrums'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: gsdrums
+source: godot-rigs/examples/test-poses/gsdrums.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  hit_R:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: hit_R
+      pose:
+        forearm_R: 22
+        head: 2
+      ease: hold
+  hit_L:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: hit_L
+      pose:
+        forearm_L: -22
+        head: 2
+      ease: hold
+  bounce:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: bounce
+      pose:
+        torso: 2
+        head: 3
+        __dy: -4
+      ease: hold

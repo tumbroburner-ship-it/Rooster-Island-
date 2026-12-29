@@ -1,0 +1,448 @@
+{
+ "character": "Iau",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/iau-boar-card-v1.jpg (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  360,
+  470
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "necklace"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     238,
+     330
+    ],
+    [
+     172,
+     442
+    ],
+    [
+     168,
+     532
+    ],
+    [
+     174,
+     568
+    ]
+   ],
+   "radii": [
+    48,
+    40
+   ],
+   "overlap_px": {
+    "upperarm_R": 359,
+    "forearm_R": 3952,
+    "hand_R": 2637
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     505,
+     330
+    ],
+    [
+     572,
+     442
+    ],
+    [
+     576,
+     532
+    ],
+    [
+     570,
+     568
+    ]
+   ],
+   "radii": [
+    48,
+    40
+   ],
+   "overlap_px": {
+    "upperarm_L": 427,
+    "forearm_L": 4121,
+    "hand_L": 1181
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     298,
+     548
+    ],
+    [
+     294,
+     628
+    ],
+    [
+     290,
+     690
+    ]
+   ],
+   "radii": [
+    40
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1973
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     438,
+     548
+    ],
+    [
+     442,
+     628
+    ],
+    [
+     448,
+     690
+    ]
+   ],
+   "radii": [
+    40
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2239
+   }
+  }
+ },
+ "neck_skirt_px": 5615,
+ "completion_px": 30460,
+ "gate1": {
+  "part_pixels_sum": 258970,
+  "missed_silhouette_px": 0,
+  "coverage_px": 241090,
+  "silhouette_px": 241090,
+  "flat_diff_px": 1328,
+  "flat_diff_gt8_px": 834,
+  "flat_max_diff": 56
+ },
+ "notes": [
+  "Shell necklace is its own part over the torso (rides the chest, not the head). Tusks are part of the head art."
+ ],
+ "parts": {
+  "tail": {
+   "file": "iau-parts-v2/tail.png",
+   "bbox_master": [
+    78,
+    438,
+    118,
+    536
+   ],
+   "pivot_master": [
+    180,
+    430
+   ],
+   "pivot_part": [
+    102,
+    -8
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 1873
+  },
+  "torso": {
+   "file": "iau-parts-v2/torso.png",
+   "bbox_master": [
+    131,
+    250,
+    606,
+    576
+   ],
+   "pivot_master": [
+    360,
+    470
+   ],
+   "pivot_part": [
+    229,
+    220
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 51771
+  },
+  "thigh_R": {
+   "file": "iau-parts-v2/thigh_R.png",
+   "bbox_master": [
+    210,
+    531,
+    370,
+    632
+   ],
+   "pivot_master": [
+    298,
+    548
+   ],
+   "pivot_part": [
+    88,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 8952
+  },
+  "thigh_L": {
+   "file": "iau-parts-v2/thigh_L.png",
+   "bbox_master": [
+    362,
+    531,
+    520,
+    633
+   ],
+   "pivot_master": [
+    438,
+    548
+   ],
+   "pivot_part": [
+    76,
+    17
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 8877
+  },
+  "shin_R": {
+   "file": "iau-parts-v2/shin_R.png",
+   "bbox_master": [
+    203,
+    584,
+    323,
+    714
+   ],
+   "pivot_master": [
+    294,
+    628
+   ],
+   "pivot_part": [
+    91,
+    44
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 8231
+  },
+  "shin_L": {
+   "file": "iau-parts-v2/shin_L.png",
+   "bbox_master": [
+    425,
+    584,
+    567,
+    697
+   ],
+   "pivot_master": [
+    442,
+    628
+   ],
+   "pivot_part": [
+    17,
+    44
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 7527
+  },
+  "upperarm_R": {
+   "file": "iau-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    102,
+    264,
+    265,
+    469
+   ],
+   "pivot_master": [
+    238,
+    330
+   ],
+   "pivot_part": [
+    136,
+    66
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 20736
+  },
+  "forearm_R": {
+   "file": "iau-parts-v2/forearm_R.png",
+   "bbox_master": [
+    100,
+    390,
+    255,
+    544
+   ],
+   "pivot_master": [
+    172,
+    442
+   ],
+   "pivot_part": [
+    72,
+    52
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 12876
+  },
+  "hand_R": {
+   "file": "iau-parts-v2/hand_R.png",
+   "bbox_master": [
+    123,
+    488,
+    254,
+    609
+   ],
+   "pivot_master": [
+    168,
+    532
+   ],
+   "pivot_part": [
+    45,
+    44
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 4980
+  },
+  "upperarm_L": {
+   "file": "iau-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    476,
+    296,
+    638,
+    471
+   ],
+   "pivot_master": [
+    505,
+    330
+   ],
+   "pivot_part": [
+    29,
+    34
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 19456
+  },
+  "forearm_L": {
+   "file": "iau-parts-v2/forearm_L.png",
+   "bbox_master": [
+    486,
+    390,
+    623,
+    535
+   ],
+   "pivot_master": [
+    572,
+    442
+   ],
+   "pivot_part": [
+    86,
+    52
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 9948
+  },
+  "hand_L": {
+   "file": "iau-parts-v2/hand_L.png",
+   "bbox_master": [
+    487,
+    489,
+    573,
+    596
+   ],
+   "pivot_master": [
+    576,
+    532
+   ],
+   "pivot_part": [
+    89,
+    43
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 3567
+  },
+  "head": {
+   "file": "iau-parts-v2/head.png",
+   "bbox_master": [
+    170,
+    16,
+    642,
+    343
+   ],
+   "pivot_master": [
+    360,
+    308
+   ],
+   "pivot_part": [
+    190,
+    292
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 99341
+  },
+  "necklace": {
+   "file": "iau-parts-v2/necklace.png",
+   "bbox_master": [
+    184,
+    191,
+    479,
+    325
+   ],
+   "pivot_master": [
+    360,
+    470
+   ],
+   "pivot_part": [
+    176,
+    279
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 32,
+   "pixels": 835
+  }
+ }
+}

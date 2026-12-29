@@ -1,0 +1,450 @@
+{
+ "character": "Gold Stars - Sax",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/goldstars-sax-card-v1-CANDIDATE.webp (CANDIDATE card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  355,
+  480
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "prop",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "tie"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     272,
+     315
+    ],
+    [
+     262,
+     408
+    ],
+    [
+     345,
+     452
+    ],
+    [
+     392,
+     462
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_R": 19,
+    "forearm_R": 3720,
+    "hand_R": 2404
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     448,
+     315
+    ],
+    [
+     462,
+     402
+    ],
+    [
+     448,
+     445
+    ],
+    [
+     442,
+     462
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 766,
+    "hand_L": 575
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     305,
+     535
+    ],
+    [
+     305,
+     630
+    ],
+    [
+     305,
+     720
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 937
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     425,
+     535
+    ],
+    [
+     425,
+     630
+    ],
+    [
+     425,
+     720
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 77
+   }
+  }
+ },
+ "neck_skirt_px": 973,
+ "completion_px": 43055,
+ "gate1": {
+  "part_pixels_sum": 177813,
+  "missed_silhouette_px": 0,
+  "coverage_px": 171781,
+  "silhouette_px": 171781,
+  "flat_diff_px": 74,
+  "flat_diff_gt8_px": 61,
+  "flat_max_diff": 51
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The saxophone is a PROP (excluded); his hands grip it inside the excluded zone, so the hand parts end at the instrument's edge - in layout the sax parents across both hands. Body behind the sax is completed and flagged. Ram skeleton unit 1 of 3. thigh_L is PARTIAL - its upper outer section is behind the sax in the card; flagged, not invented.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character."
+ ],
+ "parts": {
+  "torso": {
+   "file": "gssax-parts-v2/torso.png",
+   "bbox_master": [
+    202,
+    286,
+    556,
+    529
+   ],
+   "pivot_master": [
+    355,
+    480
+   ],
+   "pivot_part": [
+    153,
+    194
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 13863
+  },
+  "thigh_R": {
+   "file": "gssax-parts-v2/thigh_R.png",
+   "bbox_master": [
+    230,
+    521,
+    357,
+    635
+   ],
+   "pivot_master": [
+    305,
+    535
+   ],
+   "pivot_part": [
+    75,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 8171
+  },
+  "thigh_L": {
+   "file": "gssax-parts-v2/thigh_L.png",
+   "bbox_master": [
+    349,
+    521,
+    402,
+    635
+   ],
+   "pivot_master": [
+    425,
+    535
+   ],
+   "pivot_part": [
+    76,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 1308
+  },
+  "shin_R": {
+   "file": "gssax-parts-v2/shin_R.png",
+   "bbox_master": [
+    194,
+    590,
+    313,
+    714
+   ],
+   "pivot_master": [
+    305,
+    630
+   ],
+   "pivot_part": [
+    111,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5988
+  },
+  "shin_L": {
+   "file": "gssax-parts-v2/shin_L.png",
+   "bbox_master": [
+    381,
+    612,
+    484,
+    708
+   ],
+   "pivot_master": [
+    425,
+    630
+   ],
+   "pivot_part": [
+    44,
+    18
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 4212
+  },
+  "upperarm_R": {
+   "file": "gssax-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    205,
+    286,
+    317,
+    425
+   ],
+   "pivot_master": [
+    272,
+    315
+   ],
+   "pivot_part": [
+    67,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 10629
+  },
+  "forearm_R": {
+   "file": "gssax-parts-v2/forearm_R.png",
+   "bbox_master": [
+    218,
+    364,
+    366,
+    504
+   ],
+   "pivot_master": [
+    262,
+    408
+   ],
+   "pivot_part": [
+    44,
+    44
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 10656
+  },
+  "hand_R": {
+   "file": "gssax-parts-v2/hand_R.png",
+   "bbox_master": [
+    311,
+    404,
+    366,
+    505
+   ],
+   "pivot_master": [
+    345,
+    452
+   ],
+   "pivot_part": [
+    34,
+    48
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 2899
+  },
+  "upperarm_L": {
+   "file": "gssax-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    386,
+    286,
+    509,
+    318
+   ],
+   "pivot_master": [
+    448,
+    315
+   ],
+   "pivot_part": [
+    62,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 1725
+  },
+  "forearm_L": {
+   "file": "gssax-parts-v2/forearm_L.png",
+   "bbox_master": [
+    411,
+    301,
+    500,
+    322
+   ],
+   "pivot_master": [
+    462,
+    402
+   ],
+   "pivot_part": [
+    51,
+    101
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 766
+  },
+  "hand_L": {
+   "file": "gssax-parts-v2/hand_L.png",
+   "bbox_master": [
+    387,
+    298,
+    500,
+    322
+   ],
+   "pivot_master": [
+    448,
+    445
+   ],
+   "pivot_part": [
+    61,
+    147
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 575
+  },
+  "head": {
+   "file": "gssax-parts-v2/head.png",
+   "bbox_master": [
+    161,
+    16,
+    525,
+    309
+   ],
+   "pivot_master": [
+    340,
+    282
+   ],
+   "pivot_part": [
+    179,
+    266
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 74831
+  },
+  "tie": {
+   "file": "gssax-parts-v2/tie.png",
+   "bbox_master": [
+    296,
+    266,
+    355,
+    423
+   ],
+   "pivot_master": [
+    340,
+    330
+   ],
+   "pivot_part": [
+    44,
+    64
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 32,
+   "pixels": 792
+  },
+  "prop": {
+   "file": "gssax-parts-v2/prop.png",
+   "bbox_master": [
+    358,
+    314,
+    558,
+    647
+   ],
+   "pivot_master": [
+    355,
+    480
+   ],
+   "pivot_part": [
+    -3,
+    166
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 41398
+  }
+ }
+}

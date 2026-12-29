@@ -1,0 +1,470 @@
+{
+ "character": "Chey (hen rig)",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/chey-card-v1.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  380,
+  520
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "shirt",
+   "upperarm_L",
+   "forearm_L",
+   "upperarm_R",
+   "forearm_R",
+   "hand_L",
+   "hand_R",
+   "head",
+   "comb"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     322,
+     315
+    ],
+    [
+     345,
+     372
+    ],
+    [
+     462,
+     392
+    ],
+    [
+     502,
+     395
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_R": 777,
+    "forearm_R": 906,
+    "hand_R": 886
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     478,
+     315
+    ],
+    [
+     452,
+     378
+    ],
+    [
+     338,
+     405
+    ],
+    [
+     298,
+     408
+    ]
+   ],
+   "radii": [
+    40,
+    32
+   ],
+   "overlap_px": {
+    "upperarm_L": 172,
+    "forearm_L": 0,
+    "hand_L": 1260
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     345,
+     522
+    ],
+    [
+     342,
+     600
+    ],
+    [
+     338,
+     685
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1725
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     455,
+     522
+    ],
+    [
+     458,
+     600
+    ],
+    [
+     464,
+     685
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1905
+   }
+  }
+ },
+ "neck_skirt_px": 1114,
+ "completion_px": 16694,
+ "gate1": {
+  "part_pixels_sum": 169574,
+  "missed_silhouette_px": 0,
+  "coverage_px": 164895,
+  "silhouette_px": 164895,
+  "flat_diff_px": 169,
+  "flat_diff_gt8_px": 129,
+  "flat_max_diff": 59
+ },
+ "notes": [
+  "THE hen skeleton: all hens build on Chey's design (canon). REST POSE IS ARMS-CROSSED (R chain over L, z 20-24 over 18-23 - see layer manifest)."
+ ],
+ "parts": {
+  "tail": {
+   "file": "chey-parts-v2/tail.png",
+   "bbox_master": [
+    122,
+    319,
+    305,
+    550
+   ],
+   "pivot_master": [
+    285,
+    360
+   ],
+   "pivot_part": [
+    163,
+    41
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 21717
+  },
+  "torso": {
+   "file": "chey-parts-v2/torso.png",
+   "bbox_master": [
+    241,
+    293,
+    596,
+    545
+   ],
+   "pivot_master": [
+    380,
+    520
+   ],
+   "pivot_part": [
+    139,
+    227
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 5704
+  },
+  "shirt": {
+   "file": "chey-parts-v2/shirt.png",
+   "bbox_master": [
+    281,
+    296,
+    525,
+    505
+   ],
+   "pivot_master": [
+    380,
+    520
+   ],
+   "pivot_part": [
+    99,
+    224
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 42144
+  },
+  "thigh_R": {
+   "file": "chey-parts-v2/thigh_R.png",
+   "bbox_master": [
+    278,
+    506,
+    405,
+    605
+   ],
+   "pivot_master": [
+    345,
+    522
+   ],
+   "pivot_part": [
+    67,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 8534
+  },
+  "thigh_L": {
+   "file": "chey-parts-v2/thigh_L.png",
+   "bbox_master": [
+    397,
+    506,
+    518,
+    606
+   ],
+   "pivot_master": [
+    455,
+    522
+   ],
+   "pivot_part": [
+    58,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 7922
+  },
+  "shin_R": {
+   "file": "chey-parts-v2/shin_R.png",
+   "bbox_master": [
+    207,
+    560,
+    371,
+    714
+   ],
+   "pivot_master": [
+    342,
+    600
+   ],
+   "pivot_part": [
+    135,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 9262
+  },
+  "shin_L": {
+   "file": "chey-parts-v2/shin_L.png",
+   "bbox_master": [
+    403,
+    560,
+    570,
+    697
+   ],
+   "pivot_master": [
+    458,
+    600
+   ],
+   "pivot_part": [
+    55,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 8995
+  },
+  "upperarm_R": {
+   "file": "chey-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    261,
+    281,
+    395,
+    440
+   ],
+   "pivot_master": [
+    322,
+    315
+   ],
+   "pivot_part": [
+    61,
+    34
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 4072
+  },
+  "forearm_R": {
+   "file": "chey-parts-v2/forearm_R.png",
+   "bbox_master": [
+    305,
+    330,
+    470,
+    432
+   ],
+   "pivot_master": [
+    345,
+    372
+   ],
+   "pivot_part": [
+    40,
+    42
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 1817
+  },
+  "hand_R": {
+   "file": "chey-parts-v2/hand_R.png",
+   "bbox_master": [
+    428,
+    331,
+    598,
+    471
+   ],
+   "pivot_master": [
+    462,
+    392
+   ],
+   "pivot_part": [
+    34,
+    61
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 24,
+   "pixels": 7674
+  },
+  "upperarm_L": {
+   "file": "chey-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    416,
+    286,
+    571,
+    455
+   ],
+   "pivot_master": [
+    478,
+    315
+   ],
+   "pivot_part": [
+    62,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 3627
+  },
+  "forearm_L": {
+   "file": "chey-parts-v2/forearm_L.png",
+   "bbox_master": [
+    447,
+    436,
+    472,
+    455
+   ],
+   "pivot_master": [
+    452,
+    378
+   ],
+   "pivot_part": [
+    5,
+    -58
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 19,
+   "pixels": 82
+  },
+  "hand_L": {
+   "file": "chey-parts-v2/hand_L.png",
+   "bbox_master": [
+    241,
+    361,
+    318,
+    455
+   ],
+   "pivot_master": [
+    338,
+    405
+   ],
+   "pivot_part": [
+    97,
+    44
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 23,
+   "pixels": 2080
+  },
+  "head": {
+   "file": "chey-parts-v2/head.png",
+   "bbox_master": [
+    292,
+    38,
+    540,
+    318
+   ],
+   "pivot_master": [
+    405,
+    292
+   ],
+   "pivot_part": [
+    113,
+    254
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 42034
+  },
+  "comb": {
+   "file": "chey-parts-v2/comb.png",
+   "bbox_master": [
+    353,
+    16,
+    467,
+    100
+   ],
+   "pivot_master": [
+    405,
+    292
+   ],
+   "pivot_part": [
+    52,
+    276
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 33,
+   "pixels": 3910
+  }
+ }
+}

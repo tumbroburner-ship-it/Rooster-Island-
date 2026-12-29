@@ -1,0 +1,36 @@
+{
+  "comment": "Authored camera framings. The engine never invents a lens or angle; a shot names one of these.",
+  "framings": {
+    "wide": {
+      "size": [1280, 720],
+      "slots": {
+        "left": {"scale": 0.52, "offset": [30, 310], "mirror": false},
+        "center": {"scale": 0.52, "offset": [453, 310], "mirror": false},
+        "right": {"scale": 0.52, "offset": [876, 310], "mirror": false}
+      }
+    },
+    "two-shot": {
+      "size": [1280, 720],
+      "slots": {
+        "left": {"scale": 0.78, "offset": [20, 140], "mirror": false},
+        "right": {"scale": 0.78, "offset": [700, 140], "mirror": false}
+      }
+    },
+    "medium": {
+      "size": [1280, 720],
+      "slots": {
+        "left": {"scale": 0.92, "offset": [-40, 50], "mirror": false},
+        "center": {"scale": 0.92, "offset": [309, 50], "mirror": false},
+        "right": {"scale": 0.92, "offset": [658, 50], "mirror": false}
+      }
+    },
+    "close": {
+      "size": [1280, 720],
+      "slots": {
+        "center": {"scale": 1.35, "offset": [154, -180], "mirror": false},
+        "left": {"scale": 1.35, "offset": [-80, -180], "mirror": false},
+        "right": {"scale": 1.35, "offset": [388, -180], "mirror": false}
+      }
+    }
+  }
+}

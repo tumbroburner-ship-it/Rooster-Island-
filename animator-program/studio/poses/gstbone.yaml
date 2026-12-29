@@ -1,0 +1,45 @@
+# Action library for rig 'gstbone'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: gstbone
+source: godot-rigs/examples/test-poses/gstbone.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  slide:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: slide
+      pose:
+        forearm_L: -10
+        head: 2
+      ease: hold
+  bob:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: bob
+      pose:
+        head: 3
+        torso: 2
+      ease: hold
+  step:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: step
+      pose:
+        thigh_R: 10
+        thigh_L: -10
+        shin_R: -8
+        shin_L: 8
+      ease: hold

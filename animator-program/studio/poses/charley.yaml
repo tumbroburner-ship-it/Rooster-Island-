@@ -1,0 +1,46 @@
+# Action library for rig 'charley'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: charley
+source: godot-rigs/examples/test-poses/charley.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  bend_R:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: bend_R
+      pose:
+        body_upper: -6
+        head: -4
+        tail_fin: 5
+      ease: hold
+  bend_L:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: bend_L
+      pose:
+        body_upper: 6
+        head: 4
+        tail_fin: -5
+      ease: hold
+  fin_wave:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: fin_wave
+      pose:
+        fin_pec_R: 25
+        fin_pec_L: -25
+        body_upper: -3
+      ease: hold

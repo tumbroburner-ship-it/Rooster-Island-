@@ -1,0 +1,32 @@
+scene: 1
+heading: INT. SAMPLE STAGE - DAY
+location: sample-stage
+source: screenplay.fountain
+shots:
+- id: '1.1'
+  framing: two-shot
+  duration: 4.0
+  location: sample-stage
+  characters:
+  - name: Dig
+    rig: dig
+    placement: left
+    action: raise
+  - name: Iau
+    rig: iau
+    placement: right
+    action: fold
+  dialogue:
+  - id: 1.1.d1
+    character: Dig
+    parenthetical: null
+    line: This is a sample line, not canon.
+    voice_only: false
+    audio: null
+  - id: 1.1.d2
+    character: Iau
+    parenthetical: fold
+    line: Sample reply, also not canon.
+    voice_only: false
+    audio: null
+unresolved: []

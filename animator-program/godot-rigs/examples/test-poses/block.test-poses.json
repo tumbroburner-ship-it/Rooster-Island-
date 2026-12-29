@@ -1,0 +1,103 @@
+{
+ "rig": "block",
+ "fps": 24,
+ "keys": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.6,
+   "name": "sway",
+   "pose": {
+    "forearm_R": 15,
+    "forearm_L": -15,
+    "head": 3
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "sway",
+   "pose": {
+    "forearm_R": 15,
+    "forearm_L": -15,
+    "head": 3
+   }
+  },
+  {
+   "t": 1.8,
+   "pose": {}
+  },
+  {
+   "t": 2.4,
+   "name": "uncross_R",
+   "pose": {
+    "upperarm_R": -25,
+    "forearm_R": 40
+   }
+  },
+  {
+   "t": 3.0,
+   "name": "uncross_R",
+   "pose": {
+    "upperarm_R": -25,
+    "forearm_R": 40
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {}
+  },
+  {
+   "t": 4.2,
+   "name": "uncross_L",
+   "pose": {
+    "upperarm_L": 25,
+    "forearm_L": -40
+   }
+  },
+  {
+   "t": 4.8,
+   "name": "uncross_L",
+   "pose": {
+    "upperarm_L": 25,
+    "forearm_L": -40
+   }
+  },
+  {
+   "t": 5.4,
+   "pose": {}
+  },
+  {
+   "t": 6.0,
+   "name": "crouch",
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 6.6,
+   "name": "crouch",
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 7.2,
+   "pose": {}
+  }
+ ],
+ "duration": 7.8
+}

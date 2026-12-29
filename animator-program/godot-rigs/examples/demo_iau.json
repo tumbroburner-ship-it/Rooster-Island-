@@ -1,0 +1,82 @@
+{
+ "rig": "iau",
+ "fps": 24,
+ "placeholder": true,
+ "follow_through": {
+  "lag": 0.06
+ },
+ "keys": [
+  {
+   "t": 0,
+   "pose": {}
+  },
+  {
+   "t": 0.8,
+   "pose": {
+    "forearm_R": 100,
+    "hand_R": 15,
+    "forearm_L": -100,
+    "hand_L": -15
+   }
+  },
+  {
+   "t": 1.4,
+   "pose": {
+    "forearm_R": 100,
+    "hand_R": 15,
+    "forearm_L": -100,
+    "hand_L": -15
+   }
+  },
+  {
+   "t": 2.2,
+   "pose": {}
+  },
+  {
+   "t": 3,
+   "pose": {
+    "upperarm_R": -60,
+    "forearm_R": -10,
+    "upperarm_L": 60,
+    "forearm_L": 10
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {
+    "upperarm_R": -60,
+    "forearm_R": -10,
+    "upperarm_L": 60,
+    "forearm_L": 10
+   }
+  },
+  {
+   "t": 4.4,
+   "pose": {}
+  },
+  {
+   "t": 5.2,
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 6,
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  }
+ ]
+}

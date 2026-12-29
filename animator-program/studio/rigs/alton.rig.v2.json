@@ -1,0 +1,471 @@
+{
+ "character": "Toaster Alton",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/toaster-alton-card-v3-CANDIDATE.webp (pork pie + tie, no suit - the corrected spec)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  350,
+  480
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "horns",
+   "tie",
+   "hat"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     252,
+     345
+    ],
+    [
+     185,
+     462
+    ],
+    [
+     178,
+     552
+    ],
+    [
+     182,
+     588
+    ]
+   ],
+   "radii": [
+    44,
+    36
+   ],
+   "overlap_px": {
+    "upperarm_R": 493,
+    "forearm_R": 2578,
+    "hand_R": 1280
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     428,
+     322
+    ],
+    [
+     512,
+     292
+    ],
+    [
+     528,
+     232
+    ],
+    [
+     532,
+     200
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_L": 258,
+    "forearm_L": 1954,
+    "hand_L": 1098
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     272,
+     512
+    ],
+    [
+     268,
+     598
+    ],
+    [
+     264,
+     682
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 541
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     390,
+     512
+    ],
+    [
+     394,
+     598
+    ],
+    [
+     400,
+     682
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1822
+   }
+  }
+ },
+ "neck_skirt_px": 1725,
+ "completion_px": 13215,
+ "gate1": {
+  "part_pixels_sum": 153595,
+  "missed_silhouette_px": 0,
+  "coverage_px": 143334,
+  "silhouette_px": 143334,
+  "flat_diff_px": 704,
+  "flat_diff_gt8_px": 555,
+  "flat_max_diff": 60
+ },
+ "notes": [
+  "Wardrobe lock: pork-pie hat + tie ONLY, no suit/shirt - the v3 CANDIDATE card matches the corrected spec. Card approval status is Ryan's to confirm (filename still says CANDIDATE); the rig is built so it is ready the moment he rules.",
+  "His left arm rests RAISED (hoof up, performing pose); the chain follows the raised path."
+ ],
+ "parts": {
+  "torso": {
+   "file": "alton-parts-v2/torso.png",
+   "bbox_master": [
+    171,
+    322,
+    534,
+    536
+   ],
+   "pivot_master": [
+    350,
+    480
+   ],
+   "pivot_part": [
+    179,
+    158
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 22879
+  },
+  "thigh_R": {
+   "file": "alton-parts-v2/thigh_R.png",
+   "bbox_master": [
+    258,
+    496,
+    335,
+    602
+   ],
+   "pivot_master": [
+    272,
+    512
+   ],
+   "pivot_part": [
+    14,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 3873
+  },
+  "thigh_L": {
+   "file": "alton-parts-v2/thigh_L.png",
+   "bbox_master": [
+    327,
+    496,
+    426,
+    605
+   ],
+   "pivot_master": [
+    390,
+    512
+   ],
+   "pivot_part": [
+    63,
+    16
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 6687
+  },
+  "shin_R": {
+   "file": "alton-parts-v2/shin_R.png",
+   "bbox_master": [
+    177,
+    558,
+    295,
+    714
+   ],
+   "pivot_master": [
+    268,
+    598
+   ],
+   "pivot_part": [
+    91,
+    40
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 6015
+  },
+  "shin_L": {
+   "file": "alton-parts-v2/shin_L.png",
+   "bbox_master": [
+    355,
+    558,
+    461,
+    705
+   ],
+   "pivot_master": [
+    394,
+    598
+   ],
+   "pivot_part": [
+    39,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 6738
+  },
+  "upperarm_R": {
+   "file": "alton-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    152,
+    316,
+    285,
+    492
+   ],
+   "pivot_master": [
+    252,
+    345
+   ],
+   "pivot_part": [
+    100,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 12409
+  },
+  "forearm_R": {
+   "file": "alton-parts-v2/forearm_R.png",
+   "bbox_master": [
+    141,
+    414,
+    273,
+    555
+   ],
+   "pivot_master": [
+    185,
+    462
+   ],
+   "pivot_part": [
+    44,
+    48
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 8578
+  },
+  "hand_R": {
+   "file": "alton-parts-v2/hand_R.png",
+   "bbox_master": [
+    149,
+    512,
+    270,
+    616
+   ],
+   "pivot_master": [
+    178,
+    552
+   ],
+   "pivot_part": [
+    29,
+    40
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 3085
+  },
+  "upperarm_L": {
+   "file": "alton-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    396,
+    277,
+    556,
+    425
+   ],
+   "pivot_master": [
+    428,
+    322
+   ],
+   "pivot_part": [
+    32,
+    45
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 11326
+  },
+  "forearm_L": {
+   "file": "alton-parts-v2/forearm_L.png",
+   "bbox_master": [
+    482,
+    226,
+    579,
+    339
+   ],
+   "pivot_master": [
+    512,
+    292
+   ],
+   "pivot_part": [
+    30,
+    66
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 5900
+  },
+  "hand_L": {
+   "file": "alton-parts-v2/hand_L.png",
+   "bbox_master": [
+    503,
+    207,
+    568,
+    271
+   ],
+   "pivot_master": [
+    528,
+    232
+   ],
+   "pivot_part": [
+    25,
+    25
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 2133
+  },
+  "head": {
+   "file": "alton-parts-v2/head.png",
+   "bbox_master": [
+    183,
+    65,
+    488,
+    349
+   ],
+   "pivot_master": [
+    330,
+    322
+   ],
+   "pivot_part": [
+    147,
+    257
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 38792
+  },
+  "horns": {
+   "file": "alton-parts-v2/horns.png",
+   "bbox_master": [
+    173,
+    16,
+    489,
+    145
+   ],
+   "pivot_master": [
+    330,
+    322
+   ],
+   "pivot_part": [
+    157,
+    306
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 31,
+   "pixels": 1297
+  },
+  "hat": {
+   "file": "alton-parts-v2/hat.png",
+   "bbox_master": [
+    173,
+    19,
+    489,
+    155
+   ],
+   "pivot_master": [
+    330,
+    322
+   ],
+   "pivot_part": [
+    157,
+    303
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 34,
+   "pixels": 21940
+  },
+  "tie": {
+   "file": "alton-parts-v2/tie.png",
+   "bbox_master": [
+    261,
+    256,
+    345,
+    466
+   ],
+   "pivot_master": [
+    330,
+    322
+   ],
+   "pivot_part": [
+    69,
+    66
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 32,
+   "pixels": 1943
+  }
+ }
+}

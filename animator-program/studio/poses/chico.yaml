@@ -1,0 +1,50 @@
+# Action library for rig 'chico'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: chico
+source: godot-rigs/examples/test-poses/chico.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  jab_R:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: jab_R
+      pose:
+        upperarm_R: -18
+        forearm_R: 55
+        hand_R: 10
+      ease: hold
+  guard:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: guard
+      pose:
+        forearm_R: 70
+        forearm_L: -70
+        head: 3
+      ease: hold
+  crouch:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: crouch
+      pose:
+        thigh_R: 16
+        shin_R: -24
+        thigh_L: -16
+        shin_L: 24
+        torso: 4
+        head: -3
+        __dy: 14
+      ease: hold

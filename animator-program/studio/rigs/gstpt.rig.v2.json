@@ -1,0 +1,450 @@
+{
+ "character": "Gold Stars - Trumpet",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/goldstars-trumpet-card-v1-CANDIDATE.webp (CANDIDATE card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  350,
+  470
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "prop",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "tie"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     255,
+     318
+    ],
+    [
+     252,
+     405
+    ],
+    [
+     365,
+     362
+    ],
+    [
+     415,
+     362
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_R": 359,
+    "forearm_R": 1175,
+    "hand_R": 3954
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     405,
+     315
+    ],
+    [
+     445,
+     345
+    ],
+    [
+     462,
+     342
+    ],
+    [
+     478,
+     342
+    ]
+   ],
+   "radii": [
+    40,
+    30
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 482,
+    "hand_L": 362
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     270,
+     525
+    ],
+    [
+     270,
+     620
+    ],
+    [
+     270,
+     710
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 468
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     385,
+     525
+    ],
+    [
+     385,
+     620
+    ],
+    [
+     385,
+     710
+    ]
+   ],
+   "radii": [
+    36
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1312
+   }
+  }
+ },
+ "neck_skirt_px": 549,
+ "completion_px": 8109,
+ "gate1": {
+  "part_pixels_sum": 172052,
+  "missed_silhouette_px": 0,
+  "coverage_px": 167041,
+  "silhouette_px": 167041,
+  "flat_diff_px": 188,
+  "flat_diff_gt8_px": 150,
+  "flat_max_diff": 59
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The trumpet is a PROP (excluded); both hands grip at the valve cluster. Ram skeleton unit 3 of 3.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character."
+ ],
+ "parts": {
+  "torso": {
+   "file": "gstpt-parts-v2/torso.png",
+   "bbox_master": [
+    171,
+    282,
+    529,
+    519
+   ],
+   "pivot_master": [
+    350,
+    470
+   ],
+   "pivot_part": [
+    179,
+    188
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 20057
+  },
+  "thigh_R": {
+   "file": "gstpt-parts-v2/thigh_R.png",
+   "bbox_master": [
+    192,
+    511,
+    322,
+    625
+   ],
+   "pivot_master": [
+    270,
+    525
+   ],
+   "pivot_part": [
+    78,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 8145
+  },
+  "thigh_L": {
+   "file": "gstpt-parts-v2/thigh_L.png",
+   "bbox_master": [
+    314,
+    511,
+    417,
+    625
+   ],
+   "pivot_master": [
+    385,
+    525
+   ],
+   "pivot_part": [
+    71,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 7585
+  },
+  "shin_R": {
+   "file": "gstpt-parts-v2/shin_R.png",
+   "bbox_master": [
+    155,
+    581,
+    271,
+    714
+   ],
+   "pivot_master": [
+    270,
+    620
+   ],
+   "pivot_part": [
+    115,
+    39
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5282
+  },
+  "shin_L": {
+   "file": "gstpt-parts-v2/shin_L.png",
+   "bbox_master": [
+    346,
+    580,
+    451,
+    702
+   ],
+   "pivot_master": [
+    385,
+    620
+   ],
+   "pivot_part": [
+    39,
+    40
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5825
+  },
+  "upperarm_R": {
+   "file": "gstpt-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    169,
+    286,
+    317,
+    425
+   ],
+   "pivot_master": [
+    255,
+    318
+   ],
+   "pivot_part": [
+    86,
+    32
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 7260
+  },
+  "forearm_R": {
+   "file": "gstpt-parts-v2/forearm_R.png",
+   "bbox_master": [
+    208,
+    316,
+    378,
+    425
+   ],
+   "pivot_master": [
+    252,
+    405
+   ],
+   "pivot_part": [
+    44,
+    89
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 7833
+  },
+  "hand_R": {
+   "file": "gstpt-parts-v2/hand_R.png",
+   "bbox_master": [
+    331,
+    316,
+    399,
+    415
+   ],
+   "pivot_master": [
+    365,
+    362
+   ],
+   "pivot_part": [
+    34,
+    46
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 3954
+  },
+  "upperarm_L": {
+   "file": "gstpt-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    326,
+    286,
+    377,
+    324
+   ],
+   "pivot_master": [
+    405,
+    315
+   ],
+   "pivot_part": [
+    79,
+    29
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 1087
+  },
+  "forearm_L": {
+   "file": "gstpt-parts-v2/forearm_L.png",
+   "bbox_master": [
+    367,
+    286,
+    399,
+    324
+   ],
+   "pivot_master": [
+    445,
+    345
+   ],
+   "pivot_part": [
+    78,
+    59
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 482
+  },
+  "hand_L": {
+   "file": "gstpt-parts-v2/hand_L.png",
+   "bbox_master": [
+    358,
+    286,
+    393,
+    324
+   ],
+   "pivot_master": [
+    462,
+    342
+   ],
+   "pivot_part": [
+    104,
+    56
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 362
+  },
+  "head": {
+   "file": "gstpt-parts-v2/head.png",
+   "bbox_master": [
+    96,
+    16,
+    505,
+    309
+   ],
+   "pivot_master": [
+    280,
+    282
+   ],
+   "pivot_part": [
+    184,
+    266
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 74295
+  },
+  "tie": {
+   "file": "gstpt-parts-v2/tie.png",
+   "bbox_master": [
+    236,
+    276,
+    295,
+    445
+   ],
+   "pivot_master": [
+    280,
+    330
+   ],
+   "pivot_part": [
+    44,
+    54
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 32,
+   "pixels": 8211
+  },
+  "prop": {
+   "file": "gstpt-parts-v2/prop.png",
+   "bbox_master": [
+    391,
+    189,
+    624,
+    430
+   ],
+   "pivot_master": [
+    350,
+    470
+   ],
+   "pivot_part": [
+    -41,
+    281
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 21674
+  }
+ }
+}

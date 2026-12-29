@@ -1,0 +1,15 @@
+; Rooster Island Godot rig animator (Godot 4.x, GDScript)
+config_version=5
+
+[application]
+config/name="Rooster Island Rig Animator"
+config/description="Loads rig v2 cutout manifests and renders keyed pose animation to PNG frames."
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+viewport/transparent_background=true

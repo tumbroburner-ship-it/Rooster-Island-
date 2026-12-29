@@ -1,0 +1,13 @@
+# Known locations. A scene heading or a [[location: ...]] note must match
+# one of these ids (or an alias). Unknown locations are reported; the
+# pipeline does not invent a set.
+#
+# Add a real location here when its background plate is ready, and drop
+# the plate in studio/backgrounds/.
+
+locations:
+  sample-stage:
+    label: Sample stage (SAMPLE — not canon)
+    aliases: [SAMPLE STAGE, SAMPLE-STAGE, INT. SAMPLE STAGE - DAY, INT. SAMPLE STAGE]
+    background_color: "#d9c7a3"
+    background: null

@@ -1,0 +1,45 @@
+# Action library for rig 'brine'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: brine
+source: godot-rigs/examples/test-poses/brine.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  fold:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: fold
+      pose:
+        forearm_R: 95
+        forearm_L: -95
+      ease: hold
+  raise:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: raise
+      pose:
+        upperarm_R: -55
+        forearm_R: -48
+        upperarm_L: 55
+        forearm_L: 48
+      ease: hold
+  beak_open:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: beak_open
+      pose:
+        beak_lower: -12
+        head: -3
+      ease: hold

@@ -1,0 +1,85 @@
+{
+ "rig": "chico",
+ "fps": 24,
+ "keys": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.6,
+   "name": "jab_R",
+   "pose": {
+    "upperarm_R": -18,
+    "forearm_R": 55,
+    "hand_R": 10
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "jab_R",
+   "pose": {
+    "upperarm_R": -18,
+    "forearm_R": 55,
+    "hand_R": 10
+   }
+  },
+  {
+   "t": 1.8,
+   "pose": {}
+  },
+  {
+   "t": 2.4,
+   "name": "guard",
+   "pose": {
+    "forearm_R": 70,
+    "forearm_L": -70,
+    "head": 3
+   }
+  },
+  {
+   "t": 3.0,
+   "name": "guard",
+   "pose": {
+    "forearm_R": 70,
+    "forearm_L": -70,
+    "head": 3
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {}
+  },
+  {
+   "t": 4.2,
+   "name": "crouch",
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 4.8,
+   "name": "crouch",
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 5.4,
+   "pose": {}
+  }
+ ],
+ "duration": 6.0
+}
