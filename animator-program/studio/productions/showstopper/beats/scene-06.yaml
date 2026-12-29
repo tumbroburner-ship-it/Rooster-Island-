@@ -1,0 +1,72 @@
+# Beat sheet for scene 6: STAGE UNSPECIFIED S5
+# Edit this file. Re-running beats keeps your changes.
+# Shots, characters, placement, actions, dialogue, timing.
+
+scene: 6
+heading: STAGE UNSPECIFIED S5
+location: stage-unspecified-s5
+source: screenplay.fountain
+shots:
+- id: '6.1'
+  framing: open
+  duration: 1.0
+  location: STAGE UNSPECIFIED S5
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: chant
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: chant
+  - name: RED
+    rig: yni
+    placement: open
+    action: chant
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: chant
+  dialogue: []
+  notes:
+    provisional_duration: 1.0 is a PROVISIONAL placeholder until the medley MP3 on Jan 25
+    framing: open
+    stage: UNSPECIFIED
+    formation: Shoulder to shoulder
+    performance: chant, wave and arms-wide accents, freeze on the final hit to fade
+    instruments: unspecified
+    camera: freeze on the final hit to fade
+    placement: open
+unresolved:
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S5' (slug 'stage-unspecified-s5'). Add it to
+    studio/locations.yaml.
+  scene: 6
+  shot: '6.1'
+  source: STAGE UNSPECIFIED S5
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S5'
+  scene: 6
+  shot: '6.1'
+  source: '[[location: STAGE UNSPECIFIED S5]]'
+- kind: action
+  message: 'unknown action ''chant'' for BLUE (rig yni). Known: crouch, fold, raise, rest'
+  scene: 6
+  shot: '6.1'
+  source: '[[action: BLUE chant]]'
+- kind: action
+  message: 'unknown action ''chant'' for GREEN (rig yni). Known: crouch, fold, raise, rest'
+  scene: 6
+  shot: '6.1'
+  source: '[[action: GREEN chant]]'
+- kind: action
+  message: 'unknown action ''chant'' for RED (rig yni). Known: crouch, fold, raise, rest'
+  scene: 6
+  shot: '6.1'
+  source: '[[action: RED chant]]'
+- kind: action
+  message: 'unknown action ''chant'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 6
+  shot: '6.1'
+  source: '[[action: YELLOW chant]]'

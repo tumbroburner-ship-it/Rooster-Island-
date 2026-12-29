@@ -1,0 +1,193 @@
+Title: Showstopper Medley
+Credit: content draft
+Author: Rooster Island studio
+Draft date: 2026-12-29
+Notes: Content draft from the production-agent notes in NOTES.md. Singers are named by shirt color. Section timings are provisional placeholders until the medley MP3 arrives Jan 25. Direction the pipeline cannot express is kept in Fountain boneyard comments so parsing stays intact. Parseable action lines name only the four singers, because instrument words such as bass, drums, guitar, trumpet, and harmony match other cast aliases.
+
+# S0 Overture
+
+.SHOWSTAGE-02
+
+[[shot: palms]]
+[[location: SHOWSTAGE-02]]
+[[duration: 1]]
+[[place: BLUE open]]
+[[place: GREEN open]]
+[[place: RED open]]
+[[place: YELLOW open]]
+[[action: BLUE sing]]
+[[action: GREEN sing]]
+[[action: RED sing]]
+[[action: YELLOW sing]]
+
+/*
+OPEN / PIPELINE-UNSUPPORTED — S0
+framing: palms framing
+stage: SHOWSTAGE-02
+cast: BLUE, GREEN, RED, YELLOW at mics
+instruments: at rest (which instruments, and who holds them, unspecified)
+performance: Sing ×4; arms wide on the chant hits
+camera: pushes in through the palms
+duration: 1s is a PROVISIONAL placeholder
+time of day / INT vs EXT: unspecified
+placement: open — four-person slots are not in the camera kit
+*/
+
+BLUE, GREEN, RED, and YELLOW are at the mics. Instruments at rest.
+
+# S1 A Love Note
+
+.SHOWSTAGE-01
+
+[[shot: open]]
+[[location: SHOWSTAGE-01]]
+[[duration: 1]]
+[[place: BLUE open]]
+[[place: GREEN open]]
+[[place: RED open]]
+[[place: YELLOW open]]
+[[action: BLUE open]]
+[[action: GREEN rhodes]]
+[[action: RED open]]
+[[action: YELLOW ukulele]]
+
+/*
+OPEN / PIPELINE-UNSUPPORTED — S1
+framing: not named; camera is Hold, slow push-in, deep push on the swell
+stage: SHOWSTAGE-01
+lead: OPEN — still unruled, not guessed; lead is front-center
+flanks: on harmony (which colors, open while lead is unruled)
+GREEN: at the Rhodes
+YELLOW: doubles on ukulele
+BLUE and RED: lead vs flank, and instruments, unspecified
+duration: 1s is a PROVISIONAL placeholder
+time of day / INT vs EXT: unspecified
+placement: open — lead front-center is named, singer unruled
+*/
+
+BLUE, GREEN, RED, and YELLOW are on SHOWSTAGE-01. Lead is front-center and still unruled. GREEN at the Rhodes. YELLOW doubles on ukulele.
+
+# S2 Haole Tourist
+
+.STAGE UNSPECIFIED S2
+
+[[shot: open]]
+[[location: STAGE UNSPECIFIED S2]]
+[[duration: 1]]
+[[place: BLUE open]]
+[[place: GREEN open]]
+[[place: RED open]]
+[[place: YELLOW open]]
+[[action: BLUE bass]]
+[[action: GREEN groove]]
+[[action: RED drums/tambourine]]
+[[action: YELLOW groove]]
+
+/*
+OPEN / PIPELINE-UNSUPPORTED — S2
+framing: not named; camera pans right, then holds
+stage: UNSPECIFIED
+performance: Full band groove; step-forward struts; sing on "upside down puddle."
+BLUE: bass
+RED: drums, and RED on tambourine offbeats — both kept open
+GREEN and YELLOW instruments: unspecified
+duration: 1s is a PROVISIONAL placeholder
+time of day / INT vs EXT: unspecified
+placement: open
+*/
+
+BLUE, GREEN, RED, and YELLOW play the full band groove. BLUE carries it with RED. RED on tambourine offbeats. Step-forward struts. They sing on "upside down puddle."
+
+# S3 What Is Time
+
+.SHOWSTAGE-02
+
+[[shot: open]]
+[[location: SHOWSTAGE-02]]
+[[duration: 1]]
+[[place: BLUE open]]
+[[place: GREEN open]]
+[[place: RED open]]
+[[place: YELLOW open]]
+[[action: BLUE sing/sing-alt]]
+[[action: GREEN sing/sing-alt]]
+[[action: RED sing/sing-alt]]
+[[action: YELLOW guitar]]
+
+/*
+OPEN / PIPELINE-UNSUPPORTED — S3
+framing: not named; camera is a slow shallow push-in
+stage: SHOWSTAGE-02
+formation: softer formation
+performance: Sing/sing-alt sway — sing vs sing-alt kept open
+Rhodes: feature (who plays it, unspecified)
+YELLOW: sparse guitar
+BLUE, GREEN, RED instruments: unspecified
+duration: 1s is a PROVISIONAL placeholder
+time of day / INT vs EXT: unspecified
+placement: open
+*/
+
+BLUE, GREEN, RED, and YELLOW take a softer formation. Rhodes feature. Sing/sing-alt sway. Sparse YELLOW.
+
+# S4 Shipwreck'd
+
+.STAGE UNSPECIFIED S4
+
+[[shot: open]]
+[[location: STAGE UNSPECIFIED S4]]
+[[duration: 1]]
+[[place: BLUE open]]
+[[place: GREEN open]]
+[[place: RED open]]
+[[place: YELLOW open]]
+[[action: BLUE sing]]
+[[action: GREEN trumpet]]
+[[action: RED full-energy]]
+[[action: YELLOW sing]]
+
+/*
+OPEN / PIPELINE-UNSUPPORTED — S4
+framing: not named; camera is a deep push-in to a wide hold at the peak
+stage: UNSPECIFIED
+formation: biggest formation, everybody playing
+performance: Arms wide on the build; RED full energy; sing ×4 stacked
+GREEN: trumpet stabs on "The sea saw and checked move,"
+BLUE, RED, YELLOW instruments: unspecified
+duration: 1s is a PROVISIONAL placeholder
+time of day / INT vs EXT: unspecified
+placement: open
+*/
+
+BLUE, GREEN, RED, and YELLOW take the biggest formation. Everybody playing. Arms wide on the build. GREEN stabs on "The sea saw and checked move," RED full energy. Sing ×4 stacked.
+
+# S5 Finale
+
+.STAGE UNSPECIFIED S5
+
+[[shot: open]]
+[[location: STAGE UNSPECIFIED S5]]
+[[duration: 1]]
+[[place: BLUE open]]
+[[place: GREEN open]]
+[[place: RED open]]
+[[place: YELLOW open]]
+[[action: BLUE chant]]
+[[action: GREEN chant]]
+[[action: RED chant]]
+[[action: YELLOW chant]]
+
+/*
+OPEN / PIPELINE-UNSUPPORTED — S5
+framing: not named
+stage: UNSPECIFIED
+formation: shoulder to shoulder
+performance: chant, wave and arms-wide accents, freeze on the final hit to fade
+instruments: unspecified
+camera: freeze on the final hit to fade
+duration: 1s is a PROVISIONAL placeholder
+time of day / INT vs EXT: unspecified
+placement: open
+*/
+
+BLUE, GREEN, RED, and YELLOW stand shoulder to shoulder. Chant, wave and arms-wide accents, freeze on the final hit to fade.

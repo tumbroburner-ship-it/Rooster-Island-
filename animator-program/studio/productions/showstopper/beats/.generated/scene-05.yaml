@@ -1,0 +1,60 @@
+scene: 5
+heading: STAGE UNSPECIFIED S4
+location: stage-unspecified-s4
+source: screenplay.fountain
+shots:
+- id: '5.1'
+  framing: open
+  duration: 1.0
+  location: STAGE UNSPECIFIED S4
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: sing
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: trumpet
+  - name: RED
+    rig: yni
+    placement: open
+    action: full-energy
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: sing
+  dialogue: []
+unresolved:
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S4' (slug 'stage-unspecified-s4'). Add it to
+    studio/locations.yaml.
+  scene: 5
+  shot: '5.1'
+  source: STAGE UNSPECIFIED S4
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S4'
+  scene: 5
+  shot: '5.1'
+  source: '[[location: STAGE UNSPECIFIED S4]]'
+- kind: action
+  message: 'unknown action ''sing'' for BLUE (rig yni). Known: crouch, fold, raise, rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: BLUE sing]]'
+- kind: action
+  message: 'unknown action ''trumpet'' for GREEN (rig yni). Known: crouch, fold, raise, rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: GREEN trumpet]]'
+- kind: action
+  message: 'unknown action ''full-energy'' for RED (rig yni). Known: crouch, fold, raise,
+    rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: RED full-energy]]'
+- kind: action
+  message: 'unknown action ''sing'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: YELLOW sing]]'

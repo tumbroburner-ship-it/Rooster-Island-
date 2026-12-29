@@ -58,6 +58,30 @@ characters:
     shared: true
     aliases: [KAINOA]
     notes: YNI Guy; rides the shared mongoose rig.
+  BLUE:
+    display: BLUE
+    rig: yni
+    shared: true
+    aliases: [BLUE]
+    notes: YNI Guy by shirt color; rides the shared mongoose rig. Named Guy mapping is the director's open call.
+  GREEN:
+    display: GREEN
+    rig: yni
+    shared: true
+    aliases: [GREEN]
+    notes: YNI Guy by shirt color; rides the shared mongoose rig. Named Guy mapping is the director's open call.
+  RED:
+    display: RED
+    rig: yni
+    shared: true
+    aliases: [RED]
+    notes: YNI Guy by shirt color; rides the shared mongoose rig. Named Guy mapping is the director's open call.
+  YELLOW:
+    display: YELLOW
+    rig: yni
+    shared: true
+    aliases: [YELLOW]
+    notes: YNI Guy by shirt color; rides the shared mongoose rig. Named Guy mapping is the director's open call.
   Manx:
     display: The Great Manx
     rig: manx

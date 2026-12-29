@@ -1,0 +1,73 @@
+# Beat sheet for scene 2: SHOWSTAGE-01
+# Edit this file. Re-running beats keeps your changes.
+# Shots, characters, placement, actions, dialogue, timing.
+
+scene: 2
+heading: SHOWSTAGE-01
+location: showstage-01
+source: screenplay.fountain
+shots:
+- id: '2.1'
+  framing: open
+  duration: 1.0
+  location: SHOWSTAGE-01
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: open
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: rhodes
+  - name: RED
+    rig: yni
+    placement: open
+    action: open
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: ukulele
+  dialogue: []
+  notes:
+    provisional_duration: 1.0 is a PROVISIONAL placeholder until the medley MP3 on Jan 25
+    framing: open
+    stage: SHOWSTAGE-01
+    lead: OPEN — still unruled, not guessed; lead is front-center
+    flanks: on harmony; which colors stay open while lead is unruled
+    GREEN: at the Rhodes
+    YELLOW: doubles on ukulele
+    BLUE_and_RED: lead vs flank, and instruments, unspecified
+    camera: Hold, slow push-in, deep push on the swell
+    placement: open
+unresolved:
+- kind: location
+  message: unknown location 'SHOWSTAGE-01' (slug 'showstage-01'). Add it to studio/locations.yaml.
+  scene: 2
+  shot: '2.1'
+  source: SHOWSTAGE-01
+- kind: location
+  message: unknown location 'SHOWSTAGE-01'
+  scene: 2
+  shot: '2.1'
+  source: '[[location: SHOWSTAGE-01]]'
+- kind: action
+  message: 'unknown action ''open'' for BLUE (rig yni). Known: crouch, fold, raise, rest'
+  scene: 2
+  shot: '2.1'
+  source: '[[action: BLUE open]]'
+- kind: action
+  message: 'unknown action ''rhodes'' for GREEN (rig yni). Known: crouch, fold, raise, rest'
+  scene: 2
+  shot: '2.1'
+  source: '[[action: GREEN rhodes]]'
+- kind: action
+  message: 'unknown action ''open'' for RED (rig yni). Known: crouch, fold, raise, rest'
+  scene: 2
+  shot: '2.1'
+  source: '[[action: RED open]]'
+- kind: action
+  message: 'unknown action ''ukulele'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 2
+  shot: '2.1'
+  source: '[[action: YELLOW ukulele]]'

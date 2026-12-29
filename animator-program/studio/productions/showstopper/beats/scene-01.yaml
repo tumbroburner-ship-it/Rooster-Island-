@@ -1,0 +1,71 @@
+# Beat sheet for scene 1: SHOWSTAGE-02
+# Edit this file. Re-running beats keeps your changes.
+# Shots, characters, placement, actions, dialogue, timing.
+
+scene: 1
+heading: SHOWSTAGE-02
+location: showstage-02
+source: screenplay.fountain
+shots:
+- id: '1.1'
+  framing: palms
+  duration: 1.0
+  location: SHOWSTAGE-02
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: sing
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: sing
+  - name: RED
+    rig: yni
+    placement: open
+    action: sing
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: sing
+  dialogue: []
+  notes:
+    provisional_duration: 1.0 is a PROVISIONAL placeholder until the medley MP3 on Jan 25
+    framing: palms framing
+    stage: SHOWSTAGE-02
+    cast: All four at mics
+    instruments: at rest; which instruments, and who holds them, unspecified
+    performance: Sing ×4; arms wide on the chant hits
+    camera: pushes in through the palms
+    placement: open
+unresolved:
+- kind: location
+  message: unknown location 'SHOWSTAGE-02' (slug 'showstage-02'). Add it to studio/locations.yaml.
+  scene: 1
+  shot: '1.1'
+  source: SHOWSTAGE-02
+- kind: location
+  message: unknown location 'SHOWSTAGE-02'
+  scene: 1
+  shot: '1.1'
+  source: '[[location: SHOWSTAGE-02]]'
+- kind: action
+  message: 'unknown action ''sing'' for BLUE (rig yni). Known: crouch, fold, raise, rest'
+  scene: 1
+  shot: '1.1'
+  source: '[[action: BLUE sing]]'
+- kind: action
+  message: 'unknown action ''sing'' for GREEN (rig yni). Known: crouch, fold, raise, rest'
+  scene: 1
+  shot: '1.1'
+  source: '[[action: GREEN sing]]'
+- kind: action
+  message: 'unknown action ''sing'' for RED (rig yni). Known: crouch, fold, raise, rest'
+  scene: 1
+  shot: '1.1'
+  source: '[[action: RED sing]]'
+- kind: action
+  message: 'unknown action ''sing'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 1
+  shot: '1.1'
+  source: '[[action: YELLOW sing]]'
