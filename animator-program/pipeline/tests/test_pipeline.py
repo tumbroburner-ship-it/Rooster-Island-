@@ -183,7 +183,12 @@ class CompileTests(unittest.TestCase):
 class StudioLayoutTests(unittest.TestCase):
     def test_default_paths_exist(self):
         self.assertTrue(RIGS_DIR.is_dir())
-        self.assertEqual(len(list(RIGS_DIR.glob("*.rig.v2.json"))), 30)
+        self.assertEqual(len(list(RIGS_DIR.glob("*.rig.v2.json"))), 34)
+        self.assertTrue((RIGS_DIR / "yni.rig.v2.json").exists())
+        self.assertTrue((RIGS_DIR / "yni-blue-parts-v2" / "head_sing.png").exists())
+        cast = load_cast()
+        self.assertEqual(cast.lookup("BLUE").rig, "yni-blue")
+        self.assertEqual(cast.lookup("YELLOW").rig, "yni-yellow")
         self.assertTrue((POSES_DIR / "dig.yaml").exists())
         self.assertTrue((PRODUCTIONS_DIR / "sample-not-canon" / "screenplay.fountain").exists())
         cast = load_cast()

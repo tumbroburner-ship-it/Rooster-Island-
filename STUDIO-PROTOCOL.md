@@ -90,7 +90,7 @@ Each handoff is a DONE line plus the files in the production folder. The next ag
 
 - Creative substance is Ryan's: story, lyrics, canon, boards, and rulings. Work only from his approved material and direction. Never invent story, canon, or character designs. Drafted poses and generated motion are candidates until Ryan approves them.
 - Medium Rare is never depicted. Show the booth, the vinyl, or the radio, never the DJ.
-- GPU work needs Ryan's approval before the pod starts. GPU integration of rigged layouts also needs the audit gate: compositing and layer order checked first. Do not run it on unaudited code. `ri.py runpod` defaults to dry-run and requires `--approve` to execute.
+- GPU work needs Ryan's approval before the pod starts. GPU integration of rigged layouts also needs the audit gate: compositing and layer order checked first. Do not run it on unaudited code. `ri.py runpod` defaults to dry-run and requires `--approve` to execute. The runner uses Runpod REST API v2, terminates the pod it created, and never touches other pods on the account.
 - Save everything in the project folders. Never use `/tmp` or another scratch folder for inputs, intermediates, or outputs.
 - License filter: MIT, Apache, BSD, or otherwise commercially clean. Non-commercial weights stay out of the production path. GPL tools may be run as separate applications, not copied into studio code.
 - No secrets in the public repo. Runpod credentials come only from the environment.

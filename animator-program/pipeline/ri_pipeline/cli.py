@@ -272,7 +272,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p_anim = sub.add_parser("animate", help="compile and render picture with camera, formations, variants")
     p_anim.add_argument("production")
-    p_anim.add_argument("--placeholder", action="store_true", default=True)
+    p_anim.add_argument("--placeholder", action="store_true", default=False)
     p_anim.add_argument("--no-placeholder", action="store_true")
     p_anim.add_argument("--draft", action="store_true")
 
@@ -304,7 +304,7 @@ def main(argv: list[str] | None = None) -> int:
     p_rp.add_argument("--approve", action="store_true", help="explicit approval for this run")
     p_rp.add_argument("--backend", default="mock", choices=["mock", "local", "runpod"])
     p_rp.add_argument("--max-minutes", type=float, default=30.0)
-    p_rp.add_argument("--max-usd", type=float, default=2.0)
+    p_rp.add_argument("--max-usd", type=float, default=1.0)
     p_rp.add_argument("--usd-per-hour", type=float, default=0.4)
 
     args = parser.parse_args(argv)
@@ -319,7 +319,10 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_beats(production)
     if args.cmd == "compile":
         return cmd_compile(production, draft=args.draft)
-    placeholder = not getattr(args, "no_placeholder", False)
+    if args.cmd in {"render", "run"}:
+        placeholder = not getattr(args, "no_placeholder", False)
+    else:
+        placeholder = bool(getattr(args, "placeholder", False)) and not getattr(args, "no_placeholder", False)
     subtitles = not getattr(args, "no_subtitles", False)
     if args.cmd == "render":
         return cmd_render(production, placeholder, subtitles, args.draft)

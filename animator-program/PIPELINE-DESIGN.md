@@ -145,7 +145,7 @@ takes. Placeholder tones are for samples, not clones.
 | Beats, score grid, animate (Godot + camera/split), voice mix, assemble | Local CPU |
 | Chatterbox clone | Local CPU, or GPU later with approval |
 | ACE-Step, Wan 2.2, other GPU models | Runpod, after approval; hooks only in this build |
-| Runpod runner | Packages locally; dry-run and mock never leave the machine |
+| Runpod runner | REST API v2. HTTPS proxy agent is the preferred transport; SSH is a fallback. Dry-run and mock never leave the machine. |
 
 ## Approval gates
 
@@ -154,8 +154,28 @@ takes. Placeholder tones are for samples, not clones.
 3. GPU integration of rigged layouts also needs `studio/audit/gpu-layout.yaml` cleared. It is `not_cleared` today.
 4. Runpod defaults to dry-run. `--execute` without `--approve` refuses.
 5. Max runtime and spend cap are enforced before a start.
-6. The pod is stopped in a `finally` block, including on failure.
-7. Credentials come only from the environment (`RUNPOD_API_KEY`). The public repo holds no secrets and no pod IDs.
+6. The pod this run created is **terminated** in a `finally` block, including on failure. A stopped pod still bills storage. A failed teardown is reported loudly. Existing pods on the account are never touched.
+7. The only required credential is `RUNPOD_API_KEY`. The runner generates an ephemeral SSH key and passes the public key at pod creation. The public repo holds no secrets and no pod IDs.
+
+## First live render
+
+REST API v1 (`https://rest.runpod.io/v1`) was retired on 2026-11-15. Use v2.
+
+The only environment variable required:
+
+```bash
+export RUNPOD_API_KEY=...   # already in the environment on the render machine
+```
+
+Prepare the sample, then one command:
+
+```bash
+cd animator-program
+python3 pipeline/ri.py beats yni-guyz-sample-not-canon
+python3 pipeline/ri.py runpod yni-guyz-sample-not-canon --job animate --execute --approve --backend runpod --max-usd 1 --max-minutes 30
+```
+
+Default spend cap is $1. The runner checks `GET /v2/billing/balance` before creating a pod. Layout jobs still need `studio/audit/gpu-layout.yaml` cleared. The preferred transport is `https://<pod-id>-8080.proxy.runpod.net` with a per-run bearer token, because outbound SSH may be blocked.
 8. QC: approved/ vs quarantine/ still applies at hand-off. This pipeline writes `render/final.mp4`; filing is a separate DONE step.
 
 ## Sample

@@ -28,6 +28,52 @@ from .library import ActionLibrary
 from .library_ext import formation_slots, load_formations, load_prop_catalog, load_variants
 from .locations import load_locations
 from .paths import PROPS_DIR, RIGS_DIR
+
+SING_ACTIONS = {"sing", "singing", "sing-alt"}
+
+
+def _head_sing_states(rig: str) -> dict | None:
+    """Open-mouth overlay from the rig manifest variants.head_sing."""
+    path = RIGS_DIR / f"{rig}.rig.v2.json"
+    if not path.exists():
+        return None
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    variant = (manifest.get("variants") or {}).get("head_sing")
+    if not variant:
+        return None
+    order = list((manifest.get("layer_manifest") or {}).get("rest_z_order_back_to_front") or [])
+    if "head" not in order:
+        return None
+    sing_order = list(order)
+    if "head_sing" not in sing_order:
+        sing_order.insert(sing_order.index("head") + 1, "head_sing")
+    part_file = variant.get("file") or f"{rig}-parts-v2/head_sing.png"
+    return {
+        "rest": {"order": order},
+        "sing": {
+            "order": sing_order,
+            "props": [{
+                "name": "head_sing",
+                "after": "head",
+                "parent": variant.get("parent") or "head",
+                "file": part_file,
+                "bbox_master": list(variant.get("bbox_master") or []),
+            }],
+        },
+    }
+
+
+def _wants_sing(action_name: str, action: dict | None) -> bool:
+    if (action_name or "").strip().lower() in SING_ACTIONS:
+        return True
+    if not action:
+        return False
+    if str(action.get("layers") or "").lower() == "sing":
+        return True
+    for key in action.get("keys") or []:
+        if str(key.get("layers") or "").lower() == "sing":
+            return True
+    return False
 from .render import ffmpeg_bin, godot_bin, render_shot
 from .score import beat_to_time, grid_for_shot, load_grid
 from .split import composite_panel_frames, load_layouts, panel_boxes, resolve_layout
@@ -220,6 +266,21 @@ def compile_animate_shot(
 
         held = ch.get("prop") or ch.get("instrument")
         layer_states = dict(library.layer_states(rig) or {})
+        singing = _wants_sing(action_name, action)
+        if singing:
+            sing_states = _head_sing_states(rig)
+            if sing_states:
+                layer_states.update(sing_states)
+                for k in piece["keys"]:
+                    # Open the mouth once the singing pose is reached.
+                    if float(k.get("t") or 0) > 0:
+                        k["layers"] = "sing"
+            elif action_name.strip().lower() in SING_ACTIONS:
+                issues.append(Issue(
+                    "action",
+                    f"{name} action '{action_name}' needs a head_sing variant on rig {rig}",
+                    scene, sid, action_name,
+                ))
         if held:
             try:
                 layer_states.update(_prop_state(str(held), props))

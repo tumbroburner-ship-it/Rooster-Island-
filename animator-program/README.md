@@ -116,6 +116,16 @@ set `GODOT=/path/to/godot` if it is not on your PATH as `godot`.
    python3 pipeline/ri.py runpod <name> --job animate --execute --approve --backend mock
    ```
 
+   First live render needs only `RUNPOD_API_KEY` in the environment.
+   REST API v1 is retired; the runner uses `https://api.runpod.io/v2`.
+   Default spend cap is $1. HTTPS proxy transport is preferred when
+   outbound SSH is blocked.
+
+   ```bash
+   python3 pipeline/ri.py beats yni-guyz-sample-not-canon
+   python3 pipeline/ri.py runpod yni-guyz-sample-not-canon --job animate --execute --approve --backend runpod --max-usd 1 --max-minutes 30
+   ```
+
    ACE-Step, Chatterbox, Rhubarb, and Wan 2.2 are optional hooks.
    See PIPELINE-DESIGN.md for what is fully working versus interface
    only.
@@ -128,6 +138,10 @@ animatic sample.
 `studio/productions/pipeline-sample-not-canon/` is the end-to-end
 sample: four performers, two tempos, split-screen, camera moves,
 freeze-to-fade, and a replaced voice line.
+
+`studio/productions/yni-guyz-sample-not-canon/` renders the four
+real-art YNI Guyz rigs. Singing actions open the mouth with
+`head_sing.png`.
 
 ```bash
 python3 pipeline/tools/run_sample.py
