@@ -30,13 +30,41 @@ formations:
       slot-3: {scale: 0.78, offset: [970, 250], mirror: false}
       slot-4: {scale: 0.78, offset: [1450, 250], mirror: false}
   showband-4:
-    label: Four showband performers on the Love Note stage plate
+    label: Four showband performers grounded at the Love Note mics
     size: [1920, 1080]
     slots:
-      slot-1: {scale: 0.78, offset: [230, 430], mirror: false}
-      slot-2: {scale: 0.78, offset: [540, 430], mirror: false}
-      slot-3: {scale: 0.78, offset: [850, 430], mirror: false}
-      slot-4: {scale: 0.78, offset: [1160, 430], mirror: false}
+      # Centers sit on the four plate mics. Feet land on the stage floor.
+      slot-1: {scale: 0.76, offset: [294, 426], mirror: false}
+      slot-2: {scale: 0.76, offset: [529, 426], mirror: false}
+      slot-3: {scale: 0.76, offset: [778, 426], mirror: false}
+      slot-4: {scale: 0.76, offset: [1028, 426], mirror: false}
+  show-wide:
+    label: Four performers, large in a wide vintage stage frame
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 0.58, offset: [20, 250], mirror: false}
+      slot-2: {scale: 0.58, offset: [330, 250], mirror: false}
+      slot-3: {scale: 0.58, offset: [640, 250], mirror: false}
+      slot-4: {scale: 0.58, offset: [950, 250], mirror: false}
+  show-band:
+    label: Reggae band, Red by the drums and Green by the keys
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 0.56, offset: [0, 270], mirror: false}
+      slot-2: {scale: 0.62, offset: [300, 240], mirror: false}
+      slot-3: {scale: 0.62, offset: [620, 240], mirror: false}
+      slot-4: {scale: 0.56, offset: [900, 270], mirror: false}
+  show-medium:
+    label: Two performers, medium
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 0.92, offset: [80, 80], mirror: false}
+      slot-2: {scale: 0.92, offset: [620, 80], mirror: false}
+  show-close:
+    label: One performer, close-up
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 1.35, offset: [300, -40], mirror: false}
   diamond-4:
     label: Four performers, one forward
     size: [1920, 1080]

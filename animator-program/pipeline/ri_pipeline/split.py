@@ -78,6 +78,9 @@ def composite_panel_frames(
             im = im.resize((w, h), resample=Image.Resampling.BICUBIC)
             canvas.paste(im, (x, y))
             im.close()
-            draw.rectangle([x, y, x + w - 1, y + h - 1], outline=border)
+            draw.rectangle([x, y, x + w - 1, y + h - 1], outline=border, width=3)
+            inner = layout.get("inner_border")
+            if inner:
+                draw.rectangle([x + 4, y + 4, x + w - 5, y + h - 5], outline=inner, width=2)
         canvas.save(dest_dir / f"frame_{i:05d}.png")
     return count

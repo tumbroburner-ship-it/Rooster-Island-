@@ -45,6 +45,21 @@ class LocationMap:
     def info(self, key: str) -> dict:
         return dict(self.locations.get(key) or {})
 
+    def foreground_path(self, key: str) -> Path | None:
+        info = self.info(key)
+        fg = info.get("foreground")
+        if not fg:
+            return None
+        p = Path(fg)
+        if not p.is_absolute():
+            cand = BACKGROUNDS_DIR / fg
+            if cand.exists():
+                return cand
+            if p.exists():
+                return p
+            return None
+        return p if p.exists() else None
+
     def background_path(self, key: str) -> Path | None:
         info = self.info(key)
         bg = info.get("background")

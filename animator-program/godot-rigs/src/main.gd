@@ -187,6 +187,29 @@ func _setup_stage() -> void:
 				s.modulate = col
 		actors.append({"stage": stage, "sprites": sprites, "anim": anim, "zbase": ci * 256})
 
+	# Stage pieces that sit in front of the performers: mic stands, drums, keys.
+	var fronts: Array = []
+	if typeof(d.get("foreground_layers", [])) == TYPE_ARRAY:
+		fronts = d.get("foreground_layers", [])
+	for fi in fronts.size():
+		var front: Dictionary = fronts[fi]
+		var fp := String(front.get("file", ""))
+		if fp == "":
+			continue
+		if not fp.is_absolute_path():
+			fp = shot.base_dir.path_join(fp)
+		var fimg := Image.new()
+		if not FileAccess.file_exists(fp) or fimg.load(fp) != OK:
+			_die("cannot load foreground layer " + fp)
+			return
+		var fs := Sprite2D.new()
+		fs.centered = false
+		fs.texture = ImageTexture.create_from_image(fimg)
+		fs.scale = Vector2(shot.size) / Vector2(fimg.get_size())
+		fs.z_as_relative = false
+		fs.z_index = 100 + fi
+		vp.add_child(fs)
+
 
 func _pose_actor(actor: Dictionary, t: float) -> void:
 	var anim = actor.anim

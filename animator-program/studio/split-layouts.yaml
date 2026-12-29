@@ -8,8 +8,9 @@ layouts:
     size: [1280, 720]
     columns: 2
     rows: 2
-    gap: 6
+    gap: 14
     border: "#1a120c"
+    inner_border: "#e6c27a"
     panels: 4
   split-1x2:
     label: Two panels, side by side

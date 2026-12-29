@@ -11,6 +11,7 @@ from pathlib import Path
 
 from .beats import load_beat_sheets
 from .camera import load_moves, resolve_move, window_at
+from .layer_qc import check_production_layers
 from .motion import IDLE_ACTIONS, character_box
 from .score import load_grid
 
@@ -241,6 +242,8 @@ def qc_sequence(production: Path, shots_dir: Path | None = None) -> dict:
                     "detail": f"travel flips from {prev_dir} to {direction} without an on-screen turn",
                 })
             prev_dir = direction
+
+    findings.extend(check_production_layers(shots_dir))
 
     report = {
         "production": production.name,

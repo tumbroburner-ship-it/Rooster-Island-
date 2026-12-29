@@ -16,3 +16,4 @@ locations:
     aliases: [LOVE NOTE STAGE, SHOWSTOPPER STAGE, INT. LOVE NOTE STAGE]
     background_color: "#1d4f78"
     background: ln-00-stage-plate.png
+    foreground: ln-00-stage-foreground.png

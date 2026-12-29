@@ -120,6 +120,14 @@ def _loop_keys(action: dict, duration: float, loop: bool, beat_len: float | None
     return _hold_keys({"keys": out}, duration)
 
 
+def _rig_order(rig: str) -> list:
+    path = RIGS_DIR / f"{rig}.rig.v2.json"
+    if not path.exists():
+        return []
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    return list((manifest.get("layer_manifest") or {}).get("rest_z_order_back_to_front") or [])
+
+
 def _insert_prop(order: list, prop: dict) -> list:
     name = prop.get("name")
     if not name or name in order:
@@ -165,6 +173,8 @@ def compile_animate_shot(
     props: dict,
     grid: dict | None,
     draft: bool = False,
+    shot_start: float = 0.0,
+    vocals: list | None = None,
 ) -> tuple[dict | None, list[Issue]]:
     issues: list[Issue] = []
     scene = int(sheet.get("scene") or 0)
@@ -315,11 +325,15 @@ def compile_animate_shot(
                 mouth_step = (beat_len or 0.44) * 0.5
                 closed = "hold" if held else "rest"
                 for k in piece["keys"]:
-                    # Mouths open and close through a sung passage. "rest" clears
-                    # props in the Godot animator, so a held instrument uses "hold"
+                    # Mouths follow vocal windows when a transcript is filed.
+                    # Otherwise they open and close through the sung passage.
+                    # "rest" clears props, so a held instrument uses "hold"
                     # while the mouth is closed.
                     t = float(k.get("t") or 0)
-                    if t <= 0:
+                    if vocals:
+                        open_now = _vocal_at(vocals, shot_start + t)
+                        k["layers"] = "sing" if open_now and t > 0 else closed
+                    elif t <= 0:
                         k["layers"] = closed
                     else:
                         k["layers"] = "sing" if int(t / mouth_step) % 2 else closed
@@ -337,31 +351,41 @@ def compile_animate_shot(
                 issues.append(Issue("prop", str(exc), scene, sid, str(held)))
             else:
                 held_prop = (held_state.get("hold") or {}).get("props") or []
-                if singing and held_prop:
-                    # Keep the instrument on while the mouth opens and closes.
+                if held_prop:
+                    # Keep the instrument on in every mouth state. A missing order
+                    # lets a later sing or rest key drop the prop.
+                    if not layer_states:
+                        layer_states = {
+                            "rest": {"order": list((_rig_order(rig)))},
+                        }
                     for state_name, state in list(layer_states.items()):
                         merged = dict(state)
                         props_here = list(merged.get("props") or [])
-                        props_here.extend(held_prop)
-                        order = list(merged.get("order") or [])
+                        for prop in held_prop:
+                            if prop.get("name") not in {p.get("name") for p in props_here}:
+                                props_here.append(prop)
+                        order = list(merged.get("order") or _rig_order(rig))
                         for prop in held_prop:
                             _insert_prop(order, prop)
                         merged["props"] = props_here
                         merged["order"] = order
                         layer_states[state_name] = merged
                     hold = dict(layer_states.get("rest") or {})
-                    hold_order = [name for name in list(hold.get("order") or []) if name != "head_sing"]
+                    hold_order = [name for name in list(hold.get("order") or _rig_order(rig)) if name != "head_sing"]
                     for prop in held_prop:
                         _insert_prop(hold_order, prop)
+                    hold_props = [p for p in list(hold.get("props") or []) if p.get("name") != "head_sing"]
+                    for prop in held_prop:
+                        if prop.get("name") not in {p.get("name") for p in hold_props}:
+                            hold_props.append(prop)
                     # Closed-mouth hold keeps the instrument and drops head_sing.
-                    hold["props"] = list(held_prop)
+                    hold["props"] = hold_props
                     hold["order"] = hold_order
                     layer_states["hold"] = hold
-                else:
-                    layer_states.update(held_state)
-                    for k in piece["keys"]:
-                        k["layers"] = "hold"
-                        k["name"] = k.get("name") or "hold"
+                    if not singing:
+                        for k in piece["keys"]:
+                            k["layers"] = "hold"
+                            k["name"] = k.get("name") or "hold"
         if layer_states:
             piece["layer_states"] = layer_states
         characters.append(piece)
@@ -377,9 +401,16 @@ def compile_animate_shot(
         issues.append(Issue("character", "shot has no drawable characters", scene, sid, ""))
         return None, issues
 
+    # Draw farther performers first. Equal foot height keeps the authored order.
+    characters.sort(key=lambda ch: (
+        float((ch.get("placement") or {}).get("offset", [0, 0])[1])
+        + 690.0 * float((ch.get("placement") or {}).get("scale") or 1.0)
+    ))
+
     loc_info = locations.info(loc_key) if loc_key else {}
     bg_color = loc_info.get("background_color") or "#d9c7a3"
     bg_path = locations.background_path(loc_key) if loc_key else None
+    fg_path = locations.foreground_path(loc_key) if loc_key else None
 
     freeze = shot.get("freeze")
     fade = shot.get("fade")
@@ -430,6 +461,8 @@ def compile_animate_shot(
         doc["framing"] = shot.get("framing") or "wide"
     if bg_path is not None:
         doc["background"] = str(bg_path)
+    if fg_path is not None:
+        doc["foreground_layers"] = [{"file": str(fg_path)}]
 
     layout_name = shot.get("layout") or ""
     split_spec = shot.get("split_screen")
@@ -486,7 +519,8 @@ def compile_animate_shot(
                 }
                 # Compile the panel as a one-performer shot on the panel canvas.
                 panel_doc, panel_issues = compile_animate_shot(
-                    panel_shot, sheet, library, locations, cast, formations, variants, props, grid, draft=draft
+                    panel_shot, sheet, library, locations, cast, formations, variants, props, grid, draft=draft,
+                    shot_start=shot_start, vocals=vocals,
                 )
                 issues.extend(panel_issues)
                 if panel_doc is None:
@@ -497,11 +531,19 @@ def compile_animate_shot(
                 # Place the single performer on the panel canvas. Kit offsets
                 # are authored for 1280x720, so panels use an explicit placement.
                 if panel_doc.get("characters"):
-                    # Close frame: the performer fills the panel. The full stage
-                    # plate is cropped so the panel does not show the whole set.
-                    scale = (ph * 0.94) / 600.0
+                    # Close frame: keep the head and any held instrument in the panel.
+                    # Feet may leave the frame. A head-only crop hid the bass and guitar.
+                    held_bottom = 300.0
+                    held_name = src.get("prop") or src.get("instrument")
+                    if held_name and held_name in props:
+                        box = props[held_name].get("bbox_master") or []
+                        if len(box) == 4:
+                            held_bottom = max(held_bottom, float(box[3]) + 12.0)
+                    top_master = 78.0
+                    span = max(held_bottom - top_master, 240.0)
+                    scale = (ph * 0.96) / span
                     ox = (pw - 720.0 * scale) / 2.0
-                    oy = ph * 0.03 - 90.0 * scale
+                    oy = 4.0 - top_master * scale
                     tint = panel_doc["characters"][0].get("tint")
                     panel_doc["characters"][0]["placement"] = {
                         "scale": round(scale, 4),
@@ -511,6 +553,9 @@ def compile_animate_shot(
                     cropped = _crop_panel_background(bg_path, pi, n_panels, pw, ph)
                     if cropped is not None:
                         panel_doc["background"] = str(cropped)
+                    cropped_fg = _crop_panel_background(fg_path, pi, n_panels, pw, ph, alpha=True)
+                    if cropped_fg is not None:
+                        panel_doc["foreground_layers"] = [{"file": str(cropped_fg)}]
                     panel_doc["characters"][0].pop("slot", None)
                     if tint:
                         panel_doc["characters"][0]["tint"] = tint
@@ -576,11 +621,17 @@ def compile_animate(production: Path, draft: bool = False) -> tuple[list[Path], 
     if blocking and not draft:
         return [], blocking
 
+    vocals = load_vocals(production)
+    cursor = float((grid or {}).get("preview_start") or 0.0)
     for sheet in sheets:
         for shot in sheet.get("shots") or []:
+            if shot.get("start") is not None:
+                cursor = float(shot["start"])
             doc, shot_issues = compile_animate_shot(
-                shot, sheet, library, locations, cast, formations, variants, props, grid, draft=draft
+                shot, sheet, library, locations, cast, formations, variants, props, grid, draft=draft,
+                shot_start=cursor, vocals=vocals,
             )
+            cursor += float(shot.get("duration") or 0.0)
             issues.extend(shot_issues)
             if doc is None:
                 continue
@@ -635,23 +686,49 @@ def _concat(clips: list[Path], dest: Path) -> None:
         raise SystemExit(f"concat failed:\n{proc.stdout}\n{proc.stderr}")
 
 
-def _crop_panel_background(bg_path: Path | None, index: int, count: int, pw: int, ph: int) -> Path | None:
+def _vocal_at(windows: list, t: float) -> bool:
+    for start, end in windows:
+        if float(start) - 0.04 <= t <= float(end) + 0.06:
+            return True
+    return False
+
+
+def load_vocals(production: Path) -> list:
+    path = production / "score" / "vocals.yaml"
+    if not path.exists():
+        return []
+    from .yamlio import load_yaml
+    data = load_yaml(path) or {}
+    windows = []
+    for item in data.get("sung") or []:
+        windows.append((float(item["start"]), float(item["end"])))
+    return windows
+
+
+def _crop_panel_background(
+    bg_path: Path | None, index: int, count: int, pw: int, ph: int, alpha: bool = False,
+) -> Path | None:
     """Crop the stage to the performer's side so a panel is not the whole set."""
     if bg_path is None or not Path(bg_path).exists():
         return None
     from PIL import Image
     dest_dir = Path(bg_path).resolve().parent / "_panel-crops"
     dest_dir.mkdir(parents=True, exist_ok=True)
-    dest = dest_dir / f"{Path(bg_path).stem}-p{index+1}-of-{count}-{pw}x{ph}.png"
+    dest = dest_dir / f"{Path(bg_path).stem}-mic-p{index+1}-of-{count}-{pw}x{ph}.png"
     if dest.exists():
         return dest
-    im = Image.open(bg_path).convert("RGB")
+    im = Image.open(bg_path).convert("RGBA" if alpha else "RGB")
     w, h = im.size
-    slice_w = w / max(count, 1)
-    cx = slice_w * (index + 0.5)
-    crop_w = min(w, h * (pw / float(ph)))
+    # Crop around this performer's mic so the panel is not the whole set.
+    mics = [567, 802, 1052, 1302]
+    cx = mics[index] if index < len(mics) and w >= 1800 else w * (index + 0.5) / max(count, 1)
+    crop_h = h * 0.62
+    crop_w = min(w, crop_h * (pw / float(ph)))
     left = min(max(cx - crop_w / 2.0, 0.0), max(0.0, w - crop_w))
-    cropped = im.crop((left, 0, left + crop_w, h)).resize((pw, ph), Image.Resampling.BICUBIC)
+    top = h * 0.28
+    if top + crop_h > h:
+        top = max(0.0, h - crop_h)
+    cropped = im.crop((left, top, left + crop_w, top + crop_h)).resize((pw, ph), Image.Resampling.BICUBIC)
     cropped.save(dest)
     im.close()
     return dest
@@ -757,6 +834,7 @@ def render_shot_keep_frames(shot_json: Path, out_mp4: Path, frames_dir: Path, pl
         cmd.append("--placeholder")
     env = os.environ.copy()
     env["GODOT"] = godot_bin()
+    env["RI_FRAMES_ONLY"] = "1"
     proc = subprocess.run(cmd, capture_output=True, text=True, env=env)
     if proc.returncode != 0:
         raise SystemExit(

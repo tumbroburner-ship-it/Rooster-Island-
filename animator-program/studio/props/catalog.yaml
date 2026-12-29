@@ -30,30 +30,30 @@ props:
   show-guitar:
     label: Showstopper test guitar, flat ink stand-in
     parent: torso
-    after: forearm_L
-    bbox_master: [250, 330, 560, 560]
+    after: torso
+    bbox_master: [210, 340, 560, 600]
     file: show-guitar.png
   show-ukulele:
     label: Showstopper test ukulele, flat ink stand-in
     parent: torso
-    after: forearm_L
-    bbox_master: [290, 360, 500, 530]
+    after: torso
+    bbox_master: [230, 360, 530, 570]
     file: show-ukulele.png
   show-bass:
     label: Showstopper test bass, flat ink stand-in
     parent: torso
-    after: forearm_L
-    bbox_master: [230, 300, 560, 580]
+    after: torso
+    bbox_master: [180, 320, 580, 660]
     file: show-bass.png
   show-tambourine:
     label: Showstopper test tambourine, flat ink stand-in
     parent: forearm_R
-    after: forearm_R
-    bbox_master: [430, 300, 530, 400]
+    after: upperarm_R
+    bbox_master: [118, 348, 238, 468]
     file: show-tambourine.png
   show-trumpet:
     label: Showstopper test trumpet, flat ink stand-in
     parent: forearm_R
-    after: forearm_R
-    bbox_master: [400, 250, 620, 340]
+    after: upperarm_R
+    bbox_master: [150, 300, 370, 390]
     file: show-trumpet.png

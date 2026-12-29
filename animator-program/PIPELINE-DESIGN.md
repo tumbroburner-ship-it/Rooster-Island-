@@ -190,6 +190,12 @@ characters frozen past the hold threshold, timing drift, cut-off
 characters, wrong cast counts, wide shots with small performers, camera
 moves that barely read, split-screen panels that still show the whole
 stage, and screen-direction flips with no on-screen turn.
+It also checks layers on every compiled shot: body-part order from back
+to front, held instruments behind the hands and in front of the torso,
+mouth swaps that keep `head_sing` directly in front of the head, performer
+overlap that matches stage depth, feet on the stage floor, a foreground
+layer so mics and stage instruments stay in front of the performers, and
+missing or duplicated parts.
 
 Characters with no authored action get offset idle motion. Explicit
 holds and freeze beats are exempt from the freeze check.

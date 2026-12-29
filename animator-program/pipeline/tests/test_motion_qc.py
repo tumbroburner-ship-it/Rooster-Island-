@@ -100,6 +100,34 @@ class SequenceQcTests(unittest.TestCase):
         self.assertIn("split", kinds)
         self.assertIn("screen-direction", kinds)
 
+    def test_layer_qc_flags_prop_order_and_missing_parts(self):
+        from ri_pipeline.layer_qc import check_character_layers
+        bad = {
+            "name": "BLUE",
+            "rig": "yni-blue",
+            "keys": [{"t": 0.0, "layers": "hold"}],
+            "layer_states": {
+                "hold": {
+                    "order": [
+                        "tail", "thigh_R", "thigh_L", "shin_R", "shin_L", "torso",
+                        "upperarm_R", "upperarm_L", "forearm_R", "forearm_L", "show-bass", "head",
+                    ],
+                    "props": [{"name": "show-bass", "after": "forearm_L"}],
+                }
+            },
+        }
+        kinds = {item["kind"] for item in check_character_layers("1.1", bad)}
+        self.assertIn("layer-prop", kinds)
+
+        missing = {
+            "name": "BLUE",
+            "rig": "yni-blue",
+            "keys": [{"t": 0.0, "layers": "rest"}],
+            "layer_states": {"rest": {"order": ["torso", "head"], "props": []}},
+        }
+        kinds = {item["kind"] for item in check_character_layers("1.1", missing)}
+        self.assertIn("layer-missing", kinds)
+
 
 if __name__ == "__main__":
     unittest.main()
