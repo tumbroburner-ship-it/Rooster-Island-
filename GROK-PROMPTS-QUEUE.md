@@ -47,17 +47,17 @@ Until the larger Flow plan lands, GROK animates the motion-pass Flow clips and t
 | G-07 | Idol Fix Clip 3 — The Button (price sticker) | ASSIGNED |
 | G-08 | M7 The Clock | ASSIGNED |
 | G-09 | C3a The Collection | ASSIGNED |
-| G-10 | M10 The Toll | ASSIGNED |
-| G-11 | M11 The Flower | ASSIGNED |
-| G-12 | M9 The Slip-Away | ASSIGNED |
-| G-13 | M1 The Radio Wakes | ASSIGNED (anchors P1/P2 DONE) |
-| G-14 | M2 The Handoff | ASSIGNED (anchor P3 DONE; P4 pending) |
-| G-15 | M3 The Book, Seen Early | ASSIGNED (anchors P5/P6 pending) |
-| G-16 | M4 The Deed | ASSIGNED (anchors P7/P8 pending) |
-| G-17 | M5 The Join | ASSIGNED (anchor P9 pending) |
+| G-10 | M10 The Toll | ASSIGNED (anchors L3 + P13 READY — staged for repo upload: assets/motion-toll/) |
+| G-11 | M11 The Flower | ASSIGNED (anchors L3 + T5-10 READY — staged for repo upload: assets/motion-flower/) |
+| G-12 | M9 The Slip-Away | BLOCKED — anchor stills H8(i)/(ii) NOT LOCATED: spec'd in EP01-HYBRID-ROUGH.md motion pass but never drawn; no H8 files exist in the workspace (searched 2026-12-28). Stills program must draw H8(i) Zero eyeline along shore + H8(ii) slip-away/Paka silhouette before this item can be unblocked. Nothing substituted. |
+| G-13 | M1 The Radio Wakes | ASSIGNED (anchors P1/P2 READY — staged for repo upload: assets/motion-radio-wakes/) |
+| G-14 | M2 The Handoff | ASSIGNED (anchors P3/P4 READY — staged for repo upload: assets/motion-handoff/) |
+| G-15 | M3 The Book, Seen Early | ASSIGNED (anchors P5/P6 READY — staged for repo upload: assets/motion-book/) |
+| G-16 | M4 The Deed | ASSIGNED (anchors P7/P8 READY — staged for repo upload: assets/motion-deed/) |
+| G-17 | M5 The Join | DONE — CLOSED (2026-12-28): Grok's single seam-repair attempt added a bright yellow stripe and was discarded without retrying or spending video generation; the previously delivered Drive version (file 1evzPuouHJoBhvJQPT1zjgYWpVt3glkXP, 15.06s, 848×480) remains the deliverable; the thin vertical seam ~frame 240 is assigned to the edit to patch. |
 | G-18 | M6 The Unwrap | ASSIGNED (anchors T3-04…06 DONE) |
-| G-19 | M8 The Flourish | ASSIGNED (anchors P11/P12 pending) |
-| G-20 | M12 The Fake Comes Home | ASSIGNED (anchor P14 pending) |
-| G-21 | M13 The Trophy | ASSIGNED (anchor P15 pending) |
+| G-19 | M8 The Flourish | ASSIGNED (anchors P11/P12 READY — staged for repo upload: assets/motion-flourish/) |
+| G-20 | M12 The Fake Comes Home | ASSIGNED (anchors P14 + Sc7 E02 conch-souvenir READY — staged for repo upload: assets/motion-fake-comes-home/; note: no separate H9 shelf still exists — E02 is the approved Sc7 landing still) |
+| G-21 | M13 The Trophy | ASSIGNED (anchor P15 READY — staged for repo upload: assets/motion-trophy/; note: no separate H7 hubcap-on-wall still exists — P15 is the drawn trophy still) |
 | G-22 | T1 sequence clips 1–2 | ASSIGNED (stills DONE) |
-| G-23 | T2 sequence clips 1–2 | ASSIGNED (stills DONE) |
+| G-23 | T2 sequence clips 1–2 | ASSIGNED (anchors T2-01…T2-10 READY — staged for repo upload: assets/t2-sequence/) |
