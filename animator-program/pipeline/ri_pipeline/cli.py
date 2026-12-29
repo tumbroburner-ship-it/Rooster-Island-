@@ -270,6 +270,9 @@ def main(argv: list[str] | None = None) -> int:
     p_score.add_argument("--generate", action="store_true", help="write the ACE-Step hook (interface only)")
     p_score.add_argument("--sections", help="YAML of section boundaries and per-section BPM")
 
+    p_qc = sub.add_parser("qc", help="QC sequenced keyframes before a render")
+    p_qc.add_argument("production")
+
     p_anim = sub.add_parser("animate", help="compile and render picture with camera, formations, variants")
     p_anim.add_argument("production")
     p_anim.add_argument("--placeholder", action="store_true", default=False)
@@ -333,6 +336,14 @@ def main(argv: list[str] | None = None) -> int:
             production, args.attach, args.bpm, args.beats_per_bar, args.first_beat, args.generate,
             sections_file=args.sections,
         )
+    if args.cmd == "qc":
+        from .animate import compile_animate
+        from .sequence_qc import run_qc
+        compile_animate(production)
+        report = run_qc(production)
+        print(f"Sequence QC: {len(report['findings'])} finding(s)")
+        print(report["report"])
+        return 0
     if args.cmd == "animate":
         return cmd_animate(production, placeholder, args.draft)
     if args.cmd == "voice":

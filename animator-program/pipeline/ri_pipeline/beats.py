@@ -700,7 +700,7 @@ def collect_unresolved(sheets: list[dict], cast=None, locations=None, library=No
                     continue
                 rig = ch.get("rig") or entry.rig
                 action = ch.get("action") or "rest"
-                if library.action(rig, action) is None:
+                if action not in {"hit", "hit-react", "idle", "rest"} and library.action(rig, action) is None:
                     issues.append(Issue(
                         "action",
                         f"unknown action '{action}' for {name} (rig {rig})",

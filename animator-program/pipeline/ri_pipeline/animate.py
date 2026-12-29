@@ -74,7 +74,9 @@ def _wants_sing(action_name: str, action: dict | None) -> bool:
         if str(key.get("layers") or "").lower() == "sing":
             return True
     return False
+from .motion import IDLE_ACTIONS, character_box, hit_keys, idle_keys, reaction_keys
 from .render import ffmpeg_bin, godot_bin, render_shot
+from .sequence_qc import run_qc
 from .score import beat_to_time, grid_for_shot, load_grid
 from .split import composite_panel_frames, load_layouts, panel_boxes, resolve_layout
 from .yamlio import load_yaml
@@ -216,25 +218,44 @@ def compile_animate_shot(
             issues.append(Issue("character", f"{entry.display} has no rig", scene, sid, name))
             continue
         rig = ch.get("rig") or entry.rig
-        action_name = ch.get("action") or "rest"
-        action = library.action(rig, action_name)
-        if action is None:
-            issues.append(Issue(
-                "action",
-                f"unknown action '{action_name}' for {name} (rig {rig})",
-                scene, sid, action_name,
-            ))
-            if draft:
-                action = library.action(rig, "rest") or {"keys": [{"t": 0.0, "pose": {}}]}
+        intended = (ch.get("action") or "").strip()
+        action_name = intended or "rest"
+        fps = float(shot.get("fps") or 12)
+        unsupported = False
+        if action_name in {"hit", "hit-react"}:
+            contact = float(ch.get("contact") or shot.get("contact") or 0.0)
+            keys = hit_keys(fps, heavy=bool(ch.get("heavy"))) if action_name == "hit" else reaction_keys(fps, contact)
+            action = {"keys": keys}
+        elif action_name.lower() in IDLE_ACTIONS:
+            keys = idle_keys(duration, i, fps)
+            action = {"keys": keys}
+            action_name = keys[0].get("idle") or "idle"
+        else:
+            action = library.action(rig, action_name)
+            if action is None:
+                unsupported = True
+                issues.append(Issue(
+                    "action",
+                    f"unknown action '{action_name}' for {name} (rig {rig})",
+                    scene, sid, action_name,
+                ))
+                if draft:
+                    action = library.action(rig, "rest") or {"keys": [{"t": 0.0, "pose": {}}]}
+                    keys = idle_keys(duration, i, fps)
+                else:
+                    continue
             else:
-                continue
-        loop = bool(ch.get("loop") or shot.get("loop"))
-        keys = _loop_keys(action, duration, loop, beat_len)
+                loop = bool(ch.get("loop") or shot.get("loop"))
+                keys = _loop_keys(action, duration, loop, beat_len)
 
         piece = {
             "id": f"{rig}-{i}" if any(c.get("rig") == rig for c in characters) or True else rig,
+            "name": name,
             "rig": rig,
             "keys": keys,
+            "action": action_name,
+            "intended_action": intended or action_name,
+            "action_unsupported": unsupported,
         }
         # unique ids
         piece["id"] = f"{rig}-{i+1}"
@@ -258,6 +279,14 @@ def compile_animate_shot(
             piece["slot"] = slot
         else:
             piece["slot"] = slot or "center"
+        if ch.get("facing") in {"left", "right"}:
+            if piece.get("placement"):
+                placement = dict(piece["placement"])
+                placement["mirror"] = ch.get("facing") == "left"
+                piece["placement"] = placement
+            piece["facing"] = ch.get("facing")
+        if ch.get("side_lock"):
+            piece["side_lock"] = ch.get("side_lock")
 
         color = ch.get("color") or ch.get("variant")
         if color:
@@ -370,6 +399,11 @@ def compile_animate_shot(
 
     doc = {
         "fps": int(shot.get("fps") or 12),
+        "travel": shot.get("travel") or shot.get("screen_direction"),
+        "turn": bool(shot.get("turn")),
+        "travel_px": shot.get("travel_px"),
+        "background_layers": shot.get("background_layers"),
+        "detach": shot.get("detach"),
         "duration": duration,
         "size": size,
         "background_color": bg_color,
@@ -384,6 +418,13 @@ def compile_animate_shot(
         "fade": fade,
         "section": shot.get("section"),
         "layout": shot.get("layout"),
+        "subjects": [
+            {
+                "name": c.get("name"),
+                "box": list(character_box(c["placement"])) if c.get("placement") else None,
+            }
+            for c in characters
+        ],
     }
     if not formation:
         doc["framing"] = shot.get("framing") or "wide"
@@ -456,16 +497,20 @@ def compile_animate_shot(
                 # Place the single performer on the panel canvas. Kit offsets
                 # are authored for 1280x720, so panels use an explicit placement.
                 if panel_doc.get("characters"):
-                    canvas = 720.0
-                    scale = (ph * 0.92) / canvas
-                    ox = (pw - canvas * scale) / 2.0
-                    oy = (ph - canvas * scale) * 0.35
+                    # Close frame: the performer fills the panel. The full stage
+                    # plate is cropped so the panel does not show the whole set.
+                    scale = (ph * 0.94) / 600.0
+                    ox = (pw - 720.0 * scale) / 2.0
+                    oy = ph * 0.03 - 90.0 * scale
                     tint = panel_doc["characters"][0].get("tint")
                     panel_doc["characters"][0]["placement"] = {
                         "scale": round(scale, 4),
                         "offset": [round(ox, 2), round(oy, 2)],
-                        "mirror": False,
+                        "mirror": bool(src.get("facing") == "left"),
                     }
+                    cropped = _crop_panel_background(bg_path, pi, n_panels, pw, ph)
+                    if cropped is not None:
+                        panel_doc["background"] = str(cropped)
                     panel_doc["characters"][0].pop("slot", None)
                     if tint:
                         panel_doc["characters"][0]["tint"] = tint
@@ -590,6 +635,28 @@ def _concat(clips: list[Path], dest: Path) -> None:
         raise SystemExit(f"concat failed:\n{proc.stdout}\n{proc.stderr}")
 
 
+def _crop_panel_background(bg_path: Path | None, index: int, count: int, pw: int, ph: int) -> Path | None:
+    """Crop the stage to the performer's side so a panel is not the whole set."""
+    if bg_path is None or not Path(bg_path).exists():
+        return None
+    from PIL import Image
+    dest_dir = Path(bg_path).resolve().parent / "_panel-crops"
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    dest = dest_dir / f"{Path(bg_path).stem}-p{index+1}-of-{count}-{pw}x{ph}.png"
+    if dest.exists():
+        return dest
+    im = Image.open(bg_path).convert("RGB")
+    w, h = im.size
+    slice_w = w / max(count, 1)
+    cx = slice_w * (index + 0.5)
+    crop_w = min(w, h * (pw / float(ph)))
+    left = min(max(cx - crop_w / 2.0, 0.0), max(0.0, w - crop_w))
+    cropped = im.crop((left, 0, left + crop_w, h)).resize((pw, ph), Image.Resampling.BICUBIC)
+    cropped.save(dest)
+    im.close()
+    return dest
+
+
 def _shot_file_order(path: Path) -> tuple:
     """Sort scene-01-shot-1-2 before scene-01-shot-1-10."""
     import re
@@ -649,6 +716,8 @@ def render_animate(production: Path, placeholder: bool = True, draft: bool = Fal
             freeze=doc.get("freeze") if isinstance(doc.get("freeze"), dict) else None,
             fade=doc.get("fade") if isinstance(doc.get("fade"), dict) else None,
             catalog=catalog,
+            subjects=None if doc.get("split_screen") else [tuple(s["box"]) for s in (doc.get("subjects") or []) if s.get("box")],
+            canvas=list(doc.get("size") or [1280, 720]),
         )
         out_mp4 = clips_dir / (sj.stem + ".mp4")
         _encode_frames(cam_frames, out_mp4, fps)
@@ -712,6 +781,8 @@ def run_animate(production: Path, placeholder: bool = True, draft: bool = False)
     if not written:
         raise SystemExit("No shots compiled.")
     print(f"Compiled {len(written)} shot(s)")
+    report = run_qc(production)
+    print(f"Sequence QC: {len(report['findings'])} finding(s) — {report['report']}")
     picture = render_animate(production, placeholder=placeholder, draft=draft)
     print(f"Wrote {picture}")
     return picture

@@ -67,10 +67,23 @@ def resolve_move(spec, catalog: dict | None = None) -> dict:
             "start": start,
             "end": end,
             "ease": spec.get("ease") or "smooth",
+            "lag": spec.get("lag"),
+            "shake": spec.get("shake"),
+            "impacts": spec.get("impacts") or [],
             "start_time": spec.get("start"),
             "end_time": spec.get("end"),
         }
     raise SystemExit(f"camera spec must be a name or object, not {type(spec)}")
+
+
+def _impact_shake(t: float, impacts: list, amount: float) -> dict:
+    """Shake only near an impact, then settle. amount is a fraction of the frame."""
+    for hit in impacts:
+        dt = t - float(hit)
+        if 0.0 <= dt <= 0.18:
+            falloff = 1.0 - dt / 0.18
+            return {"x_shake": amount * falloff, "y_shake": -amount * 0.6 * falloff}
+    return {}
 
 
 def window_at(move: dict, u: float) -> dict:
@@ -83,6 +96,33 @@ def window_at(move: dict, u: float) -> dict:
     }
 
 
+def contain_subjects(win: dict, canvas: list[int], boxes: list[tuple[float, float, float, float]]) -> dict:
+    """Keep authored camera motion, but do not crop a subject's head or body."""
+    boxes = [b for b in boxes if b]
+    if not boxes:
+        return win
+    w, h = float(canvas[0]), float(canvas[1])
+    left = min(b[0] for b in boxes) - 16
+    top = min(b[1] for b in boxes) - 16
+    right = max(b[2] for b in boxes) + 16
+    bottom = max(b[3] for b in boxes) + 8
+    need_w = max(1.0, right - left)
+    need_h = max(1.0, bottom - top)
+    max_zoom = min(w / need_w, h / need_h)
+    out = dict(win)
+    out["zoom"] = min(float(win["zoom"]), max_zoom)
+    cw, ch = w / out["zoom"], h / out["zoom"]
+    cx = (left + right) / 2.0
+    cy = (top + bottom) / 2.0
+    out["x"] = min(max(cx / w, (cw / 2.0) / w), 1.0 - (cw / 2.0) / w)
+    out["y"] = min(max(cy / h, (ch / 2.0) / h), 1.0 - (ch / 2.0) / h)
+    # Preserve a readable pan by keeping some of the authored x shift when it still fits.
+    authored_cx = float(win["x"]) * w
+    if left >= authored_cx - cw / 2.0 and right <= authored_cx + cw / 2.0:
+        out["x"] = float(win["x"])
+    return out
+
+
 def crop_frame(image, win: dict, out_size: tuple[int, int]):
     from PIL import Image
 
@@ -92,8 +132,8 @@ def crop_frame(image, win: dict, out_size: tuple[int, int]):
     ch = h / zoom
     cx = float(win["x"]) * w
     cy = float(win["y"]) * h
-    left = cx - cw / 2.0
-    top = cy - ch / 2.0
+    left = cx - cw / 2.0 + float(win.get("x_shake") or 0.0) * w
+    top = cy - ch / 2.0 + float(win.get("y_shake") or 0.0) * h
     # Keep the window on the canvas.
     if left < 0:
         left = 0
@@ -117,6 +157,8 @@ def apply_camera_to_frames(
     freeze: dict | None = None,
     fade: dict | None = None,
     catalog: dict | None = None,
+    subjects: list | None = None,
+    canvas: list | None = None,
 ) -> tuple[int, float]:
     """Read frame_*.png, write camera-passed frames. Returns (count, duration)."""
     from PIL import Image, ImageEnhance
@@ -168,6 +210,14 @@ def apply_camera_to_frames(
         t = i / float(fps)
         u = 0.0 if src_duration <= 0 else min(1.0, (src_i / float(fps)) / src_duration)
         win = window_at(move, u)
+        if move.get("lag"):
+            lag_u = max(0.0, u - float(move["lag"]))
+            win = window_at(move, lag_u)
+        if move.get("shake") and move.get("impacts"):
+            win = dict(win)
+            win.update(_impact_shake(t, move.get("impacts") or [], float(move.get("shake") or 0.0)))
+        if subjects and canvas:
+            win = contain_subjects(win, canvas, subjects)
         framed = crop_frame(images[src_i], win, out_size)
         if fade_start is not None and t >= fade_start and fade_s > 0:
             fade_u = min(1.0, (t - fade_start) / fade_s)

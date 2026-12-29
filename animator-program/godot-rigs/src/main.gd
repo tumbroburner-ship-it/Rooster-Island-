@@ -21,6 +21,7 @@ var warm := 0
 var nframes := 0
 # per character: {stage, sprites, anim}
 var actors: Array = []
+var parallax: Array = []
 
 
 func _arg_opts() -> Dictionary:
@@ -130,6 +131,28 @@ func _setup_stage() -> void:
 		bgs.scale = Vector2(shot.size) / Vector2(img.get_size())
 		bgs.z_index = -4095
 		vp.add_child(bgs)
+	var layers: Array = []
+	if typeof(d.get("background_layers", [])) == TYPE_ARRAY:
+		layers = d.get("background_layers", [])
+	for li in layers.size():
+		var layer: Dictionary = layers[li]
+		var lp := String(layer.get("file", ""))
+		if lp == "":
+			continue
+		if not lp.is_absolute_path():
+			lp = shot.base_dir.path_join(lp)
+		var limg := Image.new()
+		if not FileAccess.file_exists(lp) or limg.load(lp) != OK:
+			_die("cannot load background layer " + lp)
+			return
+		var ls := Sprite2D.new()
+		ls.centered = false
+		ls.texture = ImageTexture.create_from_image(limg)
+		ls.scale = Vector2(shot.size) / Vector2(limg.get_size())
+		ls.z_index = -4090 + li
+		ls.set_meta("rate", float(layer.get("rate", 1.0)))
+		vp.add_child(ls)
+		parallax.append(ls)
 
 	for ci in shot.characters.size():
 		var ch: Dictionary = shot.characters[ci]
@@ -192,6 +215,13 @@ func _pose_actor(actor: Dictionary, t: float) -> void:
 
 
 func _pose_frame(t: float) -> void:
+	var travel := 0.0
+	if shot != null:
+		var travel_px = shot.data.get("travel_px", 0.0)
+		if travel_px != null:
+			travel = float(travel_px) * (t / max(shot.duration, 0.001))
+	for layer in parallax:
+		layer.position.x = -travel * float(layer.get_meta("rate", 1.0))
 	for actor in actors:
 		_pose_actor(actor, t)
 

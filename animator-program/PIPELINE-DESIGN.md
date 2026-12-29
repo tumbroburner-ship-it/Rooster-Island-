@@ -34,7 +34,9 @@ assignments.
 | ACE-Step score generation | Interface only (`score --generate` writes a job spec) |
 | Chatterbox clone | Optional hook to `voice-cloner/clone_speak.py` |
 | Rhubarb lip-sync timing | Optional hook if the `rhubarb` binary is installed |
-| Wan 2.2 / ComfyUI video | Interface only; no model deployment |
+| Wan 2.2 / ComfyUI video | On hold by owner decision. No AI video in this build. |
+| Sequence QC before render | Working (`ri.py qc`) |
+| Idle motion, hit timing, chase camera and parallax | Working lean core |
 
 ## Stages, inputs, outputs
 
@@ -144,7 +146,8 @@ takes. Placeholder tones are for samples, not clones.
 |---|---|
 | Beats, score grid, animate (Godot + camera/split), voice mix, assemble | Local CPU |
 | Chatterbox clone | Local CPU, or GPU later with approval |
-| ACE-Step, Wan 2.2, other GPU models | Runpod, after approval; hooks only in this build |
+| ACE-Step | Runpod later, after approval; hook only |
+| Wan 2.2 / AI video | On hold by owner decision. Do not run. |
 | Runpod runner | REST API v2. HTTPS proxy agent is the preferred transport; SSH is a fallback. Dry-run and mock never leave the machine. |
 
 ## Approval gates
@@ -177,6 +180,32 @@ python3 pipeline/ri.py runpod yni-guyz-sample-not-canon --job animate --execute 
 
 The live path was exercised: after the transport fixes, a render succeeded on an RTX 4090. Default spend cap is $1. The runner checks `GET /v2/billing/balance` before creating a pod. If a GPU type returns HTTP 400 because no instances are available, the runner tries other GPU types and both SECURE and COMMUNITY clouds, skipping any placement whose catalog price would exceed the spend cap. A plain Godot animate job needs `--approve` and does not need the audit gate. Diffusion over rigged layouts still needs `studio/audit/gpu-layout.yaml` cleared. The preferred transport is `https://<pod-id>-8080.proxy.runpod.net` with a per-run bearer token, because outbound SSH may be blocked.
 8. QC: approved/ vs quarantine/ still applies at hand-off. This pipeline writes `render/final.mp4`; filing is a separate DONE step.
+
+## Sequence QC
+
+`python3 pipeline/ri.py qc <production>` compiles the beat sheets and
+checks the sequenced keyframes before a render. The report lands in
+`render/qc/sequence-report.md`. It flags dropped or unsupported actions,
+characters frozen past the hold threshold, timing drift, cut-off
+characters, wrong cast counts, wide shots with small performers, camera
+moves that barely read, split-screen panels that still show the whole
+stage, and screen-direction flips with no on-screen turn.
+
+Characters with no authored action get offset idle motion. Explicit
+holds and freeze beats are exempt from the freeze check.
+
+## Fight and chase core
+
+`ANIMATION-MASTER.md` fight and chase rules, lean implementation:
+
+- shots may set `fps: 24`
+- `hit` is wind-up, a 1–2 frame strike, an impact hold, and a slower recovery that overshoots
+- `hit-react` staggers head, then torso, then feet
+- `facing` mirrors a rig; `side_lock` is recorded for QC
+- a shot may `detach` a prop
+- `background_layers` scroll at different rates
+- wheel rotation is matched to ground travel
+- chase cameras may lag, and shake only on named impacts
 
 ## Sample
 
