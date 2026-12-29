@@ -1,0 +1,2273 @@
+{
+  "format": "rooster-island/beats@1",
+  "episode": "EP01 \u2014 Paka's Gambit",
+  "run_label": "EP1 BEATS v1 \u2014 extracted from the screenplay of record with the Buzz Pass + Hybrid Rough layers applied (latest rulings win; conflicts flagged, never silently resolved); Broadcast+Gauntlet marked as the 2026-12-28 addition it is",
+  "script": "/home/hatch/workspace/rooster-island/EP01-SCREENPLAY-FOR-CLAUDE.md",
+  "sources": [
+    "EP01-SCREENPLAY-FOR-CLAUDE.md (screenplay of record: pilot beats, Sc1 full script, Sc2\u2013Sc5 scene drafts, Buzz Pass appendix)",
+    "scenes/EP01-HYBRID-ROUGH.md (Ryan-approved 2026-12-27; supersedes the drafts where they conflict)",
+    "scenes/EP01-BROADCAST-GAUNTLET.md (Ryan, 2026-12-28 \u2014 later addition)",
+    "scenes/EP01-DIALOGUE-AUDIT.md (M1\u2013M12 vs the v5-rough audio)",
+    "scenes/EP01-V5-WORK-ORDER.md (roll-through rulings)",
+    "scenes/padding-stills/TIEIN-QUEUE.md (T1\u2013T5 beat lists)",
+    "animator-program/keyframe-engine/ep02-beats.json (format precedent)"
+  ],
+  "presentation": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "stills_dir": "/home/hatch/workspace/rooster-island/scenes",
+    "font": "/home/hatch/workspace/rooster-island/bible/music/title-font/LuckiestGuy.ttf",
+    "font_color": "0xFFBE3C",
+    "outline_color": "0x14283C",
+    "slate_bg": "0x14283C"
+  },
+  "timing": {
+    "words_per_sec": 2.5,
+    "floor_sec": 3.0,
+    "pass_cap_sec": 6.5,
+    "note": "Same timing model as Ep2 (dialogue ~2.5 words/sec + scripted action time, floor 3s; long beats split into two camera passes). NOTE: the hybrid's honest runtime for the full episode is ~10:19 against the ~10:00 target \u2014 the trim menu stays available at the edit, unexercised (hybrid open ruling 8). Beat durations here are engine estimates, not the edit's timings."
+  },
+  "music": {
+    "file": "/home/hatch/workspace/rooster-island/bible/music/theme-instrumental-suno.mp3",
+    "pick": "Per-scene house-band cues (see cue_notes); theme instrumental under the tag",
+    "why": "Ep1's script names scene cues rather than one bed: Pier Walk / Island Morning (Sc1), Mango's Tension (Sc2), Con Men Swagger into Chase The Diamond (Sc3), Cat Snitch (132 BPM) into Flotilla Nights (Sc4), tension + record-stop silence (Sc5), Nobody Wins Big (Sc6), theme instrumental (Sc7). Recorded as cue_notes data; the file named is the tag's bed and the test builds' stand-in.",
+    "loop": true,
+    "target_mean_db": -19.0
+  },
+  "cue_notes": {
+    "0": "Cold open: animated travel-stock plates under Medium Rare's 2 lines (L9, wording Ryan's); the island waking up \u2014 radio dial light, windows warming.",
+    "1": "Pier Walk / Island Morning. Original house-band lazy ska groove under the pier; the groove tightens (string sting) at the music-change beat before Paka's reveal.",
+    "2": "Errand energy: Brine's mission over the pier/street plates; DJ errand line rides the T2-10 tail.",
+    "3": "Mango's Tension / Do Nothing-style banter bed under the chess match; the deed beat plays in held silence inside it.",
+    "4": "The hinge: tension thins toward quiet at the join; T1-09/T1-10 get their full E4 weight \u2014 near-silence is the sound of the genre changing.",
+    "5": "Night quiet, a clock ticking under the empty shop (T4-10); Grok B carries the bridge in motion.",
+    "6": "Radio Free Rooster station bed; muffled radio voice inside the hideouts (room tone / shack creaks under).",
+    "7": "Con Men Swagger (setup) into Chase The Diamond (chase). Medium Rare's fork line rides the music tail.",
+    "8": "Cat Snitch (132 BPM) into Flotilla Nights tail. The clock beats (8.12) play against the brightening sky, cue thinning.",
+    "9": "The plant: Flotilla Nights darkness, lantern quiet; the plant lines are whispered-close, not projected.",
+    "10": "Tension, low. Record-stop silence at the scratch (10.4) \u2014 the episode's loudest quiet.",
+    "11": "Nobody Wins Big. Wordless over the gold's first seconds; the laugh is the cue's second half; the collection plays inside it.",
+    "12": "Theme instrumental under the tag at full E9 length; the hook line is the last word; price-sticker sting is post-credits."
+  },
+  "skeleton": {
+    "title": {
+      "still": "ep01-sc01-cov6-paka-closeup.jpg",
+      "duration": 4.0,
+      "camera": "push_in",
+      "title_lines": [
+        "ROOSTER ISLAND"
+      ],
+      "note": "Title break AFTER Sc1 (the Sc1 script smashes to title on Paka's close; the v5 skeleton test keeps the title break after Sc1). The 60s theme opener (Ryan's master, locked) precedes the episode body and is not a beats block. ENGINE NOTE: keyframe_engine.py v1 emits the title block at the head of the keyframe script regardless \u2014 read this note as its placement instruction for the Ep1 build: opener \u2192 cold open \u2192 Sc1 \u2192 TITLE \u2192 Sc2\u2026"
+    },
+    "signon": {
+      "voice_line": "This is Radio Free Rooster \u2014 Medium Rare, bringing you just the fat.",
+      "slate_lines": [
+        "RADIO FREE ROOSTER",
+        "This is Radio Free Rooster -",
+        "Medium Rare, bringing you",
+        "just the fat."
+      ],
+      "font_size": 44,
+      "break_type": "MIC",
+      "note": "Opening break: the sign-on rides the E1 cold open (scene 0) \u2014 Medium Rare's voice over the waking island, not a standalone slate, in the episode as built; the slate here is the skeleton-test stand-in, voiced by Ryan's clone in the voice pass.",
+      "type_justification": "MIC \u2014 the sign-on explains who is talking and foretells the episode (a dawn, a conch, and an island's worth of money riding on both)."
+    },
+    "seams": [
+      {
+        "scene": 1,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Foretelling: the cold open puts the book in the air; the break lands it on the pier, where the gossip starts."
+      },
+      {
+        "scene": 2,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Explaining: the errand delivers the crossword (and Half A) \u2014 the break explains what Zero now holds before Paka walks in."
+      },
+      {
+        "scene": 3,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Foretelling: the Hut, the picture, and a visitor with a claim \u2014 the break points at the shop and what's hanging in it."
+      },
+      {
+        "scene": 4,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: she has gone, the picture is still closed, and the join is pending."
+      },
+      {
+        "scene": 5,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: Paka alone with the picture at night \u2014 whether she takes it is pending."
+      },
+      {
+        "scene": 6,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Explaining/foretelling: the broadcast IS the break's content \u2014 one announcement explains every faction's next move."
+      },
+      {
+        "scene": 7,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Foretelling: the race is on and the road east is crowded \u2014 the break foretells the chase and the fork."
+      },
+      {
+        "scene": 8,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: Zero is on the coastal road and the cove is waiting \u2014 the ambush is pending."
+      },
+      {
+        "scene": 9,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: the dawn has been fixed in the dark and nobody on the road knows it \u2014 the reveal is pending."
+      },
+      {
+        "scene": 10,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Explaining: at the legend place the break explains the terms \u2014 a conch, held high, at dawn, in front of everyone."
+      },
+      {
+        "scene": 11,
+        "break_type": "VINYL",
+        "duration": 3.0,
+        "justification": "To be continued: the legend place has had its flat dawn and the scratch is showing \u2014 the real dawn is still pending."
+      },
+      {
+        "scene": 12,
+        "break_type": "MIC",
+        "duration": 4.0,
+        "justification": "Explaining: morning after \u2014 the break explains the terms going forward (the conch is a daily event now) and closes the episode."
+      }
+    ],
+    "seam_slate": {
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note_template": "Medium Rare break slate \u2014 seam into Scene {scene} (silent test slate, no voice)."
+    },
+    "signoff": {
+      "scene": 12,
+      "voice_line": "Clear skies. Conch at dawn, same time tomorrow.",
+      "slate_lines": [
+        "RADIO FREE ROOSTER",
+        "Clear skies. Conch at dawn \u2014",
+        "same time tomorrow."
+      ],
+      "font_size": 48,
+      "break_type": "MIC",
+      "note": "Closing tag slate: Medium Rare's weather tag stands here (silent stand-in; Ryan's clone renders it in the v5 roll-through \u2014 it is MISSING from the current cut, audit M9). The hook line (beat 12.4) follows it in the episode and stays the last word.",
+      "type_justification": "MIC \u2014 the tag explains the terms (the conch comes up every clear dawn; nobody can own it) and closes the episode, with the hook opening the next one."
+    }
+  },
+  "characters": [
+    {
+      "id": "MEDIUM RARE",
+      "aliases": [
+        "Medium Rare",
+        "Radio Free Rooster DJ"
+      ],
+      "depicted": false,
+      "rig": null,
+      "note": "Voice only \u2014 never depicted (Ryan's ruling: 'like Charlie on Charlie's Angels'). His visual presence is the booth, the mic, the spinning vinyl. The engine never attributes a pose to him."
+    },
+    {
+      "id": "ZERO",
+      "aliases": [
+        "Zero"
+      ],
+      "depicted": true,
+      "rig": "zero"
+    },
+    {
+      "id": "DIG",
+      "aliases": [
+        "Dig"
+      ],
+      "depicted": true,
+      "rig": "dig"
+    },
+    {
+      "id": "BRINE",
+      "aliases": [
+        "Brine"
+      ],
+      "depicted": true,
+      "rig": "brine"
+    },
+    {
+      "id": "PAKA",
+      "aliases": [
+        "Paka"
+      ],
+      "depicted": true,
+      "rig": "paka",
+      "note": "Flower over her LEFT eye; lei = smooth cream band (R13 ruled). Ron Rico's sister."
+    },
+    {
+      "id": "MONA",
+      "aliases": [
+        "Mona",
+        "Mona Puka"
+      ],
+      "depicted": true,
+      "rig": "mona"
+    },
+    {
+      "id": "IKA",
+      "aliases": [
+        "Ika",
+        "Ika Finger"
+      ],
+      "depicted": true,
+      "rig": "ika"
+    },
+    {
+      "id": "RON RICO",
+      "aliases": [
+        "Ron Rico",
+        "Ron"
+      ],
+      "depicted": true,
+      "rig": "ronrico",
+      "note": "Paka's brother. Eyepatch on HIS LEFT eye, ankle monitor on his LEFT leg \u2014 locks."
+    },
+    {
+      "id": "KEONE",
+      "aliases": [
+        "Keone"
+      ],
+      "depicted": true,
+      "rig": "yni"
+    },
+    {
+      "id": "KU",
+      "aliases": [
+        "Ku"
+      ],
+      "depicted": true,
+      "rig": "yni"
+    },
+    {
+      "id": "KIMO",
+      "aliases": [
+        "Kimo"
+      ],
+      "depicted": true,
+      "rig": "yni"
+    },
+    {
+      "id": "KAINOA",
+      "aliases": [
+        "Kainoa"
+      ],
+      "depicted": true,
+      "rig": "yni",
+      "note": "YNI name\u2194color mapping is TBD in canon; the yellow-shirt YNI carries Kainoa's beats in the current art (T5-09 note)."
+    },
+    {
+      "id": "COUNTRY",
+      "aliases": [
+        "Country"
+      ],
+      "depicted": true,
+      "rig": "cat",
+      "note": "Meouii Cats' leader/schemer (black cat). All four Cats ride the shared cat rig with their design overlays."
+    },
+    {
+      "id": "TOWN",
+      "aliases": [
+        "Town"
+      ],
+      "depicted": true,
+      "rig": "cat",
+      "note": "White cat; Country's brother; the rope guy."
+    },
+    {
+      "id": "QUICKSILVER",
+      "aliases": [
+        "Quicksilver"
+      ],
+      "depicted": true,
+      "rig": "cat",
+      "note": "The fast thief of the four Cats."
+    },
+    {
+      "id": "O.P.",
+      "aliases": [
+        "O.P.",
+        "OP"
+      ],
+      "depicted": true,
+      "rig": "cat",
+      "note": "The laziest Cat."
+    },
+    {
+      "id": "CHARLEY",
+      "aliases": [
+        "Charley",
+        "Toothpick Charley"
+      ],
+      "depicted": true,
+      "rig": "charley",
+      "note": "A tuna, not a human \u2014 Limu Cove is his water."
+    },
+    {
+      "id": "LULU",
+      "aliases": [
+        "Lulu"
+      ],
+      "depicted": true,
+      "rig": "lulu",
+      "note": "Appears only in the broadcast's optional Mango's stop (6.4)."
+    },
+    {
+      "id": "ENSEMBLE",
+      "aliases": [
+        "crowd",
+        "bettors",
+        "islanders",
+        "whole cast"
+      ],
+      "depicted": true,
+      "rig": null,
+      "note": "Pseudo-character for the legend-place crowd (the book's customers) and crowd action; a rig pass would pose the group, not an individual."
+    }
+  ],
+  "scene_map": [
+    {
+      "scene": 0,
+      "unit": "Cold Open \u2014 E1 (Buzz Pass expansion)",
+      "script_scene": null
+    },
+    {
+      "scene": 1,
+      "unit": "Sc1 \u2014 The Pier",
+      "script_scene": 1
+    },
+    {
+      "scene": 2,
+      "unit": "Tie-In 2 \u2014 Brine's Errand (bridge)",
+      "script_scene": null
+    },
+    {
+      "scene": 3,
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "script_scene": 2
+    },
+    {
+      "scene": 4,
+      "unit": "Tie-In 1 \u2014 The Map Works (insert)",
+      "script_scene": 2
+    },
+    {
+      "scene": 5,
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (bridge)",
+      "script_scene": null
+    },
+    {
+      "scene": 6,
+      "unit": "The Broadcast (2026-12-28 addition)",
+      "script_scene": null
+    },
+    {
+      "scene": 7,
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "script_scene": 3
+    },
+    {
+      "scene": 8,
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "script_scene": 4
+    },
+    {
+      "scene": 9,
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (insert)",
+      "script_scene": 4
+    },
+    {
+      "scene": 10,
+      "unit": "Sc5 \u2014 Ron Rico's Conch",
+      "script_scene": 5
+    },
+    {
+      "scene": 11,
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "script_scene": 6
+    },
+    {
+      "scene": 12,
+      "unit": "Sc7 \u2014 The Hut Tag",
+      "script_scene": 7
+    }
+  ],
+  "open_conflicts": [
+    {
+      "id": "OC-1",
+      "where": "Beat 3.1 (Sc2 head)",
+      "conflict": "AFTERNOON/EVENING vs MORNING: the screenplay's Medium Rare line says 'Evening at Hut X Change' but the shot is MORNING (dialogue audit M1, verified against the frame; Ryan's ground-truth correction). Ryan's account adds that Medium Rare talks at the head of Dig's scene opening with a 'good morning' piece \u2014 no such line exists in any script or in the audio (M2). The evening line was recorded and clone-rendered, and is HELD OUT of the clone pass pending Ryan's ruling (clone verbatim / hold / dictate the morning line \u2014 an 'Afternoon at Hut X Change\u2026' swap was offered 2026-12-28 and is unanswered). Beats carry the of-record line FLAGGED; the replacement wording is Ryan's to dictate. NOT silently resolved."
+    },
+    {
+      "id": "OC-2",
+      "where": "Beats 3.7/3.11/3.13 (Sc2)",
+      "conflict": "HYBRID-DELETED LINES STILL IN AUDIO (audit M10): (a) the 'Sails in a frame' exchange \u2014 Paka quoting Brine's clue (screenplay Sc2 draft beat 6) \u2014 cut by the hybrid (the villain must not solve the hero's puzzle; the clue is Zero's work alone, after she's gone); (b) 'Race you to the rocks' \u2014 cut (exit de-rocked to 'Dawn, then.'); (c) the Medium Rare explanation line at the eye-flick, 'The map never left the building,' and the draft's closing 'The map's been hanging over their heads for years. Literally.' \u2014 the hybrid ends Sc2 on the silent flick. All remain in the recorded audio; the v5 roll-through (work order step 2) removes them. Beats follow the hybrid."
+    },
+    {
+      "id": "OC-3",
+      "where": "Scene 7 head (Sc3)",
+      "conflict": "UNSCRIPTED DJ INTRO + CLOCK (audit M3): the audio's Sc3 intro \u2014 'Radio Free Rooster. After midnight. The boys are back in town. This one's for the road.' \u2014 exists in NO script source, and 'after midnight' sits against Sc2's 'chasing you by midnight' / 'leave at eleven' clock (the Buzz Pass proposed 'coming up on midnight'). Keep-or-cut is Ryan's in the roll-through. Not carried as a beat (no script source)."
+    },
+    {
+      "id": "OC-4",
+      "where": "Scene 10/11 (Sc5\u2013Sc6)",
+      "conflict": "UNSCRIPTED AUDIO LINES (audit M5/M6/M8): 'Kick all you want. The conch is plated. Look at the scratch.' (Zero, inferred), 'No. No, no, no. Paka.' (Ron Rico), and 'And that's the dawn.' (speaker unresolved) appear in the audio and in NO script source. Keep-or-cut rulings are Ryan's in the roll-through. None are carried as beats; the hybrid's scripted Sc6 DJ line (beat 11.6) is a different sentence and is itself unrecorded."
+    },
+    {
+      "id": "OC-5",
+      "where": "Beat 10.5 (Sc5)",
+      "conflict": "CLOBBER LINE WORDING (audit M7): screenplay draft 'We reach?\u2014 oh. Sorry, brah.' vs recorded audio 'Sorry, bradda. Didn't see you there.' \u2014 same speaker (Dig), same beat, different words; the draft's arrival beat 'We reach?' is absent from the audio. Beats carry the draft; flagged for Ryan's ruling."
+    },
+    {
+      "id": "OC-6",
+      "where": "Beats 1.6/1.7 (Sc1)",
+      "conflict": "MONA'S LORE LINE: screenplay draft ('Buried someplace, and whoever get the other half, they know where') vs the hybrid's revision ('\u2026stay buried someplace out east \u2014 and it only shows itself at dawn, she said'), which plants the dawn rule and the legend's error in one line. Beats carry the hybrid revision, flagged PROPOSAL. Related: the Buzz Pass wanted Brine to mutter BOTH crossword clues in Sc1 ('buried treasure' + 'sails in a frame', audit S7 fix); the hybrid's cut of Paka's Sc2 quote made the continuity point moot \u2014 whether Brine's Sc1 mutter gains the second clue is a voice-pass detail, undecided on paper."
+    },
+    {
+      "id": "OC-7",
+      "where": "Beats 8.11/8.14 (Sc4)",
+      "conflict": "THE TOLL OBJECT: the screenplay Sc4 draft trades 'the hubcap AND a Hut curio (fake idol)'; the hybrid resolves the hubcap paradox \u2014 the Cats KEEP the hubcap (stolen, kept, hung on the shack wall) and the toll is the brass SOUVENIR CONCH ALONE (Idol Fix Clip 2 as written). Beats follow the hybrid."
+    },
+    {
+      "id": "OC-8",
+      "where": "Beat 12.2 (Sc7)",
+      "conflict": "E01/E02 COUNTER-OBJECT CHECK (hybrid action item 3, UNVERIFIED): if E02-conch-souvenir.webp's object reads as the brass souvenir, it contradicts Idol Fix Clip 2 (Zero gave the souvenir to the Cats in Sc4). If it already reads as the plated conch, ledger H9 (the shelf still) is a slot, not a render. Nobody has verified the still against the trade yet \u2014 flagged, not assumed."
+    },
+    {
+      "id": "OC-9",
+      "where": "Beat 10.4 (Sc5)",
+      "conflict": "B04 KNIFE CAUSALITY (ANIMATION-MASTER craft violation): in the approved fight coverage, B04's loose knife tumbles BEFORE its cause (F-02's skim) exists, and the conch is absent from the beat. The hybrid's staging fix is on paper (knife in Ron Rico's wing from beat 1 \u2014 the flourish \u2014 through the kick). Hybrid action item 4: check B01/B02 triumph coverage for the knife in hand; if it can't be cut around, it goes to Ryan \u2014 do NOT silently re-brief an approved clip. Cannot ship as-is."
+    },
+    {
+      "id": "OC-10",
+      "where": "Scene 6; beats 7.9, 8.7",
+      "conflict": "BROADCAST+GAUNTLET PROVENANCE: the broadcast montage (G-24\u2013G-26) and the gauntlet supplementals (G-27/G-28) are Ryan's 2026-12-28 addition \u2014 they are NOT in the screenplay of record, the Buzz Pass, or the Hybrid Rough. They are carried as beats because Ryan directed them and Grok's queue executed them, and every beat they touch is marked as the addition it is. The announcement's wording is Ryan's to write (TBD in the source). Placement (between T4 and the chase) follows the source doc's logic: the broadcast tips the factions whose moves Sc3/Sc4 already show; the source does not pin an exact slot."
+    },
+    {
+      "id": "OC-11",
+      "where": "Beats 1.10, 2.6, 4.6 (the map's path)",
+      "conflict": "MONA'S HALF \u2014 THE CARRIER (hybrid open question 3, STILL OPEN): the beats follow the hybrid's route \u2014 Ika hands Half A to Brine on the pier; it rides Brine's errand to the Hut under the crossword; Zero joins it to the decoupage in T1. Ryan may re-route it from the manuscript at any time; the path re-draws around his word. Everything else about the map (what each half shows, the join, the sun-mark) is stated once in beat 4.6 and the hybrid's geography and is consistent throughout."
+    },
+    {
+      "id": "OC-12",
+      "where": "Beats 9.7\u20139.10 (the plant)",
+      "conflict": "PLANT LINE WORDING: the screenplay's plant beats (2026-12-26) wrote 'Be there first. Be holding this. Be loud.' / 'What if it's\u2014' / 'It's whatever I say it is, darling.' The Buzz Pass amended; the Hybrid Rough's ledger H5 then replaced the set wholesale: 'Hold this. Be loud.' + 'You're the sunrise' + the 'Where else? Where grandma said.' exchange + the monitor exchange. Beats carry the hybrid set (all PROPOSALS, never recorded); the superseded wordings are recorded here so nobody relays the old Grok audio amendment."
+    },
+    {
+      "id": "OC-13",
+      "where": "Beat 1.1 (Sc1)",
+      "conflict": "SC1 'EVENING' IS CORRECT \u2014 NOT A CONFLICT, logged so it isn't 'fixed' by mistake: Sc1 is golden hour and its DJ opener's 'Good evening' is right; the identical grammar in Sc2 (OC-1) is the error \u2014 a copy of Sc1's grammar into a morning shot. (Audit minor note: the recorded Sc1 opener is captured from mid-sentence at 0:58.5; the script's first two words may be buried under the opener's tail.)"
+    }
+  ],
+  "beats": [
+    {
+      "scene": 0,
+      "beat": "0.1",
+      "unit": "Cold Open \u2014 E1 (Medium Rare, pre-Sc1)",
+      "kind": "still",
+      "still": "padding-stills/P1-radio-mid-wake.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "E1 cold open, first half: night island plates \u2014 the animated travel-stock plates (TS01\u2013TS04) re-cut as the cold-open bed; a battered radio wakes (MOTION M1 'The Radio Wakes', Flow 9s: dial light blooms, needle sweeps and settles, two island windows warm on behind). The episode opens inside the DJ grammar instead of arriving at it. Source: Buzz Pass runtime expansion E1, carried unchanged by the Hybrid Rough.",
+      "action": 9.0
+    },
+    {
+      "scene": 0,
+      "beat": "0.2",
+      "unit": "Cold Open \u2014 E1 (Medium Rare, pre-Sc1)",
+      "kind": "still",
+      "still": "padding-stills/P2-radio-lit.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "E1 cold open, second half: Medium Rare, low and slow, tells the island \u2014 and the audience \u2014 that everybody's got money on dawn, and dawn is coming whether the conch shows or not. The 2 cold-open DJ lines (ledger L9) carry the book's existence in the air before Sc1 shows it; one names the terms in DJ shorthand (a conch found at dawn; the big side-money on a shop changing hands). WORDING IS RYAN'S TO WRITE \u2014 no draft wording exists; dialogue left empty on purpose. Closes part of Claude audit #4 (the Hut is in the air early).",
+      "action": 11.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.1",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel1-brine.jpg",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Good evening, Rooster Island. Trade winds out of the east, a little chop on the lagoon, and a low-pressure system of gossip moving in over the pier. Keep your treasures buried and your brothers where you can see them.",
+      "speaker": "MEDIUM RARE (V.O., over radio)",
+      "note": "Pier wide at golden hour: battered radio on a crate, gulls, water on pilings; BRINE slouched on a piling, half-lidded, working a fish, crossword tucked under one wing mostly blank. VERBATIM from the Sc1 script of record. (Audit minor note: the recorded audio captures this line from mid-sentence; 'evening' is CORRECT here \u2014 Sc1 is golden hour. See OC-13.)",
+      "action": 3.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.2",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel2-mona-ika.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Eh, I telling you, was just sitting there by the bait buckets. Like somebody drop 'em and run.",
+      "speaker": "IKA",
+      "note": "MONA PUKA and IKA FINGER, aku birds, heads together over a scrap of oilcloth by the bait buckets \u2014 talking story, not whispering; nobody whispers on this island. VERBATIM from the Sc1 script.",
+      "action": 2.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.3",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel2-mona-ika.jpg",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Is half one map, Ika. Half. Look, stay torn right here, see? And this mark \u2014 no stay one fish. Stay one shell.",
+      "speaker": "MONA",
+      "note": "Mona shows Ika the torn edge and the mark. VERBATIM from the Sc1 script. Repeat of 1.2's still is the script's own coverage (shot 2 holds both exchanges).",
+      "action": 2.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.4",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel3-map.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "INSERT: the torn map scrap \u2014 a big shell SHAPE and a torn edge, blank-ish markings, no readable text, NO coastline, no route start. Everyone reads the shape as a portrait of the treasure; it is a portrait of the rocks (Hybrid Rough Sc1 \u00a71 \u2014 the map insert holds on shape + tear only). Script shot 3.",
+      "action": 3.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.5",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-cov2-ika-closeup.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Gold shell?",
+      "speaker": "IKA",
+      "note": "VERBATIM from the Sc1 script.",
+      "action": 1.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.6",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel2-mona-ika.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Gold conch. Grandma said stay buried someplace out east \u2014 and it only shows itself at dawn, she said.",
+      "speaker": "MONA",
+      "note": "HYBRID REVISION (PROPOSAL \u2014 Ryan's pen final): the legend gets it half-wrong, audibly \u2014 'buried' is the legend's error sitting next to its truth (dawn), unnoticed by everyone. The screenplay draft's line was: 'Gold conch. My grandma used to talk about 'em. Buried someplace, and whoever get the other half, they know where.' Beats carry the hybrid revision; see OC-6. Closes Claude #2 / audit S6 (why dawn).",
+      "action": 1.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.7",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel4-brine-closeup.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Huh. Five across... \"buried treasure, four letters.\" ... \"Debt\"? No. \"Rent\"? Also no.",
+      "speaker": "BRINE (to himself)",
+      "note": "Brine's eyelid lifts one millimeter \u2014 for Brine, that's a siren. VERBATIM from the Sc1 script. BUZZ PASS ADDITION (proposal): Brine also mutters the second clue here ('sails in a frame') so the clue exists in Sc1 \u2014 the hybrid later made the point moot by cutting Paka's Sc2 quote of it entirely (the clue is never quoted by anyone who couldn't know it); whether Brine mutters it in Sc1 is a voice-pass detail, flagged not decided. See OC-6.",
+      "action": 2.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.8",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel5-walkoff.jpg",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "\u2014 and no tell Country. That cat going sell 'em to the YNI guys before lunch.",
+      "speaker": "MONA (O.S.)",
+      "note": "Mona folds the map scrap small and tucks it away; the girls move off down the pier, still talking. VERBATIM from the Sc1 script (shot 5 coverage).",
+      "action": 2.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.9",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel5-walkoff.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "I wasn't going tell Country!",
+      "speaker": "IKA (O.S.)",
+      "note": "VERBATIM from the Sc1 script.",
+      "action": 1.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.10",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "padding-stills/P3-ika-turning-back.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Take 'em to Zero. He the only one not going sell 'em.",
+      "speaker": "IKA",
+      "note": "HYBRID NEW BEAT (ledger H1 still; MOTION M2 \u2014 an object changes wings): as the girls move off, Ika doubles back two steps and presses the oilcloth scrap \u2014 Half A \u2014 into Brine's wing. Brine now carries TWO things to the Hut: his crossword and Half A; his errand (Tie-In 2) is a delivery, not just gossip. Line is a Hybrid PROPOSAL (ruled into the rough; absent from the recorded audio \u2014 audit M11 lists it among the paper-only lines the voice pass records). Closes Claude #1 + #5 first half. P4-brine-with-scrap.webp is the companion still.",
+      "action": 3.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.11",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel4-brine-closeup.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "...Zero's gonna want to hear this. Zero's gonna want to hear this and then Dig's gonna remind him about the last map. And the map before that.",
+      "speaker": "BRINE",
+      "note": "Brine looks at his crossword, at the pier where they stood, at the crossword; heaves himself up with enormous reluctance and waddles off toward town. VERBATIM from the Sc1 script (the recorded audio's wording runs 'gonna wanna hear this' \u2014 same line, performance variant; audit timed list).",
+      "action": 3.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.12",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "padding-stills/P5-page-mid-turn.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "E2 \u2014 THE BOOK, SEEN EARLY (Buzz Pass runtime expansion): one cutaway inside Sc1's Paka coverage \u2014 in the Mango's shadow, Paka's wing moves down a little book's page, marks as shapes only, no text, and the book closes (P6-book-closed.webp is the out-frame; MOTION M3 \u2014 page turns, book shuts). No line. The audience has now HELD the book before the plant (Sc4/T3) shows it again and the collection (Sc6) spends it. 15s in the expansion's allocation; action seconds here are the stills-pass share.",
+      "action": 7.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.13",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-cov1-radio.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Update on that low-pressure system, island: it's making landfall. Somebody just heard something they weren't supposed to hear.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "The music tightens \u2014 a string sting, a shift in rhythm; the action has changed and the radio knows it. VERBATIM from the Sc1 script.",
+      "action": 2.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.14",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-panel6-paka.jpg",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Half a map. How careless of history. The other half, if memory serves \u2014 and mine does \u2014 is sitting in a curio shop that used to be mine.",
+      "speaker": "PAKA",
+      "note": "REVEAL: Paka in the shadowed corner of Mango's bar awning \u2014 hibiscus flower, shell lei (canon: smooth cream band per her card \u2014 R13 ruled 2026-12-27), very still. She has heard every word. English, precise, amused. A Moriarty smile. VERBATIM from the Sc1 script.",
+      "action": 3.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.15",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-cov6-paka-closeup.jpg",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Run along, Brine. Tell Zero. Let him do what he does best... and lead me straight to it.",
+      "speaker": "PAKA (CONT'D)",
+      "note": "VERBATIM from the Sc1 script. Under the hybrid the line has a specific referent: she needs Zero to JOIN and READ the halves \u2014 and, failing that, to be beaten by the fake in public at dawn. SMASH TO TITLE follows this beat (the title break plays after Sc1 per the v5 skeleton test \u2014 see skeleton.title).",
+      "action": 2.0
+    },
+    {
+      "scene": 1,
+      "beat": "1.16",
+      "unit": "Sc1 \u2014 The Pier (golden hour)",
+      "kind": "still",
+      "still": "ep01-sc01-cov6-paka-closeup.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "The island's already betting on it, darling. And the big money's not on the conch. It's on the shop.",
+      "speaker": "PAKA (to herself)",
+      "note": "BUZZ PASS ADDITION (PROPOSAL, kept by the Hybrid Rough): one whispered fact after 'lead me straight to it' \u2014 the island is already betting on the dawn race, and the big money is on the shop. Plants Levers 1+2 (the book; the Hut on the line) in Sc1 instead of Sc2. Paper-only \u2014 rides the voice pass (audit M11 class). No 'rocks' is spoken by anyone in this scene; it never is, until dawn.",
+      "action": 2.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.1",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-01-brine-pier-dusk.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Brine on the pier at dusk, crossword in wing, looking toward town with a decision on his face. T2 stills program, complete + QC-passed.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.2",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-02-brine-waddling-pier.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Brine waddling fast down the pier, crossword clutched, gulls scattering.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.3",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-03-brine-past-mangos.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Street at blue hour: Brine passing Mango's glowing windows, on a mission.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.4",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-04-brine-peeking-corner.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Brine peeking around the Hut X Change corner, checking the coast is clear.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.5",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-05-brine-doorway.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The doorway: Brine leaning in, Zero turning. (PAD-brine-handoff.webp is this beat's hero reference.)",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.6",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-06-crossword-handoff.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Close: the crossword changes wings, Zero's grip firm, Brine relieved. HYBRID CARGO UPGRADE: the handoff now delivers the crossword AND the oilcloth half together \u2014 the oilcloth rides under the crossword (staging note on the existing still; H2's contingency covers a re-stage if the render can't read that way). Sc2 now opens with Zero already holding both items \u2014 the footing the whole seduction stands on. Closes Claude #5/#6 (the crossword reaches Zero through Brine, on screen; Paka never touches the clue chain).",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.7",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-07-zero-unfolding-crossword.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Zero unfolding the crossword under the lamp, Dig leaning in.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.8",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-08-circled-clue.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Close on the grid: one clue circled in pencil, a small drawn frame icon beside it (shapes only, no text). The clue chain lands on the picture \u2014 Zero's work, nobody else's.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.9",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-09-brine-salute-exit.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Brine backing out the door with a little salute, job done.",
+      "action": 3.0
+    },
+    {
+      "scene": 2,
+      "beat": "2.10",
+      "unit": "Tie-In 2 \u2014 Brine's Errand (Sc1\u2192Sc2 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T2-10-empty-doorway-lamplight.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Brine did what Brine does \u2014 told Zero everything, twice, and got the details mostly right.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "Empty doorway, evening settling; inside, lamplight and two silhouettes bent over the counter. The DJ line is a BUZZ PASS PROPOSAL (the plot audit's own suggested line, kept by the pass) \u2014 paper-only, rides the voice pass. Under the buzz pass T2 does double duty: because we watch Brine deliver the crossword, we know exactly what Zero knows when Paka walks in \u2014 which makes his Sc2 performance legible as a performance.",
+      "action": 3.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.1",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S01-hut-wide-v3.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Evening at Hut X Change. Everything's for sale. Nothing's priced right.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "Hut interior. USS Conch picture on the wall (hold 3s \u2014 audience sees it, nobody looks). On the counter, unremarked: the crossword and a folded oilcloth scrap (Half A), where T2 left them. \u26a0 CONFLICT OC-1: the dialogue carried here is the SCREENPLAY's line, and it is WRONG for the shot \u2014 the picture is MORNING (bright daylight; Ryan's ground-truth correction; dialogue audit M1/M2). The line was recorded as written and a clone render of it exists, HELD OUT of the clone pass by the v5 work order. Ryan's account says a 'good morning' piece belongs at the head of this scene; no morning wording exists in any script or audio \u2014 the replacement line is RYAN'S TO DICTATE. Beats carry the of-record line flagged, not a silent substitute.",
+      "action": 3.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.2",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S06-crossword.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "You keep everything except a clue.",
+      "speaker": "DIG",
+      "note": "HYBRID BEAT 2 (restored from the pilot beats doc): Zero spreads the crossword flat; Dig, not looking up. The line was in the beats, missing in the scene draft and absent from the audio (audit M11) \u2014 restored by the hybrid; voice pass records it. Closes Claude #6.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.3",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S02-paka-enters.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Zero. / We're closed. / You were never closed to me.",
+      "speaker": "PAKA / ZERO / PAKA",
+      "note": "Door bell. PAKA enters \u2014 flower, slow smile. Screenplay Sc2 beats 2 as built. (Dialogue field carries the exchange in script order; speakers listed in order.)",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.4",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S03-dig-annoyed.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Here we go.",
+      "speaker": "DIG",
+      "note": "Dig behind the counter, not looking up. Screenplay Sc2 beat 3 as built.",
+      "action": 1.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.5",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S04-paka-shelves.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "dialogue": "You kept my shop nice. / My shop. / Semantics, darling.",
+      "speaker": "PAKA / ZERO / PAKA",
+      "note": "Paka drifts along the shelves, wing trailing curios. Under the hybrid, 'my shop' is a claim being re-filed \u2014 and the audience is about to see the paperwork (beat 3.8). Screenplay Sc2 beat 4 as built.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.6",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S04-paka-shelves.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "You never did dust behind the pictures, darling. / I dust what's mine.",
+      "speaker": "PAKA / ZERO",
+      "note": "HYBRID NEW EXCHANGE (PROPOSALS): her drift has a destination \u2014 the picture. She stops under it, casual as weather, wing trailing the frame's edge. She can't open it in front of him, and opening it alone buys her half a map: rocks with no route. She needs him to do the join, or to surrender Half A at dawn \u2014 so she changes weapons (next beat). Closes Claude #6 (she genuinely hunts the map; the chess is about the physical object).",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.7",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S05-shell.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "I hear there's a map going around. / I hear lots of things. Most of them from you.",
+      "speaker": "PAKA / ZERO",
+      "note": "She stops at a shelf, picks up a shell. Screenplay Sc2 beat 5 as built. NOTE: this is the ONLY level at which Paka's Sc2 dialogue touches the map under the hybrid \u2014 see OC-2 for the cut exchange.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.8",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "padding-stills/P7-deed-emerging.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE DEED BEAT (silent; HYBRID NEW \u2014 ledger H3 still; MOTION M4 \u2014 pure object storytelling). Paka sets two things on the counter, unhurried: a folded, much-handled deed \u2014 the Hut's old title paper \u2014 and a pair of backgammon dice. She says nothing. Zero looks at the deed. Looks at the dice. Nods, once. Dig, behind the counter, stops pretending not to watch. The terms are never spoken in this scene: her horse is first at dawn holding the conch when the island sees it, the Hut changes hands; no find, no deal. (P8-zero-eyes-on-paper.webp is the companion still.) Counterparty RULED by Ryan 2026-12-27: head-to-head, deed on the counter between Paka and Zero, island book as the paying crowd. Closes Claude #4.",
+      "action": 5.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.9",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S08-drinks.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Stay. Tell me about this map. / Oh, now he pours.",
+      "speaker": "ZERO / DIG (under)",
+      "note": "Zero pours two drinks, suddenly generous. Screenplay Sc2 beat 8 as built. Under the buzz pass this is the buzz beat: a man inviting his own burglar in for a drink \u2014 while (the audience knows) he is already holding both halves of what she's hunting.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.10",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S09-paka-study.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "You know something. / I know you're thirsty.",
+      "speaker": "PAKA / ZERO",
+      "note": "Paka studies him \u2014 Moriarty smelling Holmes. Screenplay Sc2 beat 9 as built.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.11",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S10-shell-down.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Dawn, then. / You don't know where. / I know enough.",
+      "speaker": "PAKA / ZERO / PAKA",
+      "note": "She smiles, sets the shell down exactly where it wasn't. \u26a0 The exit exchange is DE-ROCKED by the hybrid: the screenplay draft's 'Race you to the rocks.' is CUT (nobody names the destination \u2014 Closes Claude #2). The cut line is STILL IN THE RECORDED AUDIO (audit M10) \u2014 the v5 roll-through removes it. See OC-2.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.12",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S11-doorway-look.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "She's gonna have everybody on this island chasing you by midnight. / Then we leave at eleven. And Dig \u2014 pack the good cooler.",
+      "speaker": "DIG / ZERO",
+      "note": "Door bell. Empty doorway. Dig looks at Zero. Screenplay Sc2 beat 11 as built, with the 'pack the good cooler' clause RESTORED per Ryan's ruling 2026-12-27 (hybrid open question 4: IN \u2014 it retro-loads Dig's Sc5 clobber as half-intended). The clause is absent from the recorded audio (audit M11) \u2014 voice pass.",
+      "action": 2.0
+    },
+    {
+      "scene": 3,
+      "beat": "3.13",
+      "unit": "Sc2 \u2014 Hut X Change: The Seduction",
+      "kind": "still",
+      "still": "sc02-stills/S07-zero-realizes-v2.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "FINAL STILL: Zero alone \u2014 his eyes flick to the USS Conch picture. Hold. PURELY VISUAL under the hybrid: BOTH Medium Rare explanation lines are CUT here \u2014 the as-built 'The map never left the building' (still in the audio at the flick; roll-through removes) and the buzz pass's proposed DJ burglary line (withdrawn on paper, never recorded). The flick hands straight into Tie-In 1, which shows the join in picture. (The screenplay draft's final USS Conch lamplight hold + 'The map's been hanging over their heads for years. Literally.' is likewise superseded \u2014 that DJ line remains in the audio after this beat in the rough; the hybrid's staging ends the scene on the silent flick. See OC-2.) S12-uss-conch.webp is the picture's own hold.",
+      "action": 4.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.1",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-01-zero-counter.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Zero at the counter, crossword in wing, eyes narrowing at the USS Conch picture on the wall. The crossword shares the frame with the folded oilcloth \u2014 Half A is in the room in every counter shot (hybrid restaging note).",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.2",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-02-dig-midbite.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Dig mid-bite of malasada, watching Zero cross the room, puzzled.",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.3",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-03-zero-before-picture.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Zero before the picture, wing rising toward the frame.",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.4",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-04-wing-on-frame.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Close: wing tips ON the frame's edge, the frame starting to swing. (This still took four quarantine retries to land the contact \u2014 contact truth is this program's whole discipline.)",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.5",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-05-map-revealed.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The picture swung open \u2014 the decoupage map revealed in the wall recess. PAD-map-insert.webp is this beat's hero reference.",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.6",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/P9-half-a-rising.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE JOIN (HYBRID RESTAGING; MOTION M5 \u2014 edges meeting is action; ledger H2 join close-up still): Zero takes Half A from the counter and lays it against the decoupage. THE TORN EDGES MEET. Dotted route (Half A) runs into coastline (decoupage) and ends at the conch-shaped rocks; beside the rocks, a small sun-mark sits BEHIND the shell shape. Stated once, here, and never contradicted: the shell shape is the rocks' silhouette; the sun-mark is the instruction \u2014 the light comes through the shape at dawn. The map was never a picture of the treasure. It was a picture of the VIEW. Closes Claude #1/#2.",
+      "action": 4.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.7",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-07-wing-tracing-route.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Close: Zero's wing tracing the dotted route ACROSS THE SEAM to the X at the rocks (T1-06-over-shoulder-route.webp is the over-shoulder pass of the same read).",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.8",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-08-dig-leaning-in.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Dig leaning in beside him now, malasada forgotten, both lit by lamplight on the map.",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.9",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-09-zero-eyes-dawn.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Zero's eyes: the dawn realization \u2014 window lightening behind him. Under the hybrid the realization has TWO floors: the spot, and the game \u2014 he has seen the deed, he has seen the sun-mark, and he understands Ron Rico will be standing somewhere obvious holding something shiny, and the correct move is to let him. (Runtime expansion E4 gives T1-09/T1-10 their full 15s hinge weight.)",
+      "action": 3.0
+    },
+    {
+      "scene": 4,
+      "beat": "4.10",
+      "unit": "Tie-In 1 \u2014 The Map Works (Sc2 insert)",
+      "kind": "still",
+      "still": "padding-stills/T1-10-zero-closing-picture.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Zero closing the picture gently, flat palm on the closed picture, decision made: 'we leave at eleven' energy, no words. From this beat forward the audience is AHEAD of Paka and BEHIND Zero \u2014 the buzz engine for the back half.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.1",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-01-paka-alone-hut-lamplight.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The Hut after closing: Paka alone in lamplight, the shop hers for the moment. Grok Tie-In B carries this bridge in motion (v2 + extension); the T4 stills are its keyframe supply.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.2",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-02-paka-drifts-shelves.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "She drifts along the shelves, one wing trailing over curios, unhurried.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.3",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-03-paka-before-picture.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "She stops before the USS Conch picture, head tilted, connoisseur's smile.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.4",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-04-paka-reflection-picture-glass.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Closer: her reflection faint in the picture glass beside the yacht.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.5",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-05-paka-wing-rising-to-frame.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Her wing rising slowly toward the frame, savoring it.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.6",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-06-paka-wing-stops-head-turns.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The wing stopping a breath from the frame \u2014 a sound off-screen; her head turns. Under the hybrid this reads as arithmetic, not just theater: the picture alone is HALF a map \u2014 she runs her wing along the frame of a thing that cannot pay her by itself, and leaves it for the man who holds the other half.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.7",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-07-shadows-on-blind.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Light under the door; shadows of the returning boys on the window blind (shapes only).",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.8",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-08-paka-smooths-lei.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Her smile widening, delighted: she smooths her lei instead. (Lei of record: the smooth cream band \u2014 R13 ruled.) The villain declining the easy crime because the better crime is theater \u2014 and, under the hybrid, because the paper alone doesn't pay.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.9",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-09-paka-gliding-out-door.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Paka gliding out the door into blue night, leaving everything untouched.",
+      "action": 3.0
+    },
+    {
+      "scene": 5,
+      "beat": "5.10",
+      "unit": "Tie-In 4 \u2014 She Leaves the Picture (Sc2\u2192Sc3 bridge)",
+      "kind": "still",
+      "still": "padding-stills/T4-10-closed-picture-empty-shop.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The closed picture hanging quiet in the empty shop, clock ticking (visual only).",
+      "action": 3.0
+    },
+    {
+      "scene": 6,
+      "beat": "6.1",
+      "unit": "The Broadcast (2026-12-28 addition)",
+      "kind": "still",
+      "still": "../bible/backgrounds/radio-free-rooster-booth-v1.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "\u26a0 LATER ADDITION (Ryan, 2026-12-28) \u2014 not in the screenplay of record; marked as the addition it is. G-24 THE ANNOUNCEMENT, restaged per Ryan's ruling: BOOTH AND VINYL ONLY \u2014 Medium Rare is never depicted; his voice is the presence. Slow push-in toward the microphone on its stand; vinyl spins; the level needle dances with the voice; warm lamp glow. He announces the Race to the Conch on Radio Free Rooster. ANNOUNCEMENT WORDING IS RYAN'S TO WRITE (TBD in the source doc) \u2014 dialogue left empty on purpose; his clone voices it. Plate: bible/backgrounds/radio-free-rooster-booth-v1.webp (copy in studio/backgrounds/).",
+      "action": 6.0
+    },
+    {
+      "scene": 6,
+      "beat": "6.2",
+      "unit": "The Broadcast (2026-12-28 addition)",
+      "kind": "still",
+      "still": "../bible/backgrounds/yni-condo-interior-v1.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "\u26a0 LATER ADDITION (2026-12-28). G-25 YNI HEAR IT: the camera FLOATS across the YNI condo interior; four mongooses around a tabletop radio \u2014 idle \u2192 heads lifting one by one, ears perking \u2192 sly exchange of looks on the word 'conch.' The acting is facial; the characters barely move. Plate: bible/backgrounds/yni-condo-interior-v1.webp (copy in studio/backgrounds/).",
+      "action": 6.0
+    },
+    {
+      "scene": 6,
+      "beat": "6.3",
+      "unit": "The Broadcast (2026-12-28 addition)",
+      "kind": "still",
+      "still": "../bible/backgrounds/limu-cove-shack-v1.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "\u26a0 LATER ADDITION (2026-12-28). G-26 CATS HEAR IT: slow drift into the Cats' shack; four Cats mid-laze freeze one by one, ears turning toward the radio, eyes narrowing on 'race.' Plate: bible/backgrounds/limu-cove-shack-v1.webp (copy in studio/backgrounds/).",
+      "action": 6.0
+    },
+    {
+      "scene": 6,
+      "beat": "6.4",
+      "unit": "The Broadcast (2026-12-28 addition)",
+      "kind": "still",
+      "still": "../bible/backgrounds/mangos-exterior-OG-sunset.jpg",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "\u26a0 LATER ADDITION \u2014 OPTIONAL breadth stop (source doc: 'only if the montage wants a third reaction'): Mango's \u2014 Lulu and the door hear it too. Why the montage works: one shared cause the audience heard with their own ears tips every faction; Paka's book, the YNI move and the Cats' ambush all trace back to the same broadcast. Medium Rare is the weather, and the weather moves people. Plate: bible/backgrounds/mangos-exterior-OG-sunset.jpg (the OG plate, canon anchor for Mango's exterior).",
+      "action": 4.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.1",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C01-yni-listen.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Eh. You hear dat? / Dawn. Da conch. / We follow da bird. He IS da map.",
+      "speaker": "KEONE / KU / KEONE",
+      "note": "NIGHT \u2014 outside Mango's. The YNI (Keone, Ku, Kimo, Kainoa) in shadow, listening in \u2014 HYBRID SOURCING FIX: what they overhear is the island itself: bettors at the bar window, money changing hands, somebody laughing 'dawn, the conch, easy money.' They learn a race exists and that Zero is the map; they never hear a destination \u2014 nobody at Mango's knows one. \u26a0 Ku's line is the HYBRID REVISION: the screenplay draft had 'Dawn. Da rocks. Da conch.' \u2014 'da rocks' is CUT (nobody names the place) and Keone's 'He IS da map' is new (it is also, verbatim, Paka's plan \u2014 the YNI are running her play without knowing it). The recorded audio retains the draft wording (audit timed list) \u2014 voice pass. Lounge-act stillness: four pros, no wasted motion. Closes Claude #2 / audit S4.",
+      "action": 3.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.2",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C11-yni-look.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "She tink she da only one know. / We go early, we get um first. Easy money \u2014 Paka holding my bet herself.",
+      "speaker": "KIMO / KAINOA",
+      "note": "Screenplay Sc3 beat 1 as built, with the Buzz Pass's Keone-clause kept by the hybrid \u2014 placed on Kainoa's line here as the draft's 'Easy money' carrier (the buzz pass specced it as an added clause to beat 1's 'Easy money'; speaker assignment within the exchange is a voice-pass detail). The YNI are INSIDE Paka's book: their 'easy money' is a bet placed with her, which is why the wrong fork costs them money and not just pride. PROPOSAL line \u2014 absent from the recorded audio (audit M11 class).",
+      "action": 2.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.3",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C02-yni-hurry.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "Move. Coronet. No noise till da road.",
+      "speaker": "KEONE",
+      "note": "They slip away, unhurried \u2014 then hurry once clear. Screenplay Sc3 beat 2 as built.",
+      "action": 2.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.4",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C12-coronet-doors.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The BLUE CORONET rolls out of the dark, headlights off till the corner. Screenplay Sc3 beat 3 as built. (C13-coronet-cab.webp is the cab pass. Production note: C12 sits in the chase poison cluster \u2014 C12/C19/C20/C22 are in REPAIRS-QUEUE; the runtime expansion's chase extension is built only from approved material until repairs clear.)",
+      "action": 3.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.5",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C03-loading-blazer.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "That's the YNI going nowhere at midnight. / Nobody goes nowhere at midnight. / Exactly. Move.",
+      "speaker": "ZERO / DIG / ZERO",
+      "note": "Zero and Dig loading the '77 BLAZER (orange/white, spare on the FRONT grille, driver's-side offset \u2014 zero-tolerance lock) \u2014 Zero clocks a blue sedan passing too casual. Screenplay Sc3 beat 4 as built. C14-zero-suspicion.webp is the clocking pass.",
+      "action": 3.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.6",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C04-chase-starts.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "Eh! Da bird boys stay behind us! / Lose um in da jungle.",
+      "speaker": "KIMO / KEONE",
+      "note": "The chase starts RIGHT OUTSIDE TOWN \u2014 the Coronet spots the Blazer in the mirror, drops the act, floors it. Screenplay Sc3 beat 5 as built. Chase craft per ANIMATION-MASTER C1\u2013C11: travel is real travel \u2014 vehicles traverse, backgrounds move.",
+      "action": 3.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.7",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C05-jungle-corner.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "Dis road no mo' road, brah! / Was road yesterday!",
+      "speaker": "KU / KAINOA",
+      "note": "THROUGH THE JUNGLE \u2014 dirt road, headlights bouncing, banana leaves slapping windshields, the Blazer's front spare eating the bumps, the Coronet sliding corners. Screenplay Sc3 beat 6 as built.",
+      "action": 3.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.8",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C06-puddle.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "You saw da water. / I saw a shortcut.",
+      "speaker": "DIG / ZERO",
+      "note": "Near-miss gag: the Coronet squeezes between two palms (C17-palm-squeeze.webp); the Blazer takes the long way through a puddle the size of a lake \u2014 splash over the hood, Zero unbothered, Dig soaked (C08-cab-soaked.webp). Screenplay Sc3 beat 7 as built.",
+      "action": 3.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.9",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C16-neck-neck.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "\u26a0 LATER ADDITION (2026-12-28) \u2014 GAUNTLET SUPPLEMENTAL 1. G-27 CUT OFF AT THE CORNER: Zero and Dig moving; the YNI's blue Coronet slides in ahead and cuts their line; the Blazer checks up hard. Travel is real travel: vehicle traverses frame, background scrolls. Every faction on the road is there BECAUSE OF THE RADIO (scene 6) \u2014 the gauntlet stitches the broadcast to the existing mid-action, which otherwise stands as built.",
+      "action": 5.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.10",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C07-wrong-fork.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "The YNI just won the race. Shame nobody told them where the finish line was.",
+      "speaker": "MEDIUM RARE (V.O., over music tail)",
+      "note": "THE FORK, FIXED (hybrid): the road splits \u2014 COASTAL fork (through Limu Cove, on to the east shore) and INLAND fork (the quarry road, islanders' 'shortcut' that dead-ends at the old quarry rock pile). The Coronet, ahead and flying, takes the INLAND fork on Keone's call. Zero cuts his engine lights and coasts the COASTAL fork, unhurried \u2014 he WANTS them gone: witnesses at the wrong rocks can't muddy the dawn. Medium Rare's line stands verbatim from the screenplay draft \u2014 and under the buzz pass it's literally true a second way: there was never a finish line, there was a book. C24-wrong-road.webp is the Coronet's wrong-way pass. Closes Claude #3-in-part + #7 (Limu Cove is on Zero's route only).",
+      "action": 4.0
+    },
+    {
+      "scene": 7,
+      "beat": "7.11",
+      "unit": "Sc3 \u2014 The Chase Across the Island",
+      "kind": "still",
+      "still": "sc03-stills/C23-dawn-road.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The Blazer turns the coastal fork toward the rocks road \u2014 and the sky at the horizon has gone from black to deep grey-blue. THE CLOCK STARTS SHOWING (hybrid new emphasis inside existing coverage): the audience now owns a visible deadline, which Sc4 is about to spend. Dawn clock ticking.",
+      "action": 3.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.1",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A02-flotilla-trap.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Paka doesn't chase. Paka makes phone calls.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "Pre-dawn, the flotilla. Charley's hoods asleep in boats. The shack. A phone/radio crackle \u2014 Paka's tip replayed in Medium Rare narration: Zero will come through the Limu Cove side at dawn. Screenplay Sc4 beat 1 as built. (Under the 2026-12-28 broadcast addition, the tip also rides the radio \u2014 the two tip mechanisms coexist in the current build; see the notes file.)",
+      "action": 3.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.2",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A01-shack-plan.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Dude. Bird comes through at dawn. We slow him down, Paka pays. Simple geometry. / Every time you say simple, brah, I get wet.",
+      "speaker": "COUNTRY / TOWN",
+      "note": "Country lays the plan, surfer-calm. Screenplay Sc4 beat 2 as built (A05-shack-plan-v2.webp is the v2 pass). Under the buzz pass Country has also BET on Ron Rico with Paka \u2014 doubling the Cats' interest in slowing Zero down.",
+      "action": 3.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.3",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A06-quicksilver-haul.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "I got the keys, the rope, and a sandwich. / Why the sandwich? / Fell in my paw.",
+      "speaker": "QUICKSILVER / COUNTRY / QUICKSILVER",
+      "note": "Quicksilver already stole the bait-cart keys, the dock rope, and somebody's lunch. Screenplay Sc4 beat 3 as built.",
+      "action": 2.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.4",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A01-shack-plan.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Wake me when he's tied up.",
+      "speaker": "O.P.",
+      "note": "O.P. asleep through the briefing; wakes for one line. Screenplay Sc4 beat 4 as built.",
+      "action": 2.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.5",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A07-rope-gag.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Why am I always the rope guy? / 'Cause you're the anchor, brah.",
+      "speaker": "TOWN / COUNTRY",
+      "note": "Ambush set: rope across the channel path, bait cart ready to roll, nets. Town assigned to the rope \u2014 because Country says so. Screenplay Sc4 beat 5 as built.",
+      "action": 2.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.6",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A08-blazer-mist.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "Limu Cove. Charley's turf. / Just passing through. / Nobody just passes through a flotilla.",
+      "speaker": "DIG / ZERO / DIG",
+      "note": "Blazer headlights in the mist \u2014 Zero and Dig arriving at the end of the correct (coastal) fork. Screenplay Sc4 beat 6 as built. \u26a0 Audit M4: Dig's 'Nobody just passes through a flotilla' is among the Sc4 back-half lines NEVER RECORDED \u2014 the v5 roll-through inserts the whole block on beat (see 8.9\u20138.16).",
+      "action": 2.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.7",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A02-flotilla-trap.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "\u26a0 LATER ADDITION (2026-12-28) \u2014 GAUNTLET SUPPLEMENTAL 2. G-28 THE SQUEEZE: passing the Limu Cove edge, the Cats close in from both sides; a near-miss as a cat crosses close in front \u2014 feeding straight into the ambush spring (next beat).",
+      "action": 5.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.8",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A09-the-spring-v3.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "SPRING: cart rolls, rope snaps up \u2014 the Blazer swerves, clips a buoy stack, ends nose-in a pile of nets and floats. Nobody hurt. Everybody loud. Screenplay Sc4 beat 7 as built. Fight craft per ANIMATION-MASTER F1\u2013F10: one strike per beat, contact frame sold (A09a-the-spring-impact.webp is the contact frame; the Flow fight-contact clips F-01\u2013F-04 carry the choreography pass).",
+      "action": 4.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.9",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A03-blazer-nets.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Brothers! Stand down, yeah? Nothing personal, it's a economy thing. / Country. Your brother's holding the rope wrong.",
+      "speaker": "COUNTRY / ZERO",
+      "note": "Cats swarm, too proud. Screenplay Sc4 beat 8 as built. \u26a0 Zero's rope line is in the M4 missing block \u2014 in the current audio, Sc4 dialogue ENDS at Country's line; everything from here to the scene tag is paper-only until the roll-through records it.",
+      "action": 2.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.10",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A04-town-water.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Town looks down \u2014 the rope's around his OWN ankle. Yank. Town goes in the water. The ambush collapses into slapstick. Screenplay Sc4 beat 9 as built. (Flow F-01 'Town's Yank' is this beat's verified contact clip.)",
+      "action": 4.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.11",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A06-quicksilver-haul.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Quicksilver steals Zero's hubcap in the confusion (and his sandwich back from nobody). HYBRID RESOLUTION of the hubcap paradox: the Cats KEEP the hubcap \u2014 it is never traded, never mentioned in the toll; its story is stolen, kept, hung (beat 8.15). Closes Claude #8 first half.",
+      "action": 3.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.12",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "padding-stills/P10-flotilla-brightened-plate.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE CLOCK (hybrid new beats, no new dialogue; MOTION M7 \u2014 clock pressure needs light): interleaved with the slapstick \u2014 (a) Dig, mid-tangle, glances at the sky: the grey-blue has a thin bright seam at the horizon now; (b) Zero, extracting the Blazer from the nets, looks once at the brightening east and then works FASTER \u2014 the only time in the episode he hurries. The ambush is spending the dawn, and the audience does the arithmetic themselves. Closes Claude #7/#8 (the delay has a visible consequence: Zero will arrive at the legend place after the triumph has started, on her stage).",
+      "action": 4.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.13",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A10-charley-tuna.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "On my water, Paka.",
+      "speaker": "CHARLEY (quiet)",
+      "note": "Charley appears on a boat deck, toothpick, watching his turf get used without his cut. Screenplay Sc4 beat 10 as built. \u26a0 The line exists ONLY ON PAPER (audit M4) \u2014 the roll-through records it (voice: locked stand-in per the voice chart). With T3-10 (beat 9.13) having shown him watch the plant itself, the line stands on evidence: he saw her arm Ron Rico on his water. His payoff is staged in Sc6 (beat 11.9). Closes Claude #8 second half.",
+      "action": 3.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.14",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A11-the-trade.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Tell Paka the toll's paid. / Dude's classy for a hostage.",
+      "speaker": "ZERO / COUNTRY",
+      "note": "THE TOLL (Idol Fix Clip 2 plays as written in GROK-IDOL-FIX.md): Zero trades the brass SOUVENIR conch \u2014 alone. \u26a0 SUPERSEDED WORDING: the screenplay Sc4 draft's 'the hubcap AND a Hut curio (fake idol)' is replaced by the hybrid (the souvenir alone; the hubcap stays with the Cats \u2014 beat 8.11). See OC-7. Under the hybrid the line gains its second meaning: Zero is sending Paka word that he is still moving, still on schedule \u2014 a message from a man she believes is losing. The audience, who saw him pocket the souvenir in Sc2 coverage, knows the toll was never a toll: it's the second fake conch in an episode about fake conchs, planted by the hero this time. Country's reply is in the M4 missing block (paper-only until the roll-through).",
+      "action": 2.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.15",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "padding-stills/P15-hubcap-mid-mount.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "HYBRID NEW CLOSING BEAT (ledger H7 still; MOTION M13 \u2014 object changes state): Quicksilver mounts the stolen hubcap on the lifeguard-shack wall like a trophy while the others haggle. The hubcap's story, complete: stolen, kept, hung.",
+      "action": 3.0
+    },
+    {
+      "scene": 8,
+      "beat": "8.16",
+      "unit": "Sc4 \u2014 Limu Cove: The Ambush",
+      "kind": "still",
+      "still": "sc04-stills/A12-the-tag-v2.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Bad luck. Told you. / It's not luck if I plan it, brah.",
+      "speaker": "TOWN / COUNTRY",
+      "note": "Tag: the Cats count their 'winnings.' Town, dripping. Screenplay Sc4 beat 12 as built (both lines in the M4 missing block \u2014 paper-only until the roll-through). NOTE: the screenplay draft's 'the idol is plastic' framing is superseded \u2014 the souvenir's truth (price sticker) is demonstrated in the post-credits sting (beat 12.5), the third fake-conch demonstration, in the joke register. Zero's cost has landed: he's late for dawn.",
+      "action": 2.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.1",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-01-night-flotilla-lantern.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Night flotilla wide: boats asleep, one lantern moving between hulls. Crack of Dawn palette holds \u2014 all pre-dawn grey-blue. Edit order: the plant interleaves inside Sc4 (between the Cats' tip and the ambush springing, per the screenplay's plant beats, added 2026-12-26).",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.2",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-02-paka-shadow-bundle.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Paka in shadow between boats, holding something wrapped in cloth, waiting. The audience knows a double-cross is coming; how stays hidden \u2014 that withholding is the plant's design (Ryan, 2026-12-26).",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.3",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-03-ronrico-dock-monitor-v2.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Ron Rico picking his way along the dock, ankle monitor blinking (HIS LEFT leg \u2014 lock), nervous.",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.4",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-04-paka-unwraps-cloth.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Brother and sister face to face; she unwraps the cloth. (MOTION M6: the unwrap/reveal is one continuous action spanning 9.4\u20139.6; Grok Tie-In A + A2 carry the plant in motion, 30s total.)",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.5",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-05-conch-revealed.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "The conch revealed, gleaming in lantern light; Ron Rico's eyes go wide. This is PAKA's plant \u2014 the fake is hers, not Ron Rico's idea (screenplay plant note, 2026-12-26).",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.6",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-06-paka-presses-conch.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "She presses it into his wings \u2014 his grip trembling. (P01 in the screenplay's plant stills is this beat's hero reference.)",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.7",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-07-paka-steadying-ronrico.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Hold this. Be loud.",
+      "speaker": "PAKA",
+      "note": "Close: her wing over his, steadying him; her sly smile, his gulp. \u26a0 WORDING: the hybrid's trimmed instruction (ledger H5) supersedes the screenplay plant draft's 'Be there first. Be holding this. Be loud.' \u2014 'Be there first. Be holding this.' is DELETED per Claude's fix. See OC-12. The plant lines are PROPOSALS until Ryan rules; they have never been recorded.",
+      "action": 2.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.8",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-07-paka-steadying-ronrico.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Half the island bet on the sunrise, baby brother. You're the sunrise.",
+      "speaker": "PAKA",
+      "note": "The book made flesh, over the steadying beat: what tells the audience the dawn is FIXED is not her instruction but this line. Kept from the Buzz Pass by the hybrid (PROPOSAL). Repeat of 9.7's still is the plant coverage's own hold.",
+      "action": 2.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.9",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-06-paka-presses-conch.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Where? / Where else? Where grandma said.",
+      "speaker": "RON RICO / PAKA",
+      "note": "Ron Rico's geography, resolved in one exchange (HYBRID, PROPOSAL): he is going to the LEGEND PLACE \u2014 the famous headland every islander knows \u2014 because a fixed result needs the audience the legend already gathers. He needs a beach and a crowd, not the spot. The spot is the one thing she doesn't have and he never learns. Closes Claude #9.",
+      "action": 2.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.10",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-08-ronrico-tucks-conch-departs.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Curfew's dawn, sis. This thing sings if I'm not home. / Then be famous by dawn, little brother.",
+      "speaker": "RON RICO / PAKA",
+      "note": "The ankle monitor, motivated in one beat (HYBRID, PROPOSAL): as he turns to go the monitor blinks; he stamps his foot once to hush it, embarrassed (Grok A2 carries the stamp as a staging amendment). The monitor is a leash from a prior scrape; dawn is also HIS deadline \u2014 Sc5's desperation gets a second engine. Closes Claude #9 (monitor seed) + audit S1 (motive and sibling planted in one scene).",
+      "action": 2.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.11",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-08-ronrico-tucks-conch-departs.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Ron Rico tucks the conch under a wing and goes, ankle monitor blinking in the dark. (P02 in the screenplay's plant stills.)",
+      "action": 3.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.12",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-09-paka-folds-empty-cloth.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Your move, Zero.",
+      "speaker": "PAKA (to herself)",
+      "note": "Paka alone, folding the empty cloth, satisfied. The line is the screenplay plant draft's OPTIONAL button (P4-3) \u2014 kept and flagged optional, as its source marks it. The threat now hangs over Sc5.",
+      "action": 2.0
+    },
+    {
+      "scene": 9,
+      "beat": "9.13",
+      "unit": "Tie-In 3 \u2014 The Plant, Expanded (Sc4 insert)",
+      "kind": "still",
+      "still": "padding-stills/T3-10-charley-silhouette-far-deck.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Wide: Charley's silhouette on a far deck, toothpick, having seen EVERYTHING \u2014 including the plant itself. Edit-order note (hybrid): in the cut, this beat lands BEFORE Charley's Sc4 line (8.13), so the line stands on what he saw. His claim gets paid in Sc6 (beat 11.9).",
+      "action": 3.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.1",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B01-ronrico-triumph.webp",
+      "cameras": [
+        "push_in"
+      ],
+      "dialogue": "First! I win! Tell Paka \u2014 her brother got here FIRST!",
+      "speaker": "RON RICO",
+      "note": "LOCATION, stated plainly (hybrid geography \u00a7b): the LEGEND PLACE \u2014 the famous headland, NOT the map place. The conch rocks are visible from here, across the bight, small on the horizon. Ron Rico is already there, plated conch held high, performing to the islanders who've gathered \u2014 the book's customers, come to watch a find; his triumph is a public announcement of a result, and faces stay in frame. THE FLOURISH (MOTION M8): he speechifies with his fighting knife in his free wing \u2014 a showman's pointer: gestures at the crowd with it, taps the conch with its flat (P12-knife-tapping-conch.webp), carves the air on 'FIRST' (P11-knife-pointing.webp; B01b-the-flourish.webp). The knife has a job from beat 1, so the scratch's causality is in the picture. \u26a0 The line is the HYBRID COMPLETION (PROPOSAL wording, shouted at the crowd, for the record; the sibling reveal rides inside it). The screenplay draft's line trails off ('Tell Paka her brother\u2014'); the recorded audio carries the hybrid's completed shape. Cue: tension, low.",
+      "action": 4.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.2",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B02-arrival.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "That's not gold, Ron. / Shiny is shiny!",
+      "speaker": "ZERO / RON RICO",
+      "note": "Zero and Dig arrive \u2014 LATE (Sc4's priced delay), sky already paling, the triumph already underway. Zero clocks the conch: too shiny. Screenplay Sc5 beats 2 as drafted. His counter-play has to happen on her stage, in front of her customers \u2014 which is why he doesn't expose the conch in the first ten seconds: he needs the whole room watching when it dies.",
+      "action": 2.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.3",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B03-paka-watches.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Paka arrives with the Cats' report / watches from the rocks \u2014 her fake, her moment. Screenplay Sc5 beat 3 as drafted. Under the hybrid she does the math here (see 10.6) \u2014 and one more piece: Zero arrived from the coastal road, late, unhurried in everything except his eyes, and his eyes keep not staying at the legend place. Her consolation mechanism arms itself.",
+      "action": 3.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.4",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B04-kick-miss.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE KICK: Ron Rico swings a kick at Zero to keep him (and the moment) at bay, MISSES; his knife wing swings wide for balance and skims down across the conch he's clutching \u2014 SKRITCH \u2014 plating flakes, dull metal shows (B04b-the-skim.webp is the skim's contact frame; B05-the-scratch.webp is the scratch). Record-stop silence. MUST-KEEP beat (canon-confirmed by Ryan). \u26a0 CRAFT FLAG (OC-9): the ANIMATION-MASTER audit found B04's loose knife tumbles before its cause exists and the conch is absent \u2014 a named craft violation, already edit-flagged: trim/cover it or it goes to Ryan; the hybrid's staging (knife in wing from beat 1) is the paper fix, and its action item 4 orders a B01/B02 coverage check before any re-brief of approved clips.",
+      "action": 4.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.5",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B06-the-clobber.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "We reach?\u2014 oh. Sorry, brah.",
+      "speaker": "DIG (turning, with the cooler)",
+      "note": "Ron Rico stands back up \u2014 Dig, turning with the gear/cooler, accidentally CLOBBERs him. Ron Rico down, conch rolling. Canon-confirmed mechanics (Ryan). The cooler is a CHOSEN tool, not a prop accident \u2014 see the restored clause at 3.12. \u26a0 WORDING CONFLICT OC-5: the recorded audio has 'Sorry, bradda. Didn't see you there.' (audit M7) and drops the arrival beat 'We reach?' entirely. Beats carry the screenplay draft's line; the divergence is flagged, not resolved.",
+      "action": 2.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.6",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B03-paka-watches.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "PAKA DOES THE MATH (reaction hold, no line): the book, the Hut, the whole dawn \u2014 gone in the time it takes plating to curl. She doesn't flee. She starts planning the collection (Sc6). B03 carries both her watch beats (10.3, 10.6) in the as-built coverage.",
+      "action": 3.0
+    },
+    {
+      "scene": 10,
+      "beat": "10.7",
+      "unit": "Sc5 \u2014 Ron Rico's Conch (the legend place)",
+      "kind": "still",
+      "still": "sc05-stills/B05-the-scratch.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "So... who had money on him?",
+      "speaker": "DIG",
+      "note": "RULED IN for the rough by Ryan 2026-12-27 (hybrid open question 5): Dig, after the scratch, looking at the little crowd gathering \u2014 one line that reminds the audience, at the exact moment of collapse, that money was riding. It plays in v5 and gets its final judgment in the edit, against the record-stop silence it steps on. Absent from the recorded audio (audit M11) \u2014 voice pass. (Unscripted audio lines near this beat \u2014 M5/M6/M8 \u2014 are NOT beats; see OC-4.) Light begins at the horizon behind the rocks \u2014 hands into Sc6.",
+      "action": 2.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.1",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/T5-04-conch-scratch-grey-metal.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "...Plated.",
+      "speaker": "RON RICO (small voice)",
+      "note": "THE FLAT DAWN (legend place) \u2014 plays FIRST, before the gold, so the gold lands as correction, not coincidence. The sun crests the hills BEHIND the headland: ordinary light, no gold, nothing lining up. The crowd's cheer dies into a shuffle. Ron Rico, still holding the scratched conch, turns it over in his wings: the scratch, grey metal, plating curled. His monitor gives one small blink against the grey. Nobody laughs yet. The legend place has had its dawn, and it was nothing. (Grok C1 carries this beat in motion; T5-02/T5-03 are its companion stills \u2014 Ron Rico holding the conch up toward the light; the conch in dull silhouette against the glowing rocks.) Line kept from the Buzz Pass/C1 (PROPOSAL class). Crack of Dawn palette: the legend place stays muted grey-blue; the gold lives only at the map place.",
+      "action": 4.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.2",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/H8i-zero-eyeline-shore.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "ZERO'S EYELINE (hybrid ledger H8 still i): in the crowd's edge-noise, Zero looks along the shore \u2014 across the bight \u2014 to the conch rocks. He takes Dig's elbow.",
+      "action": 3.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.3",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/H8ii-paka-silhouette-watching.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE SLIP-AWAY (H8 still ii; MOTION M9 \u2014 a departure, watched): Zero and Dig slip out of the crowd's back edge, unhurried, unremarked \u2014 except by Paka, whose head turns and tracks them the whole way. She lets them go. Letting them go IS her plan's second half: wherever he's going is the spot, and now she'll know it too. (RULED by Ryan 2026-12-27: Paka keeping the spot is a DELIBERATE THREAD for a later episode.)",
+      "action": 4.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.4",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/T5-06-laugh-building.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE LAUGH BUILDS (legend place): it starts with Town \u2014 dripping since Sc4, at the crowd's edge with the Cats \u2014 looking at Ron Rico, at the dull conch, at the ordinary sky, and cracking first. The laugh builds through the crowd (T5-07-wide-laugh.webp is the wide pass): the island laughing at the legend, at the fake, at themselves for betting. Ron Rico, after a beat, starts laughing at himself \u2014 the curfew's still ticking but the performance's over, and there's relief in it. (Coverage note: the T5 stills are dawn-rocks art; the hybrid interlocks T5's flipbook with D02's laugh coverage here \u2014 geography of the laugh is the legend place per hybrid \u00a7b, and the stills carry the rhyme around it.)",
+      "action": 4.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.5",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "sc06-stills/D01-dawn-reveal.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE REAL CONCH (map place): Zero and Dig on the rocky point. The sun reaches the gap. Light comes THROUGH the conch-shaped rocks \u2014 the shape fills with gold, a shell made of sunrise, exactly the size of the sky. Hold at full weight (runtime expansion E8: T5's flipbook + D01 interlocked; T5-01-sunrise-conch-rocks.webp is the tighter variant angle). NO dialogue over the first seconds of it. The golden conch is the sunrise seen through the conch-shaped rocks from the map place; it happens every clear dawn; it cannot be held, buried, stolen, or bet on \u2014 which is the episode. Cue: Nobody Wins Big.",
+      "action": 6.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.6",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "sc06-stills/D01-dawn-reveal.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "And there it is, island. The golden conch. Right on time.",
+      "speaker": "MEDIUM RARE (V.O., quiet)",
+      "note": "PROPOSAL (Buzz Pass, kept by the hybrid; fixes audit H4 \u2014 the twist gets a verbal button). NOT in the recorded audio: the audio's only line near here is the unscripted 'And that's the dawn' (audit M8, speaker unresolved) \u2014 a different sentence; see OC-4. Voice pass records this line.",
+      "action": 2.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.7",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "sc06-stills/D02-the-laugh.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE LAUGH TRAVELS: heads at the legend place turn toward the glow across the water; the laugh redoubles \u2014 wonder in it now, not mockery. The crowd got two dawns: the one the legend promised (nothing) and the one the map promised (everything, unholdable). Whole cast bruised/empty-handed, watching (pilot beats doc beat 6, reconciled to the hybrid geography: the CROWD is at the legend place; Zero/Dig are at the map place; the Cats are at the crowd's edge; the YNI are at the quarry \u2014 see 11.11).",
+      "action": 4.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.8",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/L3-paka-at-dawn.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE COLLECTION (Grok C3a; Buzz Pass L1): inside the laugh, at the crowd's edge, Paka works \u2014 the little book out, losing bets folded away wing-to-wing, small bills folding away, her face never changing. The book has collapsed, so what she's collecting is salvage: the losing side's stakes, gathered before anyone thinks to argue. Interleaved once: her eyes lift toward the map place, where the gold is standing in the sky. She has the spot now. She can see exactly what the spot is. The smallest smile \u2014 the answer, owned, worth nothing to sell. L3 (Paka-at-dawn still) anchors C3a and C3b.",
+      "action": 6.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.9",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/P13-charley-at-dock.webp",
+      "cameras": [
+        "pan_left"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "CHARLEY'S TOLL (inside Grok C3b, per hybrid ledger H4's prompt amendment; MOTION M10 \u2014 a toll being taken): Paka leaves along the shore toward the flotilla dock \u2014 her way out crosses Limu Cove water. At the dock, a boat. In it, a very large tuna in a fedora, toothpick, waiting \u2014 Charley, who watched her arm Ron Rico on his water (9.13) and named his claim in Sc4 (8.13). He says nothing. He doesn't have to. Paka, without breaking stride, drops a folded share of the collection into his boat as she passes. Charley watches her go, then looks at the money the way you look at weather. Closes Claude #8/#11: her exit visibly COSTS her a cut of the salvage on top of the book and the Hut \u2014 even the villain's getaway gets taxed.",
+      "action": 5.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.10",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/T5-10-pakas-flower-left-behind.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE FLOWER (C3b's tail; MOTION M11 \u2014 her exit is motion): at the rocks' edge \u2014 the map place side, her last stop; she followed the eyeline that far \u2014 Paka sets her flower on the empty stone and walks out of frame at tide speed. Last frame holds on the flower. She knew the area, never the spot; she does not join the laugh (canon, pilot beats). D03-paka-slips-away.webp carries her exit in the as-built cut. FLOWER OF RECORD: the small five-petal ORANGE-GOLD blossom matching L3 \u2014 the original pink hibiscus in this still was corrected 2026-12-28 (Ryan's ruling, via Grok's G-11 catch); the pink version is superseded in quarantine. Winner never wins big \u2014 she leaves with a satchel of small money, no Hut, and the spot's worthless secret.",
+      "action": 5.0
+    },
+    {
+      "scene": 11,
+      "beat": "11.11",
+      "unit": "Sc6 \u2014 The Dawn Reveal",
+      "kind": "still",
+      "still": "padding-stills/T5-08-yni-wrong-rocks-silhouettes.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Easy money, he said.",
+      "speaker": "KAINOA",
+      "note": "THE YNI BUTTON (intercut; Grok C2): inland, at the quarry rock pile \u2014 four silhouettes, an empty ordinary horizon, party clothes wilting. The real glow is a smudge on the far horizon BEHIND them. Kainoa takes off his party shades (T5-09-kainoa-removing-shades.webp is the close pass). Line kept from the Buzz Pass (audit S5's suggested button \u2014 the chase's biggest dropped thread, closed). Their bet, their pride: spent at the wrong rocks.",
+      "action": 4.0
+    },
+    {
+      "scene": 12,
+      "beat": "12.1",
+      "unit": "Sc7 \u2014 The Hut Tag",
+      "kind": "still",
+      "still": "padding-stills/P14-dig-carrying-conch.webp",
+      "cameras": [
+        "pan_right"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "THE JOURNEY HOME, SEEN (hybrid; ledger H9 shelf still; MOTION M12 \u2014 the object journey ends moving): morning. The Blazer pulls up outside the Hut. Dig carries the plated conch in \u2014 both wings, like a man carrying a sleeping relative \u2014 sets it on the shelf UNDER the USS Conch picture, scratch turned to the light, and steps back to look at it. Zero, at the counter, says nothing. The conch's route closes in picture: Paka's cloth (Sc4 plant) \u2192 Ron Rico's wings (Sc5) \u2192 the rocks (Sc6, abandoned in the laugh) \u2192 Dig's wings \u2192 the shelf. Nobody steals it, nobody wants it; it comes home like driftwood.",
+      "action": 5.0
+    },
+    {
+      "scene": 12,
+      "beat": "12.2",
+      "unit": "Sc7 \u2014 The Hut Tag",
+      "kind": "still",
+      "still": "sc07-stills/E01-hut-morning-after.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "Morning after: the shop breathing, first light, the island outside starting its day. The plated conch on the shelf is LORE \u2014 the trophy of the night Paka almost owned the shop, kept under the picture that beat her, scratch out like a scar you're proud of. The picture still hanging; the map still hidden in plain sight \u2014 both halves end the episode in the same room, one on the wall, one on the counter. (Runtime expansion E9 gives the tag its 25s aftermath weight.) \u26a0 UNVERIFIED (OC-8): what conch E02-conch-souvenir.webp actually shows \u2014 if it reads as the brass souvenir, it contradicts the Sc4 trade (Zero gave the souvenir to the Cats); the hybrid's action item 3 orders the check, and H9 covers a re-stage if needed.",
+      "action": 5.0
+    },
+    {
+      "scene": 12,
+      "beat": "12.3",
+      "unit": "Sc7 \u2014 The Hut Tag",
+      "kind": "still",
+      "still": "sc07-stills/E01-hut-morning-after.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "Clear skies. Conch at dawn, same time tomorrow.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "The weather tag (pilot beats doc beat 7). It now lands as FACT, not poetry: the conch is a daily event, and everyone on the island finally knows it. \u26a0 MISSING from the recorded audio (audit M9) \u2014 the episode currently ends in silence; the clone renders this line in the v5 roll-through (it's Medium Rare).",
+      "action": 2.0
+    },
+    {
+      "scene": 12,
+      "beat": "12.4",
+      "unit": "Sc7 \u2014 The Hut Tag",
+      "kind": "still",
+      "still": "sc07-stills/E02-conch-souvenir.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "And island \u2014 if you're heading to the pier this week, keep an eye out. There's a boat coming in carrying a faith healer, and the Great Manx never travels for small miracles.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "THE HOOK (Buzz Pass Lever 4, PROPOSAL): one sentence after a beat, opening the next door. RULED by Ryan 2026-12-27: the hook seeds 'The Witch Doctor Wore a Muumuu' (production Ep2). The hook line stays the episode's last WORD (the price-sticker sting is post-credits \u2014 next beat).",
+      "action": 2.0
+    },
+    {
+      "scene": 12,
+      "beat": "12.5",
+      "unit": "Sc7 \u2014 The Hut Tag",
+      "kind": "still",
+      "still": "sc07-stills/E02-conch-souvenir.webp",
+      "cameras": [
+        "hold"
+      ],
+      "dialogue": "",
+      "speaker": "",
+      "note": "POST-CREDITS STING (outside episode runtime; Idol Fix Clip 3): the Cats turn the brass souvenir over and find the price sticker \u2014 the shake by the ear, the careful set-down. The brass souvenir is THE JOKE, and it stays where jokes live \u2014 with the Cats, at the cove. Two fakes, two fates, differentiated (closes Claude #12): Paka's plated conch became history on the Hut shelf; Zero's souvenir becomes a punchline. The episode never makes the same 'worthless prize' point twice in the same register.",
+      "action": 4.0
+    }
+  ]
+}

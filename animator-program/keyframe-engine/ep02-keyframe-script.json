@@ -1,0 +1,1638 @@
+{
+  "format": "rooster-island/keyframe-script@1",
+  "engine": "keyframe-engine/1.0",
+  "episode": "EP02 \u2014 The Witch Doctor Wore a Muumuu",
+  "run": "FULL SET v2 \u2014 every script beat mapped; durations estimated from dialogue + action; gaps rendered as MISSING SHOT slates",
+  "script": "/home/hatch/workspace/rooster-island/scenes/ep02-witch-doctor-muumuu.md",
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "font": "/home/hatch/workspace/rooster-island/bible/music/title-font/LuckiestGuy.ttf",
+  "font_color": "0xFFBE3C",
+  "outline_color": "0x14283C",
+  "slate_bg": "0x14283C",
+  "timing_model": {
+    "words_per_sec": 2.5,
+    "floor_sec": 3.0,
+    "pass_cap_sec": 6.5,
+    "note": "Dialogue at ~2.5 words/sec + scripted action time, floor 3s; beats over the pass cap split into two camera passes on the same still."
+  },
+  "music": {
+    "file": "/home/hatch/workspace/rooster-island/bible/music/theme-instrumental-suno.mp3",
+    "pick": "Rooster Island theme instrumental (theme-instrumental-suno.mp3)",
+    "why": "Same bed as the animatic test. The file runs 131s; the full-set picture runs longer, so the renderer LOOPS the bed (stream_loop) and fades the tail. Scene-level shifts the script implies are recorded as cue_note data on the first block of each scene; the render itself keeps one bed.",
+    "loop": true,
+    "target_mean_db": -19.0,
+    "cue_notes": {
+      "1": "Bed low under dawn; radio-static flavor at the head (script opens on static and a gull).",
+      "2": "Revival energy implied: organ/gospel swell under the sermon beats \u2014 bed only in this run; swell is a mix-pass note.",
+      "3": "A low hum motif should creep in under beat 3.2 (the device) \u2014 noted, not rendered; bed only.",
+      "4": "Bar room: bed dips under the dialogue exchanges; glass-crack beat (4.6) wants a hard sound-design accent in the mix pass.",
+      "5": "Bed thins toward near-silence under Zero's deduction (5.4) \u2014 let the thinking sit.",
+      "6": "Bed builds through the night tent; on the shatter (6.4) the bed should cut OUT with the feedback squeal \u2014 the single biggest mix move in the episode, recorded here as data.",
+      "7": "Dawn reprise: bed warm and unhurried under the tag; sign-off rides the last of it."
+    }
+  },
+  "pose_track_role": "Additive: where a beat names an action the pose vocabulary covers, the pose track is the keyframe script for the rig pass \u2014 a rig puppet performs the pose over the block's plate. Blocks without a pose track state their fallback in pose_fallback and are carried by the proven still+camera path.",
+  "pose_vocabulary": {
+    "neutral": {
+      "desc": "Reference pose \u2014 every part at rest. Poses are deltas from here.",
+      "parts": {}
+    },
+    "freeze": {
+      "desc": "Locked stillness (Brine going very still). All parts held; the renderer cuts to it and does not drift.",
+      "parts": {},
+      "lock": true
+    },
+    "point": {
+      "desc": "Right forelimb raised and extended toward a target; head tips toward it.",
+      "parts": {
+        "arm.r.upper": {
+          "rot": -72
+        },
+        "arm.r.fore": {
+          "rot": -10
+        },
+        "head": {
+          "rot": -5
+        },
+        "torso": {
+          "rot": 3
+        }
+      }
+    },
+    "lean-in": {
+      "desc": "Torso and head tip toward the subject \u2014 interest, menace, or a confidence shared.",
+      "parts": {
+        "torso": {
+          "rot": 11
+        },
+        "head": {
+          "rot": 7
+        },
+        "root": {
+          "dy": 5
+        },
+        "arm.l.upper": {
+          "rot": 8
+        },
+        "arm.r.upper": {
+          "rot": 8
+        }
+      }
+    },
+    "crouch": {
+      "desc": "Whole body drops: legs bent, torso pitched forward, arms low.",
+      "parts": {
+        "root": {
+          "dy": 26
+        },
+        "torso": {
+          "rot": 17
+        },
+        "head": {
+          "rot": 9
+        },
+        "leg.l.thigh": {
+          "rot": -38
+        },
+        "leg.l.shin": {
+          "rot": 50
+        },
+        "leg.r.thigh": {
+          "rot": -30
+        },
+        "leg.r.shin": {
+          "rot": 44
+        },
+        "arm.l.upper": {
+          "rot": 16
+        },
+        "arm.r.upper": {
+          "rot": 16
+        }
+      }
+    },
+    "wave": {
+      "desc": "Right forelimb high, forearm oscillating (wave-alt) \u2014 greeting or hailing.",
+      "parts": {
+        "arm.r.upper": {
+          "rot": -158
+        },
+        "arm.r.fore": {
+          "rot": -18
+        }
+      },
+      "oscillate": {
+        "alt_pose": "wave-alt",
+        "period": 0.45
+      }
+    },
+    "wave-alt": {
+      "desc": "Wave, forearm swung to the other side of the oscillation.",
+      "parts": {
+        "arm.r.upper": {
+          "rot": -158
+        },
+        "arm.r.fore": {
+          "rot": -58
+        }
+      }
+    },
+    "carry": {
+      "desc": "Both forelimbs forward and cupped under a load; slight forward pitch.",
+      "parts": {
+        "arm.l.upper": {
+          "rot": -46
+        },
+        "arm.l.fore": {
+          "rot": -40
+        },
+        "arm.r.upper": {
+          "rot": -46
+        },
+        "arm.r.fore": {
+          "rot": -40
+        },
+        "torso": {
+          "rot": 5
+        },
+        "root": {
+          "dy": 3
+        }
+      }
+    },
+    "turn-away": {
+      "desc": "Head and torso rotate off the subject; body starts to leave.",
+      "parts": {
+        "head": {
+          "rot": 34
+        },
+        "torso": {
+          "rot": 10
+        },
+        "root": {
+          "dx": -8
+        },
+        "arm.l.upper": {
+          "rot": 10
+        },
+        "arm.r.upper": {
+          "rot": 10
+        }
+      }
+    },
+    "arms-wide": {
+      "desc": "Both forelimbs thrown wide, chest open \u2014 proclaiming, preaching, bellowing.",
+      "parts": {
+        "arm.l.upper": {
+          "rot": 78
+        },
+        "arm.l.fore": {
+          "rot": 6
+        },
+        "arm.r.upper": {
+          "rot": -78
+        },
+        "arm.r.fore": {
+          "rot": -6
+        },
+        "head": {
+          "rot": -7
+        },
+        "torso": {
+          "rot": -2
+        }
+      }
+    },
+    "bow-head": {
+      "desc": "Head and torso dipped \u2014 reverence, prayer, or a congregation going under.",
+      "parts": {
+        "head": {
+          "rot": 27
+        },
+        "torso": {
+          "rot": 14
+        },
+        "arm.l.upper": {
+          "rot": 5
+        },
+        "arm.r.upper": {
+          "rot": 5
+        }
+      }
+    },
+    "recoil": {
+      "desc": "Torso and head snap back, arms half-raised \u2014 startled.",
+      "parts": {
+        "torso": {
+          "rot": -13
+        },
+        "head": {
+          "rot": -10
+        },
+        "root": {
+          "dy": -4
+        },
+        "arm.l.upper": {
+          "rot": -18
+        },
+        "arm.r.upper": {
+          "rot": 18
+        }
+      }
+    },
+    "think": {
+      "desc": "Head tilted, left fore-tip brought to the chin/beak \u2014 the deduction pose.",
+      "parts": {
+        "head": {
+          "rot": 8
+        },
+        "arm.l.upper": {
+          "rot": -28
+        },
+        "arm.l.fore": {
+          "rot": -112
+        },
+        "torso": {
+          "rot": 3
+        }
+      }
+    },
+    "offer": {
+      "desc": "Right forelimb extended, presenting or handing something over.",
+      "parts": {
+        "arm.r.upper": {
+          "rot": -56
+        },
+        "arm.r.fore": {
+          "rot": -8
+        },
+        "torso": {
+          "rot": 5
+        },
+        "head": {
+          "rot": 4
+        }
+      }
+    },
+    "sing": {
+      "desc": "Head lifted, chest open, one arm loose \u2014 mid-song. Sways to sing-alt.",
+      "parts": {
+        "head": {
+          "rot": -13
+        },
+        "torso": {
+          "rot": -3
+        },
+        "arm.r.upper": {
+          "rot": -26
+        },
+        "arm.r.fore": {
+          "rot": -30
+        }
+      },
+      "oscillate": {
+        "alt_pose": "sing-alt",
+        "period": 0.8
+      }
+    },
+    "sing-alt": {
+      "desc": "Sing, sway caught the other way.",
+      "parts": {
+        "head": {
+          "rot": -10
+        },
+        "torso": {
+          "rot": 2
+        },
+        "arm.r.upper": {
+          "rot": -26
+        },
+        "arm.r.fore": {
+          "rot": -30
+        }
+      }
+    },
+    "laugh": {
+      "desc": "Head back, torso loose; bounces to laugh-alt.",
+      "parts": {
+        "head": {
+          "rot": -11
+        },
+        "torso": {
+          "rot": -5
+        }
+      },
+      "oscillate": {
+        "alt_pose": "laugh-alt",
+        "period": 0.4
+      }
+    },
+    "laugh-alt": {
+      "desc": "Laugh, bounce landed.",
+      "parts": {
+        "head": {
+          "rot": -11
+        },
+        "torso": {
+          "rot": -2
+        },
+        "root": {
+          "dy": 3
+        }
+      }
+    },
+    "shrug": {
+      "desc": "Both forelimbs half-raised, tips up, head tipped \u2014 no idea, brah.",
+      "parts": {
+        "arm.l.upper": {
+          "rot": 26
+        },
+        "arm.l.fore": {
+          "rot": -52
+        },
+        "arm.r.upper": {
+          "rot": -26
+        },
+        "arm.r.fore": {
+          "rot": 52
+        },
+        "head": {
+          "rot": 6
+        }
+      }
+    },
+    "sit": {
+      "desc": "Seated: legs folded, root dropped to seat height.",
+      "parts": {
+        "root": {
+          "dy": 34
+        },
+        "leg.l.thigh": {
+          "rot": -84
+        },
+        "leg.l.shin": {
+          "rot": 82
+        },
+        "leg.r.thigh": {
+          "rot": -84
+        },
+        "leg.r.shin": {
+          "rot": 82
+        },
+        "torso": {
+          "rot": 4
+        }
+      }
+    },
+    "step-forward": {
+      "desc": "Root travels forward with a stride split \u2014 entering, confronting, taking the floor.",
+      "parts": {
+        "root": {
+          "dx": 44
+        },
+        "torso": {
+          "rot": 4
+        },
+        "leg.l.thigh": {
+          "rot": -24
+        },
+        "leg.l.shin": {
+          "rot": 10
+        },
+        "leg.r.thigh": {
+          "rot": 20
+        },
+        "leg.r.shin": {
+          "rot": -6
+        }
+      }
+    }
+  },
+  "gap_summary": {
+    "gap_blocks": 10,
+    "gap_seconds": 59.4,
+    "missing_shots": [
+      "Brine arriving at the Hut X Change counter with the crossword, Zero behind it",
+      "Brine at the Hut counter explaining the mirage - it was over the tent first, shining, humming",
+      "Erv at the edge of the tent, arms crossed, holding a fish, watching the Manx",
+      "Harmony brought forward in the night tent - the Manx's paw slipping into the muumuu, every head bowing, Harmony opening her mouth",
+      "Iau in the street handing his own money to strangers, beaming",
+      "Iau preaching to a bar stool at Mango's, stool unmoved",
+      "Lulu in the tent doorway, Block and Tackle filling it behind her, collection hat by the door",
+      "Miracle montage inside the tent - a hen's limp vanishes, a rooster crows for the first time in years, the collection hat moving fast",
+      "Ron Rico dreamy at the bar, lighter in the wallet, Lulu's aside over the bar",
+      "Zero and Dig at the bar - Dig defensive, Zero flat - the hat exchange"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "title",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W01-tent-plate.webp",
+      "scene": 0,
+      "duration": 4.0,
+      "camera": {
+        "move": "push_in"
+      },
+      "title_lines": [
+        "THE WITCH DOCTOR",
+        "WORE A MUUMUU"
+      ],
+      "note": "Episode title card over the Ep2 tent plate (text is an overlay, never a render).",
+      "visual_mode": "title_card"
+    },
+    {
+      "type": "break_slate",
+      "scene": 1,
+      "duration": 4.8,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER",
+        "This is Radio Free Rooster -",
+        "Medium Rare, bringing you",
+        "just the fat."
+      ],
+      "font_size": 44,
+      "note": "Opening break: Medium Rare sign-on slate (silent stand-in for the voiced sign-on; Ryan's clone voices it in the voice pass).",
+      "break_type": "MIC",
+      "voice_line": "This is Radio Free Rooster \u2014 Medium Rare, bringing you just the fat.",
+      "duration_basis": "12 words @ 2.5 w/s -> 4.8s",
+      "type_justification": "MIC \u2014 the sign-on explains who is talking and foretells the episode (three miracles before breakfast).",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W05-pier-coffee.webp",
+      "scene": 1,
+      "beat": "1.1",
+      "duration": 4.2,
+      "camera": {
+        "move": "pan_left"
+      },
+      "break_before": false,
+      "dialogue": "Radio Free Rooster. Tent went up by the banyan last night. Three miracles before breakfast, and I haven't even had coffee.",
+      "speaker": "MEDIUM RARE (V.O.)",
+      "note": "Opening VO over the pier wide: radio on the crate, tent far across the water. Long beat splits into two passes on W05.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "split_pass": "1/2",
+      "duration_basis": "21 words @ 2.5 w/s -> 8.4s",
+      "cue_note": "Bed low under dawn; radio-static flavor at the head (script opens on static and a gull)."
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W05-pier-coffee.webp",
+      "scene": 1,
+      "beat": "1.1",
+      "duration": 4.2,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Continuation pass of beat 1.1 (long beat split across two camera passes).",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "continuation pass \u2014 poses ride the first pass of the beat",
+      "repeat_of": "scene 1 beat 1.1",
+      "split_pass": "2/2"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W04-brine-mirage.webp",
+      "scene": 1,
+      "beat": "1.2",
+      "duration": 4.6,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "Okay. Okay okay. Holy\u2014",
+      "speaker": "BRINE",
+      "note": "Brine squints at the glow over the water, goes very still, fumbles the crossword (action) into his line.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "BRINE",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "freeze",
+              "easing": "cut"
+            },
+            {
+              "t": 4.6,
+              "pose": "freeze",
+              "easing": "hold"
+            }
+          ],
+          "matched": "very still",
+          "source_field": "note",
+          "source_text": "Brine squints at the glow over the water, goes very still, fumbles the crossword (action) into his line.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "duration_basis": "4 words @ 2.5 w/s + 3.0s action -> 4.6s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W04-brine-mirage.webp",
+      "scene": 1,
+      "beat": "1.3",
+      "duration": 6.4,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "Seven letters. Seen over water, not believed. I just saw it an' I no believe it.",
+      "speaker": "BRINE",
+      "note": "The crossword clue lands. W04 second pass, different move (hold) \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 1 beat 1.2",
+      "duration_basis": "16 words @ 2.5 w/s -> 6.4s"
+    },
+    {
+      "type": "break_slate",
+      "scene": 2,
+      "duration": 4.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note": "Medium Rare break slate \u2014 seam into Scene 2 (silent test slate, no voice).",
+      "break_type": "MIC",
+      "type_justification": "MIC \u2014 Foretelling: the break points the audience at the tent \u2014 whatever Brine saw lives in there.",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W01-tent-plate.webp",
+      "scene": 2,
+      "beat": "2.1",
+      "duration": 4.0,
+      "camera": {
+        "move": "pan_right"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Exterior establish: tent under the banyan, banner, device-vane on the peak.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "0 words @ 2.5 w/s + 4.0s action -> 4.0s",
+      "cue_note": "Revival energy implied: organ/gospel swell under the sermon beats \u2014 bed only in this run; swell is a mix-pass note."
+    },
+    {
+      "type": "gap",
+      "scene": 2,
+      "beat": "2.2",
+      "duration": 6.0,
+      "duration_basis": "0 words @ 2.5 w/s + 6.0s action -> 6.0s",
+      "missing_shot": "Miracle montage inside the tent - a hen's limp vanishes, a rooster crows for the first time in years, the collection hat moving fast",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Miracle montage inside the tent - a hen's limp vanishes, a rooster crows for the first time in years, the collection hat moving fast"
+      ],
+      "font_size": 40,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Script describes three quick miracle beats; no still covers any of them. Manx's sweep-in folds into this block.",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W02-manx-sermon-v3.webp",
+      "scene": 2,
+      "beat": "2.3",
+      "duration": 5.6,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "Brothers and sisters, I don't heal. I just remind the body who's in charge.",
+      "speaker": "MANX",
+      "note": "Manx mid-sermon, congregation packed.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "MANX",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "arms-wide",
+              "easing": "ease-out"
+            },
+            {
+              "t": 5.1,
+              "pose": "arms-wide",
+              "easing": "hold"
+            },
+            {
+              "t": 5.6,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "mid-sermon",
+          "source_field": "note",
+          "source_text": "Manx mid-sermon, congregation packed.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "duration_basis": "14 words @ 2.5 w/s -> 5.6s"
+    },
+    {
+      "type": "gap",
+      "scene": 2,
+      "beat": "2.4",
+      "duration": 5.2,
+      "duration_basis": "13 words @ 2.5 w/s -> 5.2s",
+      "missing_shot": "Erv at the edge of the tent, arms crossed, holding a fish, watching the Manx",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Erv at the edge of the tent, arms crossed, holding a fish, watching the Manx"
+      ],
+      "font_size": 40,
+      "dialogue": "I fry fish twenty years. I know when something's cooked before it's caught.",
+      "speaker": "ERV",
+      "note": "Erv's only Scene 2 coverage is W11 \u2014 which is the Mango's bar scene. No tent-edge Erv still exists.",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W03-harmony-glass-v3.webp",
+      "scene": 2,
+      "beat": "2.5",
+      "duration": 6.9,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "Then don't eat, toad. / For you, I'd fast. / That was almost sweet. Do less.",
+      "speaker": "HARMONY / ERV / HARMONY",
+      "note": "The dry exchange plays over W03. Continuity wrinkle: W03 shows the cracked glass, whose gag belongs to Scene 4 \u2014 see KNOWN-RISKS.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "16 words @ 2.5 w/s + 0.5s action -> 6.9s"
+    },
+    {
+      "type": "break_slate",
+      "scene": 3,
+      "duration": 3.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note": "Medium Rare break slate \u2014 seam into Scene 3 (silent test slate, no voice).",
+      "break_type": "VINYL",
+      "type_justification": "VINYL \u2014 To be continued: the con is mid-stride and Iau's confrontation is pending.",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W06-iau-sniffs.webp",
+      "scene": 3,
+      "beat": "3.1",
+      "duration": 5.0,
+      "camera": {
+        "move": "pan_right"
+      },
+      "break_before": false,
+      "dialogue": "Cat. This is my street. We don't buy miracles here.",
+      "speaker": "IAU",
+      "note": "W06 reassigned from the test's Scene 2 placement: in the script Iau's confrontation is the street scene. Sniffing entry into the line.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "10 words @ 2.5 w/s + 1.0s action -> 5.0s",
+      "cue_note": "A low hum motif should creep in under beat 3.2 (the device) \u2014 noted, not rendered; bed only."
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W07-device-closeup.webp",
+      "scene": 3,
+      "beat": "3.2",
+      "duration": 5.8,
+      "camera": {
+        "move": "push_in_deep"
+      },
+      "break_before": false,
+      "dialogue": "Then the first one's free, big man.",
+      "speaker": "MANX",
+      "note": "Manx's line plays over his own device close-up \u2014 the audience sees the paw in the muumuu, Iau can't. Hum rises, dogs down the street sit (action).",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "7 words @ 2.5 w/s + 3.0s action -> 5.8s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W08-iau-preaching.webp",
+      "scene": 3,
+      "beat": "3.3",
+      "duration": 3.9,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "I can feel my ancestors applauding.",
+      "speaker": "IAU",
+      "note": "Eyes go soft. The turn.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "6 words @ 2.5 w/s + 1.5s action -> 3.9s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W08-iau-preaching.webp",
+      "scene": 3,
+      "beat": "3.4",
+      "duration": 5.6,
+      "camera": {
+        "move": "pan_left"
+      },
+      "break_before": false,
+      "dialogue": "BROTHERS. I WAS BLIND AND NOW I CAN SEE THE PARKING WAS ALWAYS FINE.",
+      "speaker": "IAU",
+      "note": "Bellowing, arms wide. W08 second pass, different move \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "IAU",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "arms-wide",
+              "easing": "ease-out"
+            },
+            {
+              "t": 5.1,
+              "pose": "arms-wide",
+              "easing": "hold"
+            },
+            {
+              "t": 5.6,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "Bellowing",
+          "source_field": "note",
+          "source_text": "Bellowing, arms wide. W08 second pass, different move \u2014 repeat logged.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "repeat_of": "scene 3 beat 3.3",
+      "duration_basis": "14 words @ 2.5 w/s -> 5.6s"
+    },
+    {
+      "type": "gap",
+      "scene": 3,
+      "beat": "3.5",
+      "duration": 3.0,
+      "duration_basis": "0 words @ 2.5 w/s + 3.0s action -> 3.0s",
+      "missing_shot": "Iau in the street handing his own money to strangers, beaming",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Iau in the street handing his own money to strangers, beaming"
+      ],
+      "font_size": 40,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Scripted action gag after the bellowing; W08 shows folded hands, no money beat.",
+      "visual_mode": "gap_slate",
+      "pose_track": [
+        {
+          "character": "IAU",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "offer",
+              "easing": "ease-out"
+            },
+            {
+              "t": 2.55,
+              "pose": "offer",
+              "easing": "hold"
+            },
+            {
+              "t": 3.0,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "handing",
+          "source_field": "gap",
+          "source_text": "Iau in the street handing his own money to strangers, beaming",
+          "confidence": "keyword-match"
+        }
+      ],
+      "gap_renderable_by_rig": true
+    },
+    {
+      "type": "break_slate",
+      "scene": 4,
+      "duration": 4.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note": "Medium Rare break slate \u2014 seam into Scene 4 (silent test slate, no voice).",
+      "break_type": "MIC",
+      "type_justification": "MIC \u2014 Explaining: word travels to Mango's; the break explains the fallout (a blessed watch, lighter wallets).",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W10-mangos-bar.webp",
+      "scene": 4,
+      "beat": "4.1",
+      "duration": 4.7,
+      "camera": {
+        "move": "pan_right"
+      },
+      "break_before": false,
+      "dialogue": "Zero. Your brother's watch got blessed this morning.",
+      "speaker": "LULU",
+      "note": "Bar wide establish (Lulu, Block & Tackle at the door, Zero and Dig entering) into Lulu's opener.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "8 words @ 2.5 w/s + 1.5s action -> 4.7s",
+      "cue_note": "Bar room: bed dips under the dialogue exchanges; glass-crack beat (4.6) wants a hard sound-design accent in the mix pass."
+    },
+    {
+      "type": "gap",
+      "scene": 4,
+      "beat": "4.2",
+      "duration": 3.0,
+      "duration_basis": "0 words @ 2.5 w/s + 3.0s action -> 3.0s",
+      "missing_shot": "Iau preaching to a bar stool at Mango's, stool unmoved",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Iau preaching to a bar stool at Mango's, stool unmoved"
+      ],
+      "font_size": 40,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Scripted set-dressing gag in the scene description; W10 does not include Iau.",
+      "visual_mode": "gap_slate",
+      "pose_track": [
+        {
+          "character": "IAU",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "arms-wide",
+              "easing": "ease-out"
+            },
+            {
+              "t": 2.55,
+              "pose": "arms-wide",
+              "easing": "hold"
+            },
+            {
+              "t": 3.0,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "preaching",
+          "source_field": "gap",
+          "source_text": "Iau preaching to a bar stool at Mango's, stool unmoved",
+          "confidence": "keyword-match"
+        }
+      ],
+      "gap_renderable_by_rig": true
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W10-mangos-bar.webp",
+      "scene": 4,
+      "beat": "4.3",
+      "duration": 8.0,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "My watch? / The gold one. Dig gave it to the cat. For blessing. It's being blessed somewhere else now.",
+      "speaker": "ZERO / LULU",
+      "note": "W10 second pass, different move \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 4 beat 4.1",
+      "duration_basis": "20 words @ 2.5 w/s -> 8.0s"
+    },
+    {
+      "type": "gap",
+      "scene": 4,
+      "beat": "4.4",
+      "duration": 9.6,
+      "duration_basis": "24 words @ 2.5 w/s -> 9.6s",
+      "missing_shot": "Zero and Dig at the bar - Dig defensive, Zero flat - the hat exchange",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Zero and Dig at the bar - Dig defensive, Zero flat - the hat exchange"
+      ],
+      "font_size": 40,
+      "dialogue": "He said the hat was a safe place! / The hat is never a safe place, Dig. The hat is the whole business model.",
+      "speaker": "DIG / ZERO",
+      "note": "The scene's biggest laugh has no still: no Dig-at-the-bar coverage exists (W09 is Dig with the hat in the street, Scene 3's beat).",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot"
+    },
+    {
+      "type": "gap",
+      "scene": 4,
+      "beat": "4.5",
+      "duration": 5.2,
+      "duration_basis": "13 words @ 2.5 w/s -> 5.2s",
+      "missing_shot": "Ron Rico dreamy at the bar, lighter in the wallet, Lulu's aside over the bar",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Ron Rico dreamy at the bar, lighter in the wallet, Lulu's aside over the bar"
+      ],
+      "font_size": 40,
+      "dialogue": "He touched my forehead. I feel lighter. / That's the money leaving, Ron.",
+      "speaker": "RON RICO / LULU",
+      "note": "Ron Rico appears in no Ep2 still at all.",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W11-harmony-bar.webp",
+      "scene": 4,
+      "beat": "4.6",
+      "duration": 4.7,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "I'll have a\u2014",
+      "speaker": "HARMONY",
+      "note": "Harmony slides in and opens her mouth; a glass on the shelf cracks clean in half; silence. W11 is the pre-crack frame \u2014 the crack lands inside this block's hold.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "3 words @ 2.5 w/s + 3.5s action -> 4.7s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W11-harmony-bar.webp",
+      "scene": 4,
+      "beat": "4.7",
+      "duration": 6.8,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "I got it. I got it. The lady doesn't talk, I handle everything. Chivalry. Write that down.",
+      "speaker": "ERV",
+      "note": "Erv with the broom, proud. W11 second pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 4 beat 4.6",
+      "duration_basis": "17 words @ 2.5 w/s -> 6.8s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W11-harmony-bar.webp",
+      "scene": 4,
+      "beat": "4.8",
+      "duration": 4.0,
+      "camera": {
+        "move": "push_in_deep"
+      },
+      "break_before": false,
+      "dialogue": "She's overwhelmed. It's the gratitude.",
+      "speaker": "ERV",
+      "note": "Harmony mouthing, furious (action) under Erv's button line. W11 third pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 4 beat 4.6",
+      "duration_basis": "5 words @ 2.5 w/s + 2.0s action -> 4.0s"
+    },
+    {
+      "type": "break_slate",
+      "scene": 5,
+      "duration": 4.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note": "Medium Rare break slate \u2014 seam into Scene 5 (silent test slate, no voice).",
+      "break_type": "MIC",
+      "type_justification": "MIC \u2014 Foretelling: Zero starts thinking; the break foretells the deduction at the Hut.",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "gap",
+      "scene": 5,
+      "beat": "5.1",
+      "duration": 4.8,
+      "duration_basis": "12 words @ 2.5 w/s -> 4.8s",
+      "missing_shot": "Brine arriving at the Hut X Change counter with the crossword, Zero behind it",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Brine arriving at the Hut X Change counter with the crossword, Zero behind it"
+      ],
+      "font_size": 40,
+      "dialogue": "The clue, brah. Seen over water, not believed. Seven letters. / And?",
+      "speaker": "BRINE / ZERO",
+      "note": "No Brine-at-the-Hut still exists; W12/W13 cover Zero and Dig only.",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot",
+      "cue_note": "Bed thins toward near-silence under Zero's deduction (5.4) \u2014 let the thinking sit."
+    },
+    {
+      "type": "gap",
+      "scene": 5,
+      "beat": "5.2",
+      "duration": 9.2,
+      "duration_basis": "23 words @ 2.5 w/s -> 9.2s",
+      "missing_shot": "Brine at the Hut counter explaining the mirage - it was over the tent first, shining, humming",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Brine at the Hut counter explaining the mirage - it was over the tent first, shining, humming"
+      ],
+      "font_size": 40,
+      "dialogue": "M-I-R-A-G-E. Mirage. What I saw wasn't over the lagoon, Zero. It was over the tent first. Shining. Like heat, but humming. / Humming.",
+      "speaker": "BRINE / ZERO",
+      "note": "The episode's deduction hinge is a dialogue beat with no picture. Same missing shot family as 5.1.",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W01-tent-plate.webp",
+      "scene": 5,
+      "beat": "5.3",
+      "duration": 5.2,
+      "camera": {
+        "move": "push_in_deep"
+      },
+      "break_before": false,
+      "dialogue": "And the tent's got a new weather vane that ain't a weather vane.",
+      "speaker": "BRINE",
+      "note": "Cutaway insert: W01's plate carries the device-vane on the tent peak \u2014 Brine names it, picture shows it. W01 second use (first in Scene 2).",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 2 beat 2.1",
+      "duration_basis": "13 words @ 2.5 w/s -> 5.2s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W12-zero-wine-glass.webp",
+      "scene": 5,
+      "beat": "5.4",
+      "duration": 6.5,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "Everyone in that tent hears the same sermon. One frog hears it wrong enough to break glass. I don't need the hundred he fooled. I need the one he couldn't tune.",
+      "speaker": "ZERO",
+      "note": "Zero thinking at the counter (the USS Conch picture beat folds in), distant glass breaking at Mango's. Longest dialogue beat in the episode \u2014 splits into two passes on W12.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "ZERO",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "think",
+              "easing": "ease-out"
+            },
+            {
+              "t": 12.4,
+              "pose": "think",
+              "easing": "hold"
+            },
+            {
+              "t": 12.9,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "thinking",
+          "source_field": "note",
+          "source_text": "Zero thinking at the counter (the USS Conch picture beat folds in), distant glass breaking at Mango's. Longest dialogue beat in the episode \u2014 splits into two passes on W12.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "split_pass": "1/2",
+      "duration_basis": "31 words @ 2.5 w/s + 0.5s action -> 12.9s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W12-zero-wine-glass.webp",
+      "scene": 5,
+      "beat": "5.4",
+      "duration": 6.4,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Continuation pass of beat 5.4 (long beat split across two camera passes).",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "continuation pass \u2014 poses ride the first pass of the beat",
+      "repeat_of": "scene 5 beat 5.4",
+      "split_pass": "2/2"
+    },
+    {
+      "type": "break_slate",
+      "scene": 6,
+      "duration": 3.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note": "Medium Rare break slate \u2014 seam into Scene 6 (silent test slate, no voice).",
+      "break_type": "VINYL",
+      "type_justification": "VINYL \u2014 To be continued: Zero's plan is set ('the one he couldn't tune') and the night showdown is pending.",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W14-night-tent-iau-sings.webp",
+      "scene": 6,
+      "beat": "6.1",
+      "duration": 5.0,
+      "camera": {
+        "move": "pan_left"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "Full tent at night: Iau front row singing off-key, Manx working the crowd.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "IAU",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "sing",
+              "easing": "ease-out"
+            },
+            {
+              "t": 1.4,
+              "pose": "sing-alt",
+              "easing": "ease-in-out"
+            },
+            {
+              "t": 2.2,
+              "pose": "sing",
+              "easing": "ease-in-out"
+            },
+            {
+              "t": 3.0,
+              "pose": "sing-alt",
+              "easing": "ease-in-out"
+            },
+            {
+              "t": 3.8,
+              "pose": "sing",
+              "easing": "ease-in-out"
+            },
+            {
+              "t": 4.5,
+              "pose": "sing",
+              "easing": "hold"
+            },
+            {
+              "t": 5.0,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "singing",
+          "source_field": "note",
+          "source_text": "Full tent at night: Iau front row singing off-key, Manx working the crowd.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "duration_basis": "0 words @ 2.5 w/s + 5.0s action -> 5.0s",
+      "cue_note": "Bed builds through the night tent; on the shatter (6.4) the bed should cut OUT with the feedback squeal \u2014 the single biggest mix move in the episode, recorded here as data."
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W15-zero-aisle-wine-glass.webp",
+      "scene": 6,
+      "beat": "6.2",
+      "duration": 4.8,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "One more miracle, Reverend. For the frog.",
+      "speaker": "ZERO",
+      "note": "Zero steps into the aisle, wine glass like a communion cup.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "ZERO",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "step-forward",
+              "easing": "ease-out"
+            },
+            {
+              "t": 4.3,
+              "pose": "step-forward",
+              "easing": "hold"
+            },
+            {
+              "t": 4.8,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "steps into",
+          "source_field": "note",
+          "source_text": "Zero steps into the aisle, wine glass like a communion cup.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "duration_basis": "7 words @ 2.5 w/s + 2.0s action -> 4.8s"
+    },
+    {
+      "type": "gap",
+      "scene": 6,
+      "beat": "6.3",
+      "duration": 5.0,
+      "duration_basis": "0 words @ 2.5 w/s + 5.0s action -> 5.0s",
+      "missing_shot": "Harmony brought forward in the night tent - the Manx's paw slipping into the muumuu, every head bowing, Harmony opening her mouth",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Harmony brought forward in the night tent - the Manx's paw slipping into the muumuu, every head bowing, Harmony opening her mouth"
+      ],
+      "font_size": 40,
+      "dialogue": "",
+      "speaker": "",
+      "note": "The trigger beat of the climax has no still: W15 is Zero, W14 is the wide. Harmony's forward moment was never drawn.",
+      "visual_mode": "gap_slate",
+      "pose_track": [
+        {
+          "character": "ENSEMBLE",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "bow-head",
+              "easing": "ease-out"
+            },
+            {
+              "t": 4.5,
+              "pose": "bow-head",
+              "easing": "hold"
+            },
+            {
+              "t": 5.0,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "bowing",
+          "source_field": "gap",
+          "source_text": "Harmony brought forward in the night tent - the Manx's paw slipping into the muumuu, every head bowing, Harmony opening her mouth",
+          "confidence": "keyword-match"
+        }
+      ],
+      "gap_renderable_by_rig": true
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W16-every-glass-shatters.webp",
+      "scene": 6,
+      "beat": "6.4",
+      "duration": 5.0,
+      "camera": {
+        "move": "push_in_deep"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "EVERY glass shatters at once; the hum dies in the feedback squeal.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "0 words @ 2.5 w/s + 5.0s action -> 5.0s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W17-device-floorboards.webp",
+      "scene": 6,
+      "beat": "6.5",
+      "duration": 4.0,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "The device skitters loose across the floorboards; crowd staring.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "0 words @ 2.5 w/s + 4.0s action -> 4.0s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W14-night-tent-iau-sings.webp",
+      "scene": 6,
+      "beat": "6.6",
+      "duration": 3.0,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "That frog is out of warranty.",
+      "speaker": "MANX",
+      "note": "Manx drops the holy voice. W14 second pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 6 beat 6.1",
+      "duration_basis": "6 words @ 2.5 w/s -> 3.0s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W15-zero-aisle-wine-glass.webp",
+      "scene": 6,
+      "beat": "6.7",
+      "duration": 4.8,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "No sermon. A speaker. You weren't healing anybody. You were tuning them.",
+      "speaker": "ZERO",
+      "note": "The accusation. W15 second pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 6 beat 6.2",
+      "duration_basis": "12 words @ 2.5 w/s -> 4.8s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W14-night-tent-iau-sings.webp",
+      "scene": 6,
+      "beat": "6.8",
+      "duration": 3.8,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "Did I give away my boat money?",
+      "speaker": "IAU",
+      "note": "Iau blinks awake, front row. W14 third pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 6 beat 6.1",
+      "duration_basis": "7 words @ 2.5 w/s + 1.0s action -> 3.8s"
+    },
+    {
+      "type": "gap",
+      "scene": 6,
+      "beat": "6.9",
+      "duration": 8.4,
+      "duration_basis": "21 words @ 2.5 w/s -> 8.4s",
+      "missing_shot": "Lulu in the tent doorway, Block and Tackle filling it behind her, collection hat by the door",
+      "slate_lines": [
+        "MISSING SHOT",
+        "Lulu in the tent doorway, Block and Tackle filling it behind her, collection hat by the door"
+      ],
+      "font_size": 40,
+      "dialogue": "You gave away everybody's, Iau. Hat's by the door, folks. Take back what you put in. Slowly. My boys are watching.",
+      "speaker": "LULU",
+      "note": "The scene's closer has no still: W10 puts Lulu and the boys at Mango's, not in the tent door.",
+      "visual_mode": "gap_slate",
+      "pose_track": [],
+      "pose_fallback": "no pose applies and no still exists \u2014 MISSING SHOT slate carries this beat; the stills program owes this shot"
+    },
+    {
+      "type": "break_slate",
+      "scene": 7,
+      "duration": 3.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER"
+      ],
+      "font_size": 84,
+      "note": "Medium Rare break slate \u2014 seam into Scene 7 (silent test slate, no voice).",
+      "break_type": "VINYL",
+      "type_justification": "VINYL \u2014 To be continued: night resolves into dawn, but one hook \u2014 the watch \u2014 is still ticking.",
+      "visual_mode": "break_slate"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W18-manx-suitcase-pier.webp",
+      "scene": 7,
+      "beat": "7.1",
+      "duration": 5.0,
+      "camera": {
+        "move": "pan_right"
+      },
+      "break_before": false,
+      "dialogue": "",
+      "speaker": "",
+      "note": "The tent is gone. Manx on his suitcase by the morning boat, muumuu folded, device in pieces in the tip hat.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "duration_basis": "0 words @ 2.5 w/s + 5.0s action -> 5.0s",
+      "cue_note": "Dawn reprise: bed warm and unhurried under the tag; sign-off rides the last of it."
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W19-zero-returns-rolex.webp",
+      "scene": 7,
+      "beat": "7.2",
+      "duration": 6.0,
+      "camera": {
+        "move": "push_in"
+      },
+      "break_before": false,
+      "dialogue": "It feels heavier. / It's the blessing. Blessings are lead.",
+      "speaker": "DIG / ZERO",
+      "note": "Zero returns the Rolex to Dig on the dawn pier.",
+      "visual_mode": "still_camera",
+      "pose_track": [
+        {
+          "character": "ZERO",
+          "rig": null,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": "neutral",
+              "easing": "hold"
+            },
+            {
+              "t": 0.6,
+              "pose": "offer",
+              "easing": "ease-out"
+            },
+            {
+              "t": 5.5,
+              "pose": "offer",
+              "easing": "hold"
+            },
+            {
+              "t": 6.0,
+              "pose": "neutral",
+              "easing": "ease-in-out"
+            }
+          ],
+          "matched": "returns the",
+          "source_field": "note",
+          "source_text": "Zero returns the Rolex to Dig on the dawn pier.",
+          "confidence": "keyword-match"
+        }
+      ],
+      "duration_basis": "10 words @ 2.5 w/s + 2.0s action -> 6.0s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W19-zero-returns-rolex.webp",
+      "scene": 7,
+      "beat": "7.3",
+      "duration": 3.6,
+      "camera": {
+        "move": "push_in_deep"
+      },
+      "break_before": false,
+      "dialogue": "Zero. Zero, the watch\u2014",
+      "speaker": "DIG",
+      "note": "The Rolex starts to tick backward (Muse invention in script v1 \u2014 Ryan's to rule on; the beat is in the script, so it is in the run). W19 second pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 7 beat 7.2",
+      "duration_basis": "4 words @ 2.5 w/s + 2.0s action -> 3.6s"
+    },
+    {
+      "type": "still",
+      "still": "/home/hatch/workspace/rooster-island/scenes/ep02-stills/W19-zero-returns-rolex.webp",
+      "scene": 7,
+      "beat": "7.4",
+      "duration": 3.0,
+      "camera": {
+        "move": "hold"
+      },
+      "break_before": false,
+      "dialogue": "He gets one. Everybody gets one.",
+      "speaker": "ZERO",
+      "note": "The button. W19 third pass \u2014 repeat logged.",
+      "visual_mode": "still_camera",
+      "pose_track": [],
+      "pose_fallback": "no pose applies \u2014 still+camera carries this beat (proven path)",
+      "repeat_of": "scene 7 beat 7.2",
+      "duration_basis": "6 words @ 2.5 w/s -> 3.0s"
+    },
+    {
+      "type": "break_slate",
+      "scene": 7,
+      "duration": 6.0,
+      "break_before": true,
+      "slate_lines": [
+        "RADIO FREE ROOSTER",
+        "Miracles daily. Refunds never."
+      ],
+      "font_size": 48,
+      "note": "Closing tag slate: Medium Rare's sign-off stands here (silent stand-in; voiced in the voice pass).",
+      "break_type": "MIC",
+      "voice_line": "Radio Free Rooster. Miracles daily. Refunds never. Clear skies \u2014 conch at dawn, same time tomorrow.",
+      "duration_basis": "15 words @ 2.5 w/s -> 6.0s",
+      "type_justification": "MIC \u2014 the sign-off explains the terms (miracles daily, refunds never) and closes the episode.",
+      "visual_mode": "break_slate"
+    }
+  ]
+}
