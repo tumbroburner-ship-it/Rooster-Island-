@@ -1,0 +1,427 @@
+{
+ "character": "Dig",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/dig-concept-v2.webp (approved solo card)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  390,
+  560
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "crest"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     280,
+     370
+    ],
+    [
+     248,
+     488
+    ],
+    [
+     228,
+     562
+    ],
+    [
+     218,
+     605
+    ]
+   ],
+   "radii": [
+    52,
+    44
+   ],
+   "overlap_px": {
+    "upperarm_R": 1,
+    "forearm_R": 5645,
+    "hand_R": 4094
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     503,
+     370
+    ],
+    [
+     533,
+     482
+    ],
+    [
+     543,
+     543
+    ],
+    [
+     550,
+     580
+    ]
+   ],
+   "radii": [
+    46,
+    40
+   ],
+   "overlap_px": {
+    "upperarm_L": 40,
+    "forearm_L": 4878,
+    "hand_L": 3518
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     332,
+     572
+    ],
+    [
+     328,
+     642
+    ],
+    [
+     322,
+     700
+    ]
+   ],
+   "radii": [
+    40
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1656
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     458,
+     572
+    ],
+    [
+     462,
+     642
+    ],
+    [
+     468,
+     700
+    ]
+   ],
+   "radii": [
+    40
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 2368
+   }
+  }
+ },
+ "neck_skirt_px": 4227,
+ "completion_px": 31827,
+ "gate1": {
+  "part_pixels_sum": 196706,
+  "missed_silhouette_px": 0,
+  "coverage_px": 176963,
+  "silhouette_px": 176963,
+  "flat_diff_px": 385,
+  "flat_diff_gt8_px": 304,
+  "flat_max_diff": 59
+ },
+ "notes": [
+  "Beak is OPEN in the card: upper/lower are visually separate; this build keeps the head as one part with the open beak (a beak split is a drawing job, catalogued in CUTOUT-PROGRAM).",
+  "No tail visible in the card pose (behind body); no tail part."
+ ],
+ "parts": {
+  "torso": {
+   "file": "dig-parts-v2/torso.png",
+   "bbox_master": [
+    201,
+    298,
+    566,
+    596
+   ],
+   "pivot_master": [
+    390,
+    560
+   ],
+   "pivot_part": [
+    189,
+    262
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 43916
+  },
+  "thigh_R": {
+   "file": "dig-parts-v2/thigh_R.png",
+   "bbox_master": [
+    280,
+    551,
+    400,
+    653
+   ],
+   "pivot_master": [
+    332,
+    572
+   ],
+   "pivot_part": [
+    52,
+    21
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 5701
+  },
+  "thigh_L": {
+   "file": "dig-parts-v2/thigh_L.png",
+   "bbox_master": [
+    390,
+    551,
+    528,
+    653
+   ],
+   "pivot_master": [
+    458,
+    572
+   ],
+   "pivot_part": [
+    68,
+    21
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 5454
+  },
+  "shin_R": {
+   "file": "dig-parts-v2/shin_R.png",
+   "bbox_master": [
+    232,
+    598,
+    400,
+    714
+   ],
+   "pivot_master": [
+    328,
+    642
+   ],
+   "pivot_part": [
+    96,
+    44
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 6572
+  },
+  "shin_L": {
+   "file": "dig-parts-v2/shin_L.png",
+   "bbox_master": [
+    391,
+    600,
+    551,
+    688
+   ],
+   "pivot_master": [
+    462,
+    642
+   ],
+   "pivot_part": [
+    71,
+    42
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5105
+  },
+  "upperarm_R": {
+   "file": "dig-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    184,
+    315,
+    315,
+    506
+   ],
+   "pivot_master": [
+    280,
+    370
+   ],
+   "pivot_part": [
+    96,
+    55
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 16519
+  },
+  "forearm_R": {
+   "file": "dig-parts-v2/forearm_R.png",
+   "bbox_master": [
+    169,
+    432,
+    305,
+    581
+   ],
+   "pivot_master": [
+    248,
+    488
+   ],
+   "pivot_part": [
+    79,
+    56
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 12242
+  },
+  "hand_R": {
+   "file": "dig-parts-v2/hand_R.png",
+   "bbox_master": [
+    140,
+    514,
+    292,
+    638
+   ],
+   "pivot_master": [
+    228,
+    562
+   ],
+   "pivot_part": [
+    88,
+    48
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 11221
+  },
+  "upperarm_L": {
+   "file": "dig-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    476,
+    324,
+    579,
+    496
+   ],
+   "pivot_master": [
+    503,
+    370
+   ],
+   "pivot_part": [
+    27,
+    46
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 12168
+  },
+  "forearm_L": {
+   "file": "dig-parts-v2/forearm_L.png",
+   "bbox_master": [
+    483,
+    432,
+    580,
+    557
+   ],
+   "pivot_master": [
+    533,
+    482
+   ],
+   "pivot_part": [
+    50,
+    50
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 8655
+  },
+  "hand_L": {
+   "file": "dig-parts-v2/hand_L.png",
+   "bbox_master": [
+    488,
+    499,
+    579,
+    596
+   ],
+   "pivot_master": [
+    543,
+    543
+   ],
+   "pivot_part": [
+    55,
+    44
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 4633
+  },
+  "head": {
+   "file": "dig-parts-v2/head.png",
+   "bbox_master": [
+    230,
+    30,
+    539,
+    339
+   ],
+   "pivot_master": [
+    390,
+    300
+   ],
+   "pivot_part": [
+    160,
+    270
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 62559
+  },
+  "crest": {
+   "file": "dig-parts-v2/crest.png",
+   "bbox_master": [
+    266,
+    16,
+    355,
+    100
+   ],
+   "pivot_master": [
+    390,
+    300
+   ],
+   "pivot_part": [
+    124,
+    284
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 31,
+   "pixels": 1961
+  }
+ }
+}

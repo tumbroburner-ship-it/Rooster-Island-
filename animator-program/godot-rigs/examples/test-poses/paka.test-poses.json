@@ -1,0 +1,89 @@
+{
+ "rig": "paka",
+ "fps": 24,
+ "keys": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.6,
+   "name": "fold",
+   "pose": {
+    "forearm_R": 100,
+    "hand_R": 15,
+    "forearm_L": -100,
+    "hand_L": -15
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "fold",
+   "pose": {
+    "forearm_R": 100,
+    "hand_R": 15,
+    "forearm_L": -100,
+    "hand_L": -15
+   }
+  },
+  {
+   "t": 1.8,
+   "pose": {}
+  },
+  {
+   "t": 2.4,
+   "name": "crouch",
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 3.0,
+   "name": "crouch",
+   "pose": {
+    "thigh_R": 16,
+    "shin_R": -24,
+    "thigh_L": -16,
+    "shin_L": 24,
+    "torso": 4,
+    "head": -3,
+    "__dy": 14
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {}
+  },
+  {
+   "t": 4.2,
+   "name": "raise",
+   "pose": {
+    "upperarm_R": -35,
+    "forearm_R": 20,
+    "upperarm_L": 35,
+    "forearm_L": -20
+   }
+  },
+  {
+   "t": 4.8,
+   "name": "raise",
+   "pose": {
+    "upperarm_R": -35,
+    "forearm_R": 20,
+    "upperarm_L": 35,
+    "forearm_L": -20
+   }
+  },
+  {
+   "t": 5.4,
+   "pose": {}
+  }
+ ],
+ "duration": 6.0
+}

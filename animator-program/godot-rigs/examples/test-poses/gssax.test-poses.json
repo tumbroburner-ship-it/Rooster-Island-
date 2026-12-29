@@ -1,0 +1,79 @@
+{
+ "rig": "gssax",
+ "fps": 24,
+ "keys": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.6,
+   "name": "sway",
+   "pose": {
+    "torso": 2,
+    "head": -2,
+    "forearm_R": 8,
+    "forearm_L": -8
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "sway",
+   "pose": {
+    "torso": 2,
+    "head": -2,
+    "forearm_R": 8,
+    "forearm_L": -8
+   }
+  },
+  {
+   "t": 1.8,
+   "pose": {}
+  },
+  {
+   "t": 2.4,
+   "name": "bob",
+   "pose": {
+    "head": 3,
+    "torso": 2
+   }
+  },
+  {
+   "t": 3.0,
+   "name": "bob",
+   "pose": {
+    "head": 3,
+    "torso": 2
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {}
+  },
+  {
+   "t": 4.2,
+   "name": "step",
+   "pose": {
+    "thigh_R": 10,
+    "thigh_L": -10,
+    "shin_R": -8,
+    "shin_L": 8
+   }
+  },
+  {
+   "t": 4.8,
+   "name": "step",
+   "pose": {
+    "thigh_R": 10,
+    "thigh_L": -10,
+    "shin_R": -8,
+    "shin_L": 8
+   }
+  },
+  {
+   "t": 5.4,
+   "pose": {}
+  }
+ ],
+ "duration": 6.0
+}

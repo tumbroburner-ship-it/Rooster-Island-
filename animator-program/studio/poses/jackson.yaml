@@ -1,0 +1,55 @@
+# Action library for rig 'jackson'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: jackson
+source: godot-rigs/examples/test-poses/jackson.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  sway:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: sway
+      pose:
+        forearm_R: 15
+        forearm_L: -15
+        head: 3
+      ease: hold
+  uncross_R:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: uncross_R
+      pose:
+        upperarm_R: -25
+        forearm_R: 40
+      ease: hold
+  uncross_L:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: uncross_L
+      pose:
+        upperarm_L: 25
+        forearm_L: -40
+      ease: hold
+  tail_sway:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: tail_sway
+      pose:
+        tail: 10
+        head: -3
+      ease: hold

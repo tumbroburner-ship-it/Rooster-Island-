@@ -1,0 +1,48 @@
+# Action library for rig 'johnny'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: johnny
+source: godot-rigs/examples/test-poses/johnny.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  wing_flap:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: wing_flap
+      pose:
+        wing_R: -28
+        head: 4
+      ease: hold
+  wing_raise:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: wing_raise
+      pose:
+        wing_R: 30
+        head: -4
+      ease: hold
+  crouch:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: crouch
+      pose:
+        thigh_R: 16
+        shin_R: -24
+        thigh_L: -16
+        shin_L: 24
+        torso: 4
+        head: -3
+        __dy: 14
+      ease: hold

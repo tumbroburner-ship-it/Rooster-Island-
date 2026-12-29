@@ -1,0 +1,493 @@
+{
+ "character": "Ika",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/mona-ika-concept-v3.webp (shared card; Ika separated, map = prop)",
+ "master_canvas": [
+  720,
+  720
+ ],
+ "root_pivot_master": [
+  410,
+  595
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "belly",
+   "shirt",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "scrunchie"
+  ],
+  "pose_overrides": {}
+ },
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     305,
+     432
+    ],
+    [
+     262,
+     500
+    ],
+    [
+     252,
+     546
+    ],
+    [
+     258,
+     570
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_R": 0,
+    "forearm_R": 1920,
+    "hand_R": 620
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     488,
+     432
+    ],
+    [
+     540,
+     480
+    ],
+    [
+     514,
+     522
+    ],
+    [
+     486,
+     534
+    ]
+   ],
+   "radii": [
+    42,
+    34
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 5120,
+    "hand_L": 3978
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     352,
+     600
+    ],
+    [
+     348,
+     654
+    ],
+    [
+     352,
+     698
+    ]
+   ],
+   "radii": [
+    34
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 1781
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     458,
+     600
+    ],
+    [
+     460,
+     654
+    ],
+    [
+     466,
+     698
+    ]
+   ],
+   "radii": [
+    34
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 1363
+   }
+  }
+ },
+ "neck_skirt_px": 2161,
+ "completion_px": 17790,
+ "gate1": {
+  "part_pixels_sum": 122492,
+  "missed_silhouette_px": 0,
+  "coverage_px": 113251,
+  "silhouette_px": 113251,
+  "flat_diff_px": 549,
+  "flat_diff_gt8_px": 384,
+  "flat_max_diff": 55
+ },
+ "notes": [
+  "Separated from the shared Mona+Ika card; Mona's head fragment and the map (prop) excluded by mask. His right hand held the map's lower edge - covered fingers are completed, flagged.",
+  "Beak is open in the card; kept as one head part (split is a drawing job, catalogued)."
+ ],
+ "parts": {
+  "tail": {
+   "file": "ika-parts-v2/tail.png",
+   "bbox_master": [
+    504,
+    542,
+    516,
+    555
+   ],
+   "pivot_master": [
+    520,
+    490
+   ],
+   "pivot_part": [
+    16,
+    -52
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 14
+  },
+  "torso": {
+   "file": "ika-parts-v2/torso.png",
+   "bbox_master": [
+    272,
+    412,
+    581,
+    594
+   ],
+   "pivot_master": [
+    410,
+    595
+   ],
+   "pivot_part": [
+    138,
+    183
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 21689
+  },
+  "shirt": {
+   "file": "ika-parts-v2/shirt.png",
+   "bbox_master": [
+    286,
+    411,
+    547,
+    615
+   ],
+   "pivot_master": [
+    410,
+    595
+   ],
+   "pivot_part": [
+    124,
+    184
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 863
+  },
+  "belly": {
+   "file": "ika-parts-v2/belly.png",
+   "bbox_master": [
+    326,
+    529,
+    524,
+    630
+   ],
+   "pivot_master": [
+    410,
+    595
+   ],
+   "pivot_part": [
+    84,
+    66
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 64
+  },
+  "thigh_R": {
+   "file": "ika-parts-v2/thigh_R.png",
+   "bbox_master": [
+    284,
+    586,
+    408,
+    664
+   ],
+   "pivot_master": [
+    352,
+    600
+   ],
+   "pivot_part": [
+    68,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 2960
+  },
+  "thigh_L": {
+   "file": "ika-parts-v2/thigh_L.png",
+   "bbox_master": [
+    426,
+    586,
+    513,
+    658
+   ],
+   "pivot_master": [
+    458,
+    600
+   ],
+   "pivot_part": [
+    32,
+    14
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 2623
+  },
+  "shin_R": {
+   "file": "ika-parts-v2/shin_R.png",
+   "bbox_master": [
+    280,
+    617,
+    411,
+    704
+   ],
+   "pivot_master": [
+    348,
+    654
+   ],
+   "pivot_part": [
+    68,
+    37
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 4766
+  },
+  "shin_L": {
+   "file": "ika-parts-v2/shin_L.png",
+   "bbox_master": [
+    447,
+    616,
+    569,
+    714
+   ],
+   "pivot_master": [
+    460,
+    654
+   ],
+   "pivot_part": [
+    13,
+    38
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 5434
+  },
+  "upperarm_R": {
+   "file": "ika-parts-v2/upperarm_R.png",
+   "bbox_master": [
+    270,
+    414,
+    350,
+    539
+   ],
+   "pivot_master": [
+    305,
+    432
+   ],
+   "pivot_part": [
+    35,
+    18
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 6516
+  },
+  "forearm_R": {
+   "file": "ika-parts-v2/forearm_R.png",
+   "bbox_master": [
+    270,
+    460,
+    350,
+    549
+   ],
+   "pivot_master": [
+    262,
+    500
+   ],
+   "pivot_part": [
+    -8,
+    40
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 1920
+  },
+  "hand_R": {
+   "file": "ika-parts-v2/hand_R.png",
+   "bbox_master": [
+    316,
+    541,
+    350,
+    580
+   ],
+   "pivot_master": [
+    252,
+    546
+   ],
+   "pivot_part": [
+    -64,
+    5
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 620
+  },
+  "upperarm_L": {
+   "file": "ika-parts-v2/upperarm_L.png",
+   "bbox_master": [
+    458,
+    416,
+    583,
+    499
+   ],
+   "pivot_master": [
+    488,
+    432
+   ],
+   "pivot_part": [
+    30,
+    16
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 6066
+  },
+  "forearm_L": {
+   "file": "ika-parts-v2/forearm_L.png",
+   "bbox_master": [
+    481,
+    436,
+    583,
+    537
+   ],
+   "pivot_master": [
+    540,
+    480
+   ],
+   "pivot_part": [
+    59,
+    44
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 21,
+   "pixels": 5120
+  },
+  "hand_L": {
+   "file": "ika-parts-v2/hand_L.png",
+   "bbox_master": [
+    458,
+    480,
+    552,
+    550
+   ],
+   "pivot_master": [
+    514,
+    522
+   ],
+   "pivot_part": [
+    56,
+    42
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 22,
+   "pixels": 3978
+  },
+  "head": {
+   "file": "ika-parts-v2/head.png",
+   "bbox_master": [
+    244,
+    81,
+    533,
+    434
+   ],
+   "pivot_master": [
+    405,
+    408
+   ],
+   "pivot_part": [
+    161,
+    327
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 30,
+   "pixels": 59745
+  },
+  "scrunchie": {
+   "file": "ika-parts-v2/scrunchie.png",
+   "bbox_master": [
+    410,
+    164,
+    442,
+    185
+   ],
+   "pivot_master": [
+    405,
+    408
+   ],
+   "pivot_part": [
+    -5,
+    244
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 33,
+   "pixels": 114
+  }
+ }
+}

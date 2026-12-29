@@ -1,0 +1,49 @@
+# Action library for rig 'manx'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: manx
+source: godot-rigs/examples/test-poses/manx.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  fold:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: fold
+      pose:
+        forearm_R: 95
+        forearm_L: -30
+      ease: hold
+  raise:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: raise
+      pose:
+        upperarm_R: -50
+        upperarm_L: 25
+        forearm_L: -35
+      ease: hold
+  crouch:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: crouch
+      pose:
+        thigh_R: 16
+        shin_R: -24
+        thigh_L: -16
+        shin_L: 24
+        torso: 4
+        head: -3
+        __dy: 14
+      ease: hold

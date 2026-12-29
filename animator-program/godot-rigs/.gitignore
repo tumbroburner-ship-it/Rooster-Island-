@@ -1,0 +1,13 @@
+# Godot cache
+.godot/
+*.import
+
+# render output
+out/
+*.mp4
+*-frames/
+.*-frames/
+frames/
+
+# test scratch
+tests/_work/

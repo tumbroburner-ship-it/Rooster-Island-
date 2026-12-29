@@ -1,0 +1,77 @@
+{
+ "rig": "charley",
+ "fps": 24,
+ "keys": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.6,
+   "name": "bend_R",
+   "pose": {
+    "body_upper": -6,
+    "head": -4,
+    "tail_fin": 5
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "bend_R",
+   "pose": {
+    "body_upper": -6,
+    "head": -4,
+    "tail_fin": 5
+   }
+  },
+  {
+   "t": 1.8,
+   "pose": {}
+  },
+  {
+   "t": 2.4,
+   "name": "bend_L",
+   "pose": {
+    "body_upper": 6,
+    "head": 4,
+    "tail_fin": -5
+   }
+  },
+  {
+   "t": 3.0,
+   "name": "bend_L",
+   "pose": {
+    "body_upper": 6,
+    "head": 4,
+    "tail_fin": -5
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {}
+  },
+  {
+   "t": 4.2,
+   "name": "fin_wave",
+   "pose": {
+    "fin_pec_R": 25,
+    "fin_pec_L": -25,
+    "body_upper": -3
+   }
+  },
+  {
+   "t": 4.8,
+   "name": "fin_wave",
+   "pose": {
+    "fin_pec_R": 25,
+    "fin_pec_L": -25,
+    "body_upper": -3
+   }
+  },
+  {
+   "t": 5.4,
+   "pose": {}
+  }
+ ],
+ "duration": 6.0
+}

@@ -1,0 +1,65 @@
+# Action library for rig 'harmony'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: harmony
+source: godot-rigs/examples/test-poses/harmony.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  sway:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: sway
+      pose:
+        forearm_R: 18
+        forearm_L: -18
+        head: 3
+      ease: hold
+  uncross_R:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: uncross_R
+      pose:
+        upperarm_R: -28
+        forearm_R: 45
+        hand_R: 15
+      ease: hold
+  uncross_L:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: uncross_L
+      pose:
+        upperarm_L: 28
+        forearm_L: -45
+        hand_L: -15
+      ease: hold
+  crouch:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: crouch
+      pose:
+        thigh_R: 16
+        shin_R: -24
+        thigh_L: -16
+        shin_L: 24
+        torso: 4
+        head: -3
+        __dy: 14
+      ease: hold
+layer_states:
+  uncross_R: {}
+  uncross_L: {}

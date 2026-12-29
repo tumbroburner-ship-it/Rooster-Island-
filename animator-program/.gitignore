@@ -1,0 +1,16 @@
+# Render caches and movie output — never commit these
+studio/productions/*/render/
+**/*-frames/
+**/.*-frames/
+**/frames/
+*.mp4
+*.srt
+
+# Godot
+godot-rigs/.godot/
+godot-rigs/tests/_work/
+
+# Python
+**/__pycache__/
+**/*.pyc
+.pytest_cache/

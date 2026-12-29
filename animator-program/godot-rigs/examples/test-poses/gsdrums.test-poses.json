@@ -1,0 +1,73 @@
+{
+ "rig": "gsdrums",
+ "fps": 24,
+ "keys": [
+  {
+   "t": 0.0,
+   "pose": {}
+  },
+  {
+   "t": 0.6,
+   "name": "hit_R",
+   "pose": {
+    "forearm_R": 22,
+    "head": 2
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "hit_R",
+   "pose": {
+    "forearm_R": 22,
+    "head": 2
+   }
+  },
+  {
+   "t": 1.8,
+   "pose": {}
+  },
+  {
+   "t": 2.4,
+   "name": "hit_L",
+   "pose": {
+    "forearm_L": -22,
+    "head": 2
+   }
+  },
+  {
+   "t": 3.0,
+   "name": "hit_L",
+   "pose": {
+    "forearm_L": -22,
+    "head": 2
+   }
+  },
+  {
+   "t": 3.6,
+   "pose": {}
+  },
+  {
+   "t": 4.2,
+   "name": "bounce",
+   "pose": {
+    "torso": 2,
+    "head": 3,
+    "__dy": -4
+   }
+  },
+  {
+   "t": 4.8,
+   "name": "bounce",
+   "pose": {
+    "torso": 2,
+    "head": 3,
+    "__dy": -4
+   }
+  },
+  {
+   "t": 5.4,
+   "pose": {}
+  }
+ ],
+ "duration": 6.0
+}

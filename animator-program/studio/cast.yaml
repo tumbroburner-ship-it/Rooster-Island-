@@ -1,0 +1,198 @@
+# Cast map: screenplay names to rigs.
+# Aliases are matched case-insensitively. Shared rigs keep their own
+# colour overlays for later; until those overlays exist the shared
+# skeleton is used as-is.
+#
+# Medium Rare is voice only and must never be depicted.
+
+characters:
+  Zero:
+    display: Zero
+    rig: zero
+    aliases: [ZERO]
+  Dig:
+    display: Dig
+    rig: dig
+    aliases: [DIG]
+  Brine:
+    display: Brine
+    rig: brine
+    aliases: [BRINE]
+  Paka:
+    display: Paka
+    rig: paka
+    aliases: [PAKA]
+  Ron Rico:
+    display: Ron Rico
+    rig: ronrico
+    aliases: [RON RICO, RONRICO, RON]
+  Mona:
+    display: Mona
+    rig: mona
+    aliases: [MONA]
+  Ika:
+    display: Ika
+    rig: ika
+    aliases: [IKA]
+  Keone:
+    display: Keone
+    rig: yni
+    shared: true
+    aliases: [KEONE]
+    notes: YNI Guy; rides the shared mongoose rig.
+  Ku:
+    display: Ku
+    rig: yni
+    shared: true
+    aliases: [KU]
+    notes: YNI Guy; rides the shared mongoose rig.
+  Kimo:
+    display: Kimo
+    rig: yni
+    shared: true
+    aliases: [KIMO]
+    notes: YNI Guy; rides the shared mongoose rig.
+  Kainoa:
+    display: Kainoa
+    rig: yni
+    shared: true
+    aliases: [KAINOA]
+    notes: YNI Guy; rides the shared mongoose rig.
+  Manx:
+    display: The Great Manx
+    rig: manx
+    aliases: [MANX, THE GREAT MANX, GREAT MANX]
+  Meouii Cat:
+    display: Meouii Cat
+    rig: cat
+    shared: true
+    aliases: [MEOUII CAT, MEOUII, CAT]
+    notes: One cat rig serves the four Meouii Cats. Individual names go here when the writer adds them.
+  Erv:
+    display: Erv
+    rig: erv
+    aliases: [ERV]
+  Harmony:
+    display: Harmony
+    rig: harmony
+    aliases: [HARMONY]
+  Toothpick Charley:
+    display: Toothpick Charley
+    rig: charley
+    aliases: [TOOTHPICK CHARLEY, CHARLEY]
+  Johnny Conure:
+    display: Johnny Conure
+    rig: johnny
+    aliases: [JOHNNY CONURE, JOHNNY]
+  Iau:
+    display: Iau
+    rig: iau
+    aliases: [IAU]
+  Block:
+    display: Block
+    rig: block
+    aliases: [BLOCK]
+  Tackle:
+    display: Tackle
+    rig: tackle
+    aliases: [TACKLE]
+  Lulu:
+    display: Lulu
+    rig: lulu
+    aliases: [LULU]
+  Alton:
+    display: Toaster Alton
+    rig: alton
+    aliases: [ALTON, TOASTER ALTON, TOASTER]
+  Gold Star Bass:
+    display: Gold Star Bass
+    rig: gsbass
+    aliases: [GOLD STAR BASS, GS BASS, BASS]
+  Gold Star Guitar:
+    display: Gold Star Guitar
+    rig: gsguitar
+    aliases: [GOLD STAR GUITAR, GS GUITAR, GUITAR]
+  Gold Star Drums:
+    display: Gold Star Drums
+    rig: gsdrums
+    aliases: [GOLD STAR DRUMS, GS DRUMS, DRUMS, DRUMMER]
+  Gold Star Sax:
+    display: Gold Star Sax
+    rig: gssax
+    aliases: [GOLD STAR SAX, GS SAX, SAX]
+  Gold Star Trombone:
+    display: Gold Star Trombone
+    rig: gstbone
+    aliases: [GOLD STAR TROMBONE, GS TROMBONE, TROMBONE]
+  Gold Star Trumpet:
+    display: Gold Star Trumpet
+    rig: gstpt
+    aliases: [GOLD STAR TRUMPET, GS TRUMPET, TRUMPET]
+  Chico:
+    display: Chico
+    rig: chico
+    aliases: [CHICO]
+  Banzai:
+    display: Banzai
+    rig: chico
+    shared: true
+    aliases: [BANZAI]
+    notes: Rides the Chico rooster skeleton as a colour overlay.
+  Tragedy:
+    display: Tragedy
+    rig: chico
+    shared: true
+    aliases: [TRAGEDY]
+    notes: Rides the Chico rooster skeleton as a colour overlay.
+  Luis:
+    display: Luis
+    rig: chico
+    shared: true
+    aliases: [LUIS]
+    notes: Rides the Chico rooster skeleton as a colour overlay.
+  Chey:
+    display: Chey
+    rig: chey
+    aliases: [CHEY]
+  Cee:
+    display: Cee
+    rig: chey
+    shared: true
+    aliases: [CEE]
+    notes: Rides the Chey hen skeleton as a colour overlay.
+  Lala:
+    display: Lala
+    rig: chey
+    shared: true
+    aliases: [LALA]
+    notes: Rides the Chey hen skeleton as a colour overlay.
+  Honu:
+    display: Honu
+    rig: honu
+    aliases: [HONU]
+  Unka Rhamen:
+    display: Unka Rhamen
+    rig: unka
+    aliases: [UNKA RHAMEN, UNKA, RAMEN]
+  Jackson:
+    display: Jackson
+    rig: jackson
+    aliases: [JACKSON]
+  Medium Rare:
+    display: Medium Rare
+    rig: null
+    voice_only: true
+    aliases: [MEDIUM RARE, MEDIUMRARE]
+    notes: Voice only. Never depicted.
+  Uncle Punako:
+    display: Uncle Punako
+    rig: null
+    no_rig: true
+    aliases: [UNCLE PUNAKO, PUNAKO]
+    notes: No approved art on file. Not invented.
+  Mina Cowrie:
+    display: Mina Cowrie
+    rig: null
+    no_rig: true
+    aliases: [MINA COWRIE, MINA]
+    notes: No approved art on file. Not invented.

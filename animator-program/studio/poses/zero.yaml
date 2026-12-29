@@ -1,0 +1,61 @@
+# Action library for rig 'zero'. Seeded from the authored grip demo.
+# Add more poses here when they are authored; the compiler will not invent them.
+
+rig: zero
+source: godot-rigs/examples/demo_zero.json (Zero has no specs.py test-pose export)
+layer_states:
+  grip:
+    order:
+    - tail
+    - thigh_L
+    - shin_L
+    - foot_L
+    - torso
+    - upperarm_L
+    - upperarm_R
+    - thigh_R
+    - shin_R
+    - foot_R
+    - shirt
+    - necklace
+    - forearm_R
+    - forearm_L
+    - page
+    - hand_R
+    - hand_L
+    - crest
+    - head
+    - beak
+    props:
+    - name: page
+      parent: torso
+      bbox_master:
+      - 236
+      - 430
+      - 470
+      - 640
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  grip:
+    layers: grip
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: grip
+      layers: grip
+      pose:
+        torso: 2
+        head: 3
+        crest: 2
+        upperarm_R: -30
+        forearm_R: 110
+        hand_R: -30
+        upperarm_L: 20
+        forearm_L: -100
+        hand_L: 30
+      ease: hold

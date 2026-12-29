@@ -1,0 +1,60 @@
+# Action library for rig 'honu'. Edit poses here; the compiler
+# only plays actions listed in this file. Seeded from the rig test poses.
+
+rig: honu
+source: godot-rigs/examples/test-poses/honu.test-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+  sway:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: sway
+      pose:
+        forearm_R: 15
+        forearm_L: -15
+        head: 3
+      ease: hold
+  uncross_R:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: uncross_R
+      pose:
+        upperarm_R: -25
+        forearm_R: 40
+      ease: hold
+  uncross_L:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: uncross_L
+      pose:
+        upperarm_L: 25
+        forearm_L: -40
+      ease: hold
+  crouch:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: crouch
+      pose:
+        thigh_R: 16
+        shin_R: -24
+        thigh_L: -16
+        shin_L: 24
+        torso: 4
+        head: -3
+        __dy: 14
+      ease: hold

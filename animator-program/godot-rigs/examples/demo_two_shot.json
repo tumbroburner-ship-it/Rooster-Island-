@@ -1,0 +1,31 @@
+{
+  "fps": 12,
+  "duration": 2.0,
+  "framing": "two-shot",
+  "background_color": "#d9c7a3",
+  "placeholder": true,
+  "characters": [
+    {
+      "id": "dig",
+      "rig": "dig",
+      "slot": "left",
+      "keys": [
+        {"t": 0.0, "pose": {}},
+        {"t": 0.6, "name": "raise", "pose": {"upperarm_R": -60, "forearm_R": -10, "upperarm_L": 60, "forearm_L": 10}},
+        {"t": 1.4, "name": "raise", "pose": {"upperarm_R": -60, "forearm_R": -10, "upperarm_L": 60, "forearm_L": 10}},
+        {"t": 2.0, "pose": {}}
+      ]
+    },
+    {
+      "id": "iau",
+      "rig": "iau",
+      "slot": "right",
+      "keys": [
+        {"t": 0.0, "pose": {}},
+        {"t": 0.6, "name": "fold", "pose": {"forearm_R": 100, "hand_R": 15, "forearm_L": -100, "hand_L": -15}},
+        {"t": 1.4, "name": "fold", "pose": {"forearm_R": 100, "hand_R": 15, "forearm_L": -100, "hand_L": -15}},
+        {"t": 2.0, "pose": {}}
+      ]
+    }
+  ]
+}
