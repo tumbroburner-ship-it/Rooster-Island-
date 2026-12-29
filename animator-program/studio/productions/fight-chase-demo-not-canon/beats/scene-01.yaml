@@ -1,0 +1,24 @@
+scene: 1
+heading: TEST FIGHT
+location: love-note-stage
+shots:
+- id: '1.1'
+  duration: 4.0
+  fps: 24
+  location: love-note-stage
+  camera: hold
+  characters:
+  - name: BLUE
+    rig: yni-blue
+    placement: left
+    action: hit
+    facing: right
+    side_lock: right
+  - name: RED
+    rig: yni-red
+    placement: right
+    action: hit-react
+    facing: left
+    side_lock: left
+    contact: 0.21
+  framing: two-shot
