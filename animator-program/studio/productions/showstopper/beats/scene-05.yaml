@@ -1,0 +1,74 @@
+# Beat sheet for scene 5: STAGE UNSPECIFIED S4
+# Edit this file. Re-running beats keeps your changes.
+# Shots, characters, placement, actions, dialogue, timing.
+
+scene: 5
+heading: STAGE UNSPECIFIED S4
+location: stage-unspecified-s4
+source: screenplay.fountain
+shots:
+- id: '5.1'
+  framing: open
+  duration: 1.0
+  location: STAGE UNSPECIFIED S4
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: sing
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: trumpet
+  - name: RED
+    rig: yni
+    placement: open
+    action: full-energy
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: sing
+  dialogue: []
+  notes:
+    provisional_duration: 1.0 is a PROVISIONAL placeholder until the medley MP3 on Jan 25
+    framing: open
+    stage: UNSPECIFIED
+    formation: Biggest formation, everybody playing
+    performance: Arms wide on the build; RED full energy; sing ×4 stacked
+    GREEN: trumpet stabs on "The sea saw and checked move,"
+    other_instruments: BLUE, RED, YELLOW unspecified
+    camera: Deep push-in to a wide hold at the peak
+    placement: open
+unresolved:
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S4' (slug 'stage-unspecified-s4'). Add it to
+    studio/locations.yaml.
+  scene: 5
+  shot: '5.1'
+  source: STAGE UNSPECIFIED S4
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S4'
+  scene: 5
+  shot: '5.1'
+  source: '[[location: STAGE UNSPECIFIED S4]]'
+- kind: action
+  message: 'unknown action ''sing'' for BLUE (rig yni). Known: crouch, fold, raise, rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: BLUE sing]]'
+- kind: action
+  message: 'unknown action ''trumpet'' for GREEN (rig yni). Known: crouch, fold, raise, rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: GREEN trumpet]]'
+- kind: action
+  message: 'unknown action ''full-energy'' for RED (rig yni). Known: crouch, fold, raise,
+    rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: RED full-energy]]'
+- kind: action
+  message: 'unknown action ''sing'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 5
+  shot: '5.1'
+  source: '[[action: YELLOW sing]]'

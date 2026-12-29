@@ -1,0 +1,60 @@
+scene: 3
+heading: STAGE UNSPECIFIED S2
+location: stage-unspecified-s2
+source: screenplay.fountain
+shots:
+- id: '3.1'
+  framing: open
+  duration: 1.0
+  location: STAGE UNSPECIFIED S2
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: bass
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: groove
+  - name: RED
+    rig: yni
+    placement: open
+    action: drums/tambourine
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: groove
+  dialogue: []
+unresolved:
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S2' (slug 'stage-unspecified-s2'). Add it to
+    studio/locations.yaml.
+  scene: 3
+  shot: '3.1'
+  source: STAGE UNSPECIFIED S2
+- kind: location
+  message: unknown location 'STAGE UNSPECIFIED S2'
+  scene: 3
+  shot: '3.1'
+  source: '[[location: STAGE UNSPECIFIED S2]]'
+- kind: action
+  message: 'unknown action ''bass'' for BLUE (rig yni). Known: crouch, fold, raise, rest'
+  scene: 3
+  shot: '3.1'
+  source: '[[action: BLUE bass]]'
+- kind: action
+  message: 'unknown action ''groove'' for GREEN (rig yni). Known: crouch, fold, raise, rest'
+  scene: 3
+  shot: '3.1'
+  source: '[[action: GREEN groove]]'
+- kind: action
+  message: 'unknown action ''drums/tambourine'' for RED (rig yni). Known: crouch, fold, raise,
+    rest'
+  scene: 3
+  shot: '3.1'
+  source: '[[action: RED drums/tambourine]]'
+- kind: action
+  message: 'unknown action ''groove'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 3
+  shot: '3.1'
+  source: '[[action: YELLOW groove]]'

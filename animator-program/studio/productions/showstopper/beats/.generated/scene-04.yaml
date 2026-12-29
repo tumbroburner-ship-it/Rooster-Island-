@@ -1,0 +1,61 @@
+scene: 4
+heading: SHOWSTAGE-02
+location: showstage-02
+source: screenplay.fountain
+shots:
+- id: '4.1'
+  framing: open
+  duration: 1.0
+  location: SHOWSTAGE-02
+  characters:
+  - name: BLUE
+    rig: yni
+    placement: open
+    action: sing/sing-alt
+  - name: GREEN
+    rig: yni
+    placement: open
+    action: sing/sing-alt
+  - name: RED
+    rig: yni
+    placement: open
+    action: sing/sing-alt
+  - name: YELLOW
+    rig: yni
+    placement: open
+    action: guitar
+  dialogue: []
+unresolved:
+- kind: location
+  message: unknown location 'SHOWSTAGE-02' (slug 'showstage-02'). Add it to studio/locations.yaml.
+  scene: 4
+  shot: '4.1'
+  source: SHOWSTAGE-02
+- kind: location
+  message: unknown location 'SHOWSTAGE-02'
+  scene: 4
+  shot: '4.1'
+  source: '[[location: SHOWSTAGE-02]]'
+- kind: action
+  message: 'unknown action ''sing/sing-alt'' for BLUE (rig yni). Known: crouch, fold, raise,
+    rest'
+  scene: 4
+  shot: '4.1'
+  source: '[[action: BLUE sing/sing-alt]]'
+- kind: action
+  message: 'unknown action ''sing/sing-alt'' for GREEN (rig yni). Known: crouch, fold, raise,
+    rest'
+  scene: 4
+  shot: '4.1'
+  source: '[[action: GREEN sing/sing-alt]]'
+- kind: action
+  message: 'unknown action ''sing/sing-alt'' for RED (rig yni). Known: crouch, fold, raise,
+    rest'
+  scene: 4
+  shot: '4.1'
+  source: '[[action: RED sing/sing-alt]]'
+- kind: action
+  message: 'unknown action ''guitar'' for YELLOW (rig yni). Known: crouch, fold, raise, rest'
+  scene: 4
+  shot: '4.1'
+  source: '[[action: YELLOW guitar]]'
