@@ -15,8 +15,13 @@
   "Viewer-left = Zero's RIGHT (front 3/4 card).",
   "Wing parts carry ball overlaps around their proximal joints (duplicated pixels, listed per side); boundaries follow the limb axis, not horizontal slices.",
   "Torso includes synthesized hidden-area completion under both wing footprints (flat fill from his own torso/shirt pixels + re-inked contour); completion pixels are FLAGGED synthesized, they are not card pixels.",
-  "Shirt and necklace are accessory parts parented to torso; sleeves cap the shoulder pivots at rest z-order. Poses may override z (grip pose: forearms/hands above shirt, page between forearms and hands).",
-  "Tail is a copy-layer of the rear feather skirt (unchanged from v1)."
+  "Tail is a copy-layer of the rear feather skirt (unchanged from v1).",
+  "ARM LAYER (Ryan, 2026-12-30, proof block 55 review): the wing/arm chains draw ABOVE the torso and shirt in the rest z-order \u2014 at the first proof the arms composited under the shirt and read wrong. The shirt's sleeve shapes no longer cap the shoulders; the painted shoulder completion (below) covers the pivot instead.",
+  "COMPLETION PAINT (2026-12-30, paper-doll rule \u2014 paint only what is hidden behind other parts, colors sampled from the part's own pixels): torso +10,805 px under both wing chains inside the shoulder discs (the original 1,704 px completion left the wing root unpainted \u2014 a dark spot showed at the pivot when the wing swung); upperarm_R +5,384 px and upperarm_L +3,531 px under the forearm/hand footprints inside the elbow discs. All completion pixels are hidden at rest (rest recomposite unchanged) and are FLAGGED synthesized, not card pixels.",
+  "SLEEVE CARRY (Ryan, 2026-12-30, proof block 55 review): the sleeves move WITH the arms. The sleeve pixels were cut out of the shirt part along the shoulder seam and now live in the upperarm parts (R sleeve 9457 px, L sleeve 6926 px \u2014 Ryan's own shirt pixels, relocated, not repainted), so shoulder, sleeve and arm rotate as one unit about the shoulder pivot; the shirt keeps the armhole, floored by the torso completion.",
+  "ARMHOLE FLOOR (Ryan's sleeve ruling, same review): the torso extends under the full sleeve footprint (+16383 px in the torso's own nearest colors) so when the sleeve rides up with the arm, the armhole shows body, not background. The extension is hidden at rest under the sleeve.",
+  "ARMHOLE FLOOR, corrected: the first extension (+16,383 px, nearest-edge colors) painted the shoulder with the torso's dark edge tones and floated beside the body \u2014 replaced with a narrow floor (+11254 px): only the sleeve footprint within 14 px of the torso's own mass, filled with the median of the torso's nearby interior (body) color. The space beside the body stays background.",
+  "SHOULDER FLOOR (same sleeve ruling): the torso also extends into the shoulder-slope zone the sleeve vacates when the arm raises (+4483 px, chest cream) \u2014 the region within 30 px of the torso/head mass above the shoulder line. The lower sleeve footprint beside the body stays background, as it should."
  ],
  "wing_chains": {
   "R": {
@@ -72,7 +77,7 @@
    }
   }
  },
- "torso_completion_px": 1704,
+ "torso_completion_px": 28246,
  "gate1_rest_recomposite": {
   "flattened_pixels_any_diff": 166,
   "flattened_pixels_diff_gt8": 1,
@@ -81,9 +86,121 @@
   "alpha_max_diff_inside": 75,
   "silhouette_px": 164155
  },
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_L",
+   "shin_L",
+   "foot_L",
+   "torso",
+   "thigh_R",
+   "shin_R",
+   "foot_R",
+   "shirt",
+   "necklace",
+   "upperarm_L",
+   "forearm_L",
+   "hand_L",
+   "upperarm_R",
+   "forearm_R",
+   "hand_R",
+   "crest",
+   "head",
+   "beak"
+  ],
+  "pose_overrides": {
+   "T1-01 grip": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_L",
+     "shin_L",
+     "foot_L",
+     "torso",
+     "upperarm_L",
+     "upperarm_R",
+     "thigh_R",
+     "shin_R",
+     "foot_R",
+     "shirt",
+     "necklace",
+     "prop:page",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "crest",
+     "head",
+     "beak"
+    ],
+    "crossing": null,
+    "props": {
+     "prop:page": {
+      "source": "bible/props/crossword-pack/CROSSWORD-SHEET.webp",
+      "parented_to": [
+       "hand_R",
+       "hand_L"
+      ],
+      "transform": "solved from the hands' grip points by pose_zero_grip.py \u2014 the page follows the hands by construction"
+     }
+    },
+    "declared_moves_vs_rest": [
+     "upperarm_R moves below the right leg (thigh_R/shin_R/foot_R)",
+     "shirt and necklace move below both forearms and both hands",
+     "the page (prop:page) sits above shirt/necklace and below the forearms \u2014 the forearms lie above the page's side edges, and both hands lie above the page",
+     "hand_L moves from below the right leg to above the page"
+    ],
+    "angles": "solved by pose_zero_grip.py"
+   }
+  },
+  "layout_stacks": {
+   "T1-01": {
+    "plate": "bible/backgrounds/hut-x-change-interior-v1.webp",
+    "placement": {
+     "scale": 0.57,
+     "offset_xy": [
+      1196,
+      380
+     ],
+     "mirror": true
+    },
+    "passes": [
+     {
+      "pass": 1,
+      "type": "character",
+      "pose": "T1-01 grip",
+      "z_order_from": "layer_manifest.pose_overrides['T1-01 grip'].z_order_back_to_front"
+     },
+     {
+      "pass": 2,
+      "type": "plate_restore",
+      "region": "counter",
+      "mask": {
+       "kind": "counter_region",
+       "derived_from": "the plate only",
+       "method": "counter top edge per column: strongest vertical gradient inside the counter band, median-smoothed \u2014 build_rigged_layout.counter_boundary"
+      }
+     },
+     {
+      "pass": 3,
+      "type": "overpass",
+      "pose": "T1-01 grip",
+      "parts": [
+       "prop:page",
+       "forearm_R",
+       "forearm_L",
+       "hand_R",
+       "hand_L"
+      ],
+      "masked_to": "the pass-2 counter region \u2014 the overpass can only draw over the counter, never above the counter top edge (never over head, beak or crest)"
+     }
+    ]
+   }
+  }
+ },
  "parts": {
   "tail": {
-   "file": "zero-parts-v2/tail.png",
+   "file": "parts/tail.png",
    "bbox_master": [
     284,
     544,
@@ -104,7 +221,7 @@
    "pixels": 5786
   },
   "thigh_L": {
-   "file": "zero-parts-v2/thigh_L.png",
+   "file": "parts/thigh_L.png",
    "bbox_master": [
     359,
     481,
@@ -125,7 +242,7 @@
    "pixels": 4598
   },
   "shin_L": {
-   "file": "zero-parts-v2/shin_L.png",
+   "file": "parts/shin_L.png",
    "bbox_master": [
     368,
     551,
@@ -146,7 +263,7 @@
    "pixels": 1988
   },
   "foot_L": {
-   "file": "zero-parts-v2/foot_L.png",
+   "file": "parts/foot_L.png",
    "bbox_master": [
     365,
     595,
@@ -167,11 +284,11 @@
    "pixels": 6007
   },
   "torso": {
-   "file": "zero-parts-v2/torso.png",
+   "file": "parts/torso.png",
    "bbox_master": [
-    185,
+    182,
     269,
-    511,
+    527,
     506
    ],
    "pivot_master": [
@@ -179,21 +296,21 @@
     515
    ],
    "pivot_part": [
-    165,
+    168,
     246
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
    "z": 4,
-   "pixels": 14110
+   "pixels": 42356
   },
   "upperarm_L": {
-   "file": "zero-parts-v2/upperarm_L.png",
+   "file": "parts/upperarm_L.png",
    "bbox_master": [
     434,
-    377,
+    312,
     531,
-    475
+    525
    ],
    "pivot_master": [
     486,
@@ -201,15 +318,15 @@
    ],
    "pivot_part": [
     52,
-    23
+    88
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 5,
-   "pixels": 3576
+   "z": 10,
+   "pixels": 14033
   },
   "forearm_L": {
-   "file": "zero-parts-v2/forearm_L.png",
+   "file": "parts/forearm_L.png",
    "bbox_master": [
     435,
     425,
@@ -226,11 +343,11 @@
    ],
    "parent": "upperarm_L",
    "rest_rotation_deg": 0,
-   "z": 6,
+   "z": 11,
    "pixels": 4002
   },
   "hand_L": {
-   "file": "zero-parts-v2/hand_L.png",
+   "file": "parts/hand_L.png",
    "bbox_master": [
     420,
     467,
@@ -247,7 +364,7 @@
    ],
    "parent": "forearm_L",
    "rest_rotation_deg": 0,
-   "z": 7,
+   "z": 12,
    "pixels": 6633,
    "grip_point_master": [
     462,
@@ -255,7 +372,7 @@
    ]
   },
   "thigh_R": {
-   "file": "zero-parts-v2/thigh_R.png",
+   "file": "parts/thigh_R.png",
    "bbox_master": [
     269,
     472,
@@ -272,11 +389,11 @@
    ],
    "parent": "root",
    "rest_rotation_deg": 0,
-   "z": 8,
+   "z": 5,
    "pixels": 5704
   },
   "shin_R": {
-   "file": "zero-parts-v2/shin_R.png",
+   "file": "parts/shin_R.png",
    "bbox_master": [
     253,
     554,
@@ -293,11 +410,11 @@
    ],
    "parent": "thigh_R",
    "rest_rotation_deg": 0,
-   "z": 9,
+   "z": 6,
    "pixels": 2905
   },
   "foot_R": {
-   "file": "zero-parts-v2/foot_R.png",
+   "file": "parts/foot_R.png",
    "bbox_master": [
     235,
     611,
@@ -314,16 +431,16 @@
    ],
    "parent": "shin_R",
    "rest_rotation_deg": 0,
-   "z": 10,
+   "z": 7,
    "pixels": 6195
   },
   "upperarm_R": {
-   "file": "zero-parts-v2/upperarm_R.png",
+   "file": "parts/upperarm_R.png",
    "bbox_master": [
     178,
-    383,
-    280,
-    487
+    286,
+    302,
+    549
    ],
    "pivot_master": [
     230,
@@ -331,15 +448,15 @@
    ],
    "pivot_part": [
     52,
-    15
+    112
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 11,
-   "pixels": 7796
+   "z": 13,
+   "pixels": 22637
   },
   "forearm_R": {
-   "file": "zero-parts-v2/forearm_R.png",
+   "file": "parts/forearm_R.png",
    "bbox_master": [
     171,
     422,
@@ -356,11 +473,11 @@
    ],
    "parent": "upperarm_R",
    "rest_rotation_deg": 0,
-   "z": 12,
+   "z": 14,
    "pixels": 10080
   },
   "hand_R": {
-   "file": "zero-parts-v2/hand_R.png",
+   "file": "parts/hand_R.png",
    "bbox_master": [
     129,
     490,
@@ -377,7 +494,7 @@
    ],
    "parent": "forearm_R",
    "rest_rotation_deg": 0,
-   "z": 13,
+   "z": 15,
    "pixels": 12892,
    "grip_point_master": [
     206,
@@ -385,7 +502,7 @@
    ]
   },
   "shirt": {
-   "file": "zero-parts-v2/shirt.png",
+   "file": "parts/shirt.png",
    "bbox_master": [
     196,
     247,
@@ -402,11 +519,11 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 14,
-   "pixels": 30177
+   "z": 8,
+   "pixels": 13794
   },
   "necklace": {
-   "file": "zero-parts-v2/necklace.png",
+   "file": "parts/necklace.png",
    "bbox_master": [
     291,
     278,
@@ -423,11 +540,11 @@
    ],
    "parent": "torso",
    "rest_rotation_deg": 0,
-   "z": 15,
+   "z": 9,
    "pixels": 5621
   },
   "crest": {
-   "file": "zero-parts-v2/crest.png",
+   "file": "parts/crest.png",
    "bbox_master": [
     208,
     9,
@@ -448,7 +565,7 @@
    "pixels": 4945
   },
   "head": {
-   "file": "zero-parts-v2/head.png",
+   "file": "parts/head.png",
    "bbox_master": [
     213,
     43,
@@ -469,7 +586,7 @@
    "pixels": 40478
   },
   "beak": {
-   "file": "zero-parts-v2/beak.png",
+   "file": "parts/beak.png",
    "bbox_master": [
     354,
     114,
@@ -488,32 +605,64 @@
    "rest_rotation_deg": 0,
    "z": 18,
    "pixels": 10587
+  },
+  "beak_half": {
+   "file": "parts/beak_half.png",
+   "bbox_master": [
+    356,
+    116,
+    493,
+    286
+   ],
+   "pivot_master": [
+    388,
+    172
+   ],
+   "pivot_part": [
+    32,
+    56
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 15697
+  },
+  "beak_open": {
+   "file": "parts/beak_open.png",
+   "bbox_master": [
+    356,
+    115,
+    492,
+    297
+   ],
+   "pivot_master": [
+    388,
+    172
+   ],
+   "pivot_part": [
+    32,
+    57
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 16498
   }
  },
- "layer_manifest": {
-  "rest_z_order_back_to_front": [
-   "tail",
-   "thigh_L",
-   "shin_L",
-   "foot_L",
-   "torso",
-   "upperarm_L",
-   "forearm_L",
-   "hand_L",
-   "thigh_R",
-   "shin_R",
-   "foot_R",
-   "upperarm_R",
-   "forearm_R",
-   "hand_R",
-   "shirt",
-   "necklace",
-   "crest",
-   "head",
-   "beak"
-  ],
-  "pose_overrides": {
-   "T1-01 grip": "page (prop) renders above torso and below both hand parts; forearms above the page's side edges (fans drape over the edges) - as built in build_rigged_layout.py"
+ "prop_anchors": {
+  "hand_R": {
+   "grip_point_master": [
+    206,
+    568
+   ],
+   "source": "authored (T1-01 grip proof, pose_zero_grip.py)"
+  },
+  "hand_L": {
+   "grip_point_master": [
+    462,
+    530
+   ],
+   "source": "authored (T1-01 grip proof, pose_zero_grip.py)"
   }
  }
 }
