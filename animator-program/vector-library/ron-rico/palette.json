@@ -1,0 +1,45 @@
+{
+  "character": "ron-rico",
+  "colors": [
+    "#ffffff",
+    "#2c2b30",
+    "#c85c23",
+    "#100f0e",
+    "#ed9d32",
+    "#e07e30",
+    "#a76b46",
+    "#553d33",
+    "#e6b267",
+    "#37221d",
+    "#343338",
+    "#f8e6b0",
+    "#f0a738",
+    "#2a2318",
+    "#7c502d",
+    "#f1ebda",
+    "#755e47",
+    "#dcc99d",
+    "#f9db8d",
+    "#5f2512"
+  ],
+  "source": [
+    "ron-rico-turnaround-v1.jpg",
+    "face-parts-boar-paka-ronrico-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "eye_R",
+      "color": "#f9db8d",
+      "nearest_palette_dist": 36.7,
+      "nearest_anchor_before": "#f8e6b0",
+      "sampled_from": "median of 831 yellow iris px in eye_R; flagged modal #feda85"
+    },
+    {
+      "part": "beak_open",
+      "color": "#5f2512",
+      "nearest_palette_dist": 41.6,
+      "nearest_anchor_before": "#37221d",
+      "sampled_from": "modal mouth-interior tone of the beak_open part"
+    }
+  ]
+}

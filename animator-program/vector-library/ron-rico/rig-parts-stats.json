@@ -2,7 +2,7 @@
   "character": "ron-rico",
   "studio_rig": "ronrico",
   "rig_file": "studio/rigs/ronrico/ronrico.rig.v2.json",
-  "palette_colors": 18,
+  "palette_colors": 20,
   "parts": {
     "tail": {
       "source": "studio/rigs/ronrico/parts/tail.png",
@@ -525,15 +525,15 @@
     },
     "beak_open": {
       "source": "studio/rigs/ronrico/parts/beak_open.png",
-      "paths": 56,
+      "paths": 58,
       "unique_fills": 13,
       "fills": [
         "#100F0E",
         "#2A2318",
         "#2C2B30",
         "#343338",
-        "#37221D",
         "#553D33",
+        "#5F2512",
         "#755E47",
         "#7C502D",
         "#A76B46",
@@ -547,8 +547,8 @@
       "alpha_iou": 0.935,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 23.11,
-        "pct_pixels_off_gt16": 36.98
+        "mean_abs_diff": 21.71,
+        "pct_pixels_off_gt16": 29.51
       }
     },
     "beak_grimace": {
@@ -582,20 +582,21 @@
     },
     "eye_R": {
       "source": "studio/rigs/ronrico/parts/eye_R.png",
-      "paths": 5,
-      "unique_fills": 3,
+      "paths": 6,
+      "unique_fills": 4,
       "fills": [
         "#100F0E",
         "#2A2318",
-        "#F8E6B0"
+        "#F8E6B0",
+        "#F9DB8D"
       ],
-      "size_kb": 1.5,
+      "size_kb": 1.7,
       "trace_mode": "cutout",
       "alpha_iou": 0.877,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 18.0,
-        "pct_pixels_off_gt16": 55.1
+        "mean_abs_diff": 13.81,
+        "pct_pixels_off_gt16": 24.32
       }
     },
     "eye_closed_R": {
