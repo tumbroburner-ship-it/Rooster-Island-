@@ -1,0 +1,75 @@
+{
+  "character": "mona",
+  "colors": [
+    "#ffc00f",
+    "#385a5e",
+    "#212119",
+    "#e74e35",
+    "#292c24",
+    "#887e61",
+    "#9c9174",
+    "#0f1410",
+    "#feefd5",
+    "#d3bd78",
+    "#f3e1c1",
+    "#45493c",
+    "#decea5",
+    "#f6c829",
+    "#a5805a",
+    "#cca139",
+    "#f1c06f",
+    "#efa614",
+    "#e4be4b",
+    "#fe5437",
+    "#984636",
+    "#b73321",
+    "#e06046",
+    "#853125"
+  ],
+  "source": [
+    "art/mona-ika-concept-v3.webp (shared card; Mona separated, map = prop)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "top",
+      "color": "#f1c06f",
+      "nearest_palette_dist": 31.5
+    },
+    {
+      "part": "top",
+      "color": "#efa614",
+      "nearest_palette_dist": 30.9
+    },
+    {
+      "part": "head",
+      "color": "#e4be4b",
+      "nearest_palette_dist": 38.3
+    },
+    {
+      "part": "flower",
+      "color": "#fe5437",
+      "nearest_palette_dist": 23.9
+    },
+    {
+      "part": "flower",
+      "color": "#984636",
+      "nearest_palette_dist": 69.5
+    },
+    {
+      "part": "flower",
+      "color": "#b73321",
+      "nearest_palette_dist": 42.0
+    },
+    {
+      "part": "flower",
+      "color": "#e06046",
+      "nearest_palette_dist": 25.7
+    },
+    {
+      "part": "flower",
+      "color": "#853125",
+      "nearest_palette_dist": 33.0
+    }
+  ]
+}
