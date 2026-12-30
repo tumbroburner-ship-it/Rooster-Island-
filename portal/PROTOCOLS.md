@@ -8,7 +8,40 @@ wins and the desk wants to hear about it.
 
 - **STARTED / DONE / BLOCKED, no idle points.** Report by editing your
   lane's file in `portal/jobs/`. A lane that goes quiet is visible.
+- **DONE is not weighed until the dump audit passes it; a DROP is a
+  REDO, not a discussion.** Every DONE load goes to AUDIT — the dump
+  agent's PASS is what unlocks downstream work, and a DROP sends the
+  bad files to quarantine and bounces the job straight back to you.
+- **A BLOCKED report is a dispatch, not a dead end — the repair
+  agent comes to the block.** The tick dispatches a system-expert
+  repair agent (charter: `portal/REPAIR-AGENT.md`) who fixes the
+  block at its root in the program or protocol; when the repair
+  passes audit, your job returns to READY. Program lanes: a report
+  naming a failed check — `FAILED CHECK: <name>` — dispatches the
+  same way.
 - **REDO jumps the queue.** A redo outranks every queued job in the lane.
+- **After a fix, the closing message is exactly PASS or FAIL.**
+  When a fix completes — a repair dispatch, an audit REDO, a gap
+  closure — the closing word on the board is `PASS`, or `FAIL` with
+  a one-line reason. No essay reports. On the job, that's the
+  `verdict` field (`PASS` / `FAIL`); a FAIL's one-line reason rides
+  in the job's `report` line.
+
+## Stress tests (every update, production levels)
+
+- **An update is not weighed until its integration test at
+  production stress levels passes.** Every update — portal code,
+  program code, protocol changes — ships with an integration test
+  run against real production-scale data: a full board of jobs,
+  full-length media timings, the full rig roster. Not toy fixtures.
+- **The result goes in the job's report**, in this exact format, so
+  every lane writes it the same way:
+  `STRESS-TEST: PASS <what was loaded> <key numbers>`
+- The dump audit drops any program-lane (or repair-lane) DONE whose
+  report lacks that line, reason: "no passing stress integration
+  test in report". The dump agent can still PASS such a job
+  manually with a note — the agent's judgment outranks the string
+  match.
 - Master doc: `GROK-PROTOCOL.md` (repo root) — written for Grok,
   binding on every lane's reporting.
 
