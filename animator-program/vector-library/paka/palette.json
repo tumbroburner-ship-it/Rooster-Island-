@@ -1,0 +1,45 @@
+{
+  "character": "paka",
+  "colors": [
+    "#ffffff",
+    "#333333",
+    "#f6b43b",
+    "#f3e5cb",
+    "#151413",
+    "#e9b54b",
+    "#5d5240",
+    "#f8e6b0",
+    "#f0a738",
+    "#2a2318",
+    "#7c502d",
+    "#0f0c0a",
+    "#514333",
+    "#a56f4a",
+    "#f1ebda",
+    "#755e47",
+    "#dcc99d",
+    "#c4a36c",
+    "#f4d8a3",
+    "#fef9ed"
+  ],
+  "source": [
+    "paka-turnaround-v1.jpg",
+    "face-parts-boar-paka-ronrico-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "lei",
+      "color": "#f4d8a3",
+      "nearest_palette_dist": 19.5,
+      "nearest_anchor_before": "#f8e6b0",
+      "sampled_from": "median of the 5,430-px cream cluster in the lei part; flagged modals #f5d8a0/#f5d7a1"
+    },
+    {
+      "part": "eye_L",
+      "color": "#fef9ed",
+      "nearest_palette_dist": 19.0,
+      "nearest_anchor_before": "#ffffff",
+      "sampled_from": "median/modal white of eye_L (1,205-px near-white cluster)"
+    }
+  ]
+}

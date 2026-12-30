@@ -2,7 +2,7 @@
   "character": "paka",
   "studio_rig": "paka",
   "rig_file": "studio/rigs/paka/paka.rig.v2.json",
-  "palette_colors": 18,
+  "palette_colors": 20,
   "parts": {
     "tail": {
       "source": "studio/rigs/paka/parts/tail.png",
@@ -300,20 +300,19 @@
     },
     "lei": {
       "source": "studio/rigs/paka/parts/lei.png",
-      "paths": 15,
-      "unique_fills": 3,
+      "paths": 2,
+      "unique_fills": 2,
       "fills": [
-        "#DCC99D",
-        "#F3E5CB",
+        "#F4D8A3",
         "#F8E6B0"
       ],
-      "size_kb": 9.2,
+      "size_kb": 4.3,
       "trace_mode": "cutout",
-      "alpha_iou": 0.933,
+      "alpha_iou": 0.939,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 3.87,
-        "pct_pixels_off_gt16": 12.41
+        "mean_abs_diff": 1.93,
+        "pct_pixels_off_gt16": 5.82
       }
     },
     "flower": {
@@ -494,7 +493,7 @@
     "eye_L": {
       "source": "studio/rigs/paka/parts/eye_L.png",
       "paths": 26,
-      "unique_fills": 10,
+      "unique_fills": 11,
       "fills": [
         "#2A2318",
         "#333333",
@@ -505,15 +504,16 @@
         "#C4A36C",
         "#DCC99D",
         "#F1EBDA",
-        "#F3E5CB"
+        "#F3E5CB",
+        "#FEF9ED"
       ],
       "size_kb": 3.0,
       "trace_mode": "stacked",
       "alpha_iou": 0.943,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 30.15,
-        "pct_pixels_off_gt16": 73.79
+        "mean_abs_diff": 27.23,
+        "pct_pixels_off_gt16": 51.81
       }
     },
     "eye_closed_L": {
