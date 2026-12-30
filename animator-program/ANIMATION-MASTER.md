@@ -4,6 +4,14 @@ The animation craft book of record for the animator program. Production pipeline
 
 ---
 
+## MAIN RULE — NO STILLS PAST THE SYNC DRAFT (Ryan, 2026-12-30)
+
+**No stills are to be used past the first beat and sync draft. After that, all stills are to be keyframe sequenced — even if just slight adjustments to object.**
+
+Stills are scaffolding for the first beat and the sync draft only. Past that stage, every shot is a keyframe sequence: if a shot's content would ride a held still, it is rebuilt as keyframes over its plate, and the motion may be as small as a slight adjustment to an object in frame — small is fine, held is not. QC: past the sync-draft stage, any block rendering as a held still fails, whatever its reason was at draft stage. This rule is a main rule: it outranks pipeline convenience, stockpile labels, and renderer fallback paths.
+
+---
+
 ## FIGHT SCENES & CAR CHASES — craft rules
 
 *Added 2026-12-28 on Ryan's order ("Read about proper fight scenes and car chases like in Aristocats and store them in our animation master file"). Distilled from the sources listed at the end. Frame counts assume 24 fps.*
