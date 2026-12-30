@@ -1,0 +1,26 @@
+{
+  "character": "zero",
+  "colors": [
+    "#ffffff",
+    "#fbf3e0",
+    "#1e1915",
+    "#cb5234",
+    "#7b5d50",
+    "#d8703c",
+    "#7c6e62",
+    "#e9c995",
+    "#6c392a",
+    "#080504",
+    "#e9a358",
+    "#fcf1cd",
+    "#55504b",
+    "#fae5a9",
+    "#6d5f52",
+    "#faaa3b"
+  ],
+  "source": [
+    "zero-turnaround-v1.jpg",
+    "zero-face-parts-clean-v1.jpg"
+  ],
+  "note": "Palette correction 2026-12-30: three of Zero's own colors sampled from his card/parts were missing and the traces were mis-assigning them (eye yellow #fae5a9 -> cream/crest-orange, beak grey #6d5f52 -> shirt brown #6c392a, crest orange #faaa3b -> tan #e9a358). Added; face parts re-traced."
+}
