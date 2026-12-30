@@ -1,0 +1,57 @@
+{
+  "character": "yni-green",
+  "colors": [
+    "#6c9747",
+    "#ab752f",
+    "#2d2c1d",
+    "#b3813f",
+    "#1b1912",
+    "#030000",
+    "#140d08",
+    "#3e2f1e",
+    "#9c6a34",
+    "#e9be66",
+    "#4a4d36",
+    "#648846",
+    "#799d54",
+    "#755430",
+    "#d8ae5a",
+    "#796a3e",
+    "#556f3d",
+    "#3c3c3a",
+    "#5f5f5d",
+    "#4b4b4b",
+    "#b2654c"
+  ],
+  "source": [
+    "repo rig-sources/yni-guyz/build/yni-green-norm.png (per-Guy A-pose sheet, from art/yni-mongooses.jpg)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "shirt",
+      "color": "#556f3d",
+      "nearest_palette_dist": 30.5
+    },
+    {
+      "part": "eye_R",
+      "color": "#3c3c3a",
+      "nearest_palette_dist": 22.4
+    },
+    {
+      "part": "eye_half_R",
+      "color": "#5f5f5d",
+      "nearest_palette_dist": 37.1
+    },
+    {
+      "part": "eye_closed_R",
+      "color": "#4b4b4b",
+      "nearest_palette_dist": 21.1
+    },
+    {
+      "part": "mouth_open",
+      "color": "#b2654c",
+      "nearest_palette_dist": 30.9
+    }
+  ]
+}
