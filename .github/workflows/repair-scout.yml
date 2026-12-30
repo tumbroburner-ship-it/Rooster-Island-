@@ -1,0 +1,61 @@
+name: Repair Scout
+
+# The repair agent's upstream knowledge bank: every 12 hours, check
+# the upstream releases of every open-source tool the studio stack
+# runs against our pins, regenerate portal/repair-bank/BANK.md, and
+# keep a single tracking issue current with whatever is flagged —
+# so a program bug is never more than half a day behind a known
+# patch.
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: repair-scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Run the repair scout
+        run: python3 portal/scripts/scout_refresh.py
+
+      - name: Commit and push if the bank changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "repair scout: 12h refresh"
+            git push
+          else
+            echo "Bank unchanged — no commit."
+          fi
+
+      - name: Create or update the flags tracking issue
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          flags=$(sed -n '/<!-- FLAGS-START -->/,/<!-- FLAGS-END -->/p' portal/repair-bank/BANK.md | grep '🚩' || true)
+          if [ -z "$flags" ]; then
+            echo "No upstream flags — no issue to maintain."
+            exit 0
+          fi
+          body=$(sed -n '/<!-- FLAGS-START -->/,/<!-- FLAGS-END -->/p' portal/repair-bank/BANK.md | grep -v 'FLAGS-')
+          existing=$(gh issue list --search 'Repair scout: upstream flags in:title' --state open --json number --jq '.[0].number' || true)
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body "$body" || true
+          else
+            gh issue create --title "Repair scout: upstream flags" --body "$body" || true
+          fi
