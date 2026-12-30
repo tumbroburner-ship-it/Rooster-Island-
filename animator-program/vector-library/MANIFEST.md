@@ -119,3 +119,59 @@ Per character: `turnaround.svg` (whole board) · `views/` (per-view body SVGs, t
 - Face parts (16, 80 paths total): base-head 3p, eyes-open 5p, eyes-up 4p, eyes-angry 6p, eyes-wide 9p, eyes-sleepy 7p, brows-flat 7p, brows-raised 5p, brows-furrowed 5p, brows-calm 3p, brows-wavy 8p, beak-closed 3p, beak-grin 3p, beak-open 5p, beak-wide 4p, beak-shout 3p
 - Note: Built 2026-12-30 by _tools/build_dig.py from the approved Gemini batch-1 boards (art/boards-gemini-batch1/) — Dig was the one Ep1 character missing from the library. Palette-exactness verified: zero non-palette fills, zero builder flags.
 - Note: Registration (registration.json) is a first-pass eyeball; the sheet's base head is a profile head.
+
+## rig-parts packages (added 2026-12-30)
+
+Built by `_tools/build_missing_packages.py` (beside `build_rig_parts.py`); full record in `_tools/PACKAGE-BUILD-REPORT.md`. These packages exist to be PERFORMED: every part named in the character's studio rig contract (`*.rig.v2.json`) is traced into `rig-parts/` via the library's own palette-locked VTracer process (`build_library.trace_rgba`, cutout fallback on the IoU guard). Palettes are sampled from each character's OWN art (median-cut over their studio part PNGs), with P4 anchor enforcement: modal colors of eye/beak/mouth/marking parts farther than RGB distance 20 from the palette were added, sampled from the part itself (additions recorded per package in `palette.json` under `anchors_added_2026-12-30`). Part-resolution check: every rig part resolves, zero missing, all seven packages.
+
+## mona (rig-parts)
+
+- Rig-parts: 22 SVGs (`rig-parts/` + `rig-parts-stats.json`)
+- Palette: NEW, 24 colors (16 base + 8 anchors) — source art `art/mona-ika-concept-v3.webp` via her studio parts
+- Anchors added: top #f1c06f, #efa614; head #e4be4b; flower #fe5437, #984636, #b73321, #e06046, #853125 — her red hibiscus (right side of head, per the card of record) was entirely unanchored and would have collapsed into her top/head yellows
+- Note: Palette hit the 24-color cap on the flower anchors; `eye_closed_R` anti-alias greys and one `beak_lower` highlight were NOT added (AA/shading variants, not identity colors — open eye all ≤11.5, beak body ≤17). Worst fidelity: flower 31.6% px off (IoU 0.912).
+- Note: `beak_half.png` / `beak_open.png` exist in her studio parts but are not in `mona.rig.v2.json`, so they are not traced — the renderer cannot reference them.
+
+## town (rig-parts)
+
+- Rig-parts: 21 SVGs
+- Palette: NEW, 19 colors (10 base + 9 anchors) — source art his own batch-7 turnaround (`art/boards-gemini-batch7/town-turnaround-v1.webp`) via his studio parts: white fur, black shorts, yellow eyes; his own body, not Country's
+- Anchors added: head #cbc29f; eye_L #fddf82, #fff593, #443e25 (his yellow eyes were unanchored); mouth #000000, #393937, #50504e; mouth_half #ce7065, #b4574b
+- Note: Known rig limitation (from the studio rig's own notes): Town's mouth is baked into his head part — no separate mouth model. Worst fidelity: hand_R 34.3% (IoU 0.934).
+
+## ika (rig-parts)
+
+- Rig-parts: 24 SVGs
+- Palette: NEW, 24 colors (16 base + 8 anchors) — source art `art/mona-ika-concept-v3.webp` via his studio parts
+- Anchors added: shirt #658c76, #67b990, #63776a, #4d7a65, #61a281 (his green shirt tones); head #6e5f6a; scrunchie #9b6fa8, #805f8f
+- Note: `eye_closed_L.png` / `eye_closed_R.png` exist in his studio parts but are not in `ika.rig.v2.json` — Ika has no blink channel in the chain until the rig contract names them. Worst fidelity: beak_open 43.3% (IoU 0.955).
+
+## keone (rig-parts — added to the keone package above)
+
+- Rig-parts: 33 SVGs, traced from the `yni` studio rig (Keone = blue; the blue-shirt solo card, `art/yni-mongoose-blue-shirt.jpg`). His turnaround/face package is the keone section above; this build adds the missing rig-parts.
+- Palette: existing 18 colors, anchor-extended to 24 — added shirt #3f829f, #3f6f81; eye_R #131711, #474843; eye_half_R #575854; eye_closed_R #6f6f6d
+- Note: `hat.png` not traced (the shared rig's own notes exclude it — the solo card is hatless; the straw hat is a group-card variant).
+- Note: `mouth_lower` — the four Guyz' mouth_lower parts are ~fully opaque in the source; the stacked trace lost their transparent slivers and cairosvg rendered them RGB (no alpha), which killed `load_rig`. The builder's opaque-render guard re-traces any no-alpha render in cutout mode at equal IoU (0.999–1.0); all four now render RGBA. Keone's mouth_lower source is 59% semi-transparent pixels (soft lower-lip shadow) — a vector part is opaque by nature, so the trace keeps true RGB + silhouette but flattens the alpha gradation (known trade, named in the build report).
+
+## yni-green — Ku (rig-parts)
+
+- Rig-parts: 33 SVGs. Tallest of the four Guyz, lanky, light line face (studio rig body lock) — his own rig, never a recolor.
+- Palette: NEW, 21 colors (16 base + 5 anchors): shirt #556f3d; eye_R #3c3c3a; eye_half_R #5f5f5d; eye_closed_R #4b4b4b; mouth_open #b2654c
+- Note: Weak parts: eye_R/eye_L fidelity 93.8% / 89.4% px off at IoU 0.93 — the light line face means eye parts are mostly pale pixels on pale ground, where the on-white metric is harshest; silhouettes are sound. Brow parts IoU 0.73–0.89, the softest traces in the build (feathered edges).
+
+## yni-red — Kimo (rig-parts)
+
+- Rig-parts: 33 SVGs. Shortest, fattest of the four (studio rig body lock) — his own rig, not a recolor.
+- Palette: NEW, 24 colors (15 base + 9 anchors): head #855422, #e3ad54; eye_R #d0ccbf, #fdf5e3, #42403d; eye_L #8c8981; eye_half_L #eae5d5 — his eye whites were the most unanchored colors in the build (dist 65.8–79.0) and would have collapsed into his fur browns; eye_closed_R #2a2824; mouth_upper #535250
+- Note: Weak parts: brow_R/brow_L fidelity 86.1% / 77.4% (IoU 0.93–0.94, feathered edges).
+
+## yni-yellow — Kai aka Kainoa (rig-parts)
+
+- Rig-parts: 33 SVGs. Medium height, stockier than green, dark tuft + long dark back hair (studio rig body lock).
+- Palette: NEW, 24 colors (14 base + 10 anchors): shirt #e09f2a, #fdcb3d; head #88511b; eye_R #fcf6e6 (dist 87.8 — the single most unanchored color in the build), #3b3b39, #4d4e4b; eye_half_R #6c6c68; eye_half_L #fffffb; mouth_half #9e693a, #bf833c
+- Note: Weak parts: brow_R 80.1% px off (IoU 0.958); eye_closed pair IoU 0.75–0.76.
+
+## rig-parts totals
+
+- 7 packages · 199 rig-part SVGs (mona 22, town 21, ika 24, keone 33, yni-green 33, yni-red 33, yni-yellow 33)
+- Chain wiring (2026-12-30): `render_ep01_vec.py` RIG_TO_LIB maps mona→mona, town→town, ika→ika, yni→keone, yni-green→yni-green, yni-red→yni-red, yni-yellow→yni-yellow; SPEAKER_TO_RIG and POSE_CHAR_TO_RIG route each Guy to his own rig (Keone stays on studio rig `yni`).
