@@ -1,0 +1,387 @@
+{
+  "character": "dig",
+  "studio_rig": "dig",
+  "rig_file": "studio/rigs/dig/dig.rig.v2.json",
+  "palette_colors": 13,
+  "parts": {
+    "torso": {
+      "source": "studio/rigs/dig/parts/torso.png",
+      "paths": 21,
+      "unique_fills": 6,
+      "fills": [
+        "#090A0A",
+        "#141010",
+        "#145DC8",
+        "#313A47",
+        "#F7E7BA",
+        "#FEF3D7"
+      ],
+      "size_kb": 19.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.988,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.11,
+        "pct_pixels_off_gt16": 6.31
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/dig/parts/thigh_R.png",
+      "paths": 6,
+      "unique_fills": 4,
+      "fills": [
+        "#141010",
+        "#313A47",
+        "#5B5655",
+        "#FEF3D7"
+      ],
+      "size_kb": 3.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.954,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.73,
+        "pct_pixels_off_gt16": 7.83
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/dig/parts/thigh_L.png",
+      "paths": 8,
+      "unique_fills": 4,
+      "fills": [
+        "#141010",
+        "#313A47",
+        "#5B5655",
+        "#FEF3D7"
+      ],
+      "size_kb": 3.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.929,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.65,
+        "pct_pixels_off_gt16": 9.83
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/dig/parts/shin_R.png",
+      "paths": 10,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#313A47",
+        "#5B5655"
+      ],
+      "size_kb": 2.8,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.953,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.15,
+        "pct_pixels_off_gt16": 7.8
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/dig/parts/shin_L.png",
+      "paths": 4,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#313A47",
+        "#5B5655"
+      ],
+      "size_kb": 1.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.49,
+        "pct_pixels_off_gt16": 19.79
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/dig/parts/upperarm_R.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#145DC8",
+        "#FEF3D7"
+      ],
+      "size_kb": 3.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.966,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.15,
+        "pct_pixels_off_gt16": 6.34
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/dig/parts/forearm_R.png",
+      "paths": 8,
+      "unique_fills": 5,
+      "fills": [
+        "#141010",
+        "#145DC8",
+        "#313A47",
+        "#F7E7BA",
+        "#FEF3D7"
+      ],
+      "size_kb": 4.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.965,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.8,
+        "pct_pixels_off_gt16": 8.3
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/dig/parts/hand_R.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#F7E7BA",
+        "#FEF3D7"
+      ],
+      "size_kb": 3.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.45,
+        "pct_pixels_off_gt16": 21.2
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/dig/parts/upperarm_L.png",
+      "paths": 6,
+      "unique_fills": 4,
+      "fills": [
+        "#141010",
+        "#145DC8",
+        "#F7E7BA",
+        "#FEF3D7"
+      ],
+      "size_kb": 5.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.964,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.52,
+        "pct_pixels_off_gt16": 10.93
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/dig/parts/forearm_L.png",
+      "paths": 4,
+      "unique_fills": 4,
+      "fills": [
+        "#141010",
+        "#145DC8",
+        "#313A47",
+        "#FEF3D7"
+      ],
+      "size_kb": 3.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.959,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.43,
+        "pct_pixels_off_gt16": 11.53
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/dig/parts/hand_L.png",
+      "paths": 5,
+      "unique_fills": 4,
+      "fills": [
+        "#141010",
+        "#145DC8",
+        "#313A47",
+        "#FEF3D7"
+      ],
+      "size_kb": 2.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.69,
+        "pct_pixels_off_gt16": 11.16
+      }
+    },
+    "head": {
+      "source": "studio/rigs/dig/parts/head.png",
+      "paths": 10,
+      "unique_fills": 6,
+      "fills": [
+        "#141010",
+        "#145DC8",
+        "#E32980",
+        "#F7E7BA",
+        "#FA2689",
+        "#FEF3D7"
+      ],
+      "size_kb": 11.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.972,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.0,
+        "pct_pixels_off_gt16": 11.09
+      }
+    },
+    "crest": {
+      "source": "studio/rigs/dig/parts/crest.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#E32980",
+        "#FA2689"
+      ],
+      "size_kb": 1.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.932,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.66,
+        "pct_pixels_off_gt16": 4.23
+      }
+    },
+    "beak_upper": {
+      "source": "studio/rigs/dig/parts/beak_upper.png",
+      "paths": 12,
+      "unique_fills": 4,
+      "fills": [
+        "#090A0A",
+        "#141010",
+        "#313A47",
+        "#63626A"
+      ],
+      "size_kb": 6.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.949,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 18.57,
+        "pct_pixels_off_gt16": 17.1
+      }
+    },
+    "beak_lower": {
+      "source": "studio/rigs/dig/parts/beak_lower.png",
+      "paths": 49,
+      "unique_fills": 5,
+      "fills": [
+        "#090A0A",
+        "#313A47",
+        "#5B5655",
+        "#63626A",
+        "#815C72"
+      ],
+      "size_kb": 8.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.933,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 20.91,
+        "pct_pixels_off_gt16": 15.16
+      }
+    },
+    "beak_open": {
+      "source": "studio/rigs/dig/parts/beak_open.png",
+      "paths": 21,
+      "unique_fills": 5,
+      "fills": [
+        "#090A0A",
+        "#141010",
+        "#313A47",
+        "#63626A",
+        "#815C72"
+      ],
+      "size_kb": 6.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.961,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 17.6,
+        "pct_pixels_off_gt16": 13.12
+      }
+    },
+    "eye_L": {
+      "source": "studio/rigs/dig/parts/eye_L.png",
+      "paths": 10,
+      "unique_fills": 4,
+      "fills": [
+        "#090A0A",
+        "#141010",
+        "#313A47",
+        "#F7E7BA"
+      ],
+      "size_kb": 4.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.951,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 31.13,
+        "pct_pixels_off_gt16": 36.01
+      }
+    },
+    "eye_R": {
+      "source": "studio/rigs/dig/parts/eye_R.png",
+      "paths": 9,
+      "unique_fills": 3,
+      "fills": [
+        "#090A0A",
+        "#141010",
+        "#F7E7BA"
+      ],
+      "size_kb": 3.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 37.84,
+        "pct_pixels_off_gt16": 45.69
+      }
+    },
+    "foot_L": {
+      "source": "studio/rigs/dig/parts/foot_L.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#313A47",
+        "#5B5655"
+      ],
+      "size_kb": 5.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.932,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.62,
+        "pct_pixels_off_gt16": 12.29
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/dig/parts/foot_R.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#141010",
+        "#313A47",
+        "#5B5655"
+      ],
+      "size_kb": 5.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.936,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.11,
+        "pct_pixels_off_gt16": 12.82
+      }
+    }
+  }
+}

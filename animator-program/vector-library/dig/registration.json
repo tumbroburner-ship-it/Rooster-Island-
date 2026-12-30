@@ -1,0 +1,46 @@
+{
+  "character": "dig",
+  "base_head_size_px": [
+    923,
+    1081
+  ],
+  "note": "First-pass eyeballed registration (Gemini batch-1 sheet); the base head is a profile head \u2014 placements are for the restack preview, same status as keone/erv first passes.",
+  "placements": [
+    {
+      "part": "eyes-open",
+      "scale": 0.52,
+      "center_frac": [
+        0.68,
+        0.3
+      ],
+      "offset_px": [
+        628,
+        324
+      ]
+    },
+    {
+      "part": "brows-flat",
+      "scale": 0.52,
+      "center_frac": [
+        0.68,
+        0.21
+      ],
+      "offset_px": [
+        628,
+        227
+      ]
+    },
+    {
+      "part": "beak-closed",
+      "scale": 0.6,
+      "center_frac": [
+        0.86,
+        0.52
+      ],
+      "offset_px": [
+        794,
+        562
+      ]
+    }
+  ]
+}

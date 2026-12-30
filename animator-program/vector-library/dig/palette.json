@@ -1,0 +1,22 @@
+{
+  "character": "dig",
+  "colors": [
+    "#ffffff",
+    "#145dc8",
+    "#fef3d7",
+    "#5b5655",
+    "#090a0a",
+    "#e32980",
+    "#313a47",
+    "#4c77b5",
+    "#63626a",
+    "#f7e7ba",
+    "#fa2689",
+    "#141010",
+    "#815c72"
+  ],
+  "source": [
+    "dig-turnaround-v1.jpg",
+    "dig-face-parts-v1.jpg"
+  ]
+}
