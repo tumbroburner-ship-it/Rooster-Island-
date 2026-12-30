@@ -316,13 +316,16 @@ def build(beats):
         "visual_mode": "title_card",
     })
 
-    sg = skel["signon"]
-    sg_d, sg_basis = beat_duration(sg["voice_line"], 0.0, timing)
-    blocks.append(slate(
-        1, sg_d, sg["slate_lines"], sg["font_size"], sg["note"],
-        break_type=sg["break_type"], voice_line=sg["voice_line"],
-        duration_basis=sg_basis, type_justification=sg["type_justification"],
-        visual_mode="break_slate"))
+    # Null signon/signoff = the piece has no Medium Rare breaks (e.g. a
+    # performance piece like the Showstopper): skip the slate entirely.
+    sg = skel.get("signon")
+    if sg is not None:
+        sg_d, sg_basis = beat_duration(sg["voice_line"], 0.0, timing)
+        blocks.append(slate(
+            1, sg_d, sg["slate_lines"], sg["font_size"], sg["note"],
+            break_type=sg["break_type"], voice_line=sg["voice_line"],
+            duration_basis=sg_basis, type_justification=sg["type_justification"],
+            visual_mode="break_slate"))
 
     seams = {s["scene"]: s for s in skel.get("seams", [])}
     seam_slate = skel["seam_slate"]
@@ -399,13 +402,14 @@ def build(beats):
                 blk["duration_basis"] = basis
             blocks.append(blk)
 
-    so = skel["signoff"]
-    so_d, so_basis = beat_duration(so["voice_line"], 0.0, timing)
-    blocks.append(slate(
-        so["scene"], so_d, so["slate_lines"], so["font_size"], so["note"],
-        break_type=so["break_type"], voice_line=so["voice_line"],
-        duration_basis=so_basis, type_justification=so["type_justification"],
-        visual_mode="break_slate"))
+    so = skel.get("signoff")
+    if so is not None:
+        so_d, so_basis = beat_duration(so["voice_line"], 0.0, timing)
+        blocks.append(slate(
+            so["scene"], so_d, so["slate_lines"], so["font_size"], so["note"],
+            break_type=so["break_type"], voice_line=so["voice_line"],
+            duration_basis=so_basis, type_justification=so["type_justification"],
+            visual_mode="break_slate"))
 
     gaps = [b for b in blocks if b["type"] == "gap"]
     cue_notes = {str(k): v for k, v in beats.get("cue_notes", {}).items()}
