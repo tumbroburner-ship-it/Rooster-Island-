@@ -90,16 +90,31 @@ CAMERA_CLOSED = {"push_in", "push_in_deep", "pan_left", "pan_right",
 # studio rig name -> vector-library character (palette / rig-parts)
 RIG_TO_LIB = {"zero": "zero", "brine": "brine", "erv": "erv",
               "jackson": "jackson", "paka": "paka",
-              "ronrico": "ron-rico", "dig": "dig", "cat": "country"}
+              "ronrico": "ron-rico", "dig": "dig", "cat": "country",
+              "mona": "mona", "town": "town", "ika": "ika",
+              "yni": "keone", "yni-green": "yni-green",
+              "yni-red": "yni-red", "yni-yellow": "yni-yellow"}
 
 SPEAKER_TO_RIG = {
     "ZERO": "zero", "DIG": "dig", "PAKA": "paka", "MONA PUKA": "mona",
     "IKA FINGER": "ika", "RON RICO": "ronrico", "BRINE": "brine",
-    "COUNTRY": "cat", "KEONE": "yni", "KU": "yni", "KIMO": "yni",
-    "KAINOA": "yni", "TOWN": "town", "CHARLEY": "charley",
-    "QUICKSILVER": "quicksilver", "O.P.": "op",
+    "COUNTRY": "cat", "KEONE": "yni", "KU": "yni-green",
+    "KIMO": "yni-red", "KAINOA": "yni-yellow", "TOWN": "town",
+    "CHARLEY": "charley", "QUICKSILVER": "quicksilver", "O.P.": "op",
 }
 VOICE_ONLY = {"MEDIUM RARE", "RADIO FREE ROOSTER DJ"}
+
+# pose-track character -> rig, for entries that name a specific
+# performer. The four YNI Guyz were authored under the one shared rig
+# 'yni'; each Guy now performs on his OWN package — distinct bodies
+# are canon (Keone blue, Ku tall with a light line face, Kimo shorter
+# and fatter, Kai aka Kainoa). Keone's own studio rig is the one
+# named 'yni' (his lib is keone), so he stays on it. Entries that
+# name no individual (ENSEMBLE) are not routed here: they carry no
+# rig and fail loud in resolve_block, as before — a Guy's identity
+# is never guessed.
+POSE_CHAR_TO_RIG = {"KEONE": "yni", "KU": "yni-green",
+                    "KIMO": "yni-red", "KAINOA": "yni-yellow"}
 
 # contract part -> rig part (anatomical alias, as the engine defines)
 ALIAS = {
@@ -563,7 +578,11 @@ def resolve_block(idx):
     # depicted characters
     depicted = {}
     for e in entries:
-        depicted[e["rig"]] = {"track": e["keys"], "via": "track"}
+        rig_name = POSE_CHAR_TO_RIG.get(
+            (e.get("character") or "").upper(), e["rig"])
+        info = depicted.setdefault(rig_name, {"track": e["keys"],
+                                              "via": "track"})
+        info.setdefault("authored_rig", e["rig"])
     sp_rig, offscreen, voice_only = speaker_info(block)
     dialogue = (block.get("dialogue") or "").strip()
     if sp_rig and not offscreen and not voice_only:
@@ -612,12 +631,22 @@ def resolve_block(idx):
     chars = {}
     for rig_name, info in depicted.items():
         R = load_rig(rig_name)  # raises BlockFail with the reason
-        if rig_name not in placements:
+        placement = placements.get(rig_name)
+        if placement is None:
+            # A placement authored under the entry's original rig
+            # string was authored for this same performer (the Guyz
+            # were placed as 'yni' before each had his own rig). It
+            # is claimed only when no entry performs on that rig
+            # itself, so it can never be taken twice.
+            auth = info.get("authored_rig")
+            if auth and auth != rig_name and auth not in depicted:
+                placement = placements.get(auth)
+        if placement is None:
             raise BlockFail(
                 f"no authored placement for rig {rig_name!r} in "
                 f"block {idx} — placement is not invented")
         info = dict(info)
-        info["placement"] = placements[rig_name]
+        info["placement"] = placement
         info["R"] = R
         chars[rig_name] = info
     if sp_rig and sp_rig in chars and dialogue:
