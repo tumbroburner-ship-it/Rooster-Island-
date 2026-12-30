@@ -1,0 +1,53 @@
+{
+  "character": "erv",
+  "colors": [
+    "#ffffff",
+    "#d39b4d",
+    "#f0ddb3",
+    "#546d58",
+    "#36240f",
+    "#a16e35",
+    "#da9038",
+    "#855e30",
+    "#494a36",
+    "#80744e",
+    "#e5cea2",
+    "#c68031",
+    "#3d3a34",
+    "#eac280",
+    "#242116",
+    "#809e4d",
+    "#a87645",
+    "#e5b761",
+    "#ccc1a2",
+    "#6d4c24",
+    "#cb8660"
+  ],
+  "source": [
+    "erv-turnaround-v1.jpg",
+    "face-parts-keone-jackson-country-erv-brine-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "tank",
+      "color": "#ccc1a2",
+      "nearest_palette_dist": 28.2,
+      "nearest_anchor_before": "#e5cea2",
+      "sampled_from": "median of all 43 opaque px of the tank sliver (no color repeats >2x in the part)"
+    },
+    {
+      "part": "mouth",
+      "color": "#6d4c24",
+      "nearest_palette_dist": 32.3,
+      "nearest_anchor_before": "#855e30",
+      "sampled_from": "median of the 964-px brown cluster in the mouth part"
+    },
+    {
+      "part": "mouth_open",
+      "color": "#cb8660",
+      "nearest_palette_dist": 29.4,
+      "nearest_anchor_before": "#d39b4d",
+      "sampled_from": "modal tongue tone of mouth_open (872 px exact)"
+    }
+  ]
+}

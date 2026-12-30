@@ -2,7 +2,7 @@
   "character": "erv",
   "studio_rig": "erv",
   "rig_file": "studio/rigs/erv/erv.rig.v2.json",
-  "palette_colors": 18,
+  "palette_colors": 21,
   "parts": {
     "torso": {
       "source": "studio/rigs/erv/parts/torso.png",
@@ -31,20 +31,19 @@
     },
     "tank": {
       "source": "studio/rigs/erv/parts/tank.png",
-      "paths": 17,
-      "unique_fills": 3,
+      "paths": 18,
+      "unique_fills": 2,
       "fills": [
-        "#E5B761",
-        "#E5CEA2",
-        "#EAC280"
+        "#CCC1A2",
+        "#E5CEA2"
       ],
       "size_kb": 1.2,
       "trace_mode": "cutout",
       "alpha_iou": 0.614,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 0.21,
-        "pct_pixels_off_gt16": 0.45
+        "mean_abs_diff": 0.19,
+        "pct_pixels_off_gt16": 0.36
       }
     },
     "shorts": {
@@ -316,11 +315,12 @@
     "mouth": {
       "source": "studio/rigs/erv/parts/mouth.png",
       "paths": 30,
-      "unique_fills": 4,
+      "unique_fills": 5,
       "fills": [
         "#36240F",
         "#3D3A34",
         "#494A36",
+        "#6D4C24",
         "#855E30"
       ],
       "size_kb": 8.4,
@@ -328,8 +328,8 @@
       "alpha_iou": 0.854,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 7.08,
-        "pct_pixels_off_gt16": 18.71
+        "mean_abs_diff": 6.54,
+        "pct_pixels_off_gt16": 15.6
       }
     },
     "mouth_half": {
@@ -358,7 +358,7 @@
     },
     "mouth_open": {
       "source": "studio/rigs/erv/parts/mouth_open.png",
-      "paths": 75,
+      "paths": 78,
       "unique_fills": 12,
       "fills": [
         "#242116",
@@ -366,21 +366,21 @@
         "#3D3A34",
         "#494A36",
         "#546D58",
+        "#6D4C24",
         "#80744E",
-        "#809E4D",
         "#A87645",
-        "#C68031",
-        "#D39B4D",
+        "#CB8660",
+        "#CCC1A2",
         "#E5CEA2",
         "#F0DDB3"
       ],
-      "size_kb": 12.5,
+      "size_kb": 12.6,
       "trace_mode": "stacked",
       "alpha_iou": 0.97,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 17.67,
-        "pct_pixels_off_gt16": 31.72
+        "mean_abs_diff": 14.16,
+        "pct_pixels_off_gt16": 13.18
       }
     },
     "eye_L": {
