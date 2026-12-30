@@ -1,0 +1,25 @@
+{
+  "last_refresh": "2026-12-30T23:41:47Z",
+  "tools": {
+    "Godot": "4.8",
+    "ComfyUI": "0.50.0",
+    "FFmpeg": "9.2",
+    "Pillow": "13.0.0",
+    "NumPy": "2.6.0",
+    "Chatterbox": "0.1.2",
+    "VTracer": "2024.5",
+    "openai-whisper": "20250625",
+    "Python": "3.16.0",
+    "RunPod containers": "3.1.1"
+  },
+  "flags": [
+    "- 🚩 **Godot**: unpinned — latest upstream **4.8** (`4.8-stable`); we track no pin for this tool. https://github.com/godotengine/godot/releases/tag/4.8-stable",
+    "- 🚩 **ComfyUI**: ours **0.48.0** → latest **0.50.0** (minor release). https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+    "- 🚩 **FFmpeg**: unpinned — latest upstream **9.2** (`n9.2-dev`); we track no pin for this tool. ",
+    "- 🚩 **NumPy**: unpinned — latest upstream **2.6.0** (`v2.6.0`); we track no pin for this tool. https://github.com/numpy/numpy/releases/tag/v2.6.0",
+    "- 🚩 **VTracer**: unpinned — latest upstream **2024.5** (`webapp.2024.5`); we track no pin for this tool. https://github.com/visioncortex/vtracer/releases/tag/webapp.2024.5",
+    "- 🚩 **openai-whisper**: unpinned — latest upstream **20250625** (`v20250625`); we track no pin for this tool. https://github.com/openai/whisper/releases/tag/v20250625",
+    "- 🚩 **Python**: unpinned — latest upstream **3.16.0** (`v3.16.0a3`); we track no pin for this tool. ",
+    "- 🚩 **RunPod containers**: unpinned — latest upstream **3.1.1** (`rocm-v3.1.1`); we track no pin for this tool. https://github.com/runpod/containers/releases/tag/rocm-v3.1.1"
+  ]
+}

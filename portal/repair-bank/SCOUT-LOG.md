@@ -6,3 +6,4 @@ a changed latest version, flags raised or cleared — or when a run
 degraded (SCOUT-DEGRADED: a lookup failed; the bank was left
 untouched or partially updated, never broken). A quiet refresh
 writes nothing.
+- 2026-12-30T23:41:47Z — scout refresh: 8 flag(s), 13 new release(s), 10 tool(s) checked
