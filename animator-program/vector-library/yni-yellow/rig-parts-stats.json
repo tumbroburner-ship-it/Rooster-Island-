@@ -1,0 +1,1115 @@
+{
+  "character": "yni-yellow",
+  "studio_rig": "yni-yellow",
+  "rig_file": "studio/rigs/yni-yellow/yni-yellow.rig.v2.json",
+  "palette_colors": 24,
+  "palette_anchors": {
+    "shirt": [
+      {
+        "color": "#fbbb26",
+        "nearest_dist": 1.0,
+        "added": false
+      },
+      {
+        "color": "#e09f2a",
+        "nearest_dist": 0.0,
+        "added": false
+      },
+      {
+        "color": "#fac233",
+        "nearest_dist": 13.8,
+        "added": false
+      },
+      {
+        "color": "#fdcb3d",
+        "nearest_dist": 0.0,
+        "added": false
+      },
+      {
+        "color": "#f9b32c",
+        "nearest_dist": 9.6,
+        "added": false
+      }
+    ],
+    "head": [
+      {
+        "color": "#a76d29",
+        "nearest_dist": 11.7,
+        "added": false
+      },
+      {
+        "color": "#292212",
+        "nearest_dist": 6.4,
+        "added": false
+      },
+      {
+        "color": "#36261a",
+        "nearest_dist": 7.1,
+        "added": false
+      },
+      {
+        "color": "#88511b",
+        "nearest_dist": 0.0,
+        "added": false
+      },
+      {
+        "color": "#e4af4e",
+        "nearest_dist": 18.1,
+        "added": false
+      },
+      {
+        "color": "#b2722c",
+        "nearest_dist": 2.4,
+        "added": false
+      }
+    ],
+    "eye_R": [
+      {
+        "color": "#fcf6e6",
+        "nearest_dist": 0.0,
+        "added": false
+      },
+      {
+        "color": "#000000",
+        "nearest_dist": 2.0,
+        "added": false
+      },
+      {
+        "color": "#0d0e09",
+        "nearest_dist": 9.2,
+        "added": false
+      },
+      {
+        "color": "#3b3b39",
+        "nearest_dist": 0.0,
+        "added": false
+      },
+      {
+        "color": "#232321",
+        "nearest_dist": 13.4,
+        "added": false
+      },
+      {
+        "color": "#4d4e4b",
+        "nearest_dist": 0.0,
+        "added": false
+      }
+    ],
+    "eye_half_R": [
+      {
+        "color": "#0e0f0a",
+        "nearest_dist": 8.1,
+        "added": false
+      },
+      {
+        "color": "#fdf6e9",
+        "nearest_dist": 3.2,
+        "added": false
+      },
+      {
+        "color": "#3d3d3b",
+        "nearest_dist": 3.5,
+        "added": false
+      },
+      {
+        "color": "#010100",
+        "nearest_dist": 1.4,
+        "added": false
+      },
+      {
+        "color": "#242422",
+        "nearest_dist": 13.1,
+        "added": false
+      },
+      {
+        "color": "#6c6c68",
+        "nearest_dist": 0.0,
+        "added": false
+      }
+    ],
+    "eye_closed_R": [
+      {
+        "color": "#353534",
+        "nearest_dist": 9.8,
+        "added": false
+      },
+      {
+        "color": "#41403f",
+        "nearest_dist": 9.8,
+        "added": false
+      },
+      {
+        "color": "#2a2a28",
+        "nearest_dist": 15.6,
+        "added": false
+      },
+      {
+        "color": "#20201e",
+        "nearest_dist": 12.8,
+        "added": false
+      },
+      {
+        "color": "#0b0b08",
+        "nearest_dist": 12.1,
+        "added": false
+      },
+      {
+        "color": "#050601",
+        "nearest_dist": 6.8,
+        "added": false
+      }
+    ],
+    "eye_L": [
+      {
+        "color": "#fdf7e8",
+        "nearest_dist": 2.4,
+        "added": false
+      },
+      {
+        "color": "#000000",
+        "nearest_dist": 2.0,
+        "added": false
+      },
+      {
+        "color": "#0d0e09",
+        "nearest_dist": 9.2,
+        "added": false
+      },
+      {
+        "color": "#1e1e1c",
+        "nearest_dist": 11.7,
+        "added": false
+      },
+      {
+        "color": "#353532",
+        "nearest_dist": 11.0,
+        "added": false
+      },
+      {
+        "color": "#494946",
+        "nearest_dist": 8.1,
+        "added": false
+      }
+    ],
+    "eye_half_L": [
+      {
+        "color": "#f9f4e5",
+        "nearest_dist": 3.7,
+        "added": false
+      },
+      {
+        "color": "#252523",
+        "nearest_dist": 13.0,
+        "added": false
+      },
+      {
+        "color": "#000000",
+        "nearest_dist": 2.0,
+        "added": false
+      },
+      {
+        "color": "#0e100b",
+        "nearest_dist": 8.2,
+        "added": false
+      },
+      {
+        "color": "#141512",
+        "nearest_dist": 10.5,
+        "added": false
+      },
+      {
+        "color": "#fffffb",
+        "nearest_dist": 0.0,
+        "added": false
+      }
+    ],
+    "eye_closed_L": [
+      {
+        "color": "#373835",
+        "nearest_dist": 6.4,
+        "added": false
+      },
+      {
+        "color": "#1f1f1d",
+        "nearest_dist": 12.1,
+        "added": false
+      },
+      {
+        "color": "#090906",
+        "nearest_dist": 12.9,
+        "added": false
+      },
+      {
+        "color": "#2a2a27",
+        "nearest_dist": 14.6,
+        "added": false
+      },
+      {
+        "color": "#4c4c4a",
+        "nearest_dist": 2.4,
+        "added": false
+      },
+      {
+        "color": "#131410",
+        "nearest_dist": 8.6,
+        "added": false
+      }
+    ],
+    "mouth_upper": [
+      {
+        "color": "#20211d",
+        "nearest_dist": 12.1,
+        "added": false
+      },
+      {
+        "color": "#131411",
+        "nearest_dist": 9.4,
+        "added": false
+      },
+      {
+        "color": "#434340",
+        "nearest_dist": 13.3,
+        "added": false
+      },
+      {
+        "color": "#1a1917",
+        "nearest_dist": 12.2,
+        "added": false
+      },
+      {
+        "color": "#272724",
+        "nearest_dist": 12.5,
+        "added": false
+      },
+      {
+        "color": "#343431",
+        "nearest_dist": 12.7,
+        "added": false
+      }
+    ],
+    "mouth_half": [
+      {
+        "color": "#955d37",
+        "nearest_dist": 13.3,
+        "added": false
+      },
+      {
+        "color": "#100f0a",
+        "nearest_dist": 6.2,
+        "added": false
+      },
+      {
+        "color": "#b37832",
+        "nearest_dist": 9.6,
+        "added": false
+      },
+      {
+        "color": "#9e693a",
+        "nearest_dist": 0.0,
+        "added": false
+      },
+      {
+        "color": "#040603",
+        "nearest_dist": 7.0,
+        "added": false
+      },
+      {
+        "color": "#bf833c",
+        "nearest_dist": 0.0,
+        "added": false
+      }
+    ],
+    "mouth_open": [
+      {
+        "color": "#b37631",
+        "nearest_dist": 7.9,
+        "added": false
+      },
+      {
+        "color": "#342715",
+        "nearest_dist": 8.1,
+        "added": false
+      },
+      {
+        "color": "#a5653b",
+        "nearest_dist": 8.1,
+        "added": false
+      },
+      {
+        "color": "#080a07",
+        "nearest_dist": 13.6,
+        "added": false
+      },
+      {
+        "color": "#bb7c35",
+        "nearest_dist": 10.7,
+        "added": false
+      },
+      {
+        "color": "#be9464",
+        "nearest_dist": 32.6,
+        "added": false
+      }
+    ],
+    "mouth_singing": [
+      {
+        "color": "#a4633c",
+        "nearest_dist": 8.7,
+        "added": false
+      },
+      {
+        "color": "#362917",
+        "nearest_dist": 5.7,
+        "added": false
+      },
+      {
+        "color": "#b47832",
+        "nearest_dist": 9.9,
+        "added": false
+      },
+      {
+        "color": "#080a08",
+        "nearest_dist": 14.1,
+        "added": false
+      },
+      {
+        "color": "#bd823c",
+        "nearest_dist": 2.2,
+        "added": false
+      },
+      {
+        "color": "#211b11",
+        "nearest_dist": 4.4,
+        "added": false
+      }
+    ],
+    "mouth_lower": [
+      {
+        "color": "#af742f",
+        "nearest_dist": 5.5,
+        "added": false
+      },
+      {
+        "color": "#312b1b",
+        "nearest_dist": 6.0,
+        "added": false
+      },
+      {
+        "color": "#1b1810",
+        "nearest_dist": 11.0,
+        "added": false
+      }
+    ]
+  },
+  "anchors_added": [],
+  "parts": {
+    "tail": {
+      "source": "studio/rigs/yni-yellow/parts/tail.png",
+      "paths": 19,
+      "unique_fills": 7,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#4D4E4B",
+        "#88511B",
+        "#9E693A",
+        "#B1732A"
+      ],
+      "size_kb": 4.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.954,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.33,
+        "pct_pixels_off_gt16": 8.0
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/yni-yellow/parts/torso.png",
+      "paths": 47,
+      "unique_fills": 13,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#4D4E4B",
+        "#604C2C",
+        "#95602A",
+        "#B1732A",
+        "#BF833C",
+        "#C87D27",
+        "#EC7E13",
+        "#FBBB27"
+      ],
+      "size_kb": 28.8,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.919,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.69,
+        "pct_pixels_off_gt16": 8.27
+      }
+    },
+    "shirt": {
+      "source": "studio/rigs/yni-yellow/parts/shirt.png",
+      "paths": 22,
+      "unique_fills": 5,
+      "fills": [
+        "#CA9D47",
+        "#E09F2A",
+        "#E7A73E",
+        "#EC7E13",
+        "#FBBB27"
+      ],
+      "size_kb": 15.3,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.92,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.3,
+        "pct_pixels_off_gt16": 8.53
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/yni-yellow/parts/thigh_R.png",
+      "paths": 8,
+      "unique_fills": 5,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#B1732A"
+      ],
+      "size_kb": 3.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.969,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.87,
+        "pct_pixels_off_gt16": 9.36
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/yni-yellow/parts/thigh_L.png",
+      "paths": 5,
+      "unique_fills": 4,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#B1732A"
+      ],
+      "size_kb": 2.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.965,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.64,
+        "pct_pixels_off_gt16": 9.22
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/yni-yellow/parts/shin_R.png",
+      "paths": 9,
+      "unique_fills": 5,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#B1732A"
+      ],
+      "size_kb": 3.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.938,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.49,
+        "pct_pixels_off_gt16": 12.3
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/yni-yellow/parts/shin_L.png",
+      "paths": 12,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#B1732A"
+      ],
+      "size_kb": 3.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.938,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.7,
+        "pct_pixels_off_gt16": 12.48
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/yni-yellow/parts/upperarm_R.png",
+      "paths": 10,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B3B39",
+        "#B1732A",
+        "#FBBB27"
+      ],
+      "size_kb": 3.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.926,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.18,
+        "pct_pixels_off_gt16": 8.51
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/yni-yellow/parts/forearm_R.png",
+      "paths": 9,
+      "unique_fills": 4,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#B1732A"
+      ],
+      "size_kb": 3.1,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.4,
+        "pct_pixels_off_gt16": 6.33
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/yni-yellow/parts/hand_R.png",
+      "paths": 9,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#88511B",
+        "#95602A",
+        "#9E693A",
+        "#B1732A"
+      ],
+      "size_kb": 3.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.931,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.03,
+        "pct_pixels_off_gt16": 17.02
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/yni-yellow/parts/upperarm_L.png",
+      "paths": 7,
+      "unique_fills": 5,
+      "fills": [
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#B1732A",
+        "#FBBB27"
+      ],
+      "size_kb": 3.5,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.926,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.95,
+        "pct_pixels_off_gt16": 8.04
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/yni-yellow/parts/forearm_L.png",
+      "paths": 7,
+      "unique_fills": 4,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#B1732A"
+      ],
+      "size_kb": 2.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.92,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.52,
+        "pct_pixels_off_gt16": 7.41
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/yni-yellow/parts/hand_L.png",
+      "paths": 10,
+      "unique_fills": 5,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#9E693A",
+        "#B1732A"
+      ],
+      "size_kb": 3.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.932,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.48,
+        "pct_pixels_off_gt16": 17.32
+      }
+    },
+    "head": {
+      "source": "studio/rigs/yni-yellow/parts/head.png",
+      "paths": 28,
+      "unique_fills": 10,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#88511B",
+        "#95602A",
+        "#B1732A",
+        "#BF833C",
+        "#CA9D47",
+        "#E7A73E"
+      ],
+      "size_kb": 16.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.966,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.06,
+        "pct_pixels_off_gt16": 15.65
+      }
+    },
+    "eye_R": {
+      "source": "studio/rigs/yni-yellow/parts/eye_R.png",
+      "paths": 10,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#2D2719",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#FCF6E6"
+      ],
+      "size_kb": 2.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.936,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 34.72,
+        "pct_pixels_off_gt16": 44.64
+      }
+    },
+    "eye_half_R": {
+      "source": "studio/rigs/yni-yellow/parts/eye_half_R.png",
+      "paths": 15,
+      "unique_fills": 9,
+      "fills": [
+        "#020000",
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#FCF6E6"
+      ],
+      "size_kb": 2.4,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.925,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 41.61,
+        "pct_pixels_off_gt16": 55.11
+      }
+    },
+    "eye_closed_R": {
+      "source": "studio/rigs/yni-yellow/parts/eye_closed_R.png",
+      "paths": 16,
+      "unique_fills": 5,
+      "fills": [
+        "#020000",
+        "#161009",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68"
+      ],
+      "size_kb": 1.2,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.753,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 57.27,
+        "pct_pixels_off_gt16": 63.11
+      }
+    },
+    "eye_L": {
+      "source": "studio/rigs/yni-yellow/parts/eye_L.png",
+      "paths": 10,
+      "unique_fills": 8,
+      "fills": [
+        "#020000",
+        "#161009",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#FCF6E6"
+      ],
+      "size_kb": 2.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.931,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 37.75,
+        "pct_pixels_off_gt16": 48.33
+      }
+    },
+    "eye_half_L": {
+      "source": "studio/rigs/yni-yellow/parts/eye_half_L.png",
+      "paths": 19,
+      "unique_fills": 7,
+      "fills": [
+        "#020000",
+        "#161009",
+        "#241E12",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#FCF6E6"
+      ],
+      "size_kb": 2.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.931,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 37.37,
+        "pct_pixels_off_gt16": 47.14
+      }
+    },
+    "eye_closed_L": {
+      "source": "studio/rigs/yni-yellow/parts/eye_closed_L.png",
+      "paths": 17,
+      "unique_fills": 7,
+      "fills": [
+        "#020000",
+        "#241E12",
+        "#2D2719",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#CA9D47"
+      ],
+      "size_kb": 1.4,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.759,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 54.4,
+        "pct_pixels_off_gt16": 63.11
+      }
+    },
+    "brow_R": {
+      "source": "studio/rigs/yni-yellow/parts/brow_R.png",
+      "paths": 9,
+      "unique_fills": 7,
+      "fills": [
+        "#020000",
+        "#161009",
+        "#241E12",
+        "#3B2B19",
+        "#3B3B39",
+        "#4D4E4B",
+        "#604C2C"
+      ],
+      "size_kb": 1.7,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.958,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 36.83,
+        "pct_pixels_off_gt16": 80.1
+      }
+    },
+    "brow_raised_R": {
+      "source": "studio/rigs/yni-yellow/parts/brow_raised_R.png",
+      "paths": 20,
+      "unique_fills": 7,
+      "fills": [
+        "#020000",
+        "#241E12",
+        "#2D2719",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#FFFFFB"
+      ],
+      "size_kb": 1.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.879,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 41.71,
+        "pct_pixels_off_gt16": 63.33
+      }
+    },
+    "brow_angled_R": {
+      "source": "studio/rigs/yni-yellow/parts/brow_angled_R.png",
+      "paths": 38,
+      "unique_fills": 8,
+      "fills": [
+        "#020000",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#4D4E4B",
+        "#604C2C",
+        "#6C6C68",
+        "#FFFFFB"
+      ],
+      "size_kb": 2.5,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.874,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 29.14,
+        "pct_pixels_off_gt16": 36.24
+      }
+    },
+    "brow_L": {
+      "source": "studio/rigs/yni-yellow/parts/brow_L.png",
+      "paths": 10,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#4D4E4B",
+        "#FFFFFB"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.955,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 37.68,
+        "pct_pixels_off_gt16": 47.78
+      }
+    },
+    "brow_raised_L": {
+      "source": "studio/rigs/yni-yellow/parts/brow_raised_L.png",
+      "paths": 30,
+      "unique_fills": 6,
+      "fills": [
+        "#020000",
+        "#241E12",
+        "#2D2719",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68"
+      ],
+      "size_kb": 2.3,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.875,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 39.46,
+        "pct_pixels_off_gt16": 47.98
+      }
+    },
+    "brow_angled_L": {
+      "source": "studio/rigs/yni-yellow/parts/brow_angled_L.png",
+      "paths": 38,
+      "unique_fills": 6,
+      "fills": [
+        "#020000",
+        "#2D2719",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#CA9D47"
+      ],
+      "size_kb": 3.1,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.889,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 30.02,
+        "pct_pixels_off_gt16": 34.61
+      }
+    },
+    "mouth_upper": {
+      "source": "studio/rigs/yni-yellow/parts/mouth_upper.png",
+      "paths": 21,
+      "unique_fills": 6,
+      "fills": [
+        "#020000",
+        "#241E12",
+        "#3B3B39",
+        "#4D4E4B",
+        "#6C6C68",
+        "#CA9D47"
+      ],
+      "size_kb": 1.7,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.74,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 45.73,
+        "pct_pixels_off_gt16": 50.43
+      }
+    },
+    "mouth_half": {
+      "source": "studio/rigs/yni-yellow/parts/mouth_half.png",
+      "paths": 20,
+      "unique_fills": 10,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#6C6C68",
+        "#88511B",
+        "#95602A",
+        "#9E693A",
+        "#BF833C",
+        "#CA9D47",
+        "#E7A73E",
+        "#FBE091"
+      ],
+      "size_kb": 2.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.924,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 24.58,
+        "pct_pixels_off_gt16": 39.59
+      }
+    },
+    "mouth_open": {
+      "source": "studio/rigs/yni-yellow/parts/mouth_open.png",
+      "paths": 14,
+      "unique_fills": 9,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#4D4E4B",
+        "#604C2C",
+        "#6C6C68",
+        "#95602A",
+        "#9E693A",
+        "#BF833C"
+      ],
+      "size_kb": 3.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.952,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 19.5,
+        "pct_pixels_off_gt16": 27.84
+      }
+    },
+    "mouth_singing": {
+      "source": "studio/rigs/yni-yellow/parts/mouth_singing.png",
+      "paths": 13,
+      "unique_fills": 6,
+      "fills": [
+        "#241E12",
+        "#2D2719",
+        "#95602A",
+        "#9E693A",
+        "#BF833C",
+        "#CA9D47"
+      ],
+      "size_kb": 3.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.956,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 19.32,
+        "pct_pixels_off_gt16": 25.95
+      }
+    },
+    "mouth_lower": {
+      "source": "studio/rigs/yni-yellow/parts/mouth_lower.png",
+      "paths": 4,
+      "unique_fills": 3,
+      "fills": [
+        "#241E12",
+        "#2D2719",
+        "#B1732A"
+      ],
+      "size_kb": 0.8,
+      "trace_mode": "cutout-opaque-guard",
+      "alpha_iou": 1.0,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 31.6,
+        "pct_pixels_off_gt16": 37.41
+      }
+    },
+    "foot_L": {
+      "source": "studio/rigs/yni-yellow/parts/foot_L.png",
+      "paths": 9,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#3B3B39",
+        "#B1732A"
+      ],
+      "size_kb": 4.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.936,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 14.96,
+        "pct_pixels_off_gt16": 19.57
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/yni-yellow/parts/foot_R.png",
+      "paths": 13,
+      "unique_fills": 6,
+      "fills": [
+        "#161009",
+        "#241E12",
+        "#2D2719",
+        "#3B2B19",
+        "#9E693A",
+        "#B1732A"
+      ],
+      "size_kb": 5.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.935,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.99,
+        "pct_pixels_off_gt16": 19.41
+      }
+    }
+  }
+}
