@@ -1,0 +1,58 @@
+{
+  "character": "keone",
+  "base_head_size_px": [
+    190,
+    185
+  ],
+  "note": "Registration eyeballed against the sheet's reference faces; recorded once per character for the symbol-library step.",
+  "placements": [
+    {
+      "part": "brows",
+      "scale": 0.72,
+      "center_frac": [
+        0.52,
+        0.3
+      ],
+      "offset_px": [
+        44,
+        41
+      ]
+    },
+    {
+      "part": "eye-round",
+      "scale": 0.75,
+      "center_frac": [
+        0.37,
+        0.44
+      ],
+      "offset_px": [
+        43,
+        56
+      ]
+    },
+    {
+      "part": "eye-round",
+      "scale": 0.75,
+      "center_frac": [
+        0.63,
+        0.44
+      ],
+      "offset_px": [
+        92,
+        56
+      ]
+    },
+    {
+      "part": "muzzle-smile",
+      "scale": 0.72,
+      "center_frac": [
+        0.54,
+        0.68
+      ],
+      "offset_px": [
+        59,
+        94
+      ]
+    }
+  ]
+}

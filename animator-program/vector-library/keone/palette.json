@@ -1,0 +1,65 @@
+{
+  "character": "keone",
+  "colors": [
+    "#ffffff",
+    "#3b8cb2",
+    "#74bcdd",
+    "#2c2c1f",
+    "#cf9741",
+    "#564223",
+    "#30220d",
+    "#f2eadb",
+    "#686653",
+    "#2e4446",
+    "#8b8f74",
+    "#9db5ae",
+    "#3d3a34",
+    "#eac280",
+    "#242116",
+    "#809e4d",
+    "#a87645",
+    "#e5b761",
+    "#3f829f",
+    "#3f6f81",
+    "#131711",
+    "#474843",
+    "#575854",
+    "#6f6f6d"
+  ],
+  "source": [
+    "keone-turnaround-v1.jpg",
+    "face-parts-keone-jackson-country-erv-brine-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "shirt",
+      "color": "#3f829f",
+      "nearest_palette_dist": 21.8
+    },
+    {
+      "part": "shirt",
+      "color": "#3f6f81",
+      "nearest_palette_dist": 35.5
+    },
+    {
+      "part": "eye_R",
+      "color": "#131711",
+      "nearest_palette_dist": 20.3
+    },
+    {
+      "part": "eye_R",
+      "color": "#474843",
+      "nearest_palette_dist": 22.8
+    },
+    {
+      "part": "eye_half_R",
+      "color": "#575854",
+      "nearest_palette_dist": 22.0
+    },
+    {
+      "part": "eye_closed_R",
+      "color": "#6f6f6d",
+      "nearest_palette_dist": 28.4
+    }
+  ]
+}
