@@ -13,10 +13,20 @@
     "#f7e7ba",
     "#fa2689",
     "#141010",
-    "#815c72"
+    "#815c72",
+    "#2b1e21"
   ],
   "source": [
     "dig-turnaround-v1.jpg",
     "dig-face-parts-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "head",
+      "color": "#2b1e21",
+      "nearest_palette_dist": 31.8,
+      "nearest_anchor_before": "#141010",
+      "sampled_from": "modal dark tone of the head part (1,519 sampled px, 7.3% of head)"
+    }
   ]
 }

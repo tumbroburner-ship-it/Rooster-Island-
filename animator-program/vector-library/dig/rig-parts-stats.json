@@ -2,7 +2,7 @@
   "character": "dig",
   "studio_rig": "dig",
   "rig_file": "studio/rigs/dig/dig.rig.v2.json",
-  "palette_colors": 13,
+  "palette_colors": 14,
   "parts": {
     "torso": {
       "source": "studio/rigs/dig/parts/torso.png",
@@ -214,11 +214,12 @@
     },
     "head": {
       "source": "studio/rigs/dig/parts/head.png",
-      "paths": 10,
-      "unique_fills": 6,
+      "paths": 11,
+      "unique_fills": 7,
       "fills": [
         "#141010",
         "#145DC8",
+        "#2B1E21",
         "#E32980",
         "#F7E7BA",
         "#FA2689",
@@ -229,8 +230,8 @@
       "alpha_iou": 0.972,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 7.0,
-        "pct_pixels_off_gt16": 11.09
+        "mean_abs_diff": 6.73,
+        "pct_pixels_off_gt16": 11.8
       }
     },
     "crest": {
