@@ -33,11 +33,12 @@ formations:
     label: Four showband performers grounded at the Love Note mics
     size: [1920, 1080]
     slots:
-      # Centers sit on the four plate mics. Feet land on the stage floor.
-      slot-1: {scale: 0.76, offset: [294, 426], mirror: false}
-      slot-2: {scale: 0.76, offset: [529, 426], mirror: false}
-      slot-3: {scale: 0.76, offset: [778, 426], mirror: false}
-      slot-4: {scale: 0.76, offset: [1028, 426], mirror: false}
+      # Spread across the stage between the drums and the keys, feet on the floor.
+      # Performers are drawn in front of the plate mics (foreground mic layer dropped).
+      slot-1: {scale: 0.66, offset: [262, 494], mirror: false}
+      slot-2: {scale: 0.66, offset: [562, 494], mirror: false}
+      slot-3: {scale: 0.66, offset: [862, 494], mirror: false}
+      slot-4: {scale: 0.66, offset: [1162, 494], mirror: false}
   show-wide:
     label: Four performers, large in a wide vintage stage frame
     size: [1280, 720]
@@ -73,3 +74,19 @@ formations:
       slot-2: {scale: 0.42, offset: [80, 400], mirror: false}
       slot-3: {scale: 0.42, offset: [1380, 400], mirror: false}
       back: {scale: 0.38, offset: [740, 340], mirror: false}
+  show-two:
+    label: Showstopper medium two-shot, two performers side by side
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.66, offset: [412, 494], mirror: false}
+      slot-2: {scale: 0.66, offset: [1012, 494], mirror: false}
+      slot-3: {scale: 0.66, offset: [412, 494], mirror: false}
+      slot-4: {scale: 0.66, offset: [1012, 494], mirror: false}
+  show-one:
+    label: Showstopper single, one performer centered
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.66, offset: [722, 494], mirror: false}
+      slot-2: {scale: 0.66, offset: [722, 494], mirror: false}
+      slot-3: {scale: 0.66, offset: [722, 494], mirror: false}
+      slot-4: {scale: 0.66, offset: [722, 494], mirror: false}

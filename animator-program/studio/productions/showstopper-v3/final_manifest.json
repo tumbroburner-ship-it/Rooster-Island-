@@ -1,0 +1,216 @@
+[
+  {
+    "shot_num": 1,
+    "tag": "shot-01",
+    "kind": "wide",
+    "start": 0.0,
+    "duration": 3.9167,
+    "render_dur": 3.9167,
+    "t0": 0.0,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-01.json"
+  },
+  {
+    "shot_num": 2,
+    "tag": "shot-02",
+    "kind": "single",
+    "start": 3.9167,
+    "duration": 6.0833,
+    "render_dur": 6.0833,
+    "t0": 3.9167,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-02.json"
+  },
+  {
+    "shot_num": 3,
+    "tag": "shot-03",
+    "kind": "wide",
+    "start": 10.0,
+    "duration": 4.4167,
+    "render_dur": 4.4167,
+    "t0": 10.0,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-03.json"
+  },
+  {
+    "shot_num": 4,
+    "tag": "shot-04",
+    "kind": "two",
+    "start": 14.4167,
+    "duration": 3.9167,
+    "render_dur": 4.4167,
+    "t0": 14.4167,
+    "dissolve_out": 0.5,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-04.json"
+  },
+  {
+    "shot_num": 5,
+    "tag": "shot-05",
+    "kind": "wide",
+    "start": 18.3333,
+    "duration": 4.6667,
+    "render_dur": 4.6667,
+    "t0": 18.3333,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-05.json"
+  },
+  {
+    "shot_num": 6,
+    "tag": "shot-06",
+    "kind": "single",
+    "start": 23.0,
+    "duration": 5.0,
+    "render_dur": 5.0,
+    "t0": 23.0,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-06.json"
+  },
+  {
+    "shot_num": 7,
+    "tag": "shot-07",
+    "kind": "wide",
+    "start": 28.0,
+    "duration": 4.0833,
+    "render_dur": 4.5833,
+    "t0": 28.0,
+    "dissolve_out": 0.5,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-07.json"
+  },
+  {
+    "shot_num": 8,
+    "tag": "shot-08",
+    "kind": "wide",
+    "start": 32.0833,
+    "duration": 7.9167,
+    "render_dur": 7.9167,
+    "t0": 32.0833,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-08.json"
+  },
+  {
+    "shot_num": 9,
+    "tag": "shot-09",
+    "kind": "two",
+    "start": 40.0,
+    "duration": 6.0,
+    "render_dur": 6.0,
+    "t0": 40.0,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-09.json"
+  },
+  {
+    "shot_num": 10,
+    "tag": "shot-10",
+    "kind": "single",
+    "start": 46.0,
+    "duration": 7.3333,
+    "render_dur": 7.8333,
+    "t0": 46.0,
+    "dissolve_out": 0.5,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-10.json"
+  },
+  {
+    "shot_num": 11,
+    "tag": "shot-11",
+    "kind": "wide",
+    "start": 53.3333,
+    "duration": 7.0,
+    "render_dur": 7.0,
+    "t0": 53.3333,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-11.json"
+  },
+  {
+    "shot_num": 12,
+    "tag": "shot-12",
+    "kind": "split",
+    "start": 60.3333,
+    "duration": 7.0,
+    "render_dur": 7.0,
+    "t0": 60.3333,
+    "dissolve_out": 0.0,
+    "panels": [
+      "/workspace/showstopper-full/v3/final_shots/shot-12-p1.json",
+      "/workspace/showstopper-full/v3/final_shots/shot-12-p2.json",
+      "/workspace/showstopper-full/v3/final_shots/shot-12-p3.json",
+      "/workspace/showstopper-full/v3/final_shots/shot-12-p4.json"
+    ]
+  },
+  {
+    "shot_num": 13,
+    "tag": "shot-13",
+    "kind": "single",
+    "start": 67.3333,
+    "duration": 7.0,
+    "render_dur": 7.0,
+    "t0": 67.3333,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-13.json"
+  },
+  {
+    "shot_num": 14,
+    "tag": "shot-14",
+    "kind": "wide",
+    "start": 74.3333,
+    "duration": 6.5,
+    "render_dur": 6.5,
+    "t0": 74.3333,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-14.json"
+  },
+  {
+    "shot_num": 15,
+    "tag": "shot-15",
+    "kind": "single",
+    "start": 80.8333,
+    "duration": 4.0,
+    "render_dur": 4.0,
+    "t0": 80.8333,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-15.json"
+  },
+  {
+    "shot_num": 16,
+    "tag": "shot-16",
+    "kind": "two",
+    "start": 84.8333,
+    "duration": 3.5833,
+    "render_dur": 4.0833,
+    "t0": 84.8333,
+    "dissolve_out": 0.5,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-16.json"
+  },
+  {
+    "shot_num": 17,
+    "tag": "shot-17",
+    "kind": "wide",
+    "start": 88.4167,
+    "duration": 6.0,
+    "render_dur": 6.0,
+    "t0": 88.4167,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-17.json"
+  },
+  {
+    "shot_num": 18,
+    "tag": "shot-18",
+    "kind": "two",
+    "start": 94.4167,
+    "duration": 8.0,
+    "render_dur": 8.0,
+    "t0": 94.4167,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-18.json"
+  },
+  {
+    "shot_num": 19,
+    "tag": "shot-19",
+    "kind": "wide",
+    "start": 102.4167,
+    "duration": 15.25,
+    "render_dur": 15.25,
+    "t0": 102.4167,
+    "dissolve_out": 0.0,
+    "shot_json": "/workspace/showstopper-full/v3/final_shots/shot-19.json"
+  }
+]

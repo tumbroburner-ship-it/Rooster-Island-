@@ -1,0 +1,38 @@
+{
+  "yni-red": {
+    "torso": 0,
+    "head": 0,
+    "tail": 0,
+    "upperarm_R": 28,
+    "forearm_R": 74,
+    "upperarm_L": -28,
+    "forearm_L": -74
+  },
+  "yni-green": {
+    "torso": 0,
+    "head": 0,
+    "tail": 0,
+    "upperarm_R": -6,
+    "forearm_R": 6,
+    "upperarm_L": 6,
+    "forearm_L": -6
+  },
+  "yni-blue": {
+    "torso": 0,
+    "head": 0,
+    "tail": 0,
+    "upperarm_R": 51.37,
+    "forearm_R": 34.93,
+    "upperarm_L": -34.0,
+    "forearm_L": 78.0
+  },
+  "yni-yellow": {
+    "torso": 0,
+    "head": 0,
+    "tail": 0,
+    "upperarm_R": 48.33,
+    "forearm_R": 52.66,
+    "upperarm_L": -34.0,
+    "forearm_L": 78.0
+  }
+}
