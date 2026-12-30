@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="640" viewBox="0 0 300 640">
+  <g stroke="#1c120c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="80" cy="612" rx="62" ry="18" fill="#3a3a3e"/>
+    <ellipse cx="80" cy="606" rx="62" ry="18" fill="#55555c"/>
+    <rect x="71" y="120" width="18" height="488" fill="#8d8d95"/>
+    <rect x="74" y="120" width="5" height="488" fill="#c9c9cf" stroke="none"/>
+    <rect x="64" y="150" width="32" height="16" rx="4" fill="#4a4a50"/>
+    <!-- boom arm angled up-right -->
+    <path d="M80,150 L254,76" fill="none" stroke="#1c120c" stroke-width="14"/>
+    <path d="M80,150 L254,76" fill="none" stroke="#9a9aa2" stroke-width="7"/>
+    <!-- mic at boom end, half-sized head, tilted cleanly toward singer -->
+    <g transform="translate(254 76) scale(0.52) rotate(62) translate(-258 -108)">
+      <path d="M242,70 L274,70 L269,126 L247,126 Z" fill="#b9b9c0" stroke-width="9"/>
+      <ellipse cx="258" cy="44" rx="29" ry="35" fill="#cfcfd5" stroke-width="9"/>
+      <g stroke="#4a4a50" stroke-width="4.5" fill="none">
+        <path d="M233,32 Q258,42 283,32"/>
+        <path d="M230,46 Q258,58 286,46"/>
+        <path d="M234,60 Q258,70 282,60"/>
+        <path d="M258,10 L258,79"/>
+      </g>
+    </g>
+  </g>
+</svg>

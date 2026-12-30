@@ -539,7 +539,9 @@ def compile_animate_shot(
                         box = props[held_name].get("bbox_master") or []
                         if len(box) == 4:
                             held_bottom = max(held_bottom, float(box[3]) + 12.0)
-                    top_master = 78.0
+                    # Top of the tallest head (Green's hat starts at y=30 on the
+                    # master canvas); 78 cropped hats and heads in the panels.
+                    top_master = 22.0
                     span = max(held_bottom - top_master, 240.0)
                     scale = (ph * 0.96) / span
                     ox = (pw - 720.0 * scale) / 2.0
