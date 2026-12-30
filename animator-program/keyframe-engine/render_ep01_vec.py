@@ -52,6 +52,45 @@ Split-pass span conformance follows the desk ruling recorded in
 frag_swap.py (basis tracks span both passes; block 164 conformed at
 half speed).
 
+PROP / INSERT PATH (added 2026-12-30). An insert block whose subject
+is a prop performs that prop: palette-locked vector views from
+studio/props/vectored (the batch-1 prop traces — betting book,
+plated conch, map halves, price sticker, souvenir tray), posed over
+the block's empty plate by an authored keyframe track in
+vec_chain_data.json (prop_tracks: position / scale / rotation /
+view keys, arriving-key easings, view swaps step at their key).
+The MAIN RULE binds props exactly as it binds characters: a prop
+track with no net motion is a held still and fails loud. An insert
+whose subject has no vector on file (the radio, the USS Conch
+picture, the full-frame book-page drawing) still fails loud — the
+reason names the missing subject, taken from the script's own
+pose_fallback. No prop art is invented and no still is substituted.
+
+VEHICLE PATH (added 2026-12-30). POSED3 vehicle-track blocks are
+performed here, on their empty plates, with the batch-14
+RIGHT-facing state layers (studio/props/vehicle-layers, cut by
+prep_vehicle_layers_r.py) — never flipped (Master C3 travel is
+left-to-right as authored; a mirror would break the Blazer's
+grille-spare sidedness lock). WHEEL LAYER (Master C8): the
+direction-neutral wheel sprites (blazer-wheel / coronet-wheel) are
+composited over each sprite's drawn wheels as separate rotating
+parts, angle = S / r integrated from the track's own authored v
+(trapezoid integral, plate px) — rotation matched to ground speed
+by construction, nothing slides. The wheel geometry (centre +
+radius per sprite) lives in vec_chain_data.json's vehicle_geometry:
+vehicle-sprites.json beside the layers carries geometry ONLY for
+the batch-13 left-facing sprites, which is why the wheel overlays
+never fired on the right-facing art before this build. A state
+sprite with no measured geometry fails the block loud at resolve
+time — C8 is not approximated silently. Formation, drift, ground
+lines and state sprites follow the vehicle sequencer's authored
+conventions (frag_vehicle.py); occupants ride in-cab and are not
+composited standing. A vehicle with no layers on file (the SKIFF,
+the BAIT CART) cannot perform: a block whose only track is such a
+vehicle fails loud naming it; on a mixed block the unperformable
+track is skipped and named in the block log (the sequencer's own
+convention).
+
 Run with the vector toolchain python (needs PIL + cairosvg):
   vector-proof/tools/venv/bin/python render_ep01_vec.py --only 55
   vector-proof/tools/venv/bin/python render_ep01_vec.py --verify
@@ -67,6 +106,8 @@ import textwrap
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
+
+import camera_guard as cg  # the house camera guard (sequencer-proven)
 
 HERE = Path(__file__).resolve().parent
 ANIM = HERE.parent
@@ -142,6 +183,9 @@ CHAIN = json.loads(CHAIN_DATA.read_text())
 PLACEMENTS = {int(k): [tuple(x) for x in v]
               for k, v in CHAIN["placements"].items()}
 BLOCK_PLATES = {int(k): v for k, v in CHAIN["block_plates"].items()}
+PROP_TRACKS = {int(k): v for k, v in
+               CHAIN.get("prop_tracks", {}).items()}
+VEH_GEOM_DATA = CHAIN.get("vehicle_geometry", {})
 GOLD = tuple(int(CFG["font_color"][i:i + 2], 16) for i in (2, 4, 6))
 NAVY = tuple(int(CFG["outline_color"][i:i + 2], 16) for i in (2, 4, 6))
 FONT_PATH = CFG["font"]
@@ -479,6 +523,184 @@ def placed_puppet(R, img, placement):
     return resized, px, py
 
 
+# ---------------------------------------------------------------- props
+
+PROP_DIR = ANIM / "studio" / "props" / "vectored"
+
+# prop -> {view: svg path under PROP_DIR}. The batch-1 palette-locked
+# prop traces (studio/props/vectored/MANIFEST.md). Views not listed
+# here do not exist and are never invented.
+PROP_VIEWS = {
+    "betting-book": {"closed": "betting-book/book-closed.svg",
+                     "open": "betting-book/book-open.svg"},
+    "plated-conch": {"side": "plated-conch/conch-side.svg",
+                     "top": "plated-conch/conch-top.svg",
+                     "flake": "plated-conch/conch-flake-detail.svg"},
+    "map-half-a": {"flat": "map-half-a/map-a-flat.svg",
+                   "folded": "map-half-a/map-a-folded.svg"},
+    "map-half-b": {"flat": "map-half-b/map-b.svg"},
+    "price-sticker": {"flat": "price-sticker/sticker-flat.svg",
+                      "peeled": "price-sticker/sticker-peeled.svg"},
+    "souvenir-tray": {"tray": "souvenir-tray/tray.svg"},
+}
+
+_prop_layers = {}
+
+
+def load_prop(prop, view):
+    """One prop view rasterized from its palette-locked SVG (natural
+    viewBox size x SS), cached on disk like the rig layers."""
+    key = (prop, view)
+    if key in _prop_layers:
+        return _prop_layers[key]
+    rel = PROP_VIEWS[prop][view]
+    svg = PROP_DIR / rel
+    cache_dir = LAYER_CACHE / "props"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    stamp = hashlib.md5(
+        f"{svg.stat().st_mtime_ns}:{SS}".encode()).hexdigest()[:10]
+    cached = cache_dir / f"{prop}-{view}@{SS}-{stamp}.png"
+    if cached.exists():
+        img = Image.open(cached)
+        img.load()
+    else:
+        import cairosvg
+        from io import BytesIO
+        img = Image.open(BytesIO(cairosvg.svg2png(url=str(svg),
+                                                  scale=SS)))
+        img.load()
+        img.save(cached)
+    _prop_layers[key] = img
+    return img
+
+
+def eval_prop_track(keys, t):
+    """(cx, cy, h, rot, view) at time t for an authored prop track.
+    cx/cy are the prop's centre and h its height, as fractions of
+    the finished frame; rot is screen-CW degrees. Numeric channels
+    interpolate with the arriving key's easing (the pose-track
+    convention); the view steps at its key."""
+    ks = sorted(keys, key=lambda k: k["t"])
+
+    def chan(name):
+        if t <= ks[0]["t"]:
+            return ks[0][name]
+        for a, b in zip(ks, ks[1:]):
+            if a["t"] <= t < b["t"]:
+                if b.get("easing") in ("hold", "cut"):
+                    return a[name]
+                x = (t - a["t"]) / (b["t"] - a["t"])
+                return a[name] + (b[name] - a[name]) * _ease(
+                    b.get("easing", "linear"), x)
+        return ks[-1][name]
+
+    view = ks[0]["view"]
+    for k in ks:
+        if k["t"] <= t:
+            view = k["view"]
+    return chan("cx"), chan("cy"), chan("h"), chan("rot"), view
+
+
+def _frame_prop(plan, t):
+    """(img, px, py, placed_bbox) for the plan's prop at time t, in
+    plate coords — or None if the plan carries no prop."""
+    track = plan.get("prop_track")
+    if not track:
+        return None
+    cx, cy, h, rot, view = eval_prop_track(track["keys"], t)
+    img = load_prop(track["prop"], view)
+    k = (h * PH) / img.height
+    resized = img.resize((round(img.width * k), round(img.height * k)),
+                         Image.BILINEAR)
+    if rot:
+        resized = resized.rotate(-round(rot * 4) / 4,
+                                 resample=Image.BILINEAR, expand=True)
+    px = round(cx * PW - resized.width / 2)
+    py = round(cy * PH - resized.height / 2)
+    bb = resized.split()[3].getbbox()
+    placed = None
+    if bb:
+        placed = (px + bb[0], py + bb[1], px + bb[2], py + bb[3])
+    return resized, px, py, placed
+
+
+def _insert_subject(block):
+    """The insert's subject, from the script's own pose_fallback —
+    used to NAME what is missing when no vector exists for it."""
+    fb = (block.get("pose_fallback") or "").strip()
+    s = fb
+    for pre in ("no pose track — ", "no pose track - "):
+        if s.startswith(pre):
+            s = s[len(pre):]
+    for mark in ("insert:", "prop plate:"):
+        if mark in s:
+            s = s.split(mark, 1)[1].split(";")[0]
+            break
+    else:
+        clauses = [c.strip() for c in s.split(";")]
+        for c in clauses:
+            if "insert" in c or "picture" in c or "prop" in c:
+                s = c
+                break
+        else:
+            s = clauses[0] if clauses else s
+    if " plays over " in s:
+        s = s.split(" plays over ", 1)[1]
+    return s.strip().rstrip(".") or fb
+
+
+def _resolve_prop(idx, block, plate_path, move, camera_note):
+    """Validate block idx's authored prop track (vec_chain_data
+    prop_tracks) and return its render plan — or BlockFail. The
+    MAIN RULE binds props: a track with no net motion is a held
+    still wearing a keyframe costume, and fails."""
+    track = PROP_TRACKS[idx]
+    prop = track.get("prop")
+    if prop not in PROP_VIEWS:
+        raise BlockFail(
+            f"prop track for block {idx} names prop {prop!r}, which "
+            f"has no palette-locked views on file "
+            f"(studio/props/vectored)")
+    keys = sorted(track.get("keys") or [], key=lambda k: k["t"])
+    if len(keys) < 2:
+        raise BlockFail(
+            f"prop track for block {idx} has fewer than two keys — "
+            f"a single key is a held still (MAIN RULE)")
+    for k in keys:
+        view = k.get("view")
+        if view not in PROP_VIEWS[prop]:
+            raise BlockFail(
+                f"prop track for block {idx} keys view {view!r} of "
+                f"{prop!r} — that view is not on file "
+                f"(studio/props/vectored/{prop}) and is not invented")
+        if not (PROP_DIR / PROP_VIEWS[prop][view]).exists():
+            raise BlockFail(
+                f"prop view file missing: {PROP_VIEWS[prop][view]}")
+    a, b = keys[0], keys[-1]
+    moved = a["view"] != b["view"] or any(
+        abs(a[c] - b[c]) > 1e-9 for c in ("cx", "cy", "h", "rot"))
+    if not moved:
+        raise BlockFail(
+            f"prop track for block {idx} does not move — first and "
+            f"last keys are identical in every channel; a held "
+            f"still fails past the sync draft (MAIN RULE)")
+    # A gap block's authored camera lives in camera_intent (the
+    # script's own field for unshot blocks); honor its first entry
+    # when it is in the closed set.
+    if block.get("camera") is None and block.get("camera_intent"):
+        cand = block["camera_intent"][0]
+        if cand in CAMERA_CLOSED:
+            move = cand
+            camera_note = ("camera_intent honored (gap block): "
+                           f"{cand}")
+    return {"block": block, "plate": plate_path, "move": move,
+            "camera_note": camera_note, "characters": {},
+            "speaker_rig": None, "windows": None,
+            "characterless": False, "kind": "prop",
+            "prop_track": {"prop": prop, "keys": keys,
+                           "note": track.get("note")}}
+
+
 # ------------------------------------------------------------- speakers
 
 def speaker_info(block):
@@ -494,6 +716,417 @@ def speaker_info(block):
         return None, offscreen, True
     rig = SPEAKER_TO_RIG.get(name)
     return rig, offscreen, False
+
+
+# --------------------------------------------------------------- vehicles
+
+VEH_DIR = ANIM / "studio" / "props" / "vehicle-layers"
+
+# State sprite map + cruise sprites: the vehicle sequencer's
+# authored tables (frag_vehicle.py), carried over unchanged.
+VEH_STATE_SPRITE = {
+    ("blazer", "cruise"): "blazer-r-profile-driver",
+    ("blazer", "brake_dive"): "blazer-r-brake",
+    ("blazer", "accel_squat"): "blazer-r-squat",
+    ("blazer", "airborne"): "blazer-r-air",
+    ("blazer", "impact_hold"): "blazer-r-brake",
+    ("blazer", "stopped"): "blazer-r-profile-driver",
+    ("blazer", "coast"): "blazer-r-profile-driver",
+    ("coronet", "cruise"): "coronet-r-profile",
+    ("coronet", "brake_dive"): "coronet-r-brake",
+    ("coronet", "airborne"): "coronet-r-profile",
+    ("coronet", "roll_left"): "coronet-r-roll",
+    ("coronet", "roll_right"): "coronet-r-roll",
+    ("coronet", "impact_hold"): "coronet-r-profile",
+    ("coronet", "stopped"): "coronet-r-profile",
+    ("coronet", "coast"): "coronet-r-profile",
+}
+VEH_CRUISE = {"blazer": "blazer-r-profile-driver",
+              "coronet": "coronet-r-profile"}
+VEH_TARGET_W = {"blazer": 0.46, "coronet": 0.48}   # of plate width
+VEH_GROUND = {80: 0.90, 95: 0.93, 96: 0.93, 97: 0.93, 98: 0.93,
+              100: 0.93, 124: 0.90}
+VEH_WHEEL = {"blazer": "blazer-wheel", "coronet": "coronet-wheel"}
+# Roll tilt on a profile sprite (the sequencer's convention): for a
+# right-facing car, roll_left dips the nose — clockwise on screen,
+# negative in PIL degrees.
+VEH_ROLL_TILT = {"roll_left": -3.0, "roll_right": 3.0}
+
+_veh_cache = {}
+
+
+def _veh_img(name):
+    if name not in _veh_cache:
+        _veh_cache[name] = Image.open(
+            VEH_DIR / (name + ".png")).convert("RGBA")
+    return _veh_cache[name]
+
+
+def _vehicle_kind(track):
+    """'blazer' / 'coronet' for a POSED3 vehicle track, else None —
+    the only vehicles with layers + wheel art on file."""
+    veh = (track.get("vehicle") or "").lower()
+    if "blazer" in veh:
+        return "blazer"
+    if "coronet" in veh:
+        return "coronet"
+    return None
+
+
+def _veh_track_samples(track, n_frames):
+    """Per-frame (v, S, state) for a vehicle track, frame index
+    counted from the track's own start: v is piecewise-linear
+    between keys (each key's v is the speed AT that key) and holds
+    at the exit value past the last key; S is v's trapezoid
+    integral in plate px; state is the current key's state. (The
+    sequencer's sampler, carried over.)"""
+    keys = sorted(track.get("keys") or [], key=lambda k: k["t"])
+
+    def v_at(tt):
+        if not keys:
+            return 0.0
+        if tt <= keys[0]["t"]:
+            return keys[0].get("v", 0.0)
+        for a, b in zip(keys, keys[1:]):
+            if a["t"] <= tt < b["t"]:
+                va, vb = a.get("v", 0.0), b.get("v", 0.0)
+                if b["t"] == a["t"]:
+                    return vb
+                return va + (vb - va) * (tt - a["t"]) / (b["t"] - a["t"])
+        return keys[-1].get("v", 0.0)
+
+    def state_at(tt):
+        st = keys[0]["state"] if keys else "cruise"
+        for k in keys:
+            if k["t"] <= tt:
+                st = k["state"]
+        return st
+
+    out = []
+    S = 0.0
+    prev_v = v_at(0.0)
+    for on in range(n_frames):
+        t = on / FPS
+        v = v_at(t)
+        if on > 0:
+            S += (prev_v + v) / 2 / FPS
+        prev_v = v
+        out.append((v, S, state_at(t)))
+    return out
+
+
+def _veh_ref(sprite_name, img):
+    """(ref_x, ref_y, wheels) in sprite px: the ground reference
+    point (wheelbase centre x, wheel contact line y) the sprite is
+    placed by, and its measured wheel list [(cx, cy, r)] from
+    vec_chain_data's vehicle_geometry."""
+    g = VEH_GEOM_DATA.get(sprite_name)
+    if g and g.get("wheels"):
+        ws = [tuple(w) for w in g["wheels"]]
+        ref_x = (ws[0][0] + ws[-1][0]) / 2
+        ref_y = max(w[1] + w[2] for w in ws)
+        return ref_x, ref_y, ws
+    return img.width / 2, img.height, []
+
+
+def _veh_layer(veh, state, S):
+    """The vehicle's composited layer for one frame: state sprite
+    (wheelbase-normalised against the cruise sprite) + the WHEEL
+    LAYER — the direction-neutral wheel sprite composited over
+    each drawn wheel as a separate rotating part, angle = S / r
+    (Master C8: rotation slaved to the travelled distance, so the
+    contact patch's surface speed IS the ground speed and nothing
+    slides). Returns (layer, ref_x, ref_y, scale, sprite_name,
+    wheel_angles) with wheel_angles = [(cx, cy, r_plate, deg)]
+    in layer coords."""
+    sprite_name = VEH_STATE_SPRITE.get((veh, state), VEH_CRUISE[veh])
+    img = _veh_img(sprite_name)
+    cruise = _veh_img(VEH_CRUISE[veh])
+    k_cruise = VEH_TARGET_W[veh] * PW / cruise.width
+    cg = VEH_GEOM_DATA.get(VEH_CRUISE[veh])
+    sg = VEH_GEOM_DATA.get(sprite_name)
+    if cg and sg and cg.get("wheels") and sg.get("wheels"):
+        wb_c = cg["wheels"][-1][0] - cg["wheels"][0][0]
+        wb_s = sg["wheels"][-1][0] - sg["wheels"][0][0]
+        k = k_cruise * (wb_c / max(wb_s, 1.0))
+    else:
+        k = k_cruise * cruise.width / img.width
+    ref_x, ref_y, wheels = _veh_ref(sprite_name, img)
+    tilt = 0.0
+    if state in VEH_ROLL_TILT and "profile" in sprite_name:
+        tilt = VEH_ROLL_TILT[state]
+    pad = 46
+    layer = Image.new("RGBA", (round(img.width * k) + 2 * pad,
+                               round(img.height * k) + 2 * pad),
+                      (0, 0, 0, 0))
+    body = img.resize((round(img.width * k), round(img.height * k)),
+                      Image.BILINEAR)
+    layer.alpha_composite(body, (pad, pad))
+    wheel_angles = []
+    if wheels:
+        wheel0 = _veh_img(VEH_WHEEL[veh])
+        for (cx, cy, r) in wheels:
+            r_plate = r * k
+            d = max(4, round(2 * r_plate * 1.03))
+            wimg = wheel0.resize((d, d), Image.BILINEAR)
+            # rightward travel spins the wheels clockwise on
+            # screen; PIL rotate() turns counter-clockwise
+            ang = -math.degrees(S / max(r_plate, 1.0))
+            wimg = wimg.rotate(ang, resample=Image.BILINEAR)
+            layer.alpha_composite(
+                wimg, (round(pad + cx * k - d / 2),
+                       round(pad + cy * k - d / 2)))
+            wheel_angles.append((round(pad + cx * k, 1),
+                                 round(pad + cy * k, 1),
+                                 round(r_plate, 1), round(ang, 2)))
+    rx, ry = pad + ref_x * k, pad + ref_y * k
+    if tilt:
+        layer = layer.rotate(tilt, resample=Image.BILINEAR,
+                             center=(rx, ry))
+    return layer, rx, ry, k, sprite_name, wheel_angles
+
+
+def _resolve_vehicle(idx, block, basis):
+    """Validate a vehicle-track block and return its render plan —
+    or BlockFail. A continuation block (split 2/2) rides its basis
+    block's tracks (the VEHICLE_INHERIT convention), sampled at
+    basis offset."""
+    src_idx = idx
+    if not block.get("vehicle_track") and basis is not None:
+        src_idx = basis
+    src_block = BLOCKS[src_idx]
+    tracks = src_block.get("vehicle_track") or []
+    # camera (gap blocks author theirs in camera_intent — the
+    # sequencer's convention for unshot blocks)
+    move = (block.get("camera") or {}).get("move")
+    camera_note = None
+    if move is None and block.get("camera_intent"):
+        move = block["camera_intent"][0]
+        camera_note = "camera_intent honored (gap block)"
+    if move is None:
+        move, camera_note = "hold", "no camera authored — hold"
+    if move not in CAMERA_CLOSED:
+        raise BlockFail(
+            f"camera move {move!r} is outside the renderer's closed "
+            f"set {sorted(CAMERA_CLOSED)}")
+    # plate
+    plate_name = BLOCK_PLATES.get(idx)
+    if plate_name is None and block.get("still"):
+        st = Path(block["still"])
+        if st.parent == BG_DIR and st.exists():
+            plate_name = st.name
+    if plate_name is None:
+        raise BlockFail(
+            "no empty plate is mapped for this block's location "
+            "(studio/backgrounds) — a character still is not a plate")
+    plate_path = BG_DIR / plate_name
+    if not plate_path.exists():
+        raise BlockFail(f"plate file missing: {plate_name}")
+    # tracks: performable (blazer/coronet) vs not on file
+    performed, skipped = [], []
+    for tr in tracks:
+        name = _vehicle_kind(tr)
+        if name is None:
+            skipped.append(tr.get("vehicle") or "(unnamed)")
+        else:
+            performed.append({"name": name, "track": tr})
+    if not performed:
+        names = ", ".join(repr(s) for s in skipped) or "(none)"
+        raise BlockFail(
+            f"unperformable vehicle — its vehicle(s) {names} have "
+            f"no layers or wheel art on file (studio/props/"
+            f"vehicle-layers) and cannot be performed; no still "
+            f"substitute taken")
+    # C8 gate: every sprite these tracks can reach must carry
+    # measured wheel geometry, or the wheels cannot turn honestly.
+    for rec_ in performed:
+        veh = rec_["name"]
+        states = {k.get("state", "cruise")
+                  for k in rec_["track"].get("keys") or []}
+        states.add("cruise")
+        for st_name in states:
+            sprite = VEH_STATE_SPRITE.get((veh, st_name),
+                                          VEH_CRUISE[veh])
+            g = VEH_GEOM_DATA.get(sprite)
+            if not g or not g.get("wheels"):
+                raise BlockFail(
+                    f"vehicle sprite {sprite!r} (vehicle {veh!r}, "
+                    f"state {st_name!r}) has no measured wheel "
+                    f"geometry in vec_chain_data — its wheels "
+                    f"cannot be turned at ground speed (Master C8) "
+                    f"and the block is not performed without them")
+            if not (VEH_DIR / (sprite + ".png")).exists():
+                raise BlockFail(
+                    f"vehicle sprite file missing: {sprite}.png")
+        if not (VEH_DIR / (VEH_WHEEL[veh] + ".png")).exists():
+            raise BlockFail(
+                f"wheel sprite file missing: {VEH_WHEEL[veh]}.png")
+    return {"block": block, "plate": plate_path, "move": move,
+            "camera_note": camera_note, "characters": {},
+            "speaker_rig": None, "windows": None,
+            "characterless": False, "kind": "vehicle",
+            "src_idx": src_idx, "vehicles": performed,
+            "skipped_tracks": skipped}
+
+
+def render_vehicle_block(idx, plan, out_mp4=None, frames_at=None,
+                         frames_dir=None):
+    """Perform a POSED3 vehicle-track block on its empty plate,
+    camera-guarded on the vehicles' own per-frame bounds. Travel
+    is performed LEFT-TO-RIGHT exactly as authored (Master C3);
+    occupants ride in-cab and are not composited standing (the
+    blocks' own convention)."""
+    block = plan["block"]
+    src_idx = plan["src_idx"]
+    src_block = BLOCKS[src_idx]
+    dur = block["duration"]
+    frames = round(dur * FPS)
+    src_frames = round(src_block["duration"] * FPS)
+    base = 0 if idx == src_idx else src_frames
+    plate = cover_plate(plan["plate"])
+    sampled = {}
+    for rec_ in plan["vehicles"]:
+        sampled[rec_["name"]] = {
+            "track": rec_["track"],
+            "samples": _veh_track_samples(
+                rec_["track"], src_frames + frames + 1)}
+    anchor = "blazer" if "blazer" in sampled else next(iter(sampled))
+    # initial formation offsets (plate px): a vehicle authored
+    # 'behind' starts nose-to-tail behind the anchor; 'alongside'
+    # starts part-overlapped in the near lane (the sequencer's
+    # formation convention).
+    off0 = {}
+    for name, rec_ in sampled.items():
+        if name == anchor:
+            off0[name] = 0.0
+            continue
+        entry = (rec_["track"].get("line", {}).get("entry") or "")
+        w_a = VEH_TARGET_W[anchor] * PW
+        w_i = VEH_TARGET_W[name] * PW
+        if "alongside" in entry:
+            off0[name] = -0.30 * w_i
+        elif "behind" in entry:
+            off0[name] = -(w_a + w_i) / 2 * 1.02
+        else:
+            off0[name] = 0.0
+    tap_times = []
+    for rec_ in sampled.values():
+        for ev in rec_["track"].get("events") or []:
+            if "tap" in (ev.get("what") or ""):
+                tap_times.append(ev["t"])
+    if idx != src_idx:
+        drift0, drift1 = 0.56, 0.60
+    else:
+        drift0, drift1 = 0.40, 0.56
+    ground = VEH_GROUND.get(idx, 0.92)
+
+    def frame_vehicles(on):
+        """[(name, layer, ox, oy, bbox, state, sprite, wheel_angles)]
+        for frame on, far lane (anchor) first."""
+        sf = base + on
+        prog = on / max(frames - 1, 1)
+        drift = PW * (drift0 + (drift1 - drift0) * prog)
+        S_anchor = sampled[anchor]["samples"][sf][1]
+        out = []
+        order = [anchor] + [n for n in sampled if n != anchor]
+        for name in order:
+            v, S, state = sampled[name]["samples"][sf]
+            layer, rx, ry, k, sprite_name, wangs = _veh_layer(
+                name, state, S)
+            x = drift + (S - S_anchor) + off0[name]
+            gy = ground * PH + (0.0 if name == anchor else 0.02 * PH)
+            if name == "blazer":
+                tt_track = sf / FPS
+                for tt in tap_times:
+                    if tt <= tt_track <= tt + 0.55:
+                        gy -= 3.0 * math.sin(
+                            (tt_track - tt) / 0.55 * math.pi)
+            ox, oy = x - rx, gy - ry
+            out.append((name, layer, ox, oy,
+                        (ox, oy, ox + layer.width, oy + layer.height),
+                        state, sprite_name, wangs))
+        return out
+
+    # ---- camera guard: the house guard_track, as the sequencer
+    # runs it. Vehicles TRAVERSE the frame (Master C7) — a pursuer
+    # mid-entry is legitimately part-out in the opening frames, so
+    # the strict character guard (full containment or fail) does
+    # not apply here: guard_track grows/shifts the window to hold
+    # the formation and names any frame it cannot fully contain
+    # as unframable in the log — best effort shown, never hidden.
+    subjects = []
+    for on in range(frames):
+        subjects.append([fv[4] for fv in frame_vehicles(on)])
+    windows, glog = cg.guard_track(
+        subjects, cg.scripted_windows(plan["move"], frames))
+    # ---- render loop
+    proc = None
+    if out_mp4:
+        proc = subprocess.Popen(
+            ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo",
+             "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+             "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+             str(out_mp4)], stdin=subprocess.PIPE)
+    saved = {}
+    last_wangs = {}
+    for on in range(frames):
+        t = on / FPS
+        frame = plate.copy()
+        for (name, layer, ox, oy, _bb, _st, _sp,
+             wangs) in frame_vehicles(on):
+            frame.paste(layer, (round(ox), round(oy)), layer)
+            last_wangs[name] = wangs
+        win = windows[on]
+        out = frame.crop(tuple(round(v) for v in win)).resize(
+            (W, H), Image.BILINEAR)
+        draw_caption(ImageDraw.Draw(out), block)
+        if frames_at and frames_dir:
+            for want in frames_at:
+                if abs(t - want) < 0.5 / FPS:
+                    p = Path(frames_dir) / \
+                        f"block-{idx:04d}-t{want:.2f}.png"
+                    out.save(p)
+                    saved[want] = str(p)
+        if proc:
+            proc.stdin.write(out.tobytes())
+    if proc:
+        proc.stdin.close()
+        proc.wait()
+    vehicles_log = {}
+    for name, rec_ in sampled.items():
+        smp = rec_["samples"]
+        states = sorted({s[2] for s in smp[base:base + frames]})
+        sprites = sorted({VEH_STATE_SPRITE.get((name, s),
+                                               VEH_CRUISE[name])
+                          for s in states})
+        vehicles_log[name] = {
+            "states": states, "sprites": sprites,
+            "v_entry": smp[base][0],
+            "v_exit": smp[base + frames - 1][0],
+            "distance_plate_px": round(
+                smp[base + frames - 1][1] - smp[base][1], 1),
+            "wheel_angles_final_frame": last_wangs.get(name),
+            "occupants": (rec_["track"].get("occupants") or
+                          "in-cab (not composited)")}
+    log = {"block": idx, "beat": block.get("beat"),
+           "path": "vehicle performance (batch-14 layers + wheel "
+                   "layer, Master C8)",
+           "plate": plan["plate"].name, "camera": plan["move"],
+           "camera_note": plan["camera_note"],
+           "characters": {}, "speaker_rig": None,
+           "flap_windows_relative": None,
+           "mouth_frame_counts": {"open": 0, "half": 0, "closed": 0},
+           "direction": ("performed left-to-right exactly as "
+                         "authored in POSED3 (Master C3), on the "
+                         "batch-14 right-facing layers; no sprite "
+                         "flipped"),
+           "source_block": src_idx,
+           "skipped_tracks": plan["skipped_tracks"],
+           "vehicles": vehicles_log,
+           "guard": glog,
+           "frames": frames, "duration": block["duration"],
+           "frames_saved": saved}
+    return log
 
 
 # ---------------------------------------------------------- block resolve
@@ -542,10 +1175,7 @@ def resolve_block(idx):
     basis = basis_block(idx)
     if block.get("vehicle_track") or (
             basis is not None and BLOCKS[basis].get("vehicle_track")):
-        raise BlockFail(
-            "vehicle-track block — performed by the vehicle "
-            "sequencer, not the vector puppet chain (no still "
-            "substitute taken)")
+        return _resolve_vehicle(idx, block, basis)
     entries, _te = track_entries(idx)
     for e in entries:
         if not e.get("rig"):
@@ -605,19 +1235,25 @@ def resolve_block(idx):
                 "vehicle-track block — performed by the vehicle "
                 "sequencer, not the vector puppet chain (no still "
                 "substitute taken)")
+        if idx in PROP_TRACKS:
+            return _resolve_prop(idx, block, plate_path, move,
+                                 camera_note)
         if "insert" in fb or "prop plate" in fb \
                 or "plate/prop" in fb:
             raise BlockFail(
-                "insert block — its content is a prop/picture "
-                "insert, not the empty location plate; no prop "
-                "path exists in the vector chain yet")
+                "insert block — no prop track is authored for it "
+                "and its subject has no palette-locked vector on "
+                "file (studio/props/vectored): "
+                f"{_insert_subject(block)} — not performed, and "
+                f"the empty plate alone would silently drop the "
+                f"subject of the shot")
         if "establishing plate" in fb or "— plate:" in fb \
                 or ("voice-only" in fb and "plate" in fb) \
                 or "over the hut wide plate" in fb:
             return {"block": block, "plate": plate_path, "move": move,
                     "camera_note": camera_note, "characters": {},
                     "speaker_rig": None, "windows": None,
-                    "characterless": True}
+                    "characterless": True, "kind": "plate-only"}
         raise BlockFail(
             "no pose track and the script does not establish the "
             "block as characterless plate content — not assumed")
@@ -664,7 +1300,8 @@ def resolve_block(idx):
     return {"block": block, "plate": plate_path, "move": move,
             "camera_note": camera_note, "characters": chars,
             "speaker_rig": sp_rig if sp_rig in chars else None,
-            "windows": windows, "characterless": False}
+            "windows": windows, "characterless": False,
+            "kind": "perform"}
 
 
 # ---------------------------------------------------------------- camera
@@ -808,6 +1445,10 @@ def _frame_puppets(plan, t, te):
 
 def render_block(idx, out_mp4=None, frames_at=None, frames_dir=None):
     plan = resolve_block(idx)
+    if plan.get("kind") == "vehicle":
+        return render_vehicle_block(idx, plan, out_mp4=out_mp4,
+                                    frames_at=frames_at,
+                                    frames_dir=frames_dir)
     block = plan["block"]
     _entries, te = track_entries(idx)
     frames = round(block["duration"] * FPS)
@@ -818,14 +1459,18 @@ def render_block(idx, out_mp4=None, frames_at=None, frames_dir=None):
         t = on / FPS
         win = camera_window(plan["move"], on, frames)
         union = None
+        boxes = []
         if plan["characters"]:
             fps_ = _frame_puppets(plan, t, te)
             boxes = [v[3] for v in fps_.values() if v[3]]
-            if boxes:
-                union = (min(b[0] for b in boxes),
-                         min(b[1] for b in boxes),
-                         max(b[2] for b in boxes),
-                         max(b[3] for b in boxes))
+        fp_ = _frame_prop(plan, t)
+        if fp_ and fp_[3]:
+            boxes.append(fp_[3])
+        if boxes:
+            union = (min(b[0] for b in boxes),
+                     min(b[1] for b in boxes),
+                     max(b[2] for b in boxes),
+                     max(b[3] for b in boxes))
         gwin, adj = guard_window(win, union)
         if adj:
             guard_adj += 1
@@ -845,6 +1490,9 @@ def render_block(idx, out_mp4=None, frames_at=None, frames_dir=None):
     for on in range(frames):
         t = on / FPS
         frame = plate.copy()
+        fp_ = _frame_prop(plan, t)
+        if fp_:
+            frame.paste(fp_[0], (round(fp_[1]), round(fp_[2])), fp_[0])
         fps_ = _frame_puppets(plan, t, te)
         for rig_name, (resized, px, py, _bb, state) in fps_.items():
             frame.paste(resized, (round(px), round(py)), resized)
@@ -867,8 +1515,14 @@ def render_block(idx, out_mp4=None, frames_at=None, frames_dir=None):
         proc.stdin.close()
         proc.wait()
     log = {"block": idx, "beat": block.get("beat"),
-           "path": "plate-only (characterless content)"
-                   if plan["characterless"] else "vector performance",
+           "path": {"plate-only": "plate-only (characterless content)",
+                    "prop": "prop performance (palette-locked vector "
+                            "prop over empty plate)"}.get(
+                        plan.get("kind"), "vector performance"),
+           "prop": ({"prop": plan["prop_track"]["prop"],
+                     "note": plan["prop_track"]["note"],
+                     "keys": plan["prop_track"]["keys"]}
+                    if plan.get("prop_track") else None),
            "plate": plan["plate"].name, "camera": plan["move"],
            "camera_note": plan["camera_note"],
            "characters": {
@@ -890,17 +1544,25 @@ def render_block(idx, out_mp4=None, frames_at=None, frames_dir=None):
 
 def verify_all():
     rows, counts = [], {"perform": 0, "plate-only": 0, "vehicle": 0,
-                        "fail": 0}
+                        "prop": 0, "fail": 0}
     for idx in range(len(BLOCKS)):
         try:
             plan = resolve_block(idx)
-            kind = "plate-only" if plan["characterless"] else "perform"
+            kind = plan.get("kind") or (
+                "plate-only" if plan["characterless"] else "perform")
             counts[kind] += 1
-            rows.append({"block": idx, "beat": BLOCKS[idx].get("beat"),
-                         "result": kind.upper(),
-                         "characters": sorted(plan["characters"]),
-                         "plate": plan["plate"].name,
-                         "camera": plan["move"]})
+            row = {"block": idx, "beat": BLOCKS[idx].get("beat"),
+                   "result": kind.upper(),
+                   "characters": sorted(plan["characters"]),
+                   "plate": plan["plate"].name,
+                   "camera": plan["move"]}
+            if kind == "vehicle":
+                row["vehicles"] = sorted(
+                    v["name"] for v in plan["vehicles"])
+                row["skipped_tracks"] = plan["skipped_tracks"]
+            if kind == "prop":
+                row["prop"] = plan["prop_track"]["prop"]
+            rows.append(row)
         except BlockFail as e:
             reason = str(e)
             kind = "vehicle" if reason.startswith("vehicle-track") \
