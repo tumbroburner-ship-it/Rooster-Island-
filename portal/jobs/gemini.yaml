@@ -1,1 +1,19 @@
-{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"GEMINI-SEED-01","packet":"animator-program/studio/backgrounds/gemini-packet/GEMINI-PROMPTS.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Seed example — next farmed generation batch goes here (backgrounds / sheets / mockups)","verdict":null}]}
+{
+  "jobs": [
+    {
+      "audit": null,
+      "credit_cost": 0,
+      "depends_on": [],
+      "drop_reason": null,
+      "id": "GEMINI-SEED-01",
+      "packet": "animator-program/studio/backgrounds/gemini-packet/GEMINI-PROMPTS.md",
+      "pool": null,
+      "redo": false,
+      "report": "",
+      "starts": 1,
+      "status": "START",
+      "title": "Seed example — next farmed generation batch goes here (backgrounds / sheets / mockups)",
+      "verdict": null
+    }
+  ]
+}

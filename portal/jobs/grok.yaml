@@ -1,1 +1,19 @@
-{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"GROK-SEED-01","packet":"GROK-PROMPTS-QUEUE.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Seed example — next Grok tie-in clip packet goes here (Ryan relays tie-in work himself)","verdict":null}]}
+{
+  "jobs": [
+    {
+      "audit": null,
+      "credit_cost": 0,
+      "depends_on": [],
+      "drop_reason": null,
+      "id": "GROK-SEED-01",
+      "packet": "GROK-PROMPTS-QUEUE.md",
+      "pool": null,
+      "redo": false,
+      "report": "",
+      "starts": 1,
+      "status": "START",
+      "title": "Seed example — next Grok tie-in clip packet goes here (Ryan relays tie-in work himself)",
+      "verdict": null
+    }
+  ]
+}

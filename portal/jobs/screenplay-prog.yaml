@@ -1,1 +1,19 @@
-{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"SCREENPLAY-CHECKS-01","packet":"screenplay-program/SCREENPLAY-PROGRAM-DESIGN.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Run the screenplay program's standing protocol checks (format, skeleton, Bible canon checks)","verdict":null}]}
+{
+  "jobs": [
+    {
+      "audit": null,
+      "credit_cost": 0,
+      "depends_on": [],
+      "drop_reason": null,
+      "id": "SCREENPLAY-CHECKS-01",
+      "packet": "screenplay-program/SCREENPLAY-PROGRAM-DESIGN.md",
+      "pool": null,
+      "redo": false,
+      "report": "",
+      "starts": 1,
+      "status": "START",
+      "title": "Run the screenplay program's standing protocol checks (format, skeleton, Bible canon checks)",
+      "verdict": null
+    }
+  ]
+}

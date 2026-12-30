@@ -10,21 +10,18 @@ EMPTY-PLATE rule; no stills past the sync draft; text is
 Luckiest Guy overlay only.
 
 ## FLOW
-- START now: none
-- Allotment pool-a: 50 remaining of 50 today
-- Allotment pool-b: 50 remaining of 50 today
-- Allotment pool-c: 50 remaining of 50 today
-- Queued: FLOW-TT-01 — TikTok short — Teaser 1 'The Station Checks In' vertical cut (seed title, Ryan can rename)
-- Queued: FLOW-TT-02 — TikTok short — Mean Roosters game clip short (seed title, Ryan can rename)
-- Queued: FLOW-TT-03 — TikTok short — Showstopper Medley clip short (seed title, Ryan can rename)
+- ▶ START: FLOW-TT-01 — TikTok short — Teaser 1 'The Station Checks In' vertical cut (seed title, Ryan can rename) — packet: portal/packets/FLOW-TT-01.md
+- ▶ START: FLOW-TT-02 — TikTok short — Mean Roosters game clip short (seed title, Ryan can rename) — packet: portal/packets/FLOW-TT-02.md
+- ▶ START: FLOW-TT-03 — TikTok short — Showstopper Medley clip short (seed title, Ryan can rename) — packet: portal/packets/FLOW-TT-03.md
+- Allotment pool-a: 0 remaining of 50 today
+- Allotment pool-b: 0 remaining of 50 today
+- Allotment pool-c: 0 remaining of 50 today
 
 ## GROK
-- START now: none
-- Queued: GROK-SEED-01 — Seed example — next Grok tie-in clip packet goes here (Ryan relays tie-in work himself)
+- ▶ START: GROK-SEED-01 — Seed example — next Grok tie-in clip packet goes here (Ryan relays tie-in work himself) — packet: GROK-PROMPTS-QUEUE.md
 
 ## GEMINI
-- START now: none
-- Queued: GEMINI-SEED-01 — Seed example — next farmed generation batch goes here (backgrounds / sheets / mockups)
+- ▶ START: GEMINI-SEED-01 — Seed example — next farmed generation batch goes here (backgrounds / sheets / mockups) — packet: animator-program/studio/backgrounds/gemini-packet/GEMINI-PROMPTS.md
 
 ## POST-MAKER
 - START now: none
@@ -33,24 +30,19 @@ Luckiest Guy overlay only.
 - Waiting: PM-TT-03 — depends on FLOW-TT-03
 
 ## ANIMATOR
-- START now: none
-- Queued: ANIMATOR-CHECKS-01 — Run the animator program's standing protocol checks (Animation Master + Production System)
+- ▶ START: ANIMATOR-CHECKS-01 — Run the animator program's standing protocol checks (Animation Master + Production System) — packet: animator-program/ANIMATION-MASTER.md
 
 ## STILL-MAKER
-- START now: none
-- Queued: STILL-MAKER-CHECKS-01 — Run the still maker's standing protocol checks (Style Anchor Rule as software, per its design doc)
+- ▶ START: STILL-MAKER-CHECKS-01 — Run the still maker's standing protocol checks (Style Anchor Rule as software, per its design doc) — packet: still-maker/STILL-MAKER-DESIGN.md
 
 ## VOICE-CLONER
-- START now: none
-- Queued: VOICE-CLONER-CHECKS-01 — Run the voice cloner's standing protocol checks (Cloner Protocol v1)
+- ▶ START: VOICE-CLONER-CHECKS-01 — Run the voice cloner's standing protocol checks (Cloner Protocol v1) — packet: voice-cloner/CLONER-PROTOCOL.md
 
 ## MUSIC-REGEN
-- START now: none
-- Queued: MUSIC-REGEN-CHECKS-01 — Run the music regeneration program's standing protocol checks (per its survey/engine docs)
+- ▶ START: MUSIC-REGEN-CHECKS-01 — Run the music regeneration program's standing protocol checks (per its survey/engine docs) — packet: music-regen/MUSIC-REGEN-SURVEY.md
 
 ## SCREENPLAY-PROG
-- START now: none
-- Queued: SCREENPLAY-CHECKS-01 — Run the screenplay program's standing protocol checks (format, skeleton, Bible canon checks)
+- ▶ START: SCREENPLAY-CHECKS-01 — Run the screenplay program's standing protocol checks (format, skeleton, Bible canon checks) — packet: screenplay-program/SCREENPLAY-PROGRAM-DESIGN.md
 
 ## DUMP-AUDIT
 - Stationed at the dump. Audits every DONE load: writes the audit verdict (PASS / DROP + drop_reason) in the producing lane's jobs file, moves dropped files to that lane's quarantine/, and logs each drop in DROPS.md. No queue of its own.

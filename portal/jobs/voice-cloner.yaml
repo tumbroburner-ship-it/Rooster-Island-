@@ -1,1 +1,19 @@
-{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"VOICE-CLONER-CHECKS-01","packet":"voice-cloner/CLONER-PROTOCOL.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Run the voice cloner's standing protocol checks (Cloner Protocol v1)","verdict":null}]}
+{
+  "jobs": [
+    {
+      "audit": null,
+      "credit_cost": 0,
+      "depends_on": [],
+      "drop_reason": null,
+      "id": "VOICE-CLONER-CHECKS-01",
+      "packet": "voice-cloner/CLONER-PROTOCOL.md",
+      "pool": null,
+      "redo": false,
+      "report": "",
+      "starts": 1,
+      "status": "START",
+      "title": "Run the voice cloner's standing protocol checks (Cloner Protocol v1)",
+      "verdict": null
+    }
+  ]
+}

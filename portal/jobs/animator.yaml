@@ -1,1 +1,19 @@
-{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"ANIMATOR-CHECKS-01","packet":"animator-program/ANIMATION-MASTER.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Run the animator program's standing protocol checks (Animation Master + Production System)","verdict":null}]}
+{
+  "jobs": [
+    {
+      "audit": null,
+      "credit_cost": 0,
+      "depends_on": [],
+      "drop_reason": null,
+      "id": "ANIMATOR-CHECKS-01",
+      "packet": "animator-program/ANIMATION-MASTER.md",
+      "pool": null,
+      "redo": false,
+      "report": "",
+      "starts": 1,
+      "status": "START",
+      "title": "Run the animator program's standing protocol checks (Animation Master + Production System)",
+      "verdict": null
+    }
+  ]
+}

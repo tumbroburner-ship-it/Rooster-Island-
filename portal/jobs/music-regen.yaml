@@ -1,1 +1,19 @@
-{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"MUSIC-REGEN-CHECKS-01","packet":"music-regen/MUSIC-REGEN-SURVEY.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Run the music regeneration program's standing protocol checks (per its survey/engine docs)","verdict":null}]}
+{
+  "jobs": [
+    {
+      "audit": null,
+      "credit_cost": 0,
+      "depends_on": [],
+      "drop_reason": null,
+      "id": "MUSIC-REGEN-CHECKS-01",
+      "packet": "music-regen/MUSIC-REGEN-SURVEY.md",
+      "pool": null,
+      "redo": false,
+      "report": "",
+      "starts": 1,
+      "status": "START",
+      "title": "Run the music regeneration program's standing protocol checks (per its survey/engine docs)",
+      "verdict": null
+    }
+  ]
+}
