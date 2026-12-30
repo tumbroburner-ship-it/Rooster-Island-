@@ -81,6 +81,21 @@ Camera vocabulary (renderer-executable, unchanged from the animatic):
 does not choose cameras in v1** — beats carry camera intent from the
 stills board / director, exactly as the fullset builder's beats did.
 
+**CAMERA FRAMING RULE (Ryan, 2026-12-30): the camera serves the subjects.**
+Every character a block tracks stays FULLY inside the frame — head,
+feet, and held props — with headroom, for the block's entire duration.
+A scripted move is intent, not law: before a camera block renders, the
+renderer evaluates the subjects' real bounds per frame against the
+camera window (the camera-guard step). Where the scripted window would
+crop or lose a subject, the WINDOW adjusts — clamped or eased, zoom
+deepened only as much as needed — never the puppet, never the timing,
+and every adjustment is logged per block. A push_in targets the
+subject's bounds, not a fixed point in the plate. A block whose subjects
+cannot all be held at the scripted zoom renders at the adjusted zoom
+and is reported as camera-adjusted, not silently cropped. Cropping a
+head, a held prop, or a speaking character is a defect of the same class
+as a missing eyepatch: it fails the block.
+
 ## Timing model
 
 Carried from the v2 fullset rule, unchanged (this is what the regression
