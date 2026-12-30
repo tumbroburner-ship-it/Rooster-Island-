@@ -1,0 +1,287 @@
+{
+  "character": "jackson",
+  "studio_rig": "jackson",
+  "rig_file": "studio/rigs/jackson/jackson.rig.v2.json",
+  "palette_colors": 18,
+  "parts": {
+    "tail": {
+      "source": "studio/rigs/jackson/parts/tail.png",
+      "paths": 105,
+      "unique_fills": 10,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#5D6D3C",
+        "#728153",
+        "#745A41",
+        "#C89E65",
+        "#CFAF7A",
+        "#DAC59C",
+        "#F0E9CB"
+      ],
+      "size_kb": 50.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.947,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 15.97,
+        "pct_pixels_off_gt16": 45.9
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/jackson/parts/torso.png",
+      "paths": 71,
+      "unique_fills": 9,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#5D6D3C",
+        "#728153",
+        "#745A41",
+        "#CFAF7A",
+        "#DAC59C",
+        "#F0E9CB"
+      ],
+      "size_kb": 42.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.967,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.42,
+        "pct_pixels_off_gt16": 46.59
+      }
+    },
+    "wrap": {
+      "source": "studio/rigs/jackson/parts/wrap.png",
+      "paths": 71,
+      "unique_fills": 10,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#728153",
+        "#745A41",
+        "#CFAF7A",
+        "#DAC59C",
+        "#F0E9CB",
+        "#F6F1DE",
+        "#FFFFFF"
+      ],
+      "size_kb": 27.7,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.873,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.83,
+        "pct_pixels_off_gt16": 11.86
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/jackson/parts/upperarm_R.png",
+      "paths": 18,
+      "unique_fills": 5,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#5D6D3C",
+        "#728153",
+        "#C89E65"
+      ],
+      "size_kb": 8.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.98,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.06,
+        "pct_pixels_off_gt16": 55.26
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/jackson/parts/forearm_R.png",
+      "paths": 22,
+      "unique_fills": 4,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#5D6D3C",
+        "#728153"
+      ],
+      "size_kb": 11.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.969,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.98,
+        "pct_pixels_off_gt16": 50.87
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/jackson/parts/hand_R.png",
+      "paths": 27,
+      "unique_fills": 4,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#5D6D3C",
+        "#728153"
+      ],
+      "size_kb": 9.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.986,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.04,
+        "pct_pixels_off_gt16": 63.6
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/jackson/parts/upperarm_L.png",
+      "paths": 26,
+      "unique_fills": 6,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#5D6D3C",
+        "#728153",
+        "#745A41"
+      ],
+      "size_kb": 9.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.38,
+        "pct_pixels_off_gt16": 31.69
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/jackson/parts/forearm_L.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#1E2315",
+        "#5D6D3C",
+        "#728153"
+      ],
+      "size_kb": 1.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.96,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.41,
+        "pct_pixels_off_gt16": 12.02
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/jackson/parts/hand_L.png",
+      "paths": 14,
+      "unique_fills": 6,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#5D6D3C",
+        "#728153",
+        "#745A41"
+      ],
+      "size_kb": 2.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.981,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.01,
+        "pct_pixels_off_gt16": 18.54
+      }
+    },
+    "head": {
+      "source": "studio/rigs/jackson/parts/head.png",
+      "paths": 115,
+      "unique_fills": 10,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#5D6D3C",
+        "#728153",
+        "#745A41",
+        "#7B9943",
+        "#C89E65",
+        "#CFAF7A",
+        "#DAC59C"
+      ],
+      "size_kb": 77.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.981,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.1,
+        "pct_pixels_off_gt16": 54.39
+      }
+    },
+    "mouth": {
+      "source": "studio/rigs/jackson/parts/mouth.png",
+      "paths": 20,
+      "unique_fills": 4,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#5D6D3C"
+      ],
+      "size_kb": 6.1,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.885,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.77,
+        "pct_pixels_off_gt16": 11.26
+      }
+    },
+    "eye_L": {
+      "source": "studio/rigs/jackson/parts/eye_L.png",
+      "paths": 31,
+      "unique_fills": 7,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#3D3A34",
+        "#CFAF7A",
+        "#DAC59C",
+        "#EAC280",
+        "#F0E9CB"
+      ],
+      "size_kb": 10.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.925,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 18.63,
+        "pct_pixels_off_gt16": 59.02
+      }
+    },
+    "eye_R": {
+      "source": "studio/rigs/jackson/parts/eye_R.png",
+      "paths": 7,
+      "unique_fills": 6,
+      "fills": [
+        "#1E2315",
+        "#2D3022",
+        "#745A41",
+        "#DAC59C",
+        "#EAC280",
+        "#F0E9CB"
+      ],
+      "size_kb": 1.5,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.907,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 19.33,
+        "pct_pixels_off_gt16": 54.35
+      }
+    }
+  }
+}
