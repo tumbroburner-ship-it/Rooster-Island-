@@ -1,0 +1,75 @@
+{
+  "character": "town",
+  "colors": [
+    "#f9f6ee",
+    "#2c2c2c",
+    "#0d0d0c",
+    "#1d1b18",
+    "#a36a62",
+    "#f8e296",
+    "#684d48",
+    "#a08782",
+    "#f3efe0",
+    "#d5ccaf",
+    "#cbc29f",
+    "#fddf82",
+    "#fff593",
+    "#443e25",
+    "#000000",
+    "#393937",
+    "#50504e",
+    "#ce7065",
+    "#b4574b"
+  ],
+  "source": [
+    "art/boards-gemini-batch7/town-turnaround-v1.webp (front view; norm by build_cat_norms.py)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "head",
+      "color": "#cbc29f",
+      "nearest_palette_dist": 21.4
+    },
+    {
+      "part": "eye_L",
+      "color": "#fddf82",
+      "nearest_palette_dist": 20.8
+    },
+    {
+      "part": "eye_L",
+      "color": "#fff593",
+      "nearest_palette_dist": 20.5
+    },
+    {
+      "part": "eye_L",
+      "color": "#443e25",
+      "nearest_palette_dist": 30.8
+    },
+    {
+      "part": "mouth",
+      "color": "#000000",
+      "nearest_palette_dist": 22.0
+    },
+    {
+      "part": "mouth",
+      "color": "#393937",
+      "nearest_palette_dist": 21.4
+    },
+    {
+      "part": "mouth",
+      "color": "#50504e",
+      "nearest_palette_dist": 24.9
+    },
+    {
+      "part": "mouth_half",
+      "color": "#ce7065",
+      "nearest_palette_dist": 43.5
+    },
+    {
+      "part": "mouth_half",
+      "color": "#b4574b",
+      "nearest_palette_dist": 34.3
+    }
+  ]
+}
