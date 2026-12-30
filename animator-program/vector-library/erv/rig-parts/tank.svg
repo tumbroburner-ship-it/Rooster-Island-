@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 1.1.0 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="238" height="40">
+<path d="M233,5l0,0Z" fill="#E5CEA2"/>
+<path d="M225,13l0,1l1,0l0-1l-1,0Z" fill="#EAC280"/>
+<path d="M223,15l0,1l1,0l0-1l-1,0Z" fill="#EAC280"/>
+<path d="M221,17l0,0Z" fill="#E5CEA2"/>
+<path d="M4,19c.34,.34,.67,.67,1,1c2.06-.44,2.06-.44,4-1c-1.7,0-3.35,0-5,0Z" fill="#EAC280"/>
+<path d="M219,19c-1,.33-2,.67-3,1c.33,.33,.67,.67,1,1c.67-.67,1.33-1.33,2-2Z" fill="#E5CEA2"/>
+<path d="M77,26c.34,.34,.67,.67,1,1c2.06-.44,2.06-.44,4-1c-1.7,0-3.35,0-5,0Z" fill="#E5CEA2"/>
+<path d="M48,23c0,0,0,0-1-1Z" fill="#EAC280"/>
+<path d="M57,24c0,0,0,0-3-1Z" fill="#E5CEA2"/>
+<path d="M113,32c0,0,0,0-3-1Z" fill="#E5CEA2"/>
+<path d="M206,23l0,1l1,0l0-1l-1,0Z" fill="#EAC280"/>
+<path d="M62,24l0,1l1,0l0-1l-1,0Z" fill="#EAC280"/>
+<path d="M69,25l0,1l1,0l0-1l-1,0Z" fill="#E5B761"/>
+<path d="M199,26l0,1l1,0l0-1l-1,0Z" fill="#EAC280"/>
+<path d="M117,32l0,1l1,0l0-1l-1,0Z" fill="#EAC280"/>
+<path d="M124,33c.34,.34,.67,.67,1,1c2.06-.44,2.06-.44,4-1c-1.7,0-3.35,0-5,0Z" fill="#EAC280"/>
+<path d="M152,35l0,1l1,0l0-1l-1,0Z" fill="#E5CEA2"/>
+</svg>
