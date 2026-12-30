@@ -16,11 +16,21 @@
     "#55504b",
     "#fae5a9",
     "#6d5f52",
-    "#faaa3b"
+    "#faaa3b",
+    "#c5816c"
   ],
   "source": [
     "zero-turnaround-v1.jpg",
     "zero-face-parts-clean-v1.jpg"
   ],
-  "note": "Palette correction 2026-12-30: three of Zero's own colors sampled from his card/parts were missing and the traces were mis-assigning them (eye yellow #fae5a9 -> cream/crest-orange, beak grey #6d5f52 -> shirt brown #6c392a, crest orange #faaa3b -> tan #e9a358). Added; face parts re-traced."
+  "note": "Palette correction 2026-12-30: three of Zero's own colors sampled from his card/parts were missing and the traces were mis-assigning them (eye yellow #fae5a9 -> cream/crest-orange, beak grey #6d5f52 -> shirt brown #6c392a, crest orange #faaa3b -> tan #e9a358). Added; face parts re-traced. Anchor pass 2026-12-30: torso tone #c5816c (the census's worst flag, dist2 2852) sampled from the torso part and added; torso re-traced.",
+  "anchors_added_2026-12-30": [
+    {
+      "part": "torso",
+      "color": "#c5816c",
+      "nearest_palette_dist": 53.4,
+      "nearest_anchor_before": "#e9a358",
+      "sampled_from": "modal color of the torso part itself (868 px of the tone family in the part, cut from Zero's card)"
+    }
+  ]
 }

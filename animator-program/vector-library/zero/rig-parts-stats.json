@@ -2,7 +2,7 @@
   "character": "zero",
   "studio_rig": "zero",
   "rig_file": "studio/rigs/zero/zero.rig.v2.json",
-  "palette_colors": 16,
+  "palette_colors": 17,
   "parts": {
     "tail": {
       "source": "studio/rigs/zero/parts/tail.png",
@@ -95,14 +95,13 @@
     "torso": {
       "source": "studio/rigs/zero/parts/torso.png",
       "paths": 38,
-      "unique_fills": 10,
+      "unique_fills": 9,
       "fills": [
         "#080504",
         "#1E1915",
         "#6C392A",
         "#7B5D50",
-        "#7C6E62",
-        "#D8703C",
+        "#C5816C",
         "#E9A358",
         "#E9C995",
         "#FBF3E0",
@@ -113,8 +112,8 @@
       "alpha_iou": 0.966,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 6.76,
-        "pct_pixels_off_gt16": 9.96
+        "mean_abs_diff": 6.45,
+        "pct_pixels_off_gt16": 8.87
       }
     },
     "upperarm_L": {
