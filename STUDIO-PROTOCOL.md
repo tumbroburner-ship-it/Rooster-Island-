@@ -86,6 +86,8 @@ The earlier animatic commands (`compile`, `render`, `run`) remain available.
 
 Each handoff is a DONE line plus the files in the production folder. The next agent reads those files, not a summary.
 
+For live-band music performances, follow `animator-program/LIVE-BAND-METHOD.md`.
+
 ## Rules
 
 - Creative substance is Ryan's: story, lyrics, canon, boards, and rulings. Work only from his approved material and direction. Never invent story, canon, or character designs. Drafted poses and generated motion are candidates until Ryan approves them.
