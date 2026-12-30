@@ -1,0 +1,39 @@
+name: Portal Tick
+
+# The Rooster Island task portal: every 15 minutes, recompute the
+# credit ledger, promote unlocked jobs to START, rewrite REMINDERS.md,
+# and commit whatever changed as the github-actions bot.
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portal-tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Run the portal tick
+        run: python3 portal/scripts/portal_tick.py
+
+      - name: Commit and push if the tick changed files
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "portal tick"
+            git push
+          else
+            echo "Tick changed nothing — no commit."
+          fi
