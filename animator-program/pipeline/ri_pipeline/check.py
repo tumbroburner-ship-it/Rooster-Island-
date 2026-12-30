@@ -55,6 +55,31 @@ def run_check() -> int:
         lines.append(_miss("PyYAML", "pip install -r pipeline/requirements.txt"))
         missing += 1
 
+    try:
+        import numpy  # noqa: F401
+        lines.append(_ok("numpy"))
+    except ImportError:
+        lines.append(_miss("numpy", "pip install -r pipeline/requirements.txt"))
+        missing += 1
+
+    try:
+        from PIL import Image  # noqa: F401
+        lines.append(_ok("Pillow"))
+    except ImportError:
+        lines.append(_miss("Pillow", "needed for camera moves and split-screen"))
+        missing += 1
+
+    try:
+        import librosa  # noqa: F401
+        lines.append(_ok("librosa", "beat grid"))
+    except ImportError:
+        lines.append(_note("librosa", "optional — manual --bpm still works"))
+
+    if shutil.which("rhubarb"):
+        lines.append(_ok("rhubarb", "lip-sync timing hook"))
+    else:
+        lines.append(_note("rhubarb", "optional lip-sync hook; not installed"))
+
     ffmpeg = shutil.which(os.environ.get("FFMPEG", "ffmpeg"))
     if ffmpeg:
         lines.append(_ok("ffmpeg", ffmpeg))
@@ -100,6 +125,12 @@ def run_check() -> int:
         (CAST_PATH, "studio/cast.yaml"),
         (LOCATIONS_PATH, "studio/locations.yaml"),
         (CAMERA_KIT, "godot-rigs/camera-kit.json"),
+        (STUDIO_DIR / "bible", "studio/bible"),
+        (STUDIO_DIR / "formations.yaml", "studio/formations.yaml"),
+        (STUDIO_DIR / "camera-moves.yaml", "studio/camera-moves.yaml"),
+        (STUDIO_DIR / "split-layouts.yaml", "studio/split-layouts.yaml"),
+        (STUDIO_DIR / "color-variants.yaml", "studio/color-variants.yaml"),
+        (STUDIO_DIR / "audit" / "gpu-layout.yaml", "studio/audit/gpu-layout.yaml"),
     ):
         if path.exists():
             lines.append(_ok(label))
@@ -108,10 +139,10 @@ def run_check() -> int:
             missing += 1
 
     manifests = sorted(RIGS_DIR.glob("*.rig.v2.json")) if RIGS_DIR.exists() else []
-    if len(manifests) == 30:
-        lines.append(_ok("rig manifests", "30"))
+    if len(manifests) == 34:
+        lines.append(_ok("rig manifests", "34"))
     elif manifests:
-        lines.append(_note("rig manifests", f"{len(manifests)} found (expected 30)"))
+        lines.append(_note("rig manifests", f"{len(manifests)} found (expected 34)"))
     else:
         lines.append(_miss("rig manifests", "copy <name>.rig.v2.json into studio/rigs/"))
         missing += 1
@@ -129,10 +160,10 @@ def run_check() -> int:
 
     poses = sorted(POSES_DIR.glob("*.yaml")) if POSES_DIR.exists() else []
     pose_rigs = {p.stem for p in poses if p.name != "README.md"}
-    if len(pose_rigs) >= 30:
+    if len(pose_rigs) >= 34:
         lines.append(_ok("pose libraries", f"{len(pose_rigs)}"))
     elif pose_rigs:
-        lines.append(_note("pose libraries", f"{len(pose_rigs)} of 30"))
+        lines.append(_note("pose libraries", f"{len(pose_rigs)} of 34"))
     else:
         lines.append(_miss("pose libraries", "run pipeline/tools/seed_library.py"))
         missing += 1

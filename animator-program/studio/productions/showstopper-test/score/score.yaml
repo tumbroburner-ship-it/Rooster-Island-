@@ -1,0 +1,34 @@
+# Score attached to this production.
+
+track: score/track.m4a
+duration: 0.0
+bpm: null
+bpm_varies: true
+beats_per_bar: 4
+grid_source: sections
+method_requested: sections
+sections:
+- id: S0
+  start: 0.0
+  end: 18.3
+  bpm: 68.0
+- id: S1
+  start: 18.3
+  end: 32.1
+  bpm: 69.0
+- id: S2
+  start: 32.1
+  end: 53.3
+  bpm: 68.0
+- id: S3
+  start: 53.3
+  end: 74.3
+  bpm: 68.0
+- id: S4
+  start: 74.3
+  end: 88.4
+  bpm: 68.0
+- id: S5
+  start: 88.4
+  end: 117.69
+  bpm: 67.0

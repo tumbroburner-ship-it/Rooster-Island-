@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="200" viewBox="0 0 40 200">
+  <g stroke="#1c120c" stroke-width="4" stroke-linejoin="round">
+    <path d="M15,190 L17,30 L23,30 L25,190 Z" fill="#d8b27a"/>
+    <ellipse cx="20" cy="22" rx="9" ry="13" fill="#e6c795"/>
+  </g>
+</svg>

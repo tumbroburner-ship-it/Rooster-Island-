@@ -73,9 +73,12 @@ func test_all_rigs_load() -> void:
 			check(rig.order.size() == rig.parts.size(), f + " order covers parts")
 			for pn in rig.parts:
 				check(rig.textures[pn].get_width() == int(rig.parts[pn].bbox.size.x), f + " tex width " + pn)
-	check(n == 30, "found 30 manifests, got %d" % n)
+	check(n == 34, "found 34 manifests, got %d" % n)
 	var r2 := Rig.load_rig(rigs_dir, "iau", false)
 	check(not r2.ok and "missing art" in r2.error, "missing art is an error without --placeholder")
+	for cname in ["yni-blue", "yni-green", "yni-red", "yni-yellow"]:
+		var real := Rig.load_rig(rigs_dir, cname, false)
+		check(real.ok, "real art loads for " + cname + ("" if real.ok else ": " + real.error))
 
 
 func test_rotation_sign() -> void:

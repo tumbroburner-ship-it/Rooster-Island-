@@ -1,0 +1,38 @@
+# Measured section windows. BPM is the slower pulse from the timing file.
+sections:
+  - id: S0
+    label: Overture
+    start: 0.0
+    end: 18.3
+    bpm: 68
+    first_beat: 0.0
+  - id: S1
+    label: A Love Note
+    start: 18.3
+    end: 32.1
+    bpm: 69
+    first_beat: 18.3
+  - id: S2
+    label: Haole Tourist
+    start: 32.1
+    end: 53.3
+    bpm: 68
+    first_beat: 32.1
+  - id: S3
+    label: What Is Time
+    start: 53.3
+    end: 74.3
+    bpm: 68
+    first_beat: 53.3
+  - id: S4
+    label: Shipwreck'd
+    start: 74.3
+    end: 88.4
+    bpm: 68
+    first_beat: 74.3
+  - id: S5
+    label: Finale
+    start: 88.4
+    end: 117.69
+    bpm: 67
+    first_beat: 88.4

@@ -1,0 +1,26 @@
+# SAMPLE cast for the pipeline demo. Not canon.
+characters:
+  Sample A:
+    display: Sample A
+    rig: yni
+    shared: true
+    aliases: [SAMPLE-A, SAMPLE A]
+    notes: SAMPLE performer, not canon.
+  Sample B:
+    display: Sample B
+    rig: yni
+    shared: true
+    aliases: [SAMPLE-B, SAMPLE B]
+    notes: SAMPLE performer, not canon.
+  Sample C:
+    display: Sample C
+    rig: yni
+    shared: true
+    aliases: [SAMPLE-C, SAMPLE C]
+    notes: SAMPLE performer, not canon.
+  Sample D:
+    display: Sample D
+    rig: yni
+    shared: true
+    aliases: [SAMPLE-D, SAMPLE D]
+    notes: SAMPLE performer, not canon.

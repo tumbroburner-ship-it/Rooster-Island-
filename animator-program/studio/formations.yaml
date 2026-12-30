@@ -1,0 +1,92 @@
+# Authored formations. The engine never invents a slot.
+# Placements are scale + offset on the named canvas, same convention as
+# godot-rigs/camera-kit.json. Four-or-more performer layouts live here
+# so the original three-slot kit stays unchanged.
+
+formations:
+  line-4:
+    label: Four performers in a line (SAMPLE layout, not a Showstopper blocking)
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.46, offset: [40, 430], mirror: false}
+      slot-2: {scale: 0.46, offset: [500, 430], mirror: false}
+      slot-3: {scale: 0.46, offset: [960, 430], mirror: false}
+      slot-4: {scale: 0.46, offset: [1420, 430], mirror: false}
+  line-5:
+    label: Five performers in a line
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.40, offset: [20, 460], mirror: false}
+      slot-2: {scale: 0.40, offset: [400, 460], mirror: false}
+      slot-3: {scale: 0.40, offset: [780, 460], mirror: false}
+      slot-4: {scale: 0.40, offset: [1160, 460], mirror: false}
+      slot-5: {scale: 0.40, offset: [1540, 460], mirror: false}
+  line-4-close:
+    label: Four performers, larger in frame (YNI sample framing)
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.78, offset: [10, 250], mirror: false}
+      slot-2: {scale: 0.78, offset: [490, 250], mirror: false}
+      slot-3: {scale: 0.78, offset: [970, 250], mirror: false}
+      slot-4: {scale: 0.78, offset: [1450, 250], mirror: false}
+  showband-4:
+    label: Four showband performers grounded at the Love Note mics
+    size: [1920, 1080]
+    slots:
+      # Spread across the stage between the drums and the keys, feet on the floor.
+      # Performers are drawn in front of the plate mics (foreground mic layer dropped).
+      slot-1: {scale: 0.66, offset: [262, 494], mirror: false}
+      slot-2: {scale: 0.66, offset: [562, 494], mirror: false}
+      slot-3: {scale: 0.66, offset: [862, 494], mirror: false}
+      slot-4: {scale: 0.66, offset: [1162, 494], mirror: false}
+  show-wide:
+    label: Four performers, large in a wide vintage stage frame
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 0.58, offset: [20, 250], mirror: false}
+      slot-2: {scale: 0.58, offset: [330, 250], mirror: false}
+      slot-3: {scale: 0.58, offset: [640, 250], mirror: false}
+      slot-4: {scale: 0.58, offset: [950, 250], mirror: false}
+  show-band:
+    label: Reggae band, Red by the drums and Green by the keys
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 0.56, offset: [0, 270], mirror: false}
+      slot-2: {scale: 0.62, offset: [300, 240], mirror: false}
+      slot-3: {scale: 0.62, offset: [620, 240], mirror: false}
+      slot-4: {scale: 0.56, offset: [900, 270], mirror: false}
+  show-medium:
+    label: Two performers, medium
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 0.92, offset: [80, 80], mirror: false}
+      slot-2: {scale: 0.92, offset: [620, 80], mirror: false}
+  show-close:
+    label: One performer, close-up
+    size: [1280, 720]
+    slots:
+      slot-1: {scale: 1.35, offset: [300, -40], mirror: false}
+  diamond-4:
+    label: Four performers, one forward
+    size: [1920, 1080]
+    slots:
+      front: {scale: 0.52, offset: [730, 500], mirror: false}
+      slot-2: {scale: 0.42, offset: [80, 400], mirror: false}
+      slot-3: {scale: 0.42, offset: [1380, 400], mirror: false}
+      back: {scale: 0.38, offset: [740, 340], mirror: false}
+  show-two:
+    label: Showstopper medium two-shot, two performers side by side
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.66, offset: [412, 494], mirror: false}
+      slot-2: {scale: 0.66, offset: [1012, 494], mirror: false}
+      slot-3: {scale: 0.66, offset: [412, 494], mirror: false}
+      slot-4: {scale: 0.66, offset: [1012, 494], mirror: false}
+  show-one:
+    label: Showstopper single, one performer centered
+    size: [1920, 1080]
+    slots:
+      slot-1: {scale: 0.66, offset: [722, 494], mirror: false}
+      slot-2: {scale: 0.66, offset: [722, 494], mirror: false}
+      slot-3: {scale: 0.66, offset: [722, 494], mirror: false}
+      slot-4: {scale: 0.66, offset: [722, 494], mirror: false}

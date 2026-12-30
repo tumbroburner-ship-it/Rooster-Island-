@@ -1,0 +1,130 @@
+scene: 1
+heading: INT. SAMPLE STAGE - DAY
+location: sample-stage
+source: screenplay.fountain
+shots:
+- id: '1.1'
+  framing: wide
+  duration: 6.8
+  location: sample-stage
+  characters:
+  - name: Sample A
+    rig: yni
+    placement: left
+    action: raise
+    color: sample-blue
+    prop: sample-mic
+    loop: true
+  - name: Sample B
+    rig: yni
+    placement: center
+    action: fold
+    color: sample-green
+    prop: sample-uke
+  - name: Sample C
+    rig: yni
+    placement: right
+    action: crouch
+    color: sample-red
+    prop: sample-bass
+  - name: Sample D
+    rig: yni
+    placement: center
+    action: raise
+    color: sample-gold
+    prop: sample-drum
+  dialogue:
+  - id: 1.1.d1
+    character: Sample A
+    parenthetical: null
+    line: Sample line one, not canon.
+    voice_only: false
+    audio: null
+  - id: 1.1.d2
+    character: Sample B
+    parenthetical: null
+    line: Sample line two, not canon.
+    voice_only: false
+    audio: null
+  formation: line-4
+  camera: push-in
+  section: sample-a
+  duration_beats: 8.0
+- id: '1.2'
+  framing: wide
+  duration: 4.4
+  location: sample-stage
+  characters:
+  - name: Sample A
+    rig: yni
+    placement: left
+    action: raise
+    color: sample-blue
+  - name: Sample B
+    rig: yni
+    placement: center
+    action: fold
+    color: sample-green
+  - name: Sample C
+    rig: yni
+    placement: right
+    action: crouch
+    color: sample-red
+  - name: Sample D
+    rig: yni
+    placement: center
+    action: raise
+    color: sample-gold
+  dialogue:
+  - id: 1.2.d1
+    character: Sample C
+    parenthetical: null
+    line: Sample line three, not canon.
+    voice_only: false
+    audio: null
+  layout: split-2x2
+  camera: hold
+  section: sample-b
+  duration_beats: 8.0
+- id: '1.3'
+  framing: wide
+  duration: 4.4
+  location: sample-stage
+  characters:
+  - name: Sample A
+    rig: yni
+    placement: left
+    action: raise
+    color: sample-blue
+  - name: Sample B
+    rig: yni
+    placement: center
+    action: raise
+    color: sample-green
+  - name: Sample C
+    rig: yni
+    placement: right
+    action: raise
+    color: sample-red
+  - name: Sample D
+    rig: yni
+    placement: center
+    action: raise
+    color: sample-gold
+  dialogue:
+  - id: 1.3.d1
+    character: Sample D
+    parenthetical: null
+    line: Sample line four, not canon.
+    voice_only: false
+    audio: null
+  formation: line-4
+  camera: pan-right
+  section: sample-b
+  duration_beats: 8.0
+  freeze:
+    at_beat: 7.0
+    hold_beats: 2.0
+  fade:
+    duration_beats: 2.0
+unresolved: []

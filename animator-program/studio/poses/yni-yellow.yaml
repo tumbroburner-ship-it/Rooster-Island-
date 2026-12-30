@@ -1,0 +1,331 @@
+# Action library for rig 'yni-yellow'. Starter poses from the YNI Guyz rig drop.
+# sing opens the mouth via layer_states.sing / head_sing.png.
+
+rig: yni-yellow
+source: studio/rigs/yni-starter-poses.json
+actions:
+  rest:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: held
+      pose:
+        upperarm_R: 24
+        forearm_R: 10
+        upperarm_L: -24
+        forearm_L: -10
+        torso: 0
+        head: 0
+        tail: 0
+        thigh_R: 0
+        shin_R: 0
+        thigh_L: 0
+        shin_L: 0
+      ease: hold
+  arms_wide:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: held
+      pose:
+        upperarm_R: -52
+        forearm_R: -14
+        upperarm_L: 52
+        forearm_L: 14
+        torso: 0
+        head: 4
+        tail: 14
+        thigh_R: 6
+        shin_R: -6
+        thigh_L: -6
+        shin_L: 6
+        __dy: -8
+      ease: hold
+  sway_left:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: held
+      pose:
+        torso: 7
+        head: -5
+        tail: -16
+        upperarm_R: 16
+        forearm_R: 26
+        upperarm_L: -10
+        forearm_L: -18
+        thigh_R: 12
+        shin_R: -14
+        thigh_L: 6
+        shin_L: -8
+        __dx: -14
+        __dy: 6
+      ease: hold
+  sway_right:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: held
+      pose:
+        torso: -7
+        head: 5
+        tail: 16
+        upperarm_R: 10
+        forearm_R: 18
+        upperarm_L: -16
+        forearm_L: -26
+        thigh_R: -6
+        shin_R: 8
+        thigh_L: -12
+        shin_L: 14
+        __dx: 14
+        __dy: 6
+      ease: hold
+  sing:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: sing
+      pose:
+        torso: -4
+        head: 7
+        tail: 10
+        upperarm_R: -14
+        forearm_R: -48
+        upperarm_L: -18
+        forearm_L: 24
+        thigh_R: 5
+        shin_R: -8
+        thigh_L: -5
+        shin_L: 8
+        __dy: -4
+      ease: hold
+      layers: sing
+  wave:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.4
+      name: held
+      pose:
+        torso: 4
+        head: -4
+        tail: -14
+        upperarm_R: 26
+        forearm_R: 10
+        upperarm_L: 56
+        forearm_L: 28
+        thigh_R: 4
+        shin_R: -4
+        thigh_L: -4
+        shin_L: 4
+      ease: hold
+
+  play_guitar:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: strum
+      pose:
+        upperarm_R: -28
+        forearm_R: -36
+        upperarm_L: 18
+        forearm_L: 22
+        torso: 3
+        head: 2
+      ease: smooth
+    - t: 0.88
+      name: strum-back
+      pose:
+        upperarm_R: -18
+        forearm_R: -20
+        upperarm_L: 12
+        forearm_L: 16
+        torso: 0
+      ease: smooth
+  play_ukulele:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: strum
+      pose:
+        upperarm_R: -22
+        forearm_R: -30
+        upperarm_L: 16
+        forearm_L: 18
+        head: 3
+      ease: smooth
+    - t: 0.88
+      name: strum-back
+      pose:
+        upperarm_R: -12
+        forearm_R: -16
+        upperarm_L: 10
+        forearm_L: 12
+      ease: smooth
+  play_bass:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: pluck
+      pose:
+        upperarm_R: -16
+        forearm_R: -40
+        upperarm_L: 24
+        forearm_L: 10
+        torso: -2
+      ease: smooth
+    - t: 0.88
+      name: pluck-back
+      pose:
+        upperarm_R: -10
+        forearm_R: -24
+        upperarm_L: 18
+        forearm_L: 6
+      ease: smooth
+  play_rhodes:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: keys
+      pose:
+        upperarm_R: -34
+        forearm_R: -48
+        upperarm_L: 34
+        forearm_L: 48
+        torso: 4
+        head: -2
+      ease: smooth
+    - t: 0.88
+      name: keys-back
+      pose:
+        upperarm_R: -26
+        forearm_R: -36
+        upperarm_L: 26
+        forearm_L: 36
+        torso: 2
+      ease: smooth
+  play_drums:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: hit
+      pose:
+        upperarm_R: -40
+        forearm_R: -20
+        upperarm_L: 36
+        forearm_L: 18
+        torso: 2
+      ease: smooth
+    - t: 0.88
+      name: hit-back
+      pose:
+        upperarm_R: -24
+        forearm_R: -8
+        upperarm_L: 20
+        forearm_L: 8
+      ease: smooth
+  play_tambourine:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: shake
+      pose:
+        upperarm_R: -48
+        forearm_R: -30
+        upperarm_L: 12
+        forearm_L: 8
+        head: 4
+      ease: smooth
+    - t: 0.88
+      name: shake-back
+      pose:
+        upperarm_R: -36
+        forearm_R: -16
+        upperarm_L: 8
+        forearm_L: 4
+      ease: smooth
+  play_trumpet:
+    keys:
+    - t: 0.0
+      pose: {}
+      ease: smooth
+    - t: 0.44
+      name: stab
+      pose:
+        upperarm_R: -56
+        forearm_R: -42
+        upperarm_L: 20
+        forearm_L: 16
+        head: -4
+      ease: smooth
+    - t: 0.88
+      name: stab-back
+      pose:
+        upperarm_R: -40
+        forearm_R: -28
+        upperarm_L: 14
+        forearm_L: 10
+      ease: smooth
+
+layer_states:
+  rest:
+    order:
+    - tail
+    - thigh_R
+    - thigh_L
+    - shin_R
+    - shin_L
+    - torso
+    - upperarm_R
+    - upperarm_L
+    - forearm_R
+    - forearm_L
+    - head
+  sing:
+    order:
+    - tail
+    - thigh_R
+    - thigh_L
+    - shin_R
+    - shin_L
+    - torso
+    - upperarm_R
+    - upperarm_L
+    - forearm_R
+    - forearm_L
+    - head
+    - head_sing
+    props:
+    - name: head_sing
+      after: head
+      parent: head
+      file: yni-yellow-parts-v2/head_sing.png
+      bbox_master:
+      - 257
+      - 100
+      - 462
+      - 306

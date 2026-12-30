@@ -1,0 +1,18 @@
+# Score attached to this production.
+
+track: score/track.wav
+duration: 12.0
+bpm: null
+bpm_varies: true
+beats_per_bar: 4
+grid_source: sections
+method_requested: sections
+sections:
+- id: sample-a
+  start: 0.0
+  end: 4.8
+  bpm: 100.0
+- id: sample-b
+  start: 4.8
+  end: 12.0
+  bpm: 120.0

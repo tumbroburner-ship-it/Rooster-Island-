@@ -1,0 +1,546 @@
+scene: 1
+heading: INT. LOVE NOTE STAGE
+location: love-note-stage
+source: screenplay.fountain
+shots:
+- id: '1.1'
+  framing: wide
+  duration: 3.9
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: rest
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: rest
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: rest
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: rest
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S0
+  loop: true
+- id: '1.2'
+  framing: wide
+  duration: 6.1
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sing
+  dialogue: []
+  formation: showband-4
+  camera: push-in-soft
+  section: S0
+  loop: true
+- id: '1.3'
+  framing: wide
+  duration: 4.4
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: arms_wide
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: arms_wide
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: arms_wide
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: arms_wide
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S0
+  loop: true
+- id: '1.4'
+  framing: wide
+  duration: 3.9
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: rest
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: rest
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: rest
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: rest
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S0
+  loop: true
+- id: '1.5'
+  framing: wide
+  duration: 4.7
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: play_ukulele
+    prop: show-ukulele
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: play_rhodes
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S1
+  loop: true
+- id: '1.6'
+  framing: wide
+  duration: 5.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-ukulele
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sing
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S1
+  loop: true
+  layout: split-2x2
+- id: '1.7'
+  framing: wide
+  duration: 4.1
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: play_ukulele
+    prop: show-ukulele
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: play_rhodes
+  dialogue: []
+  formation: showband-4
+  camera: push-in-soft
+  section: S1
+  loop: true
+- id: '1.8'
+  framing: wide
+  duration: 7.9
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: play_tambourine
+    prop: show-tambourine
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: play_bass
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: play_guitar
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: play_rhodes
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S2
+  loop: true
+- id: '1.9'
+  framing: wide
+  duration: 6.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sway_left
+    prop: show-tambourine
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sway_right
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S2
+  loop: true
+- id: '1.10'
+  framing: wide
+  duration: 7.3
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+    prop: show-tambourine
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sing
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S2
+  loop: true
+- id: '1.11'
+  framing: wide
+  duration: 7.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sing
+  dialogue: []
+  formation: showband-4
+  camera: push-in-soft
+  section: S3
+  loop: true
+- id: '1.12'
+  framing: wide
+  duration: 7.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: play_guitar
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: play_rhodes
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S3
+  loop: true
+- id: '1.13'
+  framing: wide
+  duration: 7.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sway_left
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sway_right
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S3
+  loop: true
+- id: '1.14'
+  framing: wide
+  duration: 6.5
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: play_drums
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: play_bass
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: play_guitar
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: play_rhodes
+  dialogue: []
+  formation: showband-4
+  camera: push-in-deep
+  section: S4
+  loop: true
+- id: '1.15'
+  framing: wide
+  duration: 4.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: arms_wide
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: arms_wide
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: arms_wide
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: arms_wide
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S4
+  loop: true
+- id: '1.16'
+  framing: wide
+  duration: 3.6
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: play_drums
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: play_bass
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: play_guitar
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: play_trumpet
+    prop: show-trumpet
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S4
+  loop: true
+  layout: split-2x2
+- id: '1.17'
+  framing: wide
+  duration: 6.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sing
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S5
+  loop: true
+- id: '1.18'
+  framing: wide
+  duration: 8.0
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: arms_wide
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: arms_wide
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: arms_wide
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: arms_wide
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S5
+  loop: true
+- id: '1.19'
+  framing: wide
+  duration: 15.29
+  location: love-note-stage
+  characters:
+  - name: RED
+    rig: yni-red
+    placement: slot-1
+    action: sing
+  - name: BLUE
+    rig: yni-blue
+    placement: slot-2
+    action: sing
+    prop: show-bass
+  - name: YELLOW
+    rig: yni-yellow
+    placement: slot-3
+    action: sing
+    prop: show-guitar
+  - name: GREEN
+    rig: yni-green
+    placement: slot-4
+    action: sing
+  dialogue: []
+  formation: showband-4
+  camera: hold
+  section: S5
+  loop: true
+  fade:
+    duration: 1.5
+unresolved: []

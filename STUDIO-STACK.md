@@ -7,7 +7,7 @@ Ryan's framing: *"We have a voice cloner, we just need the music regeneration pr
 | # | Tool | Job | Status | Lives at |
 |---|---|---|---|---|
 | 1 | **Voice Cloner** | Clone a consented voice from a short reference recording; speak script lines as wav files on their own track (Chatterbox, MIT) | ✅ **Prototype working** — smoke test passed 2026-12-27; Ryan's Medium Rare clone passed his ear; protocol of record in its folder | `voice-cloner/` |
-| 2 | **Animator Program** | Library + camera kit + vehicle keyframe sequencer + expert slicer: reads a one-line direction and produces the sequence in 3-second increments | 🔨 **Building** — slicer v0 POC rendered Ryan's jungle-chase sentence end-to-end; v1 (real beat grid, full library index, QC locks in code) dispatched 2026-12-28, first deliverable a proper chase | `animator-program/` |
+| 2 | **Animator Program** | Screenplay → beats → score → animate → voice punch-ins → assemble, plus the Godot rig animator | 🔨 **Pipeline machinery in place** — local stages work on a non-canon sample; Showstopper waits on the real track, bible, and approved art. Design: `animator-program/PIPELINE-DESIGN.md` | `animator-program/` |
 | 3 | **Music Regeneration** | Sing Ryan's lyrics, cover/restyle our own takes, hold the house sound in a LoRA trained on the show's masters — Suno's job, on our own rig | 📐 **Scoped** 2026-12-28 — engine of record **ACE-Step 1.5 (MIT)**; first project: house-style LoRA from the existing masters | `music-regen/` |
 | 4 | **Solid Still Maker** | The Style Anchor Rule as software: stills generated from literal approved art as model inputs, QC gate (approved/ vs. quarantine/) built in | 📐 **Scoped** 2026-12-28 — ComfyUI + SDXL/IP-Adapter design, FLUX.1 schnell quality path, character LoRAs as the endgame; runs on a rented/home GPU | `still-maker/` |
 
@@ -21,7 +21,7 @@ Ryan's framing: *"We have a voice cloner, we just need the music regeneration pr
 
 ## Studio protocol and tool research
 
-- **[STUDIO-PROTOCOL.md](STUDIO-PROTOCOL.md)** — how any agent works the studio: commands, folder map, pipeline handoffs, and rules. Job board: `animator-program/studio/BOARD.md`. Clone check: `animator-program/setup.sh`.
+- **[STUDIO-PROTOCOL.md](STUDIO-PROTOCOL.md)** — how any agent works the studio: commands, folder map, pipeline handoffs, and rules. Job board: `animator-program/studio/BOARD.md`. Clone check: `animator-program/setup.sh`. Full stage design: `animator-program/PIPELINE-DESIGN.md`.
 - **[animator-program/STUDIO-TOOL-RESEARCH.md](animator-program/STUDIO-TOOL-RESEARCH.md)** — open-source tools that fill remaining studio gaps. Research only; those tools are not installed.
 
 ## Shared rules across the stack

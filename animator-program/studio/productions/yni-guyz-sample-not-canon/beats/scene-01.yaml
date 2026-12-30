@@ -1,0 +1,40 @@
+# Beat sheet for scene 1: INT. SAMPLE STAGE - DAY
+# Edit this file. Re-running beats keeps your changes.
+# Shots, characters, placement, actions, dialogue, timing.
+
+scene: 1
+heading: INT. SAMPLE STAGE - DAY
+location: sample-stage
+source: screenplay.fountain
+shots:
+- id: '1.1'
+  framing: wide
+  duration: 3.0
+  location: sample-stage
+  characters:
+  - name: BLUE
+    rig: yni-blue
+    placement: left
+    action: sing
+  - name: GREEN
+    rig: yni-green
+    placement: center
+    action: sing
+  - name: RED
+    rig: yni-red
+    placement: right
+    action: sing
+  - name: YELLOW
+    rig: yni-yellow
+    placement: center
+    action: sing
+  dialogue:
+  - id: 1.1.d1
+    character: BLUE
+    parenthetical: null
+    line: Sample line, not canon.
+    voice_only: false
+    audio: null
+  formation: line-4-close
+  camera: hold
+unresolved: []

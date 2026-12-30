@@ -81,6 +81,10 @@ PY
 )"
 # Scale the solid background to the frame size. scale2ref is used because
 # some ffmpeg builds reject the rw/rh constants.
+if [ "${RI_FRAMES_ONLY:-}" = 1 ]; then
+  echo "wrote frames to $WORK"
+  exit 0
+fi
 "$FFMPEG" -y -loglevel error -f lavfi -i "color=c=0x${FLAT}:s=2x2" -framerate "$FPS" -i "$WORK/frame_%05d.png" \
   -filter_complex "[0:v][1:v]scale2ref[bg][fg];[bg][fg]overlay=shortest=1:format=auto,setsar=1,format=yuv420p" \
   -frames:v "$(ls "$WORK"/frame_*.png | wc -l)" -c:v libx264 -crf 18 -r "$FPS" -movflags +faststart "$OUT"

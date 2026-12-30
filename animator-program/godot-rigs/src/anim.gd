@@ -31,6 +31,7 @@ const Rig := preload("res://src/rig.gd")
 var rig
 var data := {}
 var base_dir := ""
+var rigs_dir := ""
 var fps := 24.0
 var keys: Array = []
 var duration := 0.0
@@ -59,6 +60,7 @@ static func load_from_data(d: Dictionary, base_dir: String, rigs_dir: String,
 	var a = new()
 	a.data = d
 	a.base_dir = base_dir
+	a.rigs_dir = rigs_dir
 	if not d.has("rig"):
 		return fail(label + ": animation has no 'rig'")
 	var use_ph := placeholder_flag or bool(d.get("placeholder", false))
@@ -223,6 +225,10 @@ func _load_prop(pn: String, pr: Dictionary) -> String:
 	var img := Image.new()
 	var bb := Rect2()
 	var fp := _rel(String(pr.get("file", "")))
+	if pr.has("file") and not FileAccess.file_exists(fp) and rigs_dir != "":
+		var alt := rigs_dir.path_join(String(pr.file))
+		if FileAccess.file_exists(alt):
+			fp = alt
 	var loaded: bool = pr.has("file") and FileAccess.file_exists(fp) and img.load(fp) == OK
 	if loaded:
 		img.convert(Image.FORMAT_RGBA8)
