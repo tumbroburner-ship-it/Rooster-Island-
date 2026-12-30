@@ -2,7 +2,7 @@
   "character": "brine",
   "studio_rig": "brine",
   "rig_file": "studio/rigs/brine/brine.rig.v2.json",
-  "palette_colors": 9,
+  "palette_colors": 11,
   "parts": {
     "torso": {
       "source": "studio/rigs/brine/parts/torso.png",
@@ -15,15 +15,15 @@
         "#4E614D",
         "#D8AF54",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 57.2,
       "trace_mode": "stacked",
       "alpha_iou": 0.986,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 11.46,
-        "pct_pixels_off_gt16": 41.12
+        "mean_abs_diff": 5.04,
+        "pct_pixels_off_gt16": 8.45
       }
     },
     "upperarm_R": {
@@ -37,15 +37,15 @@
         "#4E614D",
         "#D8AF54",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 12.8,
       "trace_mode": "stacked",
       "alpha_iou": 0.975,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 12.73,
-        "pct_pixels_off_gt16": 51.11
+        "mean_abs_diff": 4.53,
+        "pct_pixels_off_gt16": 8.73
       }
     },
     "forearm_R": {
@@ -58,20 +58,20 @@
         "#456E5B",
         "#4E614D",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 14.4,
       "trace_mode": "stacked",
       "alpha_iou": 0.961,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 12.9,
-        "pct_pixels_off_gt16": 49.21
+        "mean_abs_diff": 5.73,
+        "pct_pixels_off_gt16": 11.5
       }
     },
     "hand_R": {
       "source": "studio/rigs/brine/parts/hand_R.png",
-      "paths": 62,
+      "paths": 63,
       "unique_fills": 7,
       "fills": [
         "#222419",
@@ -80,15 +80,15 @@
         "#4E614D",
         "#D8AF54",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 26.6,
       "trace_mode": "stacked",
       "alpha_iou": 0.951,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 16.46,
-        "pct_pixels_off_gt16": 41.78
+        "mean_abs_diff": 13.39,
+        "pct_pixels_off_gt16": 22.9
       }
     },
     "upperarm_L": {
@@ -101,20 +101,20 @@
         "#456E5B",
         "#4E614D",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 10.6,
       "trace_mode": "stacked",
       "alpha_iou": 0.957,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 13.05,
-        "pct_pixels_off_gt16": 47.78
+        "mean_abs_diff": 6.2,
+        "pct_pixels_off_gt16": 11.84
       }
     },
     "forearm_L": {
       "source": "studio/rigs/brine/parts/forearm_L.png",
-      "paths": 24,
+      "paths": 23,
       "unique_fills": 6,
       "fills": [
         "#222419",
@@ -122,20 +122,20 @@
         "#456E5B",
         "#4E614D",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
-      "size_kb": 9.6,
+      "size_kb": 9.0,
       "trace_mode": "stacked",
       "alpha_iou": 0.957,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 14.36,
-        "pct_pixels_off_gt16": 53.11
+        "mean_abs_diff": 6.91,
+        "pct_pixels_off_gt16": 13.52
       }
     },
     "hand_L": {
       "source": "studio/rigs/brine/parts/hand_L.png",
-      "paths": 30,
+      "paths": 31,
       "unique_fills": 6,
       "fills": [
         "#222419",
@@ -143,38 +143,39 @@
         "#456E5B",
         "#4E614D",
         "#E4D8B3",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 12.5,
       "trace_mode": "stacked",
       "alpha_iou": 0.944,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 12.16,
-        "pct_pixels_off_gt16": 34.76
+        "mean_abs_diff": 8.92,
+        "pct_pixels_off_gt16": 16.76
       }
     },
     "head": {
       "source": "studio/rigs/brine/parts/head.png",
       "paths": 74,
-      "unique_fills": 8,
+      "unique_fills": 9,
       "fills": [
         "#222419",
         "#2D3D30",
         "#456E5B",
         "#4E614D",
         "#D8AF54",
+        "#E0B040",
         "#E4D8B3",
         "#F0BA45",
-        "#FAF6EA"
+        "#FFEEBA"
       ],
       "size_kb": 52.8,
       "trace_mode": "stacked",
       "alpha_iou": 0.981,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 11.49,
-        "pct_pixels_off_gt16": 33.78
+        "mean_abs_diff": 7.54,
+        "pct_pixels_off_gt16": 13.06
       }
     },
     "beak_upper": {

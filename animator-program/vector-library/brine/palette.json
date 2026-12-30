@@ -1,0 +1,35 @@
+{
+  "character": "brine",
+  "colors": [
+    "#ffffff",
+    "#456e5b",
+    "#faf6ea",
+    "#222419",
+    "#f0ba45",
+    "#2d3d30",
+    "#e4d8b3",
+    "#4e614d",
+    "#d8af54",
+    "#ffeeba",
+    "#e0b040"
+  ],
+  "source": [
+    "brine-turnaround-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "head",
+      "color": "#ffeeba",
+      "nearest_palette_dist": 35.5,
+      "nearest_anchor_before": "#e4d8b3",
+      "sampled_from": "dominant modal color of the head/torso/arm/hand parts (38-53% of opaque px), cut from Brine's card"
+    },
+    {
+      "part": "head",
+      "color": "#e0b040",
+      "nearest_palette_dist": 19.5,
+      "nearest_anchor_before": "#f0ba45",
+      "sampled_from": "modal beak-gold tone in the head part (820 px, 4.1% of head)"
+    }
+  ]
+}
