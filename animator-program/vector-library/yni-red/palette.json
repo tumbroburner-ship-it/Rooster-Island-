@@ -1,0 +1,80 @@
+{
+  "character": "yni-red",
+  "colors": [
+    "#b1722f",
+    "#d24b1e",
+    "#f09931",
+    "#9a5e26",
+    "#0b0803",
+    "#12120e",
+    "#241b12",
+    "#eba13e",
+    "#48311b",
+    "#724f2d",
+    "#402012",
+    "#ad793b",
+    "#d06538",
+    "#eac583",
+    "#d08638",
+    "#855422",
+    "#e3ad54",
+    "#d0ccbf",
+    "#fdf5e3",
+    "#42403d",
+    "#2a2824",
+    "#8c8981",
+    "#eae5d5",
+    "#535250"
+  ],
+  "source": [
+    "repo rig-sources/yni-guyz/build/yni-red-norm.png (per-Guy A-pose sheet, from art/yni-mongooses.jpg)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "head",
+      "color": "#855422",
+      "nearest_palette_dist": 22.5
+    },
+    {
+      "part": "head",
+      "color": "#e3ad54",
+      "nearest_palette_dist": 26.3
+    },
+    {
+      "part": "eye_R",
+      "color": "#d0ccbf",
+      "nearest_palette_dist": 65.8
+    },
+    {
+      "part": "eye_R",
+      "color": "#fdf5e3",
+      "nearest_palette_dist": 70.7
+    },
+    {
+      "part": "eye_R",
+      "color": "#42403d",
+      "nearest_palette_dist": 37.6
+    },
+    {
+      "part": "eye_closed_R",
+      "color": "#2a2824",
+      "nearest_palette_dist": 23.0
+    },
+    {
+      "part": "eye_L",
+      "color": "#8c8981",
+      "nearest_palette_dist": 79.0
+    },
+    {
+      "part": "eye_half_L",
+      "color": "#eae5d5",
+      "nearest_palette_dist": 28.5
+    },
+    {
+      "part": "mouth_upper",
+      "color": "#535250",
+      "nearest_palette_dist": 31.2
+    }
+  ]
+}
