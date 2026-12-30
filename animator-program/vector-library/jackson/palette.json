@@ -1,0 +1,37 @@
+{
+  "character": "jackson",
+  "colors": [
+    "#ffffff",
+    "#7b9943",
+    "#1e2315",
+    "#f6f1de",
+    "#5d6d3c",
+    "#89a258",
+    "#f0e9cb",
+    "#3d3a34",
+    "#eac280",
+    "#809e4d",
+    "#a87645",
+    "#e5b761",
+    "#c89e65",
+    "#cfaf7a",
+    "#728153",
+    "#745a41",
+    "#2d3022",
+    "#dac59c",
+    "#f4e17c"
+  ],
+  "source": [
+    "jackson-turnaround-v1.jpg",
+    "face-parts-keone-jackson-country-erv-brine-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "eye_L",
+      "color": "#f4e17c",
+      "nearest_palette_dist": 32.8,
+      "nearest_anchor_before": "#eac280",
+      "sampled_from": "median of 2,857 yellow iris px in eye_L; flagged modals #f5e279/#f4e17a family"
+    }
+  ]
+}

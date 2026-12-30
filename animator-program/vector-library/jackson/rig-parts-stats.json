@@ -2,7 +2,7 @@
   "character": "jackson",
   "studio_rig": "jackson",
   "rig_file": "studio/rigs/jackson/jackson.rig.v2.json",
-  "palette_colors": 18,
+  "palette_colors": 19,
   "parts": {
     "tail": {
       "source": "studio/rigs/jackson/parts/tail.png",
@@ -242,7 +242,7 @@
     },
     "eye_L": {
       "source": "studio/rigs/jackson/parts/eye_L.png",
-      "paths": 31,
+      "paths": 30,
       "unique_fills": 7,
       "fills": [
         "#1E2315",
@@ -251,15 +251,15 @@
         "#CFAF7A",
         "#DAC59C",
         "#EAC280",
-        "#F0E9CB"
+        "#F4E17C"
       ],
-      "size_kb": 10.0,
+      "size_kb": 9.9,
       "trace_mode": "stacked",
       "alpha_iou": 0.925,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 18.63,
-        "pct_pixels_off_gt16": 59.02
+        "mean_abs_diff": 13.59,
+        "pct_pixels_off_gt16": 23.3
       }
     },
     "eye_R": {
