@@ -1,0 +1,625 @@
+{
+  "character": "ron-rico",
+  "studio_rig": "ronrico",
+  "rig_file": "studio/rigs/ronrico/ronrico.rig.v2.json",
+  "palette_colors": 18,
+  "parts": {
+    "tail": {
+      "source": "studio/rigs/ronrico/parts/tail.png",
+      "paths": 39,
+      "unique_fills": 9,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#C85C23"
+      ],
+      "size_kb": 5.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.68,
+        "pct_pixels_off_gt16": 4.14
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/ronrico/parts/torso.png",
+      "paths": 112,
+      "unique_fills": 11,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#F1EBDA"
+      ],
+      "size_kb": 57.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.943,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.69,
+        "pct_pixels_off_gt16": 13.15
+      }
+    },
+    "shirt": {
+      "source": "studio/rigs/ronrico/parts/shirt.png",
+      "paths": 9,
+      "unique_fills": 3,
+      "fills": [
+        "#A76B46",
+        "#C85C23",
+        "#E07E30"
+      ],
+      "size_kb": 21.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.932,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.16,
+        "pct_pixels_off_gt16": 8.82
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/ronrico/parts/thigh_R.png",
+      "paths": 27,
+      "unique_fills": 10,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#553D33",
+        "#7C502D",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#E07E30",
+        "#ED9D32"
+      ],
+      "size_kb": 12.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.944,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.73,
+        "pct_pixels_off_gt16": 12.96
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/ronrico/parts/thigh_L.png",
+      "paths": 29,
+      "unique_fills": 9,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#553D33",
+        "#755E47",
+        "#DCC99D",
+        "#E07E30",
+        "#ED9D32"
+      ],
+      "size_kb": 15.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.958,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.99,
+        "pct_pixels_off_gt16": 17.35
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/ronrico/parts/shin_R.png",
+      "paths": 24,
+      "unique_fills": 13,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32",
+        "#F1EBDA"
+      ],
+      "size_kb": 5.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.954,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.67,
+        "pct_pixels_off_gt16": 15.07
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/ronrico/parts/shin_L.png",
+      "paths": 24,
+      "unique_fills": 9,
+      "fills": [
+        "#100F0E",
+        "#2C2B30",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#ED9D32",
+        "#F1EBDA"
+      ],
+      "size_kb": 9.3,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.948,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.9,
+        "pct_pixels_off_gt16": 26.38
+      }
+    },
+    "monitor": {
+      "source": "studio/rigs/ronrico/parts/monitor.png",
+      "paths": 33,
+      "unique_fills": 3,
+      "fills": [
+        "#755E47",
+        "#A76B46",
+        "#DCC99D"
+      ],
+      "size_kb": 3.2,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.588,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.32,
+        "pct_pixels_off_gt16": 3.87
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/ronrico/parts/upperarm_R.png",
+      "paths": 46,
+      "unique_fills": 12,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#E07E30",
+        "#F1EBDA"
+      ],
+      "size_kb": 25.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.952,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.39,
+        "pct_pixels_off_gt16": 15.32
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/ronrico/parts/forearm_R.png",
+      "paths": 21,
+      "unique_fills": 12,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267"
+      ],
+      "size_kb": 10.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.951,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.97,
+        "pct_pixels_off_gt16": 7.66
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/ronrico/parts/hand_R.png",
+      "paths": 39,
+      "unique_fills": 12,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#E07E30"
+      ],
+      "size_kb": 14.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.924,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.51,
+        "pct_pixels_off_gt16": 16.48
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/ronrico/parts/upperarm_L.png",
+      "paths": 24,
+      "unique_fills": 10,
+      "fills": [
+        "#100F0E",
+        "#2C2B30",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#F1EBDA"
+      ],
+      "size_kb": 13.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.936,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.23,
+        "pct_pixels_off_gt16": 10.81
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/ronrico/parts/forearm_L.png",
+      "paths": 18,
+      "unique_fills": 7,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D"
+      ],
+      "size_kb": 8.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.948,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.34,
+        "pct_pixels_off_gt16": 7.18
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/ronrico/parts/hand_L.png",
+      "paths": 20,
+      "unique_fills": 8,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#553D33",
+        "#755E47",
+        "#DCC99D",
+        "#F1EBDA"
+      ],
+      "size_kb": 6.5,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.956,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.91,
+        "pct_pixels_off_gt16": 20.77
+      }
+    },
+    "head": {
+      "source": "studio/rigs/ronrico/parts/head.png",
+      "paths": 55,
+      "unique_fills": 12,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#C85C23",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#F8E6B0"
+      ],
+      "size_kb": 39.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.974,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.19,
+        "pct_pixels_off_gt16": 9.46
+      }
+    },
+    "eyepatch": {
+      "source": "studio/rigs/ronrico/parts/eyepatch.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.925,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.99,
+        "pct_pixels_off_gt16": 4.61
+      }
+    },
+    "foot_L": {
+      "source": "studio/rigs/ronrico/parts/foot_L.png",
+      "paths": 82,
+      "unique_fills": 11,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#37221D",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32",
+        "#F0A738"
+      ],
+      "size_kb": 25.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.944,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 19.23,
+        "pct_pixels_off_gt16": 34.02
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/ronrico/parts/foot_R.png",
+      "paths": 94,
+      "unique_fills": 11,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32"
+      ],
+      "size_kb": 33.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.44,
+        "pct_pixels_off_gt16": 21.7
+      }
+    },
+    "beak_upper": {
+      "source": "studio/rigs/ronrico/parts/beak_upper.png",
+      "paths": 61,
+      "unique_fills": 12,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#DCC99D",
+        "#E6B267",
+        "#ED9D32"
+      ],
+      "size_kb": 12.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.929,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 18.12,
+        "pct_pixels_off_gt16": 20.26
+      }
+    },
+    "beak_lower": {
+      "source": "studio/rigs/ronrico/parts/beak_lower.png",
+      "paths": 89,
+      "unique_fills": 15,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32",
+        "#F1EBDA",
+        "#FFFFFF"
+      ],
+      "size_kb": 22.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.931,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 15.82,
+        "pct_pixels_off_gt16": 20.97
+      }
+    },
+    "beak_half": {
+      "source": "studio/rigs/ronrico/parts/beak_half.png",
+      "paths": 109,
+      "unique_fills": 12,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32"
+      ],
+      "size_kb": 29.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.953,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 20.81,
+        "pct_pixels_off_gt16": 28.03
+      }
+    },
+    "beak_open": {
+      "source": "studio/rigs/ronrico/parts/beak_open.png",
+      "paths": 56,
+      "unique_fills": 13,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#37221D",
+        "#553D33",
+        "#755E47",
+        "#7C502D",
+        "#A76B46",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32",
+        "#F0A738"
+      ],
+      "size_kb": 20.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.935,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 23.11,
+        "pct_pixels_off_gt16": 36.98
+      }
+    },
+    "beak_grimace": {
+      "source": "studio/rigs/ronrico/parts/beak_grimace.png",
+      "paths": 103,
+      "unique_fills": 14,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#2C2B30",
+        "#343338",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E07E30",
+        "#E6B267",
+        "#ED9D32",
+        "#F0A738",
+        "#F1EBDA",
+        "#FFFFFF"
+      ],
+      "size_kb": 28.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.962,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 18.86,
+        "pct_pixels_off_gt16": 26.06
+      }
+    },
+    "eye_R": {
+      "source": "studio/rigs/ronrico/parts/eye_R.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#100F0E",
+        "#2A2318",
+        "#F8E6B0"
+      ],
+      "size_kb": 1.5,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.877,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 18.0,
+        "pct_pixels_off_gt16": 55.1
+      }
+    },
+    "eye_closed_R": {
+      "source": "studio/rigs/ronrico/parts/eye_closed_R.png",
+      "paths": 34,
+      "unique_fills": 8,
+      "fills": [
+        "#100F0E",
+        "#2C2B30",
+        "#343338",
+        "#553D33",
+        "#755E47",
+        "#A76B46",
+        "#DCC99D",
+        "#E6B267"
+      ],
+      "size_kb": 2.7,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.882,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 44.14,
+        "pct_pixels_off_gt16": 65.49
+      }
+    }
+  }
+}
