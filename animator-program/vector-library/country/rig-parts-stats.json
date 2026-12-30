@@ -2,7 +2,7 @@
   "character": "country",
   "studio_rig": "cat",
   "rig_file": "studio/rigs/cat/cat.rig.v2.json",
-  "palette_colors": 18,
+  "palette_colors": 19,
   "parts": {
     "tail": {
       "source": "studio/rigs/cat/parts/tail.png",
@@ -447,15 +447,15 @@
         "#745A41",
         "#C89E65",
         "#CFAF7A",
-        "#EAC280"
+        "#FEE08D"
       ],
       "size_kb": 8.2,
       "trace_mode": "stacked",
       "alpha_iou": 0.962,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 33.8,
-        "pct_pixels_off_gt16": 80.59
+        "mean_abs_diff": 25.45,
+        "pct_pixels_off_gt16": 39.86
       }
     },
     "eye_closed_L": {
@@ -494,15 +494,15 @@
         "#728153",
         "#745A41",
         "#C89E65",
-        "#EAC280"
+        "#FEE08D"
       ],
       "size_kb": 6.4,
       "trace_mode": "stacked",
       "alpha_iou": 0.963,
       "non_palette_fills": [],
       "fidelity": {
-        "mean_abs_diff": 35.7,
-        "pct_pixels_off_gt16": 82.0
+        "mean_abs_diff": 27.43,
+        "pct_pixels_off_gt16": 41.9
       }
     },
     "eye_closed_R": {

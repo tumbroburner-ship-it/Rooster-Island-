@@ -1,0 +1,37 @@
+{
+  "character": "country",
+  "colors": [
+    "#ffffff",
+    "#33342f",
+    "#f5f1e5",
+    "#161614",
+    "#e2dbc7",
+    "#3d3a34",
+    "#eac280",
+    "#242116",
+    "#809e4d",
+    "#a87645",
+    "#e5b761",
+    "#c89e65",
+    "#cfaf7a",
+    "#728153",
+    "#745a41",
+    "#2d3022",
+    "#dac59c",
+    "#432f20",
+    "#fee08d"
+  ],
+  "source": [
+    "meouii-black-cat-turnaround-v1.jpg",
+    "face-parts-keone-jackson-country-erv-brine-v1.jpg"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "eye_L",
+      "color": "#fee08d",
+      "nearest_palette_dist": 38.3,
+      "nearest_anchor_before": "#eac280",
+      "sampled_from": "median of 1,809 yellow iris px in eye_L (eye_R median identical); flagged modals #ffdf8d/#fee08d family"
+    }
+  ]
+}
