@@ -1,0 +1,806 @@
+{
+ "placements": {
+  "5": [
+   [
+    "brine",
+    0.23,
+    0.24,
+    0.7
+   ]
+  ],
+  "14": [
+   [
+    "brine",
+    0.42,
+    -0.02,
+    1.3
+   ]
+  ],
+  "21": [
+   [
+    "brine",
+    0.335,
+    0.28,
+    0.27
+   ]
+  ],
+  "6": [
+   [
+    "mona",
+    0.3,
+    0.32,
+    0.66
+   ],
+   [
+    "ika",
+    0.55,
+    0.36,
+    0.62
+   ]
+  ],
+  "15": [
+   [
+    "brine",
+    0.42,
+    -0.02,
+    1.3
+   ]
+  ],
+  "16": [
+   [
+    "brine",
+    0.42,
+    -0.02,
+    1.3
+   ]
+  ],
+  "17": [
+   [
+    "mona",
+    0.3,
+    0.32,
+    0.66
+   ],
+   [
+    "ika",
+    0.55,
+    0.36,
+    0.62
+   ]
+  ],
+  "19": [
+   [
+    "brine",
+    0.42,
+    -0.02,
+    1.3
+   ]
+  ],
+  "20": [
+   [
+    "brine",
+    0.42,
+    -0.02,
+    1.3
+   ]
+  ],
+  "30": [
+   [
+    "paka",
+    0.24,
+    0.13,
+    0.88
+   ]
+  ],
+  "114": [
+   [
+    "paka",
+    0.42,
+    0.1,
+    0.84
+   ]
+  ],
+  "142": [
+   [
+    "zero",
+    0.44,
+    0.28,
+    0.68
+   ],
+   [
+    "dig",
+    0.8,
+    0.24,
+    0.74
+   ]
+  ],
+  "143": [
+   [
+    "zero",
+    0.63,
+    0.29,
+    0.58
+   ]
+  ],
+  "73": [
+   [
+    "yni",
+    0.14,
+    0.03,
+    0.95
+   ]
+  ],
+  "74": [
+   [
+    "yni",
+    0.5,
+    0.32,
+    0.66
+   ]
+  ],
+  "79": [
+   [
+    "yni",
+    0.5,
+    0.32,
+    0.66
+   ]
+  ],
+  "140": [
+   [
+    "ronrico",
+    0.25,
+    -0.05,
+    0.95
+   ]
+  ],
+  "144": [
+   [
+    "ronrico",
+    0.3,
+    0.23,
+    0.75
+   ]
+  ],
+  "151": [
+   [
+    "paka",
+    0.78,
+    0.52,
+    0.44
+   ]
+  ],
+  "152": [
+   [
+    "dig",
+    0.8,
+    0.24,
+    0.74
+   ]
+  ],
+  "164": [
+   [
+    "paka",
+    0.78,
+    0.52,
+    0.44
+   ]
+  ],
+  "24": [
+   [
+    "paka",
+    0.24,
+    0.13,
+    0.88
+   ]
+  ],
+  "40": [
+   [
+    "dig",
+    0.5,
+    0.21,
+    0.6
+   ]
+  ],
+  "41": [
+   [
+    "paka",
+    0.41,
+    0.14,
+    0.75
+   ]
+  ],
+  "54": [
+   [
+    "zero",
+    0.45,
+    0.3,
+    0.62
+   ]
+  ],
+  "55": [
+   [
+    "zero",
+    0.14,
+    0.12,
+    0.76
+   ]
+  ],
+  "57": [
+   [
+    "paka",
+    0.28,
+    -0.05,
+    1.1
+   ]
+  ],
+  "115": [
+   [
+    "paka",
+    0.42,
+    0.1,
+    0.84
+   ]
+  ],
+  "118": [
+   [
+    "paka",
+    0.42,
+    0.1,
+    0.84
+   ]
+  ],
+  "134": [
+   [
+    "zero",
+    0.44,
+    0.28,
+    0.68
+   ]
+  ],
+  "141": [
+   [
+    "ronrico",
+    0.25,
+    -0.05,
+    0.95
+   ]
+  ],
+  "145": [
+   [
+    "zero",
+    0.605,
+    0.34,
+    0.38
+   ]
+  ],
+  "148": [
+   [
+    "zero",
+    0.63,
+    0.29,
+    0.58
+   ]
+  ],
+  "154": [
+   [
+    "ronrico",
+    0.86,
+    0.32,
+    0.38
+   ]
+  ],
+  "155": [
+   [
+    "zero",
+    0.24,
+    0.3,
+    0.57
+   ]
+  ],
+  "160": [
+   [
+    "mona",
+    0.86,
+    0.6,
+    0.32
+   ]
+  ],
+  "163": [
+   [
+    "yni",
+    0.47,
+    0.55,
+    0.38
+   ]
+  ],
+  "166": [
+   [
+    "paka",
+    0.78,
+    0.52,
+    0.44
+   ]
+  ],
+  "26": [
+   [
+    "paka",
+    0.24,
+    0.13,
+    0.88
+   ]
+  ],
+  "28": [
+   [
+    "paka",
+    0.24,
+    0.13,
+    0.88
+   ]
+  ],
+  "29": [
+   [
+    "paka",
+    0.26,
+    0.13,
+    0.84
+   ],
+   [
+    "brine",
+    0.66,
+    0.15,
+    0.8
+   ]
+  ],
+  "31": [
+   [
+    "brine",
+    0.42,
+    -0.02,
+    1.3
+   ]
+  ],
+  "159": [
+   [
+    "ronrico",
+    0.47,
+    0.01,
+    0.92
+   ]
+  ]
+ },
+ "block_plates": {
+  "5": "pier-golden-hour-v2.webp",
+  "14": "pier-golden-hour-v2.webp",
+  "21": "pier-golden-hour-v2.webp",
+  "24": "mangos-exterior-v2.webp",
+  "40": "hut-x-change-interior-v2.webp",
+  "41": "hut-x-change-interior-v2.webp",
+  "55": "hut-x-change-interior-v2.webp",
+  "57": "hut-x-change-interior-v2.webp",
+  "115": "limu-cove-flotilla-dawn-v1.webp",
+  "118": "limu-cove-flotilla-dawn-v1.webp",
+  "134": "limu-cove-flotilla-dawn-v1.webp",
+  "6": "pier-golden-hour-v2.webp",
+  "15": "pier-golden-hour-v2.webp",
+  "16": "pier-golden-hour-v2.webp",
+  "17": "pier-golden-hour-v2.webp",
+  "19": "pier-golden-hour-v2.webp",
+  "20": "pier-golden-hour-v2.webp",
+  "30": "mangos-exterior-v2.webp",
+  "114": "limu-cove-flotilla-dawn-v1.webp",
+  "73": "street-day-v2.webp",
+  "74": "street-day-v2.webp",
+  "75": "street-day-v2.webp",
+  "76": "street-day-v2.webp",
+  "77": "street-day-v2.webp",
+  "78": "street-day-v2.webp",
+  "79": "street-day-v2.webp",
+  "140": "east-shore-rocks-predawn-v1.webp",
+  "141": "east-shore-rocks-predawn-v1.webp",
+  "142": "east-shore-rocks-dawn-v1.webp",
+  "143": "east-shore-rocks-dawn-v1.webp",
+  "144": "east-shore-rocks-dawn-v1.webp",
+  "95": "the-fork-night-v2.webp",
+  "96": "the-fork-night-v2.webp",
+  "7": "pier-golden-hour-v2.webp",
+  "12": "pier-golden-hour-v2.webp",
+  "13": "pier-golden-hour-v2.webp",
+  "26": "mangos-exterior-v2.webp",
+  "28": "mangos-exterior-v2.webp",
+  "29": "mangos-exterior-v2.webp",
+  "31": "mangos-exterior-v2.webp",
+  "80": "mangos-exterior-night-v1.webp",
+  "81": "street-day-v2.webp",
+  "82": "street-day-v2.webp",
+  "83": "street-day-v2.webp",
+  "84": "street-day-v2.webp",
+  "97": "the-fork-night-v2.webp",
+  "98": "the-fork-night-v2.webp",
+  "100": "the-fork-night-v2.webp",
+  "106": "limu-cove-shack-interior-v2.webp",
+  "107": "limu-cove-shack-interior-v2.webp",
+  "111": "limu-cove-shack-interior-v2.webp",
+  "112": "limu-cove-shack-interior-v2.webp",
+  "113": "limu-cove-shack-interior-v2.webp",
+  "108": "limu-cove-shack-v2.webp",
+  "109": "limu-cove-shack-v2.webp",
+  "110": "limu-cove-shack-v2.webp",
+  "124": "limu-cove-flotilla-dawn-v1.webp",
+  "159": "east-shore-rocks-dawn-v1.webp",
+  "162": "wrong-rocks-dawn-v1.webp",
+  "171": "hut-x-change-interior-morning-v2.webp",
+  "116": "limu-cove-flotilla-dawn-v1.webp",
+  "117": "limu-cove-flotilla-dawn-v1.webp",
+  "119": "limu-cove-flotilla-dawn-v1.webp",
+  "120": "limu-cove-flotilla-dawn-v1.webp",
+  "121": "limu-cove-flotilla-dawn-v1.webp",
+  "122": "limu-cove-flotilla-dawn-v1.webp",
+  "123": "limu-cove-flotilla-dawn-v1.webp",
+  "125": "limu-cove-flotilla-dawn-v1.webp",
+  "126": "limu-cove-flotilla-dawn-v1.webp",
+  "127": "limu-cove-flotilla-dawn-v1.webp",
+  "128": "limu-cove-flotilla-dawn-v1.webp",
+  "129": "limu-cove-flotilla-dawn-v1.webp",
+  "130": "limu-cove-flotilla-dawn-v1.webp",
+  "131": "limu-cove-flotilla-dawn-v1.webp",
+  "132": "limu-cove-flotilla-dawn-v1.webp",
+  "133": "limu-cove-flotilla-dawn-v1.webp",
+  "135": "limu-cove-flotilla-dawn-v1.webp",
+  "136": "limu-cove-flotilla-dawn-v1.webp",
+  "137": "limu-cove-flotilla-dawn-v1.webp",
+  "138": "limu-cove-flotilla-dawn-v1.webp",
+  "54": "hut-x-change-interior-v2.webp",
+  "32": "hut-x-change-interior-morning-v2.webp",
+  "33": "hut-x-change-doorway-evening-v1.webp",
+  "34": "hut-x-change-doorway-evening-v1.webp",
+  "35": "hut-x-change-interior-night-v2.webp",
+  "36": "hut-x-change-interior-night-v2.webp",
+  "37": "hut-x-change-interior-night-v2.webp",
+  "38": "hut-x-change-interior-night-v2.webp",
+  "39": "hut-x-change-interior-night-v2.webp",
+  "42": "hut-x-change-interior-night-v2.webp",
+  "43": "hut-x-change-interior-night-v2.webp",
+  "44": "hut-x-change-interior-night-v2.webp",
+  "45": "hut-x-change-interior-night-v2.webp",
+  "46": "hut-x-change-interior-night-v2.webp",
+  "47": "hut-x-change-interior-night-v2.webp",
+  "48": "hut-x-change-interior-night-v2.webp",
+  "49": "hut-x-change-interior-night-v2.webp",
+  "50": "hut-x-change-interior-night-v2.webp",
+  "51": "hut-x-change-interior-night-v2.webp",
+  "52": "hut-x-change-interior-night-v2.webp",
+  "53": "hut-x-change-interior-night-v2.webp",
+  "56": "hut-x-change-interior-night-v2.webp",
+  "58": "hut-x-change-interior-night-v2.webp",
+  "59": "hut-x-change-interior-night-v2.webp",
+  "60": "hut-x-change-interior-night-v2.webp",
+  "61": "hut-x-change-interior-night-v2.webp",
+  "62": "hut-x-change-interior-night-v2.webp",
+  "63": "hut-x-change-interior-night-v2.webp",
+  "64": "hut-x-change-interior-night-v2.webp",
+  "65": "hut-x-change-interior-night-v2.webp",
+  "66": "hut-x-change-interior-night-v2.webp",
+  "67": "hut-x-change-interior-night-v2.webp",
+  "68": "hut-x-change-interior-night-v2.webp",
+  "69": "hut-x-change-interior-night-v2.webp",
+  "70": "hut-x-change-interior-night-v2.webp",
+  "71": "hut-x-change-interior-night-v2.webp",
+  "72": "hut-x-change-interior-night-v2.webp",
+  "2": "mangos-interior-night-v1.webp",
+  "3": "pier-golden-hour-v2.webp",
+  "4": "pier-golden-hour-v2.webp",
+  "8": "pier-golden-hour-v2.webp",
+  "9": "pier-golden-hour-v2.webp",
+  "10": "pier-golden-hour-v2.webp",
+  "11": "pier-golden-hour-v2.webp",
+  "18": "pier-golden-hour-v2.webp",
+  "22": "pier-golden-hour-v2.webp",
+  "23": "pier-golden-hour-v2.webp",
+  "25": "mangos-exterior-v2.webp",
+  "27": "mangos-exterior-v2.webp",
+  "86": "travel-stock/TS03-blazer-town-night-anchored-v2.webp",
+  "87": "travel-stock/TS03-blazer-town-night-anchored-v2.webp",
+  "89": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "90": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "93": "blazer-cab-interior-night-v1.webp",
+  "94": "blazer-cab-interior-night-v1.webp",
+  "101": "the-fork-night-v2.webp",
+  "104": "limu-cove-flotilla-dawn-v1.webp",
+  "105": "limu-cove-flotilla-dawn-v1.webp",
+  "139": "east-shore-rocks-predawn-v1.webp",
+  "145": "east-shore-rocks-predawn-v1.webp",
+  "146": "east-shore-rocks-predawn-v1.webp",
+  "147": "east-shore-rocks-predawn-v1.webp",
+  "148": "east-shore-rocks-predawn-v1.webp",
+  "149": "east-shore-rocks-predawn-v1.webp",
+  "150": "east-shore-rocks-predawn-v1.webp",
+  "151": "east-shore-rocks-predawn-v1.webp",
+  "152": "east-shore-rocks-predawn-v1.webp",
+  "153": "east-shore-rocks-predawn-v1.webp",
+  "154": "east-shore-rocks-predawn-v1.webp",
+  "155": "east-shore-rocks-dawn-v1.webp",
+  "156": "east-shore-rocks-dawn-v1.webp",
+  "158": "east-shore-rocks-dawn-v1.webp",
+  "164": "east-shore-rocks-dawn-v1.webp",
+  "165": "east-shore-rocks-dawn-v1.webp",
+  "166": "east-shore-rocks-dawn-v1.webp",
+  "167": "east-shore-rocks-dawn-v1.webp",
+  "163": "wrong-rocks-dawn-v1.webp",
+  "169": "hut-x-change-interior-morning-v2.webp",
+  "170": "hut-x-change-interior-morning-v2.webp",
+  "172": "hut-x-change-interior-morning-v2.webp",
+  "173": "hut-x-change-interior-morning-v2.webp",
+  "174": "hut-x-change-interior-morning-v2.webp",
+  "175": "hut-x-change-interior-morning-v2.webp"
+ },
+ "source": "authored placement/plate tables extracted from render_ep01_v3.py (PLATE_EXT/PLATE_EXT3/BLOCK_BASE/GAP_PLATES + scene-2 Hut-night and beat-1.21 Hut-morning rules) \u2014 data only; every entry filtered to empty plates under studio/backgrounds; the ROCKS_PLATE character-still entries were excluded | prop_tracks + vehicle_geometry added 2026-12-30 (FEATURE build: prop/insert path + vehicle wheel-spin path in render_ep01_vec.py; prop keys authored from the blocks' beat notes; vehicle geometry measured from the batch-14 layers).",
+ "prop_tracks": {
+  "2": {
+   "prop": "betting-book",
+   "note": "Beat 0.2 \u2014 the little book open on Mango's bar (pose_fallback's subject). Medium Rare is voice-only. The beat's hand business (a stake changes hands, a mark is made) is not depicted \u2014 the script's own framing is 'hands only, no character depicted', and the prop path performs the book, which is the insert's subject. Motion: a slow settle spread across the held insert (the MAIN RULE's slight-adjustment class \u2014 small is fine, held is not). Camera: the gap block's authored camera_intent (push_in), honored by the prop path.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "open",
+     "cx": 0.5,
+     "cy": 0.6,
+     "h": 0.315,
+     "rot": -1.4
+    },
+    {
+     "t": 7.0,
+     "view": "open",
+     "cx": 0.5,
+     "cy": 0.605,
+     "h": 0.33,
+     "rot": -0.7,
+     "easing": "ease-in-out"
+    },
+    {
+     "t": 14.0,
+     "view": "open",
+     "cx": 0.505,
+     "cy": 0.61,
+     "h": 0.34,
+     "rot": -0.3,
+     "easing": "ease-in-out"
+    },
+    {
+     "t": 21.0,
+     "view": "open",
+     "cx": 0.505,
+     "cy": 0.612,
+     "h": 0.345,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  },
+  "25": {
+   "prop": "betting-book",
+   "note": "Beat 1.17 \u2014 the little book's page goes down and the book closes (the beat note's own arc: 'moves down a page of the little book... folds a stake away, closes it'). The open and closed views are both on file; the page-mid-turn instant is not a view and is not faked \u2014 the dip key carries the page's downward motion and the close lands at 1.9s. Paka's wing and the stake are not depicted (the script bars a puppet overlay here; the prop path performs the book only).",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "open",
+     "cx": 0.5,
+     "cy": 0.52,
+     "h": 0.52,
+     "rot": 0.0
+    },
+    {
+     "t": 1.1,
+     "view": "open",
+     "cx": 0.5,
+     "cy": 0.535,
+     "h": 0.515,
+     "rot": -2.0,
+     "easing": "ease-in-out"
+    },
+    {
+     "t": 1.9,
+     "view": "closed",
+     "cx": 0.5,
+     "cy": 0.53,
+     "h": 0.5,
+     "rot": -0.6,
+     "easing": "ease-out"
+    },
+    {
+     "t": 3.0,
+     "view": "closed",
+     "cx": 0.5,
+     "cy": 0.528,
+     "h": 0.5,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  },
+  "65": {
+   "prop": "map-half-b",
+   "note": "Beat 2.31 \u2014 the map fills the frame. It is Half B by the beat's own description: 'conch-rock shapes, sightline ending in a standing mark' is the asset list's Half B content verbatim (GEMINI-PROMPTS #7 / ASSET-LIST #7). Motion: a slight settle as the map is read; the block's authored camera is push_in.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "flat",
+     "cx": 0.5,
+     "cy": 0.495,
+     "h": 0.84,
+     "rot": 0.8
+    },
+    {
+     "t": 5.0,
+     "view": "flat",
+     "cx": 0.5,
+     "cy": 0.505,
+     "h": 0.88,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  }
+ },
+ "vehicle_geometry": {
+  "blazer-r-profile-driver": {
+   "size": [
+    599,
+    274
+   ],
+   "wheels": [
+    [
+     155.0,
+     196.0,
+     56.0
+    ],
+    [
+     479.0,
+     193.0,
+     55.0
+    ]
+   ],
+   "scores": [
+    0.973,
+    0.955
+   ],
+   "method": "ring scan (prep_vehicle_geom method), overlay-verified"
+  },
+  "blazer-r-brake": {
+   "size": [
+    637,
+    345
+   ],
+   "wheels": [
+    [
+     148.0,
+     206.0,
+     57.0
+    ],
+    [
+     475.0,
+     275.0,
+     52.0
+    ]
+   ],
+   "scores": [
+    0.955,
+    0.946
+   ],
+   "method": "ring scan (prep_vehicle_geom method), overlay-verified"
+  },
+  "blazer-r-squat": {
+   "size": [
+    612,
+    322
+   ],
+   "wheels": [
+    [
+     171.0,
+     248.0,
+     53.0
+    ],
+    [
+     483.0,
+     167.0,
+     57.0
+    ]
+   ],
+   "scores": [
+    0.946,
+    0.929
+   ],
+   "method": "ring scan (prep_vehicle_geom method), overlay-verified"
+  },
+  "blazer-r-air": {
+   "size": [
+    611,
+    301
+   ],
+   "wheels": [
+    [
+     159.0,
+     216.0,
+     59.0
+    ],
+    [
+     477.0,
+     156.0,
+     52.0
+    ]
+   ],
+   "scores": [
+    0.964,
+    0.92
+   ],
+   "method": "ring scan (prep_vehicle_geom method), overlay-verified"
+  },
+  "coronet-r-profile": {
+   "size": [
+    658,
+    211
+   ],
+   "wheels": [
+    [
+     173.0,
+     160.0,
+     39.0
+    ],
+    [
+     539.0,
+     139.0,
+     42.0
+    ]
+   ],
+   "scores": [
+    1.0,
+    1.0
+   ],
+   "method": "ring scan (prep_vehicle_geom method), overlay-verified"
+  },
+  "coronet-r-brake": {
+   "size": [
+    680,
+    231
+   ],
+   "wheels": [
+    [
+     160.0,
+     159.0,
+     44.0
+    ],
+    [
+     547.0,
+     186.0,
+     41.0
+    ]
+   ],
+   "scores": [
+    1.0,
+    0.946
+   ],
+   "method": "ring scan (prep_vehicle_geom method), overlay-verified"
+  },
+  "coronet-r-roll": {
+   "size": [
+    599,
+    276
+   ],
+   "wheels": [
+    [
+     84.0,
+     184.0,
+     29.0
+    ],
+    [
+     330.0,
+     212.0,
+     38.0
+    ]
+   ],
+   "scores": null,
+   "method": "HAND-measured: the ring scan fails on this front-3/4 view (it locks onto the door panels, twice); centres/radii placed on the two visible tires and overlay-verified. Treat as approximate (3/4 ellipse read as circle, the house convention for the 3/4 studies)."
+  }
+ },
+ "vehicle_geometry_note": "Wheel geometry (cx, cy, r in sprite px) for the batch-14 RIGHT-facing vehicle sprites the vec chain's vehicle path performs. vehicle-sprites.json beside the layers carries geometry ONLY for the batch-13 left-facing sprites, which is why the sequencer's wheel overlays never fired on the right-facing art (Master C8 debt). Measured 2026-12-30 with prep_vehicle_geom.py's own ring-scan method and verified by overlay inspection; coronet-r-roll is hand-measured (see its method)."
+}
