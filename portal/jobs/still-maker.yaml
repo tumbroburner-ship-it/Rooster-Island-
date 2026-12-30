@@ -1,0 +1,1 @@
+{"jobs":[{"audit":null,"credit_cost":0,"depends_on":[],"drop_reason":null,"id":"STILL-MAKER-CHECKS-01","packet":"still-maker/STILL-MAKER-DESIGN.md","pool":null,"redo":false,"report":"","starts":0,"status":"QUEUED","title":"Run the still maker's standing protocol checks (Style Anchor Rule as software, per its design doc)","verdict":null}]}
