@@ -1,0 +1,75 @@
+{
+  "character": "ika",
+  "colors": [
+    "#ffc925",
+    "#fec10f",
+    "#8ad0a8",
+    "#a1896c",
+    "#f7e7cd",
+    "#101410",
+    "#212018",
+    "#3b4034",
+    "#7e4b3e",
+    "#ecdbbc",
+    "#070706",
+    "#8c7574",
+    "#eec66f",
+    "#efb621",
+    "#8a9a7d",
+    "#fdce3c",
+    "#658c76",
+    "#67b990",
+    "#63776a",
+    "#4d7a65",
+    "#61a281",
+    "#6e5f6a",
+    "#9b6fa8",
+    "#805f8f"
+  ],
+  "source": [
+    "art/mona-ika-concept-v3.webp (shared card; Ika separated, map = prop)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "shirt",
+      "color": "#658c76",
+      "nearest_palette_dist": 40.2
+    },
+    {
+      "part": "shirt",
+      "color": "#67b990",
+      "nearest_palette_dist": 48.3
+    },
+    {
+      "part": "shirt",
+      "color": "#63776a",
+      "nearest_palette_dist": 24.3
+    },
+    {
+      "part": "shirt",
+      "color": "#4d7a65",
+      "nearest_palette_dist": 22.8
+    },
+    {
+      "part": "shirt",
+      "color": "#61a281",
+      "nearest_palette_dist": 24.9
+    },
+    {
+      "part": "head",
+      "color": "#6e5f6a",
+      "nearest_palette_dist": 26.4
+    },
+    {
+      "part": "scrunchie",
+      "color": "#9b6fa8",
+      "nearest_palette_dist": 54.5
+    },
+    {
+      "part": "scrunchie",
+      "color": "#805f8f",
+      "nearest_palette_dist": 36.8
+    }
+  ]
+}
