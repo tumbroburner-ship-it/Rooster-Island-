@@ -1,0 +1,50 @@
+{
+ "block": 55,
+ "beat": "2.21",
+ "path": "vector performance",
+ "plate": "hut-x-change-interior-v1.webp",
+ "camera": "hold",
+ "camera_note": null,
+ "characters": {
+  "zero": {
+   "via": "track",
+   "lib": "zero",
+   "mouth": [
+    "swap",
+    "beak"
+   ],
+   "placement": [
+    0.14,
+    0.12,
+    0.76
+   ]
+  }
+ },
+ "speaker_rig": "zero",
+ "flap_windows_relative": [
+  [
+   1.3999999999999773,
+   2.0
+  ],
+  [
+   3.5500000000000114,
+   5.5
+  ],
+  [
+   5.75,
+   7.649999999999977
+  ]
+ ],
+ "mouth_frame_counts": {
+  "open": 35,
+  "half": 6,
+  "closed": 82
+ },
+ "guard": {
+  "adjusted_frames": 5,
+  "max_shift_px": 42.0
+ },
+ "frames": 123,
+ "duration": 4.1,
+ "frames_saved": {}
+}
