@@ -1,10 +1,10 @@
 {
  "counts": {
   "perform": 116,
-  "plate-only": 11,
+  "plate-only": 14,
   "vehicle": 7,
   "prop": 3,
-  "fail": 39
+  "fail": 36
  },
  "blocks": [
   {
@@ -964,8 +964,10 @@
   {
    "block": 101,
    "beat": "3.26",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 102,
@@ -1482,8 +1484,10 @@
   {
    "block": 158,
    "beat": "6.2",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 159,
@@ -1618,8 +1622,10 @@
   {
    "block": 174,
    "beat": "7.4",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 175,
