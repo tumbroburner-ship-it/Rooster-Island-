@@ -1,9 +1,10 @@
 {
  "counts": {
-  "perform": 39,
-  "plate-only": 7,
-  "vehicle": 15,
-  "fail": 115
+  "perform": 116,
+  "plate-only": 11,
+  "vehicle": 7,
+  "prop": 3,
+  "fail": 39
  },
  "blocks": [
   {
@@ -21,20 +22,23 @@
   {
    "block": 2,
    "beat": "0.2",
-   "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "result": "PROP",
+   "characters": [],
+   "plate": "mangos-interior-night-v1.webp",
+   "camera": "push_in",
+   "prop": "betting-book"
   },
   {
    "block": 3,
    "beat": "1.1",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the radio on its crate \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 4,
    "beat": "1.1",
    "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the radio prop plate established on the first pass (insert) \u2014 no character is depicted in either pass \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 5,
@@ -72,37 +76,56 @@
    "block": 8,
    "beat": "1.4",
    "result": "FAIL",
-   "reason": "speaker 'MONA PUKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the torn map scrap and the shell mark fill the frame \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 9,
    "beat": "1.4",
    "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the torn map scrap insert established on the first pass \u2014 no character performance is depicted \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 10,
    "beat": "1.5",
-   "result": "FAIL",
-   "reason": "speaker 'IKA FINGER' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "ika"
+   ],
+   "plate": "pier-golden-hour-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 11,
    "beat": "1.6",
-   "result": "FAIL",
-   "reason": "speaker 'MONA PUKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "ika",
+    "mona"
+   ],
+   "plate": "pier-golden-hour-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 12,
    "beat": "1.6",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PERFORM",
+   "characters": [
+    "ika",
+    "mona"
+   ],
+   "plate": "pier-golden-hour-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 13,
    "beat": "1.7",
-   "result": "FAIL",
-   "reason": "speaker 'MONA PUKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "ika",
+    "mona"
+   ],
+   "plate": "pier-golden-hour-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 14,
@@ -148,8 +171,12 @@
   {
    "block": 18,
    "beat": "1.12",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PERFORM",
+   "characters": [
+    "mona"
+   ],
+   "plate": "pier-golden-hour-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 19,
@@ -185,13 +212,13 @@
    "block": 22,
    "beat": "1.15",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the radio on its crate \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 23,
    "beat": "1.15",
    "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the radio prop plate established on the first pass (insert) \u2014 no character is depicted in either pass \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 24,
@@ -206,32 +233,53 @@
   {
    "block": 25,
    "beat": "1.17",
-   "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "result": "PROP",
+   "characters": [],
+   "plate": "mangos-exterior-v2.webp",
+   "camera": "push_in",
+   "prop": "betting-book"
   },
   {
    "block": 26,
    "beat": "1.18",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "mangos-exterior-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 27,
    "beat": "1.18",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "mangos-exterior-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 28,
    "beat": "1.19",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "brine",
+    "paka"
+   ],
+   "plate": "mangos-exterior-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 29,
    "beat": "1.19",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PERFORM",
+   "characters": [
+    "brine",
+    "paka"
+   ],
+   "plate": "mangos-exterior-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 30,
@@ -256,20 +304,29 @@
   {
    "block": 32,
    "beat": "1.21",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'brine' in block 32 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "brine",
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 33,
    "beat": "1.22",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "hut-x-change-doorway-evening-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 34,
    "beat": "1.22",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "hut-x-change-doorway-evening-v1.webp",
+   "camera": "push_in"
   },
   {
    "block": 35,
@@ -290,20 +347,32 @@
   {
    "block": 37,
    "beat": "2.3",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 37 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 38,
    "beat": "2.4",
-   "result": "FAIL",
-   "reason": "speaker 'ZERO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 39,
    "beat": "2.5",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 40,
@@ -328,74 +397,110 @@
   {
    "block": 42,
    "beat": "2.8",
-   "result": "FAIL",
-   "reason": "speaker 'ZERO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 43,
    "beat": "2.9",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 44,
    "beat": "2.10",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 45,
    "beat": "2.11",
-   "result": "FAIL",
-   "reason": "speaker 'ZERO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 46,
    "beat": "2.12",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 47,
    "beat": "2.13",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the book-page drawing fills the frame \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 48,
    "beat": "2.14",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 48 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 49,
    "beat": "2.15",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 50,
    "beat": "2.16",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 50 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 51,
    "beat": "2.17",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture itself holds the beat \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 52,
    "beat": "2.18",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 52 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 53,
    "beat": "2.19",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture insert \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 54,
@@ -420,8 +525,12 @@
   {
    "block": 56,
    "beat": "2.22",
-   "result": "FAIL",
-   "reason": "speaker 'DIG' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "dig"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 57,
@@ -436,92 +545,140 @@
   {
    "block": 58,
    "beat": "2.24",
-   "result": "FAIL",
-   "reason": "speaker 'ZERO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 59,
    "beat": "2.25",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 60,
    "beat": "2.26",
-   "result": "FAIL",
-   "reason": "speaker 'ZERO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 61,
    "beat": "2.27",
-   "result": "FAIL",
-   "reason": "speaker 'PAKA' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 62,
    "beat": "2.28",
-   "result": "FAIL",
-   "reason": "speaker 'DIG' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "dig",
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 63,
    "beat": "2.29",
-   "result": "FAIL",
-   "reason": "speaker 'ZERO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 64,
    "beat": "2.30",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 64 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 65,
    "beat": "2.31",
-   "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "result": "PROP",
+   "characters": [],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "push_in",
+   "prop": "map-half-b"
   },
   {
    "block": 66,
    "beat": "2.31",
    "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the map insert established on the first pass \u2014 no character performance is depicted \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 67,
    "beat": "2.32",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 67 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 68,
    "beat": "2.33",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture in lamplight, held \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 69,
    "beat": "2.34",
    "result": "FAIL",
-   "reason": "insert block \u2014 its content is a prop/picture insert, not the empty location plate; no prop path exists in the vector chain yet"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture insert \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   },
   {
    "block": 70,
    "beat": "2.35",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 70 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 71,
    "beat": "2.35",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 71 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 72,
    "beat": "2.36",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 72 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 73,
@@ -546,158 +703,263 @@
   {
    "block": 75,
    "beat": "3.3",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-green' in block 75 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-green"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 76,
    "beat": "3.4",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-red' in block 76 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-red"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 77,
    "beat": "3.5",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-yellow' in block 77 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-yellow"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 78,
    "beat": "3.6",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-yellow' in block 78 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-yellow"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 79,
    "beat": "3.7",
-   "result": "FAIL",
-   "reason": "pose-track entry for 'ENSEMBLE' names no rig (group/ensemble entry) \u2014 the cast is not individually rigged in this chain"
+   "result": "PERFORM",
+   "characters": [
+    "yni",
+    "yni-green",
+    "yni-red",
+    "yni-yellow"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 80,
    "beat": "3.8",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "mangos-exterior-night-v1.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 81,
    "beat": "3.9",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 81 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig",
+    "zero"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 82,
    "beat": "3.9",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 82 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig",
+    "zero"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 83,
    "beat": "3.10",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'dig' in block 83 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 84,
    "beat": "3.11",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 84 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "street-day-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 85,
    "beat": "3.12",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 86,
    "beat": "3.13",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-red' in block 86 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-red"
+   ],
+   "plate": "TS03-blazer-town-night-anchored-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 87,
    "beat": "3.14",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni' in block 87 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni"
+   ],
+   "plate": "TS03-blazer-town-night-anchored-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 88,
    "beat": "3.15",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 89,
    "beat": "3.16",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-green' in block 89 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-green"
+   ],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 90,
    "beat": "3.17",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-yellow' in block 90 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-yellow"
+   ],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 91,
    "beat": "3.18",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 92,
    "beat": "3.19",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 93,
    "beat": "3.20",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PERFORM",
+   "characters": [
+    "dig"
+   ],
+   "plate": "blazer-cab-interior-night-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 94,
    "beat": "3.21",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "blazer-cab-interior-night-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 95,
    "beat": "3.22",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 96,
    "beat": "3.22",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "hold",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 97,
    "beat": "3.23",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "push_in",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 98,
    "beat": "3.23",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "hold",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 99,
    "beat": "3.24",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 100,
    "beat": "3.25",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 101,
@@ -708,14 +970,14 @@
   {
    "block": 102,
    "beat": "3.27",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 103,
    "beat": "3.27",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 104,
@@ -736,14 +998,22 @@
   {
    "block": 106,
    "beat": "4.3",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 106 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat"
+   ],
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 107,
    "beat": "4.4",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'town' in block 107 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "town"
+   ],
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 108,
@@ -754,8 +1024,12 @@
   {
    "block": 109,
    "beat": "4.6",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 109 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat"
+   ],
+   "plate": "limu-cove-shack-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 110,
@@ -772,14 +1046,22 @@
   {
    "block": 112,
    "beat": "4.9",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'town' in block 112 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "town"
+   ],
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 113,
    "beat": "4.10",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 113 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat"
+   ],
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 114,
@@ -804,14 +1086,22 @@
   {
    "block": 116,
    "beat": "4.13",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'ronrico' in block 116 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "ronrico"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 117,
    "beat": "4.14",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 117 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 118,
@@ -826,62 +1116,98 @@
   {
    "block": 119,
    "beat": "4.16",
-   "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "result": "FAIL",
+   "reason": "unperformable vehicle \u2014 its vehicle(s) 'SKIFF' have no layers or wheel art on file (studio/props/vehicle-layers) and cannot be performed; no still substitute taken"
   },
   {
    "block": 120,
    "beat": "4.17",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 120 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 121,
    "beat": "4.18",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'dig' in block 121 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "push_in"
   },
   {
    "block": 122,
    "beat": "4.19",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 122 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 123,
    "beat": "4.20",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'dig' in block 123 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 124,
    "beat": "4.21",
    "result": "VEHICLE",
-   "reason": "vehicle-track block \u2014 performed by the vehicle sequencer, not the vector puppet chain (no still substitute taken)"
+   "characters": [],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "blazer"
+   ],
+   "skipped_tracks": [
+    "BAIT CART"
+   ]
   },
   {
    "block": 125,
    "beat": "4.22",
    "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 125 \u2014 placement is not invented"
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)"
   },
   {
    "block": 126,
    "beat": "4.23",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 126 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 127,
    "beat": "4.24",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 127 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 128,
    "beat": "4.25",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'town' in block 128 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "town"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 129,
@@ -911,7 +1237,7 @@
    "block": 133,
    "beat": "4.29",
    "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 133 \u2014 placement is not invented"
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)"
   },
   {
    "block": 134,
@@ -926,26 +1252,43 @@
   {
    "block": 135,
    "beat": "4.31",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 135 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 136,
    "beat": "4.32",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 136 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat",
+    "town"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 137,
    "beat": "4.33",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'town' in block 137 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "town"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 138,
    "beat": "4.34",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'cat' in block 138 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "cat"
+   ],
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 139,
@@ -978,8 +1321,14 @@
   {
    "block": 142,
    "beat": "5.4",
-   "result": "FAIL",
-   "reason": "speaker 'RON RICO' has dialogue but no pose track in this block \u2014 staging not authored, and none is invented here"
+   "result": "PERFORM",
+   "characters": [
+    "dig",
+    "ronrico",
+    "zero"
+   ],
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 143,
@@ -1014,32 +1363,53 @@
   {
    "block": 146,
    "beat": "5.8",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'paka' in block 146 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "paka"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "push_in"
   },
   {
    "block": 147,
    "beat": "5.9",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'ronrico' in block 147 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "ronrico"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 148,
    "beat": "5.10",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'ronrico' in block 148 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "ronrico",
+    "zero"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 149,
    "beat": "5.11",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'ronrico' in block 149 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "ronrico"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "push_in"
   },
   {
    "block": 150,
    "beat": "5.12",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'ronrico' in block 150 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "ronrico"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 151,
@@ -1054,14 +1424,24 @@
   {
    "block": 152,
    "beat": "5.14",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'ronrico' in block 152 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig",
+    "ronrico"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 153,
    "beat": "5.15",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'dig' in block 153 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "dig",
+    "ronrico"
+   ],
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 154,
@@ -1097,7 +1477,7 @@
    "block": 157,
    "beat": "6.1",
    "result": "FAIL",
-   "reason": "pose-track entry for 'ENSEMBLE' names no rig (group/ensemble entry) \u2014 the cast is not individually rigged in this chain"
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 158,
@@ -1119,19 +1499,23 @@
    "block": 160,
    "beat": "6.4",
    "result": "FAIL",
-   "reason": "pose-track entry for 'ENSEMBLE' names no rig (group/ensemble entry) \u2014 the cast is not individually rigged in this chain"
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 161,
    "beat": "6.4",
    "result": "FAIL",
-   "reason": "pose-track entry for 'ENSEMBLE' names no rig (group/ensemble entry) \u2014 the cast is not individually rigged in this chain"
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 162,
    "beat": "6.5",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'yni-yellow' in block 162 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "yni-yellow"
+   ],
+   "plate": "wrong-rocks-dawn-v1.webp",
+   "camera": "push_in"
   },
   {
    "block": 163,
@@ -1187,7 +1571,7 @@
    "block": 168,
    "beat": "6.9",
    "result": "FAIL",
-   "reason": "pose-track entry for 'ENSEMBLE' names no rig (group/ensemble entry) \u2014 the cast is not individually rigged in this chain"
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
   },
   {
    "block": 169,
@@ -1200,14 +1584,20 @@
   {
    "block": 170,
    "beat": "7.1",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 171,
    "beat": "7.2",
-   "result": "FAIL",
-   "reason": "no authored placement for rig 'zero' in block 171 \u2014 placement is not invented"
+   "result": "PERFORM",
+   "characters": [
+    "zero"
+   ],
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "camera": "hold"
   },
   {
    "block": 172,
@@ -1220,8 +1610,10 @@
   {
    "block": 173,
    "beat": "7.3",
-   "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "result": "PLATE-ONLY",
+   "characters": [],
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "camera": "push_in"
   },
   {
    "block": 174,
@@ -1233,7 +1625,7 @@
    "block": 175,
    "beat": "7.4",
    "result": "FAIL",
-   "reason": "no pose track and the script does not establish the block as characterless plate content \u2014 not assumed"
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): continuation pass \u2014 the beat's content is the souvenir conch insert established on the first pass (insert) \u2014 no character is depicted \u2014 not performed, and the empty plate alone would silently drop the subject of the shot"
   }
  ]
 }
