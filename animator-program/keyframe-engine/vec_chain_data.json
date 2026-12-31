@@ -1334,7 +1334,18 @@
   "172": "hut-x-change-interior-morning-v2.webp",
   "173": "hut-x-change-interior-morning-v2.webp",
   "174": "hut-x-change-interior-morning-v2.webp",
-  "175": "hut-x-change-interior-morning-v2.webp"
+  "175": "hut-x-change-interior-morning-v2.webp",
+  "85": "travel-stock/TS03-blazer-town-night-anchored-v2.webp",
+  "88": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "91": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "92": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "99": "the-fork-night-v2.webp",
+  "102": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "103": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+  "157": "east-shore-rocks-dawn-v1.webp",
+  "160": "east-shore-rocks-dawn-v1.webp",
+  "161": "east-shore-rocks-dawn-v1.webp",
+  "168": "east-shore-rocks-dawn-v1.webp"
  },
  "source": "authored placement/plate tables extracted from render_ep01_v3.py (PLATE_EXT/PLATE_EXT3/BLOCK_BASE/GAP_PLATES + scene-2 Hut-night and beat-1.21 Hut-morning rules) \u2014 data only; every entry filtered to empty plates under studio/backgrounds; the ROCKS_PLATE character-still entries were excluded | prop_tracks + vehicle_geometry added 2026-12-30 (FEATURE build: prop/insert path + vehicle wheel-spin path in render_ep01_vec.py; prop keys authored from the blocks' beat notes; vehicle geometry measured from the batch-14 layers).",
  "prop_tracks": {
