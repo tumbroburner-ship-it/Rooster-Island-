@@ -1584,25 +1584,21 @@
    "method": "ring scan (prep_vehicle_geom method), overlay-verified"
   },
   "coronet-r-roll": {
-   "size": [
-    599,
-    276
-   ],
    "wheels": [
     [
-     84.0,
-     184.0,
-     29.0
+     88,
+     154,
+     20,
+     42
     ],
     [
-     330.0,
-     212.0,
-     38.0
+     330,
+     216,
+     32,
+     46
     ]
-   ],
-   "scores": null,
-   "method": "HAND-measured: the ring scan fails on this front-3/4 view (it locks onto the door panels, twice); centres/radii placed on the two visible tires and overlay-verified. Treat as approximate (3/4 ellipse read as circle, the house convention for the 3/4 studies)."
+   ]
   }
  },
- "vehicle_geometry_note": "Wheel geometry (cx, cy, r in sprite px) for the batch-14 RIGHT-facing vehicle sprites the vec chain's vehicle path performs. vehicle-sprites.json beside the layers carries geometry ONLY for the batch-13 left-facing sprites, which is why the sequencer's wheel overlays never fired on the right-facing art (Master C8 debt). Measured 2026-12-30 with prep_vehicle_geom.py's own ring-scan method and verified by overlay inspection; coronet-r-roll is hand-measured (see its method)."
+ "vehicle_geometry_note": "Wheel geometry for the batch-14 RIGHT-facing sprites, which vehicle-sprites.json never carried (it documents only the batch-13 left-facing set) \u2014 the reason the sequencer's wheel overlays never fired on the performed (right-facing) sprites. Profile sprites measured with prep_vehicle_geom.py's ring-scan method, scores 0.91-1.00, overlay-verified. coronet-r-roll is a front-3/4 view: the ring scan fails on it and two hand measurements failed the composite check in dry render; the values on file now are hub centres and tire ellipse radii read from native-resolution crops of the body-only composite and verified in the block-80 dry render. Its wheels are ELLIPSES [cx, cy, rx, ry] (3/4 tires in perspective); all other entries are circles [cx, cy, r]. Spin angle = -S/ry for ellipses, -S/r for circles, S = the track's authored ground distance."
 }

@@ -818,13 +818,17 @@ def _veh_track_samples(track, n_frames):
 def _veh_ref(sprite_name, img):
     """(ref_x, ref_y, wheels) in sprite px: the ground reference
     point (wheelbase centre x, wheel contact line y) the sprite is
-    placed by, and its measured wheel list [(cx, cy, r)] from
-    vec_chain_data's vehicle_geometry."""
+    placed by, and its measured wheel list from vec_chain_data's
+    vehicle_geometry — circles [(cx, cy, r)], or ellipses
+    [(cx, cy, rx, ry)] for a 3/4-view sprite (coronet-r-roll)."""
     g = VEH_GEOM_DATA.get(sprite_name)
     if g and g.get("wheels"):
         ws = [tuple(w) for w in g["wheels"]]
         ref_x = (ws[0][0] + ws[-1][0]) / 2
-        ref_y = max(w[1] + w[2] for w in ws)
+        # ground contact: cy + r for a circle [cx, cy, r],
+        # cy + ry for an ellipse [cx, cy, rx, ry] (3/4-view tire)
+        ref_y = max(w[1] + (w[3] if len(w) > 3 else w[2])
+                    for w in ws)
         return ref_x, ref_y, ws
     return img.width / 2, img.height, []
 
@@ -865,17 +869,39 @@ def _veh_layer(veh, state, S):
     wheel_angles = []
     if wheels:
         wheel0 = _veh_img(VEH_WHEEL[veh])
-        for (cx, cy, r) in wheels:
-            r_plate = r * k
-            d = max(4, round(2 * r_plate * 1.03))
-            wimg = wheel0.resize((d, d), Image.BILINEAR)
+        for w in wheels:
+            cx, cy = w[0], w[1]
+            # ground radius: r for a circle, ry for an ellipse
+            rg = w[3] if len(w) > 3 else w[2]
+            r_plate = rg * k
             # rightward travel spins the wheels clockwise on
             # screen; PIL rotate() turns counter-clockwise
             ang = -math.degrees(S / max(r_plate, 1.0))
-            wimg = wimg.rotate(ang, resample=Image.BILINEAR)
-            layer.alpha_composite(
-                wimg, (round(pad + cx * k - d / 2),
-                       round(pad + cy * k - d / 2)))
+            if len(w) > 3:
+                # ellipse (a 3/4-view tire in perspective): the
+                # tire's outline is a FIXED ellipse — the wheel
+                # plane never moves, only the pattern turns inside
+                # it. So the wheel art is rotated in its own
+                # circular space first, then squashed into the
+                # drawn tire's ellipse box. (Squashing first and
+                # rotating the ellipse clips: a rotated ellipse
+                # does not fit its own axis-aligned box.)
+                d = max(4, round(2 * max(w[2], rg) * k * 1.03))
+                ew = max(4, round(2 * w[2] * k * 1.03))
+                eh = max(4, round(2 * r_plate * 1.03))
+                wimg = wheel0.resize((d, d), Image.BILINEAR)
+                wimg = wimg.rotate(ang, resample=Image.BILINEAR)
+                wimg = wimg.resize((ew, eh), Image.BILINEAR)
+                layer.alpha_composite(
+                    wimg, (round(pad + cx * k - ew / 2),
+                           round(pad + cy * k - eh / 2)))
+            else:
+                d = max(4, round(2 * r_plate * 1.03))
+                wimg = wheel0.resize((d, d), Image.BILINEAR)
+                wimg = wimg.rotate(ang, resample=Image.BILINEAR)
+                layer.alpha_composite(
+                    wimg, (round(pad + cx * k - d / 2),
+                           round(pad + cy * k - d / 2)))
             wheel_angles.append((round(pad + cx * k, 1),
                                  round(pad + cy * k, 1),
                                  round(r_plate, 1), round(ang, 2)))
@@ -1250,6 +1276,18 @@ def resolve_block(idx):
         if "establishing plate" in fb or "— plate:" in fb \
                 or ("voice-only" in fb and "plate" in fb) \
                 or "over the hut wide plate" in fb:
+            return {"block": block, "plate": plate_path, "move": move,
+                    "camera_note": camera_note, "characters": {},
+                    "speaker_rig": None, "windows": None,
+                    "characterless": True, "kind": "plate-only"}
+        # Speaker-based voice-only rule (Ryan, 2026-12-30: "Let
+        # renderer render"): Medium Rare is NEVER depicted — canon,
+        # voice only — so a block he narrates (V.O.) with nobody
+        # depicted IS characterless plate content by definition,
+        # whatever words the fallback uses to say so. This sits
+        # after the insert check above on purpose: a block whose
+        # subject is an insert still fails loud, whoever narrates.
+        if voice_only:
             return {"block": block, "plate": plate_path, "move": move,
                     "camera_note": camera_note, "characters": {},
                     "speaker_rig": None, "windows": None,
