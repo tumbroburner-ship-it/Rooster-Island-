@@ -1,10 +1,10 @@
 {
  "counts": {
-  "perform": 116,
+  "perform": 119,
   "plate-only": 14,
-  "vehicle": 7,
+  "vehicle": 14,
   "prop": 3,
-  "fail": 36
+  "fail": 26
  },
  "blocks": [
   {
@@ -810,8 +810,15 @@
   {
    "block": 85,
    "beat": "3.12",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "TS03-blazer-town-night-anchored-v2.webp",
+   "camera": "push_in",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 86,
@@ -836,8 +843,15 @@
   {
    "block": 88,
    "beat": "3.15",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 89,
@@ -862,14 +876,28 @@
   {
    "block": 91,
    "beat": "3.18",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 92,
    "beat": "3.19",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "pan_right",
+   "vehicles": [
+    "blazer",
+    "coronet"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 93,
@@ -946,8 +974,14 @@
   {
    "block": 99,
    "beat": "3.24",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "the-fork-night-v2.webp",
+   "camera": "hold",
+   "vehicles": [
+    "blazer"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 100,
@@ -972,14 +1006,26 @@
   {
    "block": 102,
    "beat": "3.27",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "pan_left",
+   "vehicles": [
+    "blazer"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 103,
    "beat": "3.27",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "VEHICLE",
+   "characters": [],
+   "plate": "TS02-blazer-jungle-anchored-v2.webp",
+   "camera": "hold",
+   "vehicles": [
+    "blazer"
+   ],
+   "skipped_tracks": []
   },
   {
    "block": 104,
@@ -1478,8 +1524,17 @@
   {
    "block": 157,
    "beat": "6.1",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PERFORM",
+   "characters": [
+    "brine",
+    "dig",
+    "ika",
+    "mona",
+    "ronrico",
+    "zero"
+   ],
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 158,
@@ -1502,14 +1557,26 @@
   {
    "block": 160,
    "beat": "6.4",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PERFORM",
+   "characters": [
+    "brine",
+    "ika",
+    "mona"
+   ],
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "camera": "pan_left"
   },
   {
    "block": 161,
    "beat": "6.4",
-   "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "result": "PERFORM",
+   "characters": [
+    "brine",
+    "ika",
+    "mona"
+   ],
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "camera": "hold"
   },
   {
    "block": 162,
@@ -1575,7 +1642,7 @@
    "block": 168,
    "beat": "6.9",
    "result": "FAIL",
-   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate"
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)"
   },
   {
    "block": 169,
