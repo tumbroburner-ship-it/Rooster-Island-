@@ -1,0 +1,583 @@
+{
+ "character": "Gold Stars - Drums",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/boards-gemini-batch16-band/goldstars-drums-fullbody-turnaround-v1-CANDIDATE.webp (three-quarter view, native resolution)",
+ "master_canvas": [
+  607,
+  887
+ ],
+ "root_pivot_master": [
+  358.0,
+  650.0
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "tail",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head"
+  ],
+  "pose_overrides": {
+   "hit_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "tail",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['hit_R']"
+   },
+   "hit_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "tail",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['hit_L']"
+   },
+   "bounce": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "tail",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bounce']"
+   }
+  },
+  "prop_parenting": {
+   "prop": {
+    "parent": "torso",
+    "role": "scenery",
+    "follows": [],
+    "grip_hands": [],
+    "note": "the prop part is the drum KIT \u2014 scenery the drummer sits at; it follows no hand. Drumsticks ride the hand parts (spec note)."
+   }
+  }
+ },
+ "state_variants_pending": {},
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     260.0,
+     419.0
+    ],
+    [
+     213.0,
+     530.0
+    ],
+    [
+     227.0,
+     596.0
+    ],
+    [
+     265.0,
+     683.0
+    ]
+   ],
+   "radii": [
+    44.27165217391305,
+    34.95130434782609
+   ],
+   "overlap_px": {
+    "upperarm_R": 15528,
+    "forearm_R": 2993,
+    "hand_R": 8839
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     489.0,
+     501.0
+    ],
+    [
+     508.0,
+     572.0
+    ],
+    [
+     500.0,
+     613.0
+    ],
+    [
+     528.0,
+     659.0
+    ]
+   ],
+   "radii": [
+    44.27165217391305,
+    34.95130434782609
+   ],
+   "overlap_px": {
+    "upperarm_L": 0,
+    "forearm_L": 5709,
+    "hand_L": 4677
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     331.0,
+     646.0
+    ],
+    [
+     324.0,
+     723.0
+    ],
+    [
+     315.0,
+     780.0
+    ]
+   ],
+   "radii": [
+    32.62121739130435
+   ],
+   "overlap_px": {
+    "thigh_R": 0,
+    "shin_R": 7833
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     416.0,
+     642.0
+    ],
+    [
+     406.0,
+     710.0
+    ],
+    [
+     406.0,
+     764.0
+    ]
+   ],
+   "radii": [
+    32.62121739130435
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 4801
+   }
+  }
+ },
+ "neck_skirt_px": 1335,
+ "completion_px": 44569,
+ "gate1": {
+  "part_pixels_sum": 224173,
+  "missed_silhouette_px": 0,
+  "coverage_px": 214145,
+  "silhouette_px": 214145,
+  "flat_diff_px": 0,
+  "flat_diff_gt8_px": 0,
+  "flat_max_diff": 0
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The drum KIT is scenery (excluded). His LEGS are behind the kit in the card and are NOT built (no leg art exists in the open; he performs seated at the kit, so the rig is upper-body by design of the source). Drumsticks ride the hand parts. This is the chicken-skeleton drummer per RIG-PLAN.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md.",
+  "FULLRES-V1 (band rebuild): the established 'prop' part is the drum KIT, which has no source in the approved batch-16 turnaround (the sheet is sticks-only by design; the sticks ride the hand parts per the spec note). Prop is therefore excluded from the fullres part set; the kit remains available as scenery in the card-based 720 package.",
+  "FULLRES-V1 rebuild 2026-12-31: re-cut from the board figure at native resolution (scale x1.165 vs the retired 720 canvas, silhouette fit IoU 0.675); established part list reused exactly; joints from visual grounding where filed.",
+  "fix_islands 2027-01-01: disconnected foreign islands moved out of chain parts (thigh_L -> torso: 189px island; upperarm_L -> torso: 1290px island); ownership only, G1 re-verified missed=0.",
+  "pose_overrides repaired 2027-01-01: the inherited z-orders predated the wired leg parts and omitted them (pose renders dropped the legs); reset to the fullres rest z-order, which preserves the old relative order.",
+  "supervised cut 2027-01-01 (patch method v5.5): eye_closed_R, eye_closed_L built as head-parented patches over the assembled eye (supervisor-read ink boxes; arcs: R=('derived',), L=('derived',)). Pending visual blink-test verdict in SUPERVISED-CUTS-LOG.md."
+ ],
+ "parts": {
+  "forearm_L": {
+   "file": "parts/forearm_L.png",
+   "bbox_master": [
+    450,
+    526,
+    553,
+    641
+   ],
+   "pivot_master": [
+    508.0,
+    572.0
+   ],
+   "pivot_part": [
+    58.0,
+    46.0
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 5709
+  },
+  "forearm_R": {
+   "file": "parts/forearm_R.png",
+   "bbox_master": [
+    221,
+    484,
+    360,
+    587
+   ],
+   "pivot_master": [
+    213.0,
+    530.0
+   ],
+   "pivot_part": [
+    -8.0,
+    46.0
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 3442
+  },
+  "hand_L": {
+   "file": "parts/hand_L.png",
+   "bbox_master": [
+    457,
+    575,
+    539,
+    671
+   ],
+   "pivot_master": [
+    500.0,
+    613.0
+   ],
+   "pivot_part": [
+    43.0,
+    38.0
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 4677,
+   "grip_point_master": [
+    497.4,
+    619.6
+   ]
+  },
+  "hand_R": {
+   "file": "parts/hand_R.png",
+   "bbox_master": [
+    189,
+    551,
+    360,
+    728
+   ],
+   "pivot_master": [
+    227.0,
+    596.0
+   ],
+   "pivot_part": [
+    38.0,
+    45.0
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 8874,
+   "grip_point_master": [
+    255.1,
+    647.0
+   ]
+  },
+  "head": {
+   "file": "parts/head.png",
+   "bbox_master": [
+    267,
+    34,
+    508,
+    375
+   ],
+   "pivot_master": [
+    380.0,
+    377.0
+   ],
+   "pivot_part": [
+    113.0,
+    343.0
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 56241
+  },
+  "shin_L": {
+   "file": "parts/shin_L.png",
+   "bbox_master": [
+    368,
+    674,
+    442,
+    803
+   ],
+   "pivot_master": [
+    406.0,
+    710.0
+   ],
+   "pivot_part": [
+    38.0,
+    36.0
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 4801
+  },
+  "shin_R": {
+   "file": "parts/shin_R.png",
+   "bbox_master": [
+    278,
+    687,
+    373,
+    819
+   ],
+   "pivot_master": [
+    324.0,
+    723.0
+   ],
+   "pivot_part": [
+    46.0,
+    36.0
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 7833
+  },
+  "tail": {
+   "file": "parts/tail.png",
+   "bbox_master": [
+    34,
+    343,
+    273,
+    678
+   ],
+   "pivot_master": [
+    250.15372805797318,
+    372.2356365843683
+   ],
+   "pivot_part": [
+    216.15372805797318,
+    29.235636584368308
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 42509
+  },
+  "thigh_L": {
+   "file": "parts/thigh_L.png",
+   "bbox_master": [
+    359,
+    604,
+    442,
+    715
+   ],
+   "pivot_master": [
+    416.0,
+    642.0
+   ],
+   "pivot_part": [
+    57.0,
+    38.0
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 5216
+  },
+  "thigh_R": {
+   "file": "parts/thigh_R.png",
+   "bbox_master": [
+    280,
+    608,
+    373,
+    734
+   ],
+   "pivot_master": [
+    331.0,
+    646.0
+   ],
+   "pivot_part": [
+    51.0,
+    38.0
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 7221
+  },
+  "torso": {
+   "file": "parts/torso.png",
+   "bbox_master": [
+    162,
+    321,
+    573,
+    854
+   ],
+   "pivot_master": [
+    355.0076411014515,
+    523.6912887582814
+   ],
+   "pivot_part": [
+    193.0076411014515,
+    202.69128875828142
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 92475
+  },
+  "upperarm_L": {
+   "file": "parts/upperarm_L.png",
+   "bbox_master": [
+    439,
+    451,
+    555,
+    582
+   ],
+   "pivot_master": [
+    489.0,
+    501.0
+   ],
+   "pivot_part": [
+    50.0,
+    50.0
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 6639
+  },
+  "upperarm_R": {
+   "file": "parts/upperarm_R.png",
+   "bbox_master": [
+    217,
+    333,
+    360,
+    548
+   ],
+   "pivot_master": [
+    260.0,
+    419.0
+   ],
+   "pivot_part": [
+    43.0,
+    86.0
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 22361
+  },
+  "eye_closed_R": {
+   "file": "parts/eye_closed_R.png",
+   "bbox_master": [
+    276,
+    162,
+    398,
+    263
+   ],
+   "pivot_master": [
+    330.0,
+    212.5
+   ],
+   "pivot_part": [
+    54.0,
+    50.5
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 5453
+  },
+  "eye_closed_L": {
+   "file": "parts/eye_closed_L.png",
+   "bbox_master": [
+    377,
+    167,
+    501,
+    263
+   ],
+   "pivot_master": [
+    439.0,
+    215.0
+   ],
+   "pivot_part": [
+    62.0,
+    48.0
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 9078
+  }
+ },
+ "build": {
+  "kind": "fullres-v1",
+  "view": "three-quarter",
+  "scale_from_720": 1.165,
+  "affine_iou": 0.675,
+  "empty_parts": [],
+  "feet": {}
+ },
+ "prop_anchors": {
+  "hand_R": {
+   "grip_point_master": [
+    255.1,
+    647.0
+   ],
+   "source": "geometry-derived: centroid of hand alpha core (add_prop_anchors method, core radius scaled)"
+  },
+  "hand_L": {
+   "grip_point_master": [
+    497.4,
+    619.6
+   ],
+   "source": "geometry-derived: centroid of hand alpha core (add_prop_anchors method, core radius scaled)"
+  }
+ },
+ "state_variants_built": [
+  "eye_closed_R",
+  "eye_closed_L"
+ ]
+}
