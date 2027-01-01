@@ -1,0 +1,35 @@
+{
+  "character": "alton",
+  "colors": [
+    "#ffffff",
+    "#ffefd5",
+    "#d99f5b",
+    "#23211a",
+    "#090a05",
+    "#443929",
+    "#937b5b",
+    "#161510",
+    "#d9c5a6",
+    "#ffefa1",
+    "#fae7c3"
+  ],
+  "source": [
+    "toaster-alton-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "head",
+      "color": "#ffefa1",
+      "nearest_palette_dist": 52.0,
+      "nearest_anchor_before": "#ffefd5",
+      "sampled_from": "weighted median of 2,779-px of part pixels lying >18 from every base palette entry in head"
+    },
+    {
+      "part": "thigh_L",
+      "color": "#fae7c3",
+      "nearest_palette_dist": 20.3,
+      "nearest_anchor_before": "#ffefd5",
+      "sampled_from": "weighted median of 616-px of part pixels lying >18 from every base palette entry in thigh_L"
+    }
+  ]
+}

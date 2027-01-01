@@ -1,0 +1,327 @@
+{
+  "character": "alton",
+  "studio_rig": "alton",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/alton/fullres-v1/alton.rig.v2.json",
+  "palette_colors": 11,
+  "parts": {
+    "forearm_L": {
+      "source": "studio/rigs/alton/fullres-v1/parts/forearm_L.png",
+      "paths": 10,
+      "unique_fills": 6,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#FAE7C3",
+        "#FFEFD5"
+      ],
+      "size_kb": 6.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.955,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.67,
+        "pct_pixels_off_gt16": 13.73
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/alton/fullres-v1/parts/forearm_R.png",
+      "paths": 10,
+      "unique_fills": 5,
+      "fills": [
+        "#161510",
+        "#23211A",
+        "#FAE7C3",
+        "#FFEFD5",
+        "#FFFFFF"
+      ],
+      "size_kb": 8.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.965,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.87,
+        "pct_pixels_off_gt16": 12.58
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/alton/fullres-v1/parts/hand_L.png",
+      "paths": 10,
+      "unique_fills": 7,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#937B5B",
+        "#FAE7C3",
+        "#FFEFD5"
+      ],
+      "size_kb": 3.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.922,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.48,
+        "pct_pixels_off_gt16": 11.98
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/alton/fullres-v1/parts/hand_R.png",
+      "paths": 23,
+      "unique_fills": 8,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#937B5B",
+        "#FAE7C3",
+        "#FFEFD5",
+        "#FFFFFF"
+      ],
+      "size_kb": 13.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.35,
+        "pct_pixels_off_gt16": 13.35
+      }
+    },
+    "hat": {
+      "source": "studio/rigs/alton/fullres-v1/parts/hat.png",
+      "paths": 30,
+      "unique_fills": 7,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#937B5B",
+        "#D99F5B",
+        "#FFEFD5"
+      ],
+      "size_kb": 29.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.5,
+        "pct_pixels_off_gt16": 12.07
+      }
+    },
+    "head": {
+      "source": "studio/rigs/alton/fullres-v1/parts/head.png",
+      "paths": 68,
+      "unique_fills": 11,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#937B5B",
+        "#D99F5B",
+        "#D9C5A6",
+        "#FAE7C3",
+        "#FFEFA1",
+        "#FFEFD5",
+        "#FFFFFF"
+      ],
+      "size_kb": 43.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.88,
+        "pct_pixels_off_gt16": 10.14
+      }
+    },
+    "horns": {
+      "source": "studio/rigs/alton/fullres-v1/parts/horns.png",
+      "paths": 34,
+      "unique_fills": 9,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#937B5B",
+        "#D99F5B",
+        "#D9C5A6",
+        "#FAE7C3",
+        "#FFFFFF"
+      ],
+      "size_kb": 5.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.852,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.28,
+        "pct_pixels_off_gt16": 2.39
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/alton/fullres-v1/parts/shin_L.png",
+      "paths": 19,
+      "unique_fills": 6,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#937B5B",
+        "#FFEFD5"
+      ],
+      "size_kb": 10.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.96,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.83,
+        "pct_pixels_off_gt16": 13.16
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/alton/fullres-v1/parts/shin_R.png",
+      "paths": 13,
+      "unique_fills": 5,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#FFEFD5"
+      ],
+      "size_kb": 8.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.964,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.11,
+        "pct_pixels_off_gt16": 14.41
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/alton/fullres-v1/parts/thigh_L.png",
+      "paths": 11,
+      "unique_fills": 5,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#FAE7C3",
+        "#FFEFD5"
+      ],
+      "size_kb": 4.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.979,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.54,
+        "pct_pixels_off_gt16": 16.61
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/alton/fullres-v1/parts/thigh_R.png",
+      "paths": 2,
+      "unique_fills": 2,
+      "fills": [
+        "#23211A",
+        "#FFEFD5"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.972,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.45,
+        "pct_pixels_off_gt16": 7.26
+      }
+    },
+    "tie": {
+      "source": "studio/rigs/alton/fullres-v1/parts/tie.png",
+      "paths": 11,
+      "unique_fills": 6,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#FAE7C3",
+        "#FFEFD5"
+      ],
+      "size_kb": 7.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.94,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.96,
+        "pct_pixels_off_gt16": 3.61
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/alton/fullres-v1/parts/torso.png",
+      "paths": 24,
+      "unique_fills": 6,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#FFEFD5",
+        "#FFFFFF"
+      ],
+      "size_kb": 20.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.988,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.59,
+        "pct_pixels_off_gt16": 6.12
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/alton/fullres-v1/parts/upperarm_L.png",
+      "paths": 12,
+      "unique_fills": 6,
+      "fills": [
+        "#090A05",
+        "#161510",
+        "#23211A",
+        "#443929",
+        "#FFEFD5",
+        "#FFFFFF"
+      ],
+      "size_kb": 5.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.958,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.31,
+        "pct_pixels_off_gt16": 11.84
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/alton/fullres-v1/parts/upperarm_R.png",
+      "paths": 4,
+      "unique_fills": 4,
+      "fills": [
+        "#161510",
+        "#23211A",
+        "#FFEFD5",
+        "#FFFFFF"
+      ],
+      "size_kb": 3.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.964,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.6,
+        "pct_pixels_off_gt16": 8.57
+      }
+    }
+  }
+}
