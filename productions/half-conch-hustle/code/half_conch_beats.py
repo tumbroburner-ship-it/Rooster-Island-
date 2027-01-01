@@ -13,6 +13,11 @@ The generator reproduces Ryan's hand-corrected beat sheet (2026-12-31:
     three split beats.
   * Rig extraction counts the characters who PERFORM in a beat, not every
     name the text mentions (see extract_rigs for the full rule).
+  * A character cue is recognized even when its parenthetical extension
+    carries lowercase text and commas — "ALTON (O.S., from the stage)" —
+    and is normalized to Ryan's sheet form (see split_cue). The old
+    all-uppercase cue regex read such a cue as ACTION: the original
+    song bug, fixed in the parser, not just in the fountain.
 """
 import json, re, sys
 from pathlib import Path
@@ -69,6 +74,40 @@ def est_seconds(b):
         return round(max(1.2, words / WPM * 60.0), 1)
     return ACTION_SEC
 
+# A character cue is an uppercase-led name, optionally followed by
+# parenthetical extensions whose contents may be lowercase and may carry
+# commas: "ALTON (O.S., from the stage)", "MEDIUM RARE (V.O.)". Only the
+# text OUTSIDE the parentheses must be uppercase — demanding uppercase
+# inside them too is what read such cues as action (the song bug).
+CUE_RE = re.compile(r"^([A-Z][A-Z0-9 .'’-]+?)((?:\s*\([^()]*\)\s*)*)$")
+CUE_EXT_RE = re.compile(r"[A-Z][A-Z0-9 .'’-]*")
+
+def split_cue(line):
+    """Split a character cue into (character, cue_note), or None if the
+    line is not a cue. The character keeps its standard extension —
+    "ALTON (O.S., from the stage)" -> "ALTON (O.S.)" — and the descriptive
+    remainder of the extension ("from the stage") becomes a cue note that
+    parse() prepends to the beat's parenthetical, which is exactly how
+    Ryan's sheet records it ("from the stage, singing over the band").
+    """
+    if len(line) > 42 or line.endswith("."):
+        return None
+    m = CUE_RE.match(line)
+    if not m:
+        return None
+    name, ext, notes = m.group(1).strip(), [], []
+    for inner in re.findall(r"\(([^()]*)\)", m.group(2)):
+        for part in inner.split(","):
+            part = part.strip()
+            if not part:
+                continue
+            if not notes and CUE_EXT_RE.fullmatch(part):
+                ext.append(part)      # O.S. / V.O. style extension
+            else:
+                notes.append(part)    # descriptive remainder -> cue note
+    char = name + (" (" + ", ".join(ext) + ")" if ext else "")
+    return char, (", ".join(notes) or None)
+
 def parse(text):
     lines = text.splitlines()
     beats, scene, current = [], None, None
@@ -83,18 +122,21 @@ def parse(text):
             scene = line
             beats.append(dict(kind="scene", heading=line, **SCENE_META.get(line, {})))
             continue
-        if re.match(r"^[A-Z][A-Z0-9 .()'’-]+$", line) and len(line) <= 42 and not line.endswith("."):
+        cue = split_cue(line)
+        if cue is not None:
             # character cue; optional parenthetical + dialogue follow
-            char = line
+            char, note = cue
             paren, dialogue = None, []
             while i < len(lines):
                 nxt = lines[i].strip()
                 if nxt.startswith("(") and nxt.endswith(")") and not dialogue:
                     paren = nxt.strip("()"); i += 1; continue
-                if nxt and not re.match(r"^[A-Z][A-Z0-9 .()'’-]+$", nxt):
+                if nxt and split_cue(nxt) is None:
                     dialogue.append(nxt); i += 1; continue
                 break
             if dialogue:
+                if note:
+                    paren = note + (", " + paren if paren else "")
                 beats.append(dict(kind="dialogue", scene=scene, character=char,
                                   parenthetical=paren, line=" ".join(dialogue)))
                 continue
@@ -180,6 +222,10 @@ def write_yaml(doc):
         encoding="utf-8")
 
 def main():
+    # The script must run from a fresh clone: create the output folder
+    # before anything tries to write into it.
+    OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
+    OUT_YAML.parent.mkdir(parents=True, exist_ok=True)
     beats = parse(SRC.read_text(encoding="utf-8"))
     t, out = 0.0, []
     n = 0
