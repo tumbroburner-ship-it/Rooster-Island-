@@ -1,0 +1,33 @@
+{
+  "character": "iau",
+  "colors": [
+    "#ffffff",
+    "#7d4f2c",
+    "#1f160e",
+    "#4b3626",
+    "#f8eec9",
+    "#30271d",
+    "#967458",
+    "#62442c",
+    "#feeebc",
+    "#c3774f",
+    "#41291f",
+    "#7f5b3c",
+    "#fbf6e1",
+    "#e4d9b9",
+    "#51473c"
+  ],
+  "source": [
+    "boar-turnaround-v1.jpg",
+    "iau-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "shin_R",
+      "color": "#51473c",
+      "nearest_palette_dist": 23.5,
+      "nearest_anchor_before": "#62442c",
+      "sampled_from": "weighted median of 305-px of part pixels lying >18 from every base palette entry in shin_R"
+    }
+  ]
+}
