@@ -1,0 +1,61 @@
+{
+  "character": "unka",
+  "colors": [
+    "#ffffff",
+    "#34322a",
+    "#e08e4d",
+    "#26241c",
+    "#ec9c5a",
+    "#6f5136",
+    "#030301",
+    "#be7a42",
+    "#120e09",
+    "#f2ae73",
+    "#857665",
+    "#513720",
+    "#cea47c",
+    "#f3ebdf",
+    "#eedbaa",
+    "#4c3d2e",
+    "#6f6252",
+    "#29170f",
+    "#cf8348",
+    "#724013",
+    "#a48a74",
+    "#57554d"
+  ],
+  "source": [
+    "unka-rhamen-turnaround-v1.webp",
+    "unka-rhamen-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "upperarm_R+shin_L+forearm_L+thigh_R+thigh_L+upperarm_L+hand_L",
+      "color": "#cf8348",
+      "nearest_palette_dist": 19.9,
+      "nearest_anchor_before": "#be7a42",
+      "sampled_from": "weighted median of 5,149-px of part pixels lying >18 from every base palette entry in upperarm_R, shin_L, forearm_L, thigh_R, thigh_L, upperarm_L, hand_L"
+    },
+    {
+      "part": "shin_L+shin_R+forearm_L+thigh_L+hand_R+thigh_R",
+      "color": "#724013",
+      "nearest_palette_dist": 36.7,
+      "nearest_anchor_before": "#513720",
+      "sampled_from": "weighted median of 4,836-px of part pixels lying >18 from every base palette entry in shin_L, shin_R, forearm_L, thigh_L, hand_R, thigh_R"
+    },
+    {
+      "part": "head",
+      "color": "#a48a74",
+      "nearest_palette_dist": 39.8,
+      "nearest_anchor_before": "#857665",
+      "sampled_from": "weighted median of 4,780-px of part pixels lying >18 from every base palette entry in head"
+    },
+    {
+      "part": "head",
+      "color": "#57554d",
+      "nearest_palette_dist": 27.7,
+      "nearest_anchor_before": "#6f6252",
+      "sampled_from": "weighted median of 4,005-px of part pixels lying >18 from every base palette entry in head"
+    }
+  ]
+}
