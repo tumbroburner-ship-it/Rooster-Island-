@@ -11,8 +11,8 @@ beats:
   music: gold-stars-ska-on-stage-leaks-outside
   light: dusk, pier lights flickering on
 - kind: action
-  scene: EXT. MANGO'S BAR - DUSK
-  section: exterior
+  scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: The jukebox is mid-ska. TOASTER ALTON & THE GOLD STARS are on the small stage,
     horns bright. Outside, the pier lights flicker on.
   beat: 1
@@ -21,13 +21,23 @@ beats:
   duration_beats: 5.0
   duration_bars: 1.25
   end: 2.5
-  rigs: []
-  music: null
+  rigs:
+  - ALTON
+  - GSBASS
+  - GSDRUMS
+  - GSGUITAR
+  - GSSAX
+  - GSTBONE
+  - GSTPT
+  music: gold-stars-ska-on-stage
   camera: hold
-  formation: null
+  formation: stage-band
   prop: null
   freeze: null
   fade: null
+  staging_note: 'Ruling 2026-12-31 (Ryan): staged as an interior stage shot — Alton
+    & the Gold Stars visible and performing, per the beat text. The screenplay''s
+    exterior heading stands as the heading of record; the staging is the stage interior.'
 - kind: scene
   heading: INT. MANGO'S BAR - CONTINUOUS
   location: mangos-bar-interior
@@ -236,12 +246,18 @@ beats:
   end: 35.8
   rigs: []
   music: MANGOS-TENSION
-  camera: push-in
-  formation: null
+  camera: hold
+  formation: package-insert
   prop:
   - package
   freeze: null
   fade: null
+  insert:
+    subject: package
+    action: 'close insert: the package visibly shifts on the clink — Zero is not the
+      subject of this beat'
+  staging_note: 'Ruling 2026-12-31 (Ryan): insert on the package. Sheet, JSON and
+    staging reconciled to the insert; rigs [] stands.'
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
   section: interior
