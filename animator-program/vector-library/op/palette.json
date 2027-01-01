@@ -1,0 +1,38 @@
+{
+  "character": "op",
+  "colors": [
+    "#a6601a",
+    "#766745",
+    "#131102",
+    "#767052",
+    "#221905",
+    "#282010",
+    "#483d21",
+    "#554c32",
+    "#85795a",
+    "#675b3e",
+    "#ceb884",
+    "#9b6224",
+    "#383620",
+    "#84704e",
+    "#8c5e2b",
+    "#6c3b34",
+    "#cc7068"
+  ],
+  "source": [
+    "art/meouii-cats-limu-cove.jpg (group anchor of record; norm by build_cat_norms.py, native scale)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_pass2_2026-12-30": [
+    {
+      "part": "mouth_half",
+      "color": "#6c3b34",
+      "nearest_palette_dist": 28.7
+    },
+    {
+      "part": "mouth_half",
+      "color": "#cc7068",
+      "nearest_palette_dist": 72.9
+    }
+  ]
+}
