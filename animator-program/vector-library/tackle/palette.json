@@ -1,0 +1,62 @@
+{
+  "character": "tackle",
+  "colors": [
+    "#ffffff",
+    "#181914",
+    "#2e7d30",
+    "#b05d14",
+    "#070804",
+    "#8eae7d",
+    "#727227",
+    "#245625",
+    "#fcf7e5",
+    "#e8d5ae",
+    "#70381b",
+    "#c26615",
+    "#281109",
+    "#a54334",
+    "#ce8743",
+    "#fff0a3"
+  ],
+  "source": [
+    "tackle-turnaround-v1.webp",
+    "tackle-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "mouth+foot_R+foot_L",
+      "color": "#c26615",
+      "nearest_palette_dist": 19.8,
+      "nearest_anchor_before": "#b05d14",
+      "sampled_from": "weighted median of 4,897-px of part pixels lying >18 from every base palette entry in mouth, foot_R, foot_L"
+    },
+    {
+      "part": "mouth_open+mouth",
+      "color": "#281109",
+      "nearest_palette_dist": 20.9,
+      "nearest_anchor_before": "#181914",
+      "sampled_from": "weighted median of 3,205-px of part pixels lying >18 from every base palette entry in mouth_open, mouth"
+    },
+    {
+      "part": "mouth_open",
+      "color": "#a54334",
+      "nearest_palette_dist": 42.7,
+      "nearest_anchor_before": "#b05d14",
+      "sampled_from": "weighted median of 2,029-px of part pixels lying >18 from every base palette entry in mouth_open"
+    },
+    {
+      "part": "mouth+foot_R+foot_L",
+      "color": "#ce8743",
+      "nearest_palette_dist": 57.5,
+      "nearest_anchor_before": "#c26615",
+      "sampled_from": "weighted median of 1,712-px of part pixels lying >18 from every base palette entry in mouth, foot_R, foot_L"
+    },
+    {
+      "part": "head",
+      "color": "#fff0a3",
+      "nearest_palette_dist": 37.1,
+      "nearest_anchor_before": "#e8d5ae",
+      "sampled_from": "weighted median of 1,557-px of part pixels lying >18 from every base palette entry in head"
+    }
+  ]
+}
