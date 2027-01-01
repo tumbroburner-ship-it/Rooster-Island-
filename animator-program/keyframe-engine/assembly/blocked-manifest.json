@@ -1,0 +1,1637 @@
+{
+ "episode": "EP01 - Paka's Gambit",
+ "sources": {
+  "verify": "keyframe-engine/vec-out/verify-report.json",
+  "timing": "keyframe-engine/ep01-keyframe-script-POSED3.json",
+  "plates": "keyframe-engine/vec_chain_data.json (block_plates)"
+ },
+ "counts": {
+  "perform": 119,
+  "plate-only": 14,
+  "vehicle": 14,
+  "prop": 3,
+  "fail": 26,
+  "total": 176
+ },
+ "body_duration_s": 856.0,
+ "blocked": [
+  {
+   "block": 0,
+   "beat": "0.1",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate",
+   "duration_s": 4.5,
+   "plate": null,
+   "assembly_default": "skip"
+  },
+  {
+   "block": 1,
+   "beat": "0.1",
+   "reason": "no empty plate is mapped for this block's location (studio/backgrounds) \u2014 a character still is not a plate",
+   "duration_s": 4.5,
+   "plate": null,
+   "assembly_default": "skip"
+  },
+  {
+   "block": 3,
+   "beat": "1.1",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the radio on its crate \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 7.8,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 4,
+   "beat": "1.1",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the radio prop plate established on the first pass (insert) \u2014 no character is depicted in either pass \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 7.8,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 8,
+   "beat": "1.4",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the torn map scrap and the shell mark fill the frame \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 4.4,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 9,
+   "beat": "1.4",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the torn map scrap insert established on the first pass \u2014 no character performance is depicted \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 4.4,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 22,
+   "beat": "1.15",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the radio on its crate \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 23,
+   "beat": "1.15",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the radio prop plate established on the first pass (insert) \u2014 no character is depicted in either pass \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 47,
+   "beat": "2.13",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the book-page drawing fills the frame \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 10.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 51,
+   "beat": "2.17",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture itself holds the beat \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 5.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 53,
+   "beat": "2.19",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture insert \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 4.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 66,
+   "beat": "2.31",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the beat's content is the map insert established on the first pass \u2014 no character performance is depicted \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 5.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 68,
+   "beat": "2.33",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture in lamplight, held \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 4.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 69,
+   "beat": "2.34",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): the USS Conch picture insert \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 5.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 108,
+   "beat": "4.5",
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 3.6,
+   "plate": "limu-cove-shack-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 110,
+   "beat": "4.7",
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 111,
+   "beat": "4.8",
+   "reason": "rig 'op' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 119,
+   "beat": "4.16",
+   "reason": "unperformable vehicle \u2014 its vehicle(s) 'SKIFF' have no layers or wheel art on file (studio/props/vehicle-layers) and cannot be performed; no still substitute taken",
+   "duration_s": 7.1,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 125,
+   "beat": "4.22",
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 5.4,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 129,
+   "beat": "4.26",
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 4.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 130,
+   "beat": "4.27",
+   "reason": "rig 'charley' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 3.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 131,
+   "beat": "4.27",
+   "reason": "rig 'charley' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 3.6,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 132,
+   "beat": "4.28",
+   "reason": "rig 'charley' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 133,
+   "beat": "4.29",
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 5.3,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 168,
+   "beat": "6.9",
+   "reason": "rig 'quicksilver' has no vector-library package (no palette-locked rig-parts exist for it)",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 175,
+   "beat": "7.4",
+   "reason": "insert block \u2014 no prop track is authored for it and its subject has no palette-locked vector on file (studio/props/vectored): continuation pass \u2014 the beat's content is the souvenir conch insert established on the first pass (insert) \u2014 no character is depicted \u2014 not performed, and the empty plate alone would silently drop the subject of the shot",
+   "duration_s": 4.2,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "skip"
+  }
+ ],
+ "blocks": [
+  {
+   "block": 0,
+   "beat": "0.1",
+   "status": "fail",
+   "duration_s": 4.5,
+   "plate": null,
+   "assembly_default": "skip"
+  },
+  {
+   "block": 1,
+   "beat": "0.1",
+   "status": "fail",
+   "duration_s": 4.5,
+   "plate": null,
+   "assembly_default": "skip"
+  },
+  {
+   "block": 2,
+   "beat": "0.2",
+   "status": "prop",
+   "duration_s": 21.0,
+   "plate": "mangos-interior-night-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 3,
+   "beat": "1.1",
+   "status": "fail",
+   "duration_s": 7.8,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 4,
+   "beat": "1.1",
+   "status": "fail",
+   "duration_s": 7.8,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 5,
+   "beat": "1.2",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 6,
+   "beat": "1.3",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 7,
+   "beat": "1.3",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 8,
+   "beat": "1.4",
+   "status": "fail",
+   "duration_s": 4.4,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 9,
+   "beat": "1.4",
+   "status": "fail",
+   "duration_s": 4.4,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 10,
+   "beat": "1.5",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 11,
+   "beat": "1.6",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 12,
+   "beat": "1.6",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 13,
+   "beat": "1.7",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 14,
+   "beat": "1.8",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 15,
+   "beat": "1.9",
+   "status": "perform",
+   "duration_s": 5.2,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 16,
+   "beat": "1.10",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 17,
+   "beat": "1.11",
+   "status": "perform",
+   "duration_s": 6.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 18,
+   "beat": "1.12",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 19,
+   "beat": "1.13",
+   "status": "perform",
+   "duration_s": 5.4,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 20,
+   "beat": "1.13",
+   "status": "perform",
+   "duration_s": 5.4,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 21,
+   "beat": "1.14",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 22,
+   "beat": "1.15",
+   "status": "fail",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 23,
+   "beat": "1.15",
+   "status": "fail",
+   "duration_s": 3.6,
+   "plate": "pier-golden-hour-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 24,
+   "beat": "1.16",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 25,
+   "beat": "1.17",
+   "status": "prop",
+   "duration_s": 3.0,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 26,
+   "beat": "1.18",
+   "status": "perform",
+   "duration_s": 5.4,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 27,
+   "beat": "1.18",
+   "status": "perform",
+   "duration_s": 5.4,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 28,
+   "beat": "1.19",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 29,
+   "beat": "1.19",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 30,
+   "beat": "1.20",
+   "status": "perform",
+   "duration_s": 3.8,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 31,
+   "beat": "1.20",
+   "status": "perform",
+   "duration_s": 3.8,
+   "plate": "mangos-exterior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 32,
+   "beat": "1.21",
+   "status": "perform",
+   "duration_s": 21.0,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 33,
+   "beat": "1.22",
+   "status": "plate-only",
+   "duration_s": 4.3,
+   "plate": "hut-x-change-doorway-evening-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 34,
+   "beat": "1.22",
+   "status": "plate-only",
+   "duration_s": 4.3,
+   "plate": "hut-x-change-doorway-evening-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 35,
+   "beat": "2.1",
+   "status": "plate-only",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 36,
+   "beat": "2.2",
+   "status": "plate-only",
+   "duration_s": 4.4,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 37,
+   "beat": "2.3",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 38,
+   "beat": "2.4",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 39,
+   "beat": "2.5",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 40,
+   "beat": "2.6",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 41,
+   "beat": "2.7",
+   "status": "perform",
+   "duration_s": 4.1,
+   "plate": "hut-x-change-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 42,
+   "beat": "2.8",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 43,
+   "beat": "2.9",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 44,
+   "beat": "2.10",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 45,
+   "beat": "2.11",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 46,
+   "beat": "2.12",
+   "status": "perform",
+   "duration_s": 5.2,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 47,
+   "beat": "2.13",
+   "status": "fail",
+   "duration_s": 10.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 48,
+   "beat": "2.14",
+   "status": "perform",
+   "duration_s": 7.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 49,
+   "beat": "2.15",
+   "status": "perform",
+   "duration_s": 4.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 50,
+   "beat": "2.16",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 51,
+   "beat": "2.17",
+   "status": "fail",
+   "duration_s": 5.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 52,
+   "beat": "2.18",
+   "status": "perform",
+   "duration_s": 4.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 53,
+   "beat": "2.19",
+   "status": "fail",
+   "duration_s": 4.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 54,
+   "beat": "2.20",
+   "status": "perform",
+   "duration_s": 5.1,
+   "plate": "hut-x-change-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 55,
+   "beat": "2.21",
+   "status": "perform",
+   "duration_s": 4.1,
+   "plate": "hut-x-change-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 56,
+   "beat": "2.22",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 57,
+   "beat": "2.23",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 58,
+   "beat": "2.24",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 59,
+   "beat": "2.25",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 60,
+   "beat": "2.26",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 61,
+   "beat": "2.27",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 62,
+   "beat": "2.28",
+   "status": "perform",
+   "duration_s": 4.4,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 63,
+   "beat": "2.29",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 64,
+   "beat": "2.30",
+   "status": "perform",
+   "duration_s": 10.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 65,
+   "beat": "2.31",
+   "status": "prop",
+   "duration_s": 5.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 66,
+   "beat": "2.31",
+   "status": "fail",
+   "duration_s": 5.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 67,
+   "beat": "2.32",
+   "status": "perform",
+   "duration_s": 6.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 68,
+   "beat": "2.33",
+   "status": "fail",
+   "duration_s": 4.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 69,
+   "beat": "2.34",
+   "status": "fail",
+   "duration_s": 5.1,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 70,
+   "beat": "2.35",
+   "status": "perform",
+   "duration_s": 5.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 71,
+   "beat": "2.35",
+   "status": "perform",
+   "duration_s": 5.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 72,
+   "beat": "2.36",
+   "status": "perform",
+   "duration_s": 15.0,
+   "plate": "hut-x-change-interior-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 73,
+   "beat": "3.1",
+   "status": "perform",
+   "duration_s": 4.8,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 74,
+   "beat": "3.2",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 75,
+   "beat": "3.3",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 76,
+   "beat": "3.4",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 77,
+   "beat": "3.5",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 78,
+   "beat": "3.6",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 79,
+   "beat": "3.7",
+   "status": "perform",
+   "duration_s": 3.9,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 80,
+   "beat": "3.8",
+   "status": "vehicle",
+   "duration_s": 5.7,
+   "plate": "mangos-exterior-night-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 81,
+   "beat": "3.9",
+   "status": "perform",
+   "duration_s": 3.4,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 82,
+   "beat": "3.9",
+   "status": "perform",
+   "duration_s": 3.4,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 83,
+   "beat": "3.10",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 84,
+   "beat": "3.11",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "street-day-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 85,
+   "beat": "3.12",
+   "status": "vehicle",
+   "duration_s": 3.9,
+   "plate": "travel-stock/TS03-blazer-town-night-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 86,
+   "beat": "3.13",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "travel-stock/TS03-blazer-town-night-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 87,
+   "beat": "3.14",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "travel-stock/TS03-blazer-town-night-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 88,
+   "beat": "3.15",
+   "status": "vehicle",
+   "duration_s": 9.7,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 89,
+   "beat": "3.16",
+   "status": "perform",
+   "duration_s": 3.8,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 90,
+   "beat": "3.17",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 91,
+   "beat": "3.18",
+   "status": "vehicle",
+   "duration_s": 9.7,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 92,
+   "beat": "3.19",
+   "status": "vehicle",
+   "duration_s": 12.5,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 93,
+   "beat": "3.20",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "blazer-cab-interior-night-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 94,
+   "beat": "3.21",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "blazer-cab-interior-night-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 95,
+   "beat": "3.22",
+   "status": "vehicle",
+   "duration_s": 8.7,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 96,
+   "beat": "3.22",
+   "status": "vehicle",
+   "duration_s": 8.7,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 97,
+   "beat": "3.23",
+   "status": "vehicle",
+   "duration_s": 3.4,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 98,
+   "beat": "3.23",
+   "status": "vehicle",
+   "duration_s": 3.3,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 99,
+   "beat": "3.24",
+   "status": "vehicle",
+   "duration_s": 8.7,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 100,
+   "beat": "3.25",
+   "status": "vehicle",
+   "duration_s": 5.8,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 101,
+   "beat": "3.26",
+   "status": "plate-only",
+   "duration_s": 6.0,
+   "plate": "the-fork-night-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 102,
+   "beat": "3.27",
+   "status": "vehicle",
+   "duration_s": 3.9,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 103,
+   "beat": "3.27",
+   "status": "vehicle",
+   "duration_s": 3.8,
+   "plate": "travel-stock/TS02-blazer-jungle-anchored-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 104,
+   "beat": "4.1",
+   "status": "plate-only",
+   "duration_s": 4.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 105,
+   "beat": "4.2",
+   "status": "plate-only",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 106,
+   "beat": "4.3",
+   "status": "perform",
+   "duration_s": 5.6,
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 107,
+   "beat": "4.4",
+   "status": "perform",
+   "duration_s": 3.6,
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 108,
+   "beat": "4.5",
+   "status": "fail",
+   "duration_s": 3.6,
+   "plate": "limu-cove-shack-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 109,
+   "beat": "4.6",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 110,
+   "beat": "4.7",
+   "status": "fail",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 111,
+   "beat": "4.8",
+   "status": "fail",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 112,
+   "beat": "4.9",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 113,
+   "beat": "4.10",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-shack-interior-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 114,
+   "beat": "4.11",
+   "status": "perform",
+   "duration_s": 4.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 115,
+   "beat": "4.12",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 116,
+   "beat": "4.13",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 117,
+   "beat": "4.14",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 118,
+   "beat": "4.15",
+   "status": "perform",
+   "duration_s": 4.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 119,
+   "beat": "4.16",
+   "status": "fail",
+   "duration_s": 7.1,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 120,
+   "beat": "4.17",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 121,
+   "beat": "4.18",
+   "status": "perform",
+   "duration_s": 3.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 122,
+   "beat": "4.19",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 123,
+   "beat": "4.20",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 124,
+   "beat": "4.21",
+   "status": "vehicle",
+   "duration_s": 6.2,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 125,
+   "beat": "4.22",
+   "status": "fail",
+   "duration_s": 5.4,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 126,
+   "beat": "4.23",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 127,
+   "beat": "4.24",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 128,
+   "beat": "4.25",
+   "status": "perform",
+   "duration_s": 5.4,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 129,
+   "beat": "4.26",
+   "status": "fail",
+   "duration_s": 4.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 130,
+   "beat": "4.27",
+   "status": "fail",
+   "duration_s": 3.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 131,
+   "beat": "4.27",
+   "status": "fail",
+   "duration_s": 3.6,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 132,
+   "beat": "4.28",
+   "status": "fail",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 133,
+   "beat": "4.29",
+   "status": "fail",
+   "duration_s": 5.3,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 134,
+   "beat": "4.30",
+   "status": "perform",
+   "duration_s": 4.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 135,
+   "beat": "4.31",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 136,
+   "beat": "4.32",
+   "status": "perform",
+   "duration_s": 3.5,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 137,
+   "beat": "4.33",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 138,
+   "beat": "4.34",
+   "status": "perform",
+   "duration_s": 3.2,
+   "plate": "limu-cove-flotilla-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 139,
+   "beat": "5.1",
+   "status": "plate-only",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 140,
+   "beat": "5.2",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 141,
+   "beat": "5.3",
+   "status": "perform",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 142,
+   "beat": "5.4",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 143,
+   "beat": "5.5",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 144,
+   "beat": "5.6",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 145,
+   "beat": "5.7",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 146,
+   "beat": "5.8",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 147,
+   "beat": "5.9",
+   "status": "perform",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 148,
+   "beat": "5.10",
+   "status": "perform",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 149,
+   "beat": "5.11",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 150,
+   "beat": "5.12",
+   "status": "perform",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 151,
+   "beat": "5.13",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 152,
+   "beat": "5.14",
+   "status": "perform",
+   "duration_s": 5.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 153,
+   "beat": "5.15",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 154,
+   "beat": "5.16",
+   "status": "perform",
+   "duration_s": 3.0,
+   "plate": "east-shore-rocks-predawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 155,
+   "beat": "5.17",
+   "status": "perform",
+   "duration_s": 5.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 156,
+   "beat": "5.17",
+   "status": "perform",
+   "duration_s": 5.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 157,
+   "beat": "6.1",
+   "status": "perform",
+   "duration_s": 30.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 158,
+   "beat": "6.2",
+   "status": "plate-only",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 159,
+   "beat": "6.3",
+   "status": "perform",
+   "duration_s": 5.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 160,
+   "beat": "6.4",
+   "status": "perform",
+   "duration_s": 7.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 161,
+   "beat": "6.4",
+   "status": "perform",
+   "duration_s": 7.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 162,
+   "beat": "6.5",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "wrong-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 163,
+   "beat": "6.6",
+   "status": "perform",
+   "duration_s": 4.0,
+   "plate": "wrong-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 164,
+   "beat": "6.7",
+   "status": "perform",
+   "duration_s": 9.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 165,
+   "beat": "6.7",
+   "status": "perform",
+   "duration_s": 9.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 166,
+   "beat": "6.8",
+   "status": "perform",
+   "duration_s": 9.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 167,
+   "beat": "6.8",
+   "status": "perform",
+   "duration_s": 9.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 168,
+   "beat": "6.9",
+   "status": "fail",
+   "duration_s": 6.0,
+   "plate": "east-shore-rocks-dawn-v1.webp",
+   "assembly_default": "skip"
+  },
+  {
+   "block": 169,
+   "beat": "7.1",
+   "status": "plate-only",
+   "duration_s": 5.5,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 170,
+   "beat": "7.1",
+   "status": "plate-only",
+   "duration_s": 5.4,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 171,
+   "beat": "7.2",
+   "status": "perform",
+   "duration_s": 7.7,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 172,
+   "beat": "7.3",
+   "status": "plate-only",
+   "duration_s": 3.8,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 173,
+   "beat": "7.3",
+   "status": "plate-only",
+   "duration_s": 3.8,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 174,
+   "beat": "7.4",
+   "status": "plate-only",
+   "duration_s": 4.2,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "render"
+  },
+  {
+   "block": 175,
+   "beat": "7.4",
+   "status": "fail",
+   "duration_s": 4.2,
+   "plate": "hut-x-change-interior-morning-v2.webp",
+   "assembly_default": "skip"
+  }
+ ]
+}
