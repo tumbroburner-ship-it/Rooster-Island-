@@ -1,0 +1,343 @@
+{
+  "character": "gsguitar",
+  "studio_rig": "gsguitar",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/gsguitar/fullres-v1/gsguitar.rig.v2.json",
+  "palette_colors": 21,
+  "parts": {
+    "forearm_L": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/forearm_L.png",
+      "paths": 7,
+      "unique_fills": 4,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D"
+      ],
+      "size_kb": 3.8,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.948,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.08,
+        "pct_pixels_off_gt16": 6.71
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/forearm_R.png",
+      "paths": 13,
+      "unique_fills": 7,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#6C5349",
+        "#C82216",
+        "#DBCEB8",
+        "#FFFFFF"
+      ],
+      "size_kb": 7.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.91,
+        "pct_pixels_off_gt16": 7.66
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/hand_L.png",
+      "paths": 14,
+      "unique_fills": 7,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#756A5C",
+        "#908166",
+        "#DBC69A"
+      ],
+      "size_kb": 4.2,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.874,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.07,
+        "pct_pixels_off_gt16": 6.65
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/hand_R.png",
+      "paths": 18,
+      "unique_fills": 10,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#6C5349",
+        "#A78C6B",
+        "#B02014",
+        "#C82216",
+        "#ECDFC5",
+        "#FEF5E4"
+      ],
+      "size_kb": 7.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.2,
+        "pct_pixels_off_gt16": 10.75
+      }
+    },
+    "head": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/head.png",
+      "paths": 73,
+      "unique_fills": 11,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#756A5C",
+        "#908166",
+        "#A78C6B",
+        "#BDAE92",
+        "#DBC69A",
+        "#F0C887",
+        "#FEF5E4"
+      ],
+      "size_kb": 59.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.976,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.25,
+        "pct_pixels_off_gt16": 15.21
+      }
+    },
+    "prop": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/prop.png",
+      "paths": 65,
+      "unique_fills": 13,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#6C5349",
+        "#756A5C",
+        "#908166",
+        "#A78C6B",
+        "#B02014",
+        "#BDAE92",
+        "#C82216",
+        "#DBC69A",
+        "#FEF5E4"
+      ],
+      "size_kb": 47.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.946,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.36,
+        "pct_pixels_off_gt16": 9.26
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/shin_L.png",
+      "paths": 30,
+      "unique_fills": 10,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#BDAE92",
+        "#DBC69A",
+        "#DBCEB8",
+        "#E9B34F",
+        "#F8C25C",
+        "#FCCD6E"
+      ],
+      "size_kb": 14.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.56,
+        "pct_pixels_off_gt16": 18.24
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/shin_R.png",
+      "paths": 22,
+      "unique_fills": 10,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#A78C6B",
+        "#DBCEB8",
+        "#E9B34F",
+        "#F0C887",
+        "#F8C25C",
+        "#FCCD6E"
+      ],
+      "size_kb": 14.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.964,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.2,
+        "pct_pixels_off_gt16": 20.21
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/thigh_L.png",
+      "paths": 17,
+      "unique_fills": 6,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#BDAE92",
+        "#DBCEB8"
+      ],
+      "size_kb": 9.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.955,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.28,
+        "pct_pixels_off_gt16": 9.69
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/thigh_R.png",
+      "paths": 34,
+      "unique_fills": 9,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#6C5349",
+        "#B02014",
+        "#C82216",
+        "#FEF5E4",
+        "#FFFFFF"
+      ],
+      "size_kb": 20.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.973,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.77,
+        "pct_pixels_off_gt16": 13.55
+      }
+    },
+    "tie": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/tie.png",
+      "paths": 8,
+      "unique_fills": 5,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#DBCEB8",
+        "#ECDFC5"
+      ],
+      "size_kb": 1.8,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.735,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.75,
+        "pct_pixels_off_gt16": 5.13
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/torso.png",
+      "paths": 100,
+      "unique_fills": 16,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#4E453D",
+        "#6C5349",
+        "#756A5C",
+        "#908166",
+        "#A78C6B",
+        "#B02014",
+        "#BDAE92",
+        "#C82216",
+        "#DBC69A",
+        "#DBCEB8",
+        "#ECDFC5",
+        "#FEF5E4",
+        "#FFFFFF"
+      ],
+      "size_kb": 63.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.953,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.28,
+        "pct_pixels_off_gt16": 7.13
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/upperarm_L.png",
+      "paths": 37,
+      "unique_fills": 9,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#6C5349",
+        "#A78C6B",
+        "#BDAE92",
+        "#DBC69A",
+        "#DBCEB8",
+        "#F0C887"
+      ],
+      "size_kb": 25.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.936,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.48,
+        "pct_pixels_off_gt16": 17.04
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/gsguitar/fullres-v1/parts/upperarm_R.png",
+      "paths": 11,
+      "unique_fills": 7,
+      "fills": [
+        "#0A0A07",
+        "#211F19",
+        "#2C2A24",
+        "#6C5349",
+        "#BDAE92",
+        "#DBCEB8",
+        "#FEF5E4"
+      ],
+      "size_kb": 6.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.972,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.52,
+        "pct_pixels_off_gt16": 6.42
+      }
+    }
+  }
+}

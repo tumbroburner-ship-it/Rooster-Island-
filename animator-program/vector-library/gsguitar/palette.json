@@ -1,0 +1,122 @@
+{
+  "character": "gsguitar",
+  "colors": [
+    "#ffffff",
+    "#2c2a24",
+    "#0a0a07",
+    "#f0c887",
+    "#dbceb8",
+    "#b02014",
+    "#a78c6b",
+    "#ecdfc5",
+    "#c82216",
+    "#fef5e4",
+    "#211f19",
+    "#bdae92",
+    "#908166",
+    "#756a5c",
+    "#f8c25c",
+    "#fccd6e",
+    "#6c5349",
+    "#dbc69a",
+    "#e9d9af",
+    "#e9b34f",
+    "#4e453d"
+  ],
+  "source": [
+    "goldstars-guitar-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "torso+thigh_R+prop+forearm_R+hand_R",
+      "color": "#c82216",
+      "nearest_palette_dist": 23.7,
+      "nearest_anchor_before": "#b02014",
+      "sampled_from": "weighted median of 18,259-px of part pixels lying >18 from every base palette entry in torso, thigh_R, prop, forearm_R, hand_R"
+    },
+    {
+      "part": "torso+head+prop+thigh_R+hand_R",
+      "color": "#fef5e4",
+      "nearest_palette_dist": 29.1,
+      "nearest_anchor_before": "#ffffff",
+      "sampled_from": "weighted median of 14,419-px of part pixels lying >18 from every base palette entry in torso, head, prop, thigh_R, hand_R"
+    },
+    {
+      "part": "torso+head+thigh_R+upperarm_L+thigh_L+forearm_R+shin_L",
+      "color": "#211f19",
+      "nearest_palette_dist": 18.7,
+      "nearest_anchor_before": "#2c2a24",
+      "sampled_from": "weighted median of 11,675-px of part pixels lying >18 from every base palette entry in torso, head, thigh_R, upperarm_L, thigh_L, forearm_R, shin_L"
+    },
+    {
+      "part": "head+prop",
+      "color": "#bdae92",
+      "nearest_palette_dist": 56.0,
+      "nearest_anchor_before": "#a78c6b",
+      "sampled_from": "weighted median of 4,670-px of part pixels lying >18 from every base palette entry in head, prop"
+    },
+    {
+      "part": "head",
+      "color": "#908166",
+      "nearest_palette_dist": 26.0,
+      "nearest_anchor_before": "#a78c6b",
+      "sampled_from": "weighted median of 2,971-px of part pixels lying >18 from every base palette entry in head"
+    },
+    {
+      "part": "torso+shin_L",
+      "color": "#756a5c",
+      "nearest_palette_dist": 37.0,
+      "nearest_anchor_before": "#908166",
+      "sampled_from": "weighted median of 2,872-px of part pixels lying >18 from every base palette entry in torso, shin_L"
+    },
+    {
+      "part": "shin_R+shin_L",
+      "color": "#f8c25c",
+      "nearest_palette_dist": 44.2,
+      "nearest_anchor_before": "#f0c887",
+      "sampled_from": "weighted median of 2,621-px of part pixels lying >18 from every base palette entry in shin_R, shin_L"
+    },
+    {
+      "part": "shin_L+shin_R",
+      "color": "#fccd6e",
+      "nearest_palette_dist": 21.9,
+      "nearest_anchor_before": "#f8c25c",
+      "sampled_from": "weighted median of 1,726-px of part pixels lying >18 from every base palette entry in shin_L, shin_R"
+    },
+    {
+      "part": "thigh_R",
+      "color": "#6c5349",
+      "nearest_palette_dist": 31.2,
+      "nearest_anchor_before": "#756a5c",
+      "sampled_from": "weighted median of 822-px of part pixels lying >18 from every base palette entry in thigh_R"
+    },
+    {
+      "part": "upperarm_L",
+      "color": "#dbc69a",
+      "nearest_palette_dist": 28.4,
+      "nearest_anchor_before": "#f0c887",
+      "sampled_from": "weighted median of 607-px of part pixels lying >18 from every base palette entry in upperarm_L"
+    },
+    {
+      "part": "shin_L",
+      "color": "#e9d9af",
+      "nearest_palette_dist": 19.9,
+      "nearest_anchor_before": "#dbceb8",
+      "sampled_from": "weighted median of 447-px of part pixels lying >18 from every base palette entry in shin_L"
+    },
+    {
+      "part": "shin_L",
+      "color": "#e9b34f",
+      "nearest_palette_dist": 24.9,
+      "nearest_anchor_before": "#f8c25c",
+      "sampled_from": "weighted median of 445-px of part pixels lying >18 from every base palette entry in shin_L"
+    },
+    {
+      "part": "hand_R",
+      "color": "#4e453d",
+      "nearest_palette_dist": 35.2,
+      "nearest_anchor_before": "#6c5349",
+      "sampled_from": "weighted median of 324-px of part pixels lying >18 from every base palette entry in hand_R"
+    }
+  ]
+}
