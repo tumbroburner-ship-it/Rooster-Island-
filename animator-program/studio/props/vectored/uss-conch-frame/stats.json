@@ -1,0 +1,118 @@
+{
+  "prop": "uss-conch-frame",
+  "plate": "08-uss-conch-frame.jpg",
+  "flags": [
+    "palette hit the 18-colour cap"
+  ],
+  "detail_loss": [
+    "frame-front: 49.13% of prop pixels differ by >16 from source (mean 17.12) \u2014 likely fine-line/soft-shading simplification"
+  ],
+  "palette": [
+    "#f5ede0",
+    "#674831",
+    "#b5855a",
+    "#503625",
+    "#a0714a",
+    "#ac7a50",
+    "#a8b9b9",
+    "#ecddb8",
+    "#96afb6",
+    "#885d3c",
+    "#728388",
+    "#dec99f",
+    "#291a10",
+    "#755035",
+    "#e9d5a9",
+    "#bdcac3",
+    "#8fa5aa",
+    "#7796a0"
+  ],
+  "views": {
+    "frame-front": {
+      "plate_box": [
+        322,
+        255,
+        1228,
+        1259
+      ],
+      "size_px": [
+        906,
+        1004
+      ],
+      "speckle": 8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.996,
+      "seconds": 3.18,
+      "paths": 1262,
+      "unique_fills": 18,
+      "fills": [
+        "#291A10",
+        "#503625",
+        "#674831",
+        "#728388",
+        "#755035",
+        "#7796A0",
+        "#885D3C",
+        "#8FA5AA",
+        "#96AFB6",
+        "#A0714A",
+        "#A8B9B9",
+        "#AC7A50",
+        "#B5855A",
+        "#BDCAC3",
+        "#DEC99F",
+        "#E9D5A9",
+        "#ECDDB8",
+        "#F5EDE0"
+      ],
+      "size_kb": 1017.5,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff_masked": 17.12,
+        "pct_pixels_off_gt16_masked": 49.13
+      },
+      "viewbox": true
+    },
+    "frame-back": {
+      "plate_box": [
+        1459,
+        255,
+        2367,
+        1259
+      ],
+      "size_px": [
+        908,
+        1004
+      ],
+      "speckle": 8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.995,
+      "seconds": 1.5,
+      "paths": 490,
+      "unique_fills": 14,
+      "fills": [
+        "#291A10",
+        "#503625",
+        "#674831",
+        "#755035",
+        "#885D3C",
+        "#A0714A",
+        "#A8B9B9",
+        "#AC7A50",
+        "#B5855A",
+        "#BDCAC3",
+        "#DEC99F",
+        "#E9D5A9",
+        "#ECDDB8",
+        "#F5EDE0"
+      ],
+      "size_kb": 390.0,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff_masked": 9.23,
+        "pct_pixels_off_gt16_masked": 23.28
+      },
+      "viewbox": true
+    }
+  }
+}
