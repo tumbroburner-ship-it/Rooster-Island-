@@ -1,0 +1,299 @@
+{
+ "production": "half-conch-hustle",
+ "title": "Mango's Bar - The Half-Conch Hustle",
+ "source": "screenplay.fountain",
+ "total_seconds": 66.4,
+ "beats": [
+  {
+   "kind": "scene",
+   "heading": "EXT. MANGO'S BAR - DUSK",
+   "location": "mangos-bar-exterior",
+   "plate": "mangos-bar-ext-dusk",
+   "music": "gold-stars-ska-on-stage-leaks-outside",
+   "light": "dusk, pier lights flickering on"
+  },
+  {
+   "kind": "action",
+   "scene": "EXT. MANGO'S BAR - DUSK",
+   "text": "The jukebox is mid-ska. TOASTER ALTON & THE GOLD STARS are on the small stage, horns bright. Outside, the pier lights flicker on.",
+   "beat": 1,
+   "start": 0.0,
+   "duration": 2.5,
+   "end": 2.5,
+   "rigs": [
+    "ALTON"
+   ],
+   "music": null
+  },
+  {
+   "kind": "scene",
+   "heading": "INT. MANGO'S BAR - CONTINUOUS",
+   "location": "mangos-bar-interior",
+   "plate": "mangos-bar-int-booth",
+   "music": "MANGOS-TENSION (Paka leitmotif) under; Gold Stars live on stage",
+   "light": "bar practicals, stage spill"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "The YNI GUYZ (KEONE, KU, KIMO, KAINOA) occupy the corner booth in matching jackets. A half-empty bottle and a folded paper map sit between them.",
+   "beat": 2,
+   "start": 2.5,
+   "duration": 2.5,
+   "end": 5.0,
+   "rigs": [
+    "KAINOA",
+    "KEONE",
+    "KIMO",
+    "KU"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "KEONE",
+   "parenthetical": "low",
+   "line": "Half the conch is already in play. We just need the other half before dawn.",
+   "beat": 3,
+   "start": 5.0,
+   "duration": 6.0,
+   "end": 11.0,
+   "rigs": [
+    "KEONE"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "KAINOA",
+   "parenthetical": "grinning",
+   "line": "And who holds the other half?",
+   "beat": 4,
+   "start": 11.0,
+   "duration": 2.4,
+   "end": 13.4,
+   "rigs": [
+    "KAINOA"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "The door swings. PAKA steps in, flower over her left eye, lei loose. She clocks the booth and keeps walking to the bar.",
+   "beat": 5,
+   "start": 13.4,
+   "duration": 2.5,
+   "end": 15.9,
+   "rigs": [
+    "PAKA"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "PAKA",
+   "parenthetical": "to the bartender, loud enough",
+   "line": "Ron Rico's sister needs a quiet corner. The loud ones can keep the booth.",
+   "beat": 6,
+   "start": 15.9,
+   "duration": 5.6,
+   "end": 21.5,
+   "rigs": [
+    "PAKA"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "She turns. The YNI Guyz freeze mid-scheme.",
+   "beat": 7,
+   "start": 21.5,
+   "duration": 2.5,
+   "end": 24.0,
+   "rigs": [],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "ZERO enters from the side door, dust on his jacket, a small wrapped package under one arm. He stops when he sees Paka.",
+   "beat": 8,
+   "start": 24.0,
+   "duration": 2.5,
+   "end": 26.5,
+   "rigs": [
+    "ZERO"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "ZERO",
+   "parenthetical": null,
+   "line": "Paka. Didn't expect you on the dry side tonight.",
+   "beat": 9,
+   "start": 26.5,
+   "duration": 3.6,
+   "end": 30.1,
+   "rigs": [
+    "ZERO"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "PAKA",
+   "parenthetical": null,
+   "line": "Didn't expect you still breathing with that package.",
+   "beat": 10,
+   "start": 30.1,
+   "duration": 3.2,
+   "end": 33.3,
+   "rigs": [
+    "PAKA"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "The package shifts. Something inside clinks\u2014hard, hollow, conch-like.",
+   "beat": 11,
+   "start": 33.3,
+   "duration": 2.5,
+   "end": 35.8,
+   "rigs": [],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "KEONE",
+   "parenthetical": "standing",
+   "line": "Now that is interesting.",
+   "beat": 12,
+   "start": 35.8,
+   "duration": 1.6,
+   "end": 37.4,
+   "rigs": [
+    "KEONE"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "KU and KIMO rise with him. KAINOA stays seated, watching the exits.",
+   "beat": 13,
+   "start": 37.4,
+   "duration": 2.5,
+   "end": 39.9,
+   "rigs": [
+    "KAINOA",
+    "KIMO",
+    "KU"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "ALTON (O.S., from the stage)",
+   "beat": 14,
+   "start": 39.9,
+   "duration": 2.5,
+   "end": 42.4,
+   "rigs": [
+    "ALTON"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "(singing, over the band)",
+   "beat": 15,
+   "start": 42.4,
+   "duration": 2.5,
+   "end": 44.9,
+   "rigs": [],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "Listen up the answer rise past the beach, double cross always in reach. On hardest Island that is the way. Easy easy nice and easy.",
+   "beat": 16,
+   "start": 44.9,
+   "duration": 2.5,
+   "end": 47.4,
+   "rigs": [],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "The horns punch. Paka's hand goes to the package. Zero doesn't let go. The YNI Guyz step closer. The bar noise drops just enough.",
+   "beat": 17,
+   "start": 47.4,
+   "duration": 2.5,
+   "end": 49.9,
+   "rigs": [],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "dialogue",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "character": "PAKA",
+   "parenthetical": null,
+   "line": "Winner never wins big. But tonight somebody's leaving with less than they came in with.",
+   "beat": 18,
+   "start": 49.9,
+   "duration": 6.0,
+   "end": 55.9,
+   "rigs": [
+    "PAKA"
+   ],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "action",
+   "scene": "INT. MANGO'S BAR - CONTINUOUS",
+   "text": "She smiles. Zero smiles back. The map on the table is upside-down.",
+   "beat": 19,
+   "start": 55.9,
+   "duration": 2.5,
+   "end": 58.4,
+   "rigs": [],
+   "music": "MANGOS-TENSION"
+  },
+  {
+   "kind": "scene",
+   "heading": "RADIO FREE ROOSTER BREAK (VOICE ONLY)",
+   "location": "voice-only",
+   "plate": null,
+   "music": "MANGOS-TENSION tail, vinyl break",
+   "light": null
+  },
+  {
+   "kind": "dialogue",
+   "scene": "RADIO FREE ROOSTER BREAK (VOICE ONLY)",
+   "character": "MEDIUM RARE (V.O.)",
+   "parenthetical": null,
+   "line": "This is Radio Free Rooster. Clear skies. Conch at dawn. Same time tomorrow\u2014if anybody still has a piece of it.",
+   "beat": 20,
+   "start": 58.4,
+   "duration": 8.0,
+   "end": 66.4,
+   "rigs": [],
+   "music": null
+  }
+ ]
+}

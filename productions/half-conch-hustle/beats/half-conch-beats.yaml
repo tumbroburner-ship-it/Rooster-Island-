@@ -1,0 +1,160 @@
+production: half-conch-hustle
+title: "Mango's Bar - The Half-Conch Hustle"
+total_seconds: 66.4
+beats:
+  - scene: "EXT. MANGO'S BAR - DUSK"
+    location: mangos-bar-exterior
+  - beat: 1
+    kind: action
+    text: "The jukebox is mid-ska. TOASTER ALTON & THE GOLD STARS are on the small stage, horns bright. Outside, the pier lights flicker on."
+    start: 0.0
+    duration: 2.5
+    rigs: [ALTON]
+  - scene: "INT. MANGO'S BAR - CONTINUOUS"
+    location: mangos-bar-interior
+  - beat: 2
+    kind: action
+    text: "The YNI GUYZ (KEONE, KU, KIMO, KAINOA) occupy the corner booth in matching jackets. A half-empty bottle and a folded paper map sit between them."
+    start: 2.5
+    duration: 2.5
+    rigs: [KAINOA, KEONE, KIMO, KU]
+    music: MANGOS-TENSION
+  - beat: 3
+    kind: dialogue
+    character: KEONE
+    parenthetical: "low"
+    line: "Half the conch is already in play. We just need the other half before dawn."
+    start: 5.0
+    duration: 6.0
+    rigs: [KEONE]
+    music: MANGOS-TENSION
+  - beat: 4
+    kind: dialogue
+    character: KAINOA
+    parenthetical: "grinning"
+    line: "And who holds the other half?"
+    start: 11.0
+    duration: 2.4
+    rigs: [KAINOA]
+    music: MANGOS-TENSION
+  - beat: 5
+    kind: action
+    text: "The door swings. PAKA steps in, flower over her left eye, lei loose. She clocks the booth and keeps walking to the bar."
+    start: 13.4
+    duration: 2.5
+    rigs: [PAKA]
+    music: MANGOS-TENSION
+  - beat: 6
+    kind: dialogue
+    character: PAKA
+    parenthetical: "to the bartender, loud enough"
+    line: "Ron Rico's sister needs a quiet corner. The loud ones can keep the booth."
+    start: 15.9
+    duration: 5.6
+    rigs: [PAKA]
+    music: MANGOS-TENSION
+  - beat: 7
+    kind: action
+    text: "She turns. The YNI Guyz freeze mid-scheme."
+    start: 21.5
+    duration: 2.5
+    rigs: []
+    music: MANGOS-TENSION
+  - beat: 8
+    kind: action
+    text: "ZERO enters from the side door, dust on his jacket, a small wrapped package under one arm. He stops when he sees Paka."
+    start: 24.0
+    duration: 2.5
+    rigs: [ZERO]
+    music: MANGOS-TENSION
+  - beat: 9
+    kind: dialogue
+    character: ZERO
+    line: "Paka. Didn't expect you on the dry side tonight."
+    start: 26.5
+    duration: 3.6
+    rigs: [ZERO]
+    music: MANGOS-TENSION
+  - beat: 10
+    kind: dialogue
+    character: PAKA
+    line: "Didn't expect you still breathing with that package."
+    start: 30.1
+    duration: 3.2
+    rigs: [PAKA]
+    music: MANGOS-TENSION
+  - beat: 11
+    kind: action
+    text: "The package shifts. Something inside clinks—hard, hollow, conch-like."
+    start: 33.3
+    duration: 2.5
+    rigs: []
+    music: MANGOS-TENSION
+  - beat: 12
+    kind: dialogue
+    character: KEONE
+    parenthetical: "standing"
+    line: "Now that is interesting."
+    start: 35.8
+    duration: 1.6
+    rigs: [KEONE]
+    music: MANGOS-TENSION
+  - beat: 13
+    kind: action
+    text: "KU and KIMO rise with him. KAINOA stays seated, watching the exits."
+    start: 37.4
+    duration: 2.5
+    rigs: [KAINOA, KIMO, KU]
+    music: MANGOS-TENSION
+  - beat: 14
+    kind: action
+    text: "ALTON (O.S., from the stage)"
+    start: 39.9
+    duration: 2.5
+    rigs: [ALTON]
+    music: MANGOS-TENSION
+  - beat: 15
+    kind: action
+    text: "(singing, over the band)"
+    start: 42.4
+    duration: 2.5
+    rigs: []
+    music: MANGOS-TENSION
+  - beat: 16
+    kind: action
+    text: "Listen up the answer rise past the beach, double cross always in reach. On hardest Island that is the way. Easy easy nice and easy."
+    start: 44.9
+    duration: 2.5
+    rigs: []
+    music: MANGOS-TENSION
+  - beat: 17
+    kind: action
+    text: "The horns punch. Paka's hand goes to the package. Zero doesn't let go. The YNI Guyz step closer. The bar noise drops just enough."
+    start: 47.4
+    duration: 2.5
+    rigs: []
+    music: MANGOS-TENSION
+  - beat: 18
+    kind: dialogue
+    character: PAKA
+    line: "Winner never wins big. But tonight somebody's leaving with less than they came in with."
+    start: 49.9
+    duration: 6.0
+    rigs: [PAKA]
+    music: MANGOS-TENSION
+  - beat: 19
+    kind: action
+    text: "She smiles. Zero smiles back. The map on the table is upside-down."
+    start: 55.9
+    duration: 2.5
+    rigs: []
+    music: MANGOS-TENSION
+  - scene: "RADIO FREE ROOSTER BREAK (VOICE ONLY)"
+    location: voice-only
+  - beat: 20
+    kind: dialogue
+    character: MEDIUM RARE (V.O.)
+    line: "This is Radio Free Rooster. Clear skies. Conch at dawn. Same time tomorrow—if anybody still has a piece of it."
+    start: 58.4
+    duration: 8.0
+    rigs: []
