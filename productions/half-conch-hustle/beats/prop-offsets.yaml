@@ -1,0 +1,36 @@
+# prop-offsets.yaml — Half-Conch Hustle
+# Props parented to characters or the stage; offsets line up with the formation positions (1280x720 stage).
+
+props:
+  package:
+    parent: ZERO
+    offset: [40, 20]
+    z_index: 16
+    scale: [0.85, 0.85]
+    note: "Wrapped package under the arm; clink on beat 11"
+
+  map:
+    parent: stage
+    position: [640, 490]
+    offset: [0, 0]
+    z_index: 8
+    rotation_degrees: 12
+    note: "Upside-down on the final beat"
+
+  bottle:
+    parent: stage
+    position: [520, 480]
+    z_index: 8
+    note: "Half-empty on the booth table"
+
+  flower:
+    parent: PAKA
+    offset: [-18, -42]
+    z_index: 20
+    note: "Over left eye"
+
+  lei:
+    parent: PAKA
+    offset: [0, 12]
+    z_index: 12
+    note: "Cream band"
