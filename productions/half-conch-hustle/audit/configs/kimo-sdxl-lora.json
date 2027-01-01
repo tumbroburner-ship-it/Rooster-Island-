@@ -1,0 +1,27 @@
+{
+ "training_method": "lora",
+ "model": {
+  "base": "SDXL 1.0",
+  "path": "/workspace/models/sd_xl_base_1.0.safetensors"
+ },
+ "dataset": {
+  "path": "/workspace/lora-training/datasets/kimo",
+  "resolution": 1024,
+  "caption_prefix_trigger": "rooster_kimo"
+ },
+ "lora": {
+  "rank": 32,
+  "alpha": 32
+ },
+ "precision": "bf16",
+ "batch_size": 2,
+ "total_steps": 2500,
+ "save_every_steps": 500,
+ "sample_every_steps": 500,
+ "sample_prompts": [
+  "rooster_kimo, official Rooster Island character, flat 2D cartoon illustration, full body, front view",
+  "rooster_kimo, official Rooster Island character, flat 2D cartoon illustration, three-quarter view, expressive face"
+ ],
+ "output": "/workspace/lora-training/output/rooster_kimo_lora",
+ "notes": "Rooster Island filed settings (TRAINING-SETTINGS.md): SDXL first, rank 32, 1024, bf16. One character per LoRA."
+}
