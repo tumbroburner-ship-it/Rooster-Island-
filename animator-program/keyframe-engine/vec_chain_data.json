@@ -1169,6 +1169,62 @@
     0.28,
     0.64
    ]
+  ],
+  "108": [
+   [
+    "quicksilver",
+    0.44,
+    0.22,
+    0.7
+   ]
+  ],
+  "110": [
+   [
+    "quicksilver",
+    0.44,
+    0.22,
+    0.7
+   ]
+  ],
+  "111": [
+   [
+    "op",
+    0.44,
+    0.22,
+    0.7
+   ]
+  ],
+  "129": [
+   [
+    "quicksilver",
+    0.44,
+    0.22,
+    0.7
+   ]
+  ],
+  "130": [
+   [
+    "charley",
+    0.44,
+    0.16,
+    0.78
+   ]
+  ],
+  "131": [
+   [
+    "charley",
+    0.44,
+    0.16,
+    0.78
+   ]
+  ],
+  "132": [
+   [
+    "charley",
+    0.44,
+    0.16,
+    0.78
+   ]
   ]
  },
  "block_plates": {
@@ -1453,6 +1509,148 @@
      "easing": "ease-in-out"
     }
    ]
+  },
+  "51": {
+   "prop": "uss-conch-frame",
+   "note": "Beat 2.17 \u2014 the USS Conch picture itself holds the beat; no character is depicted (the script's own framing: 'the picture gets one beat, unlooked-at by her'). The framed picture (frame-front) performs it. Motion: a slow settle spread across the held insert (the MAIN RULE's slight-adjustment class \u2014 small is fine, held is not), the same class as blocks 2/65. Camera: hold, as authored.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.468,
+     "h": 0.63,
+     "rot": -0.8
+    },
+    {
+     "t": 2.5,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.472,
+     "h": 0.643,
+     "rot": -0.4,
+     "easing": "ease-in-out"
+    },
+    {
+     "t": 5.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.476,
+     "h": 0.655,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  },
+  "53": {
+   "prop": "uss-conch-frame",
+   "note": "Beat 2.19 \u2014 Medium Rare's line plays over the USS Conch picture insert; he is voice-only, never posed. The framed picture (frame-front) performs it. Motion: a slow settle spread across the held insert (the MAIN RULE's slight-adjustment class \u2014 small is fine, held is not), the same class as blocks 2/65. Camera: hold, as authored.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.47,
+     "h": 0.64,
+     "rot": 0.6
+    },
+    {
+     "t": 2.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.474,
+     "h": 0.65,
+     "rot": 0.3,
+     "easing": "ease-in-out"
+    },
+    {
+     "t": 4.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.478,
+     "h": 0.66,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  },
+  "68": {
+   "prop": "uss-conch-frame",
+   "note": "Beat 2.33 \u2014 the USS Conch picture in lamplight, held; no character is depicted (the script's final-still note). The framed picture (frame-front) performs it. Motion: a slow settle spread across the held insert (the MAIN RULE's slight-adjustment class \u2014 small is fine, held is not), the same class as blocks 2/65. Camera: hold, as authored.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.466,
+     "h": 0.62,
+     "rot": -0.5
+    },
+    {
+     "t": 4.1,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.475,
+     "h": 0.648,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  },
+  "69": {
+   "prop": "uss-conch-frame",
+   "note": "Beat 2.34 \u2014 Medium Rare's line plays over the USS Conch picture insert; he is voice-only, never posed. The framed picture (frame-front) performs it. Motion: a slow settle spread across the held insert (the MAIN RULE's slight-adjustment class \u2014 small is fine, held is not), the same class as blocks 2/65. Camera: hold, as authored.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.469,
+     "h": 0.635,
+     "rot": 0.4
+    },
+    {
+     "t": 2.6,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.473,
+     "h": 0.647,
+     "rot": 0.2,
+     "easing": "ease-in-out"
+    },
+    {
+     "t": 5.1,
+     "view": "front",
+     "cx": 0.5,
+     "cy": 0.477,
+     "h": 0.658,
+     "rot": 0.0,
+     "easing": "ease-in-out"
+    }
+   ]
+  },
+  "66": {
+   "prop": "map-half-b",
+   "note": "Beat 2.31, continuation pass \u2014 the map insert established on the first pass (block 65, map-half-b) continues; the track picks up at block 65's end state and settles a breath further, the same slight-adjustment class. No character performance is depicted in either pass.",
+   "keys": [
+    {
+     "t": 0.0,
+     "view": "flat",
+     "cx": 0.5,
+     "cy": 0.505,
+     "h": 0.88,
+     "rot": 0.0
+    },
+    {
+     "t": 5.1,
+     "view": "flat",
+     "cx": 0.5,
+     "cy": 0.512,
+     "h": 0.905,
+     "rot": -0.4,
+     "easing": "ease-in-out"
+    }
+   ]
   }
  },
  "vehicle_geometry": {
@@ -1609,6 +1807,24 @@
      46
     ]
    ]
+  },
+  "skiff-r-profile": {
+   "size": [
+    847,
+    279
+   ],
+   "props": [
+    [
+     39.6,
+     243.3,
+     28.0
+    ]
+   ],
+   "ref": [
+    423.0,
+    174.7
+   ],
+   "method": "prop hub from the motor-region component scan; ref = hull centre x / waterline at 58% of hull depth (build_skiff.py), plate-composite verified"
   }
  },
  "vehicle_geometry_note": "Wheel geometry for the batch-14 RIGHT-facing sprites, which vehicle-sprites.json never carried (it documents only the batch-13 left-facing set) \u2014 the reason the sequencer's wheel overlays never fired on the performed (right-facing) sprites. Profile sprites measured with prep_vehicle_geom.py's ring-scan method, scores 0.91-1.00, overlay-verified. coronet-r-roll is a front-3/4 view: the ring scan fails on it and two hand measurements failed the composite check in dry render; the values on file now are hub centres and tire ellipse radii read from native-resolution crops of the body-only composite and verified in the block-80 dry render. Its wheels are ELLIPSES [cx, cy, rx, ry] (3/4 tires in perspective); all other entries are circles [cx, cy, r]. Spin angle = -S/ry for ellipses, -S/r for circles, S = the track's authored ground distance."
