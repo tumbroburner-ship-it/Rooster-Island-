@@ -16,3 +16,8 @@
 ## Cast and rigs the scene needs
 
 Zero, Paka, the four YNI Guyz (Keone, Ku, Kimo, Kainoa — four distinct bodies), Toaster Alton & the Gold Stars on stage (background performance), Mango's Bar interior (established location).
+
+## Verification gate (Ryan, 2026-12-31)
+
+- The beats regression gate compares PARSED JSON (json.load(a) == json.load(b)), never raw bytes. Ryan's corrected sheet is data of record; serialization (indent, \u2014 escapes vs literal —) is not part of the comparison.
+- Cue rule: a character cue's name stays ALL CAPS; lowercase letters and commas are allowed only inside the parentheses. Ordinary action lines must never parse as cues.
