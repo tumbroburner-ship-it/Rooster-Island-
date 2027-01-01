@@ -2,7 +2,7 @@
  "production": "half-conch-hustle",
  "title": "Mango's Bar - The Half-Conch Hustle",
  "source": "screenplay.fountain",
- "total_seconds": 66.4,
+ "total_seconds": 68.9,
  "beats": [
   {
    "kind": "scene",
@@ -20,9 +20,7 @@
    "start": 0.0,
    "duration": 2.5,
    "end": 2.5,
-   "rigs": [
-    "ALTON"
-   ],
+   "rigs": [],
    "music": null
   },
   {
@@ -115,7 +113,13 @@
    "start": 21.5,
    "duration": 2.5,
    "end": 24.0,
-   "rigs": [],
+   "rigs": [
+    "PAKA",
+    "KAINOA",
+    "KEONE",
+    "KIMO",
+    "KU"
+   ],
    "music": "MANGOS-TENSION"
   },
   {
@@ -164,7 +168,7 @@
   {
    "kind": "action",
    "scene": "INT. MANGO'S BAR - CONTINUOUS",
-   "text": "The package shifts. Something inside clinks\u2014hard, hollow, conch-like.",
+   "text": "The package shifts. Something inside clinks—hard, hollow, conch-like.",
    "beat": 11,
    "start": 33.3,
    "duration": 2.5,
@@ -203,13 +207,15 @@
    "music": "MANGOS-TENSION"
   },
   {
-   "kind": "action",
+   "kind": "dialogue",
    "scene": "INT. MANGO'S BAR - CONTINUOUS",
-   "text": "ALTON (O.S., from the stage)",
+   "character": "ALTON (O.S.)",
+   "parenthetical": "from the stage, singing over the band",
+   "line": "Listen up the answer rise past the beach, double cross always in reach. On hardest Island that is the way. Easy easy nice and easy.",
    "beat": 14,
    "start": 39.9,
-   "duration": 2.5,
-   "end": 42.4,
+   "duration": 10.0,
+   "end": 49.9,
    "rigs": [
     "ALTON"
    ],
@@ -218,34 +224,19 @@
   {
    "kind": "action",
    "scene": "INT. MANGO'S BAR - CONTINUOUS",
-   "text": "(singing, over the band)",
-   "beat": 15,
-   "start": 42.4,
-   "duration": 2.5,
-   "end": 44.9,
-   "rigs": [],
-   "music": "MANGOS-TENSION"
-  },
-  {
-   "kind": "action",
-   "scene": "INT. MANGO'S BAR - CONTINUOUS",
-   "text": "Listen up the answer rise past the beach, double cross always in reach. On hardest Island that is the way. Easy easy nice and easy.",
-   "beat": 16,
-   "start": 44.9,
-   "duration": 2.5,
-   "end": 47.4,
-   "rigs": [],
-   "music": "MANGOS-TENSION"
-  },
-  {
-   "kind": "action",
-   "scene": "INT. MANGO'S BAR - CONTINUOUS",
    "text": "The horns punch. Paka's hand goes to the package. Zero doesn't let go. The YNI Guyz step closer. The bar noise drops just enough.",
-   "beat": 17,
-   "start": 47.4,
+   "beat": 15,
+   "start": 49.9,
    "duration": 2.5,
-   "end": 49.9,
-   "rigs": [],
+   "end": 52.4,
+   "rigs": [
+    "PAKA",
+    "ZERO",
+    "KAINOA",
+    "KEONE",
+    "KIMO",
+    "KU"
+   ],
    "music": "MANGOS-TENSION"
   },
   {
@@ -254,10 +245,10 @@
    "character": "PAKA",
    "parenthetical": null,
    "line": "Winner never wins big. But tonight somebody's leaving with less than they came in with.",
-   "beat": 18,
-   "start": 49.9,
+   "beat": 16,
+   "start": 52.4,
    "duration": 6.0,
-   "end": 55.9,
+   "end": 58.4,
    "rigs": [
     "PAKA"
    ],
@@ -267,11 +258,14 @@
    "kind": "action",
    "scene": "INT. MANGO'S BAR - CONTINUOUS",
    "text": "She smiles. Zero smiles back. The map on the table is upside-down.",
-   "beat": 19,
-   "start": 55.9,
+   "beat": 17,
+   "start": 58.4,
    "duration": 2.5,
-   "end": 58.4,
-   "rigs": [],
+   "end": 60.9,
+   "rigs": [
+    "PAKA",
+    "ZERO"
+   ],
    "music": "MANGOS-TENSION"
   },
   {
@@ -287,11 +281,11 @@
    "scene": "RADIO FREE ROOSTER BREAK (VOICE ONLY)",
    "character": "MEDIUM RARE (V.O.)",
    "parenthetical": null,
-   "line": "This is Radio Free Rooster. Clear skies. Conch at dawn. Same time tomorrow\u2014if anybody still has a piece of it.",
-   "beat": 20,
-   "start": 58.4,
+   "line": "This is Radio Free Rooster. Clear skies. Conch at dawn. Same time tomorrow—if anybody still has a piece of it.",
+   "beat": 18,
+   "start": 60.9,
    "duration": 8.0,
-   "end": 66.4,
+   "end": 68.9,
    "rigs": [],
    "music": null
   }
