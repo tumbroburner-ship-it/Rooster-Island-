@@ -1,0 +1,478 @@
+{
+ "character": "Johnny Conure",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/boards-gemini-batch6/johnny-turnaround-v1.webp (three-quarter view, native resolution)",
+ "master_canvas": [
+  521,
+  784
+ ],
+ "root_pivot_master": [
+  250.47115317132557,
+  504.4137997959243
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "tail",
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "wing_R",
+   "head",
+   "eye_L",
+   "beak_upper",
+   "beak_lower",
+   "pompadour"
+  ],
+  "pose_overrides": {
+   "wing_flap": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['wing_flap']"
+   },
+   "wing_raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['wing_raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "tail",
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "wing_R",
+     "head",
+     "pompadour"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "state_variants_pending": {
+  "eye_half_L": "eye_L"
+ },
+ "chains": {
+  "leg_R": {
+   "joints": [
+    [
+     270.787674910456,
+     608.0280606654895
+    ],
+    [
+     268.75602273654295,
+     668.9776258828808
+    ],
+    [
+     266.72437056262993,
+     729.9271911002721
+    ]
+   ],
+   "radii": [
+    30.474782608695655
+   ],
+   "overlap_px": {
+    "thigh_R": 679,
+    "shin_R": 798
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     374.40193578002123,
+     608.0280606654895
+    ],
+    [
+     376.43358795393425,
+     668.9776258828808
+    ],
+    [
+     378.4652401278473,
+     729.9271911002721
+    ]
+   ],
+   "radii": [
+    30.474782608695655
+   ],
+   "overlap_px": {
+    "thigh_L": 0,
+    "shin_L": 0
+   }
+  }
+ },
+ "neck_skirt_px": 2956,
+ "completion_px": 0,
+ "gate1": {
+  "part_pixels_sum": 172449,
+  "missed_silhouette_px": 0,
+  "coverage_px": 168033,
+  "silhouette_px": 168033,
+  "flat_diff_px": 0,
+  "flat_diff_gt8_px": 0,
+  "flat_max_diff": 0
+ },
+ "notes": [
+  "His folded wing is ONE part (it lies flat along the body in the card; a split wing chain needs a drawn open-wing substitution - catalogued). Red chest patch rides the torso.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md.",
+  "Face parts cut 2026-12-30 (Phase 2 rig completion): beak pair split on its seam, eye + closed-eye parts; all head blanking is mask-only with local fill (no window fills).",
+  "FULLRES-V1 rebuild 2026-12-31: re-cut from the board figure at native resolution (scale x1.016 vs the retired 720 canvas, silhouette fit IoU 0.892); established part list reused exactly; joints from visual grounding where filed.",
+  "build_variants 2027-01-01: cut 4 variants from boards-gemini-batch6/johnny-face-parts-v1.webp (old masks as shape guides only).",
+  "eye variants stripped 2027-01-01: matcher-built ['eye_closed_L', 'eye_half_L'] failed visual QC on spot checks (wrong components); eye states remain pending a supervised cut.",
+  "supervised cut 2027-01-01 (patch method v5.5): eye_closed_L built as head-parented patches over the assembled eye (supervisor-read ink boxes; arcs: L=('derived',)). Pending visual blink-test verdict in SUPERVISED-CUTS-LOG.md."
+ ],
+ "parts": {
+  "beak_lower": {
+   "file": "parts/beak_lower.png",
+   "bbox_master": [
+    387,
+    275,
+    462,
+    382
+   ],
+   "pivot_master": [
+    404.8767183887169,
+    268.74214762201126
+   ],
+   "pivot_part": [
+    17.87671838871688,
+    -6.2578523779887405
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 2951
+  },
+  "beak_upper": {
+   "file": "parts/beak_upper.png",
+   "bbox_master": [
+    387,
+    225,
+    463,
+    283
+   ],
+   "pivot_master": [
+    404.8767183887169,
+    268.74214762201126
+   ],
+   "pivot_part": [
+    17.87671838871688,
+    43.74214762201126
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 1232
+  },
+  "eye_L": {
+   "file": "parts/eye_L.png",
+   "bbox_master": [
+    309,
+    200,
+    444,
+    338
+   ],
+   "pivot_master": [
+    384.56019664958643,
+    270.7737997959243
+   ],
+   "pivot_part": [
+    75.56019664958643,
+    70.77379979592428
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 9263
+  },
+  "head": {
+   "file": "parts/head.png",
+   "bbox_master": [
+    178,
+    93,
+    462,
+    396
+   ],
+   "pivot_master": [
+    311.42071838871686,
+    354.0715389263591
+   ],
+   "pivot_part": [
+    133.42071838871686,
+    261.0715389263591
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 39006
+  },
+  "pompadour": {
+   "file": "parts/pompadour.png",
+   "bbox_master": [
+    255,
+    34,
+    487,
+    195
+   ],
+   "pivot_master": [
+    311.42071838871686,
+    354.0715389263591
+   ],
+   "pivot_part": [
+    56.420718388716864,
+    320.0715389263591
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 24963
+  },
+  "shin_L": {
+   "file": "parts/shin_L.png",
+   "bbox_master": [
+    318,
+    692,
+    493,
+    748
+   ],
+   "pivot_master": [
+    376.43358795393425,
+    668.9776258828808
+   ],
+   "pivot_part": [
+    58.43358795393425,
+    -23.02237411711917
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 2186
+  },
+  "shin_R": {
+   "file": "parts/shin_R.png",
+   "bbox_master": [
+    174,
+    635,
+    326,
+    750
+   ],
+   "pivot_master": [
+    268.75602273654295,
+    668.9776258828808
+   ],
+   "pivot_part": [
+    94.75602273654295,
+    33.97762588288083
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 9566
+  },
+  "tail": {
+   "file": "parts/tail.png",
+   "bbox_master": [
+    34,
+    510,
+    228,
+    746
+   ],
+   "pivot_master": [
+    189.52158795393422,
+    534.88858240462
+   ],
+   "pivot_part": [
+    155.52158795393422,
+    24.888582404620024
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 28906
+  },
+  "thigh_L": {
+   "file": "parts/thigh_L.png",
+   "bbox_master": [
+    318,
+    592,
+    339,
+    628
+   ],
+   "pivot_master": [
+    374.40193578002123,
+    608.0280606654895
+   ],
+   "pivot_part": [
+    56.40193578002123,
+    16.028060665489534
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 217
+  },
+  "thigh_R": {
+   "file": "parts/thigh_R.png",
+   "bbox_master": [
+    216,
+    592,
+    326,
+    675
+   ],
+   "pivot_master": [
+    270.787674910456,
+    608.0280606654895
+   ],
+   "pivot_part": [
+    54.78767491045602,
+    16.028060665489534
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 6915
+  },
+  "torso": {
+   "file": "parts/torso.png",
+   "bbox_master": [
+    180,
+    360,
+    407,
+    632
+   ],
+   "pivot_master": [
+    250.47115317132557,
+    504.4137997959243
+   ],
+   "pivot_part": [
+    70.47115317132557,
+    144.41379979592432
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 40360
+  },
+  "wing_R": {
+   "file": "parts/wing_R.png",
+   "bbox_master": [
+    114,
+    366,
+    194,
+    519
+   ],
+   "pivot_master": [
+    219.99637056262992,
+    362.1981476220113
+   ],
+   "pivot_part": [
+    105.99637056262992,
+    -3.801852377988723
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 6884
+  },
+  "beak_half": {
+   "file": "parts/beak_half.png",
+   "bbox_master": [
+    387,
+    225,
+    463,
+    382
+   ],
+   "pivot_master": [
+    404.8767183887169,
+    268.74214762201126
+   ],
+   "pivot_part": [
+    17.87671838871688,
+    43.74214762201126
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 6335
+  },
+  "beak_open": {
+   "file": "parts/beak_open.png",
+   "bbox_master": [
+    387,
+    225,
+    463,
+    382
+   ],
+   "pivot_master": [
+    404.8767183887169,
+    268.74214762201126
+   ],
+   "pivot_part": [
+    17.87671838871688,
+    43.74214762201126
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 6842
+  },
+  "eye_closed_L": {
+   "file": "parts/eye_closed_L.png",
+   "bbox_master": [
+    290,
+    197,
+    390,
+    305
+   ],
+   "pivot_master": [
+    384.56019664958643,
+    270.7737997959243
+   ],
+   "pivot_part": [
+    94.56019664958643,
+    73.77379979592428
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 7452
+  }
+ },
+ "build": {
+  "kind": "fullres-v1",
+  "view": "three-quarter",
+  "scale_from_720": 1.0158,
+  "affine_iou": 0.892,
+  "empty_parts": [],
+  "feet": {}
+ },
+ "state_variants_built": [
+  "eye_closed_L"
+ ]
+}
