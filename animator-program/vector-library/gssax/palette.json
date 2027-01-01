@@ -1,0 +1,109 @@
+{
+  "character": "gssax",
+  "colors": [
+    "#ffffff",
+    "#f3c271",
+    "#fbdca2",
+    "#e6a93e",
+    "#0c0e0a",
+    "#f7bb3c",
+    "#302a1a",
+    "#d4a755",
+    "#71613b",
+    "#eacb8e",
+    "#faecc8",
+    "#f6b51f",
+    "#1d1e19",
+    "#3c392d",
+    "#e4b060",
+    "#392701",
+    "#e9a716",
+    "#eec55a",
+    "#ce9012",
+    "#d0b583",
+    "#757366",
+    "#020100"
+  ],
+  "source": [
+    "goldstars-sax-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "prop+torso+upperarm_L",
+      "color": "#f6b51f",
+      "nearest_palette_dist": 30.0,
+      "nearest_anchor_before": "#f7bb3c",
+      "sampled_from": "weighted median of 16,363-px of part pixels lying >18 from every base palette entry in prop, torso, upperarm_L"
+    },
+    {
+      "part": "torso+forearm_R+upperarm_L",
+      "color": "#1d1e19",
+      "nearest_palette_dist": 22.2,
+      "nearest_anchor_before": "#302a1a",
+      "sampled_from": "weighted median of 8,599-px of part pixels lying >18 from every base palette entry in torso, forearm_R, upperarm_L"
+    },
+    {
+      "part": "shin_R+shin_L",
+      "color": "#3c392d",
+      "nearest_palette_dist": 26.7,
+      "nearest_anchor_before": "#302a1a",
+      "sampled_from": "weighted median of 4,891-px of part pixels lying >18 from every base palette entry in shin_R, shin_L"
+    },
+    {
+      "part": "head",
+      "color": "#e4b060",
+      "nearest_palette_dist": 21.4,
+      "nearest_anchor_before": "#d4a755",
+      "sampled_from": "weighted median of 4,464-px of part pixels lying >18 from every base palette entry in head"
+    },
+    {
+      "part": "prop",
+      "color": "#392701",
+      "nearest_palette_dist": 26.7,
+      "nearest_anchor_before": "#302a1a",
+      "sampled_from": "weighted median of 4,313-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#e9a716",
+      "nearest_palette_dist": 21.1,
+      "nearest_anchor_before": "#f6b51f",
+      "sampled_from": "weighted median of 4,123-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#eec55a",
+      "nearest_palette_dist": 23.7,
+      "nearest_anchor_before": "#f3c271",
+      "sampled_from": "weighted median of 3,930-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#ce9012",
+      "nearest_palette_dist": 35.7,
+      "nearest_anchor_before": "#e9a716",
+      "sampled_from": "weighted median of 3,874-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "shin_L+shin_R+hand_L",
+      "color": "#d0b583",
+      "nearest_palette_dist": 35.6,
+      "nearest_anchor_before": "#eacb8e",
+      "sampled_from": "weighted median of 1,372-px of part pixels lying >18 from every base palette entry in shin_L, shin_R, hand_L"
+    },
+    {
+      "part": "shin_R+shin_L",
+      "color": "#757366",
+      "nearest_palette_dist": 46.7,
+      "nearest_anchor_before": "#71613b",
+      "sampled_from": "weighted median of 862-px of part pixels lying >18 from every base palette entry in shin_R, shin_L"
+    },
+    {
+      "part": "shin_R",
+      "color": "#020100",
+      "nearest_palette_dist": 19.2,
+      "nearest_anchor_before": "#0c0e0a",
+      "sampled_from": "weighted median of 409-px of part pixels lying >18 from every base palette entry in shin_R"
+    }
+  ]
+}
