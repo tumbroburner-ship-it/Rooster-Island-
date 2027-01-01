@@ -1,0 +1,116 @@
+{
+  "character": "gsdrums",
+  "colors": [
+    "#fffdfc",
+    "#0e0a05",
+    "#b21517",
+    "#f8db6e",
+    "#d81309",
+    "#c1893f",
+    "#7d282a",
+    "#250301",
+    "#44130e",
+    "#9b090d",
+    "#fdc512",
+    "#feea91",
+    "#a1251f",
+    "#032b50",
+    "#b82e26",
+    "#dca049",
+    "#881c0c",
+    "#edb56f",
+    "#ffedb7",
+    "#efaa45",
+    "#c94f30",
+    "#e9d8d7"
+  ],
+  "source": [
+    "goldstars-drums-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "torso+head+shin_R+shin_L",
+      "color": "#fdc512",
+      "nearest_palette_dist": 95.0,
+      "nearest_anchor_before": "#f8db6e",
+      "sampled_from": "weighted median of 10,050-px of part pixels lying >18 from every base palette entry in torso, head, shin_R, shin_L"
+    },
+    {
+      "part": "head+torso+upperarm_R",
+      "color": "#feea91",
+      "nearest_palette_dist": 39.0,
+      "nearest_anchor_before": "#f8db6e",
+      "sampled_from": "weighted median of 8,762-px of part pixels lying >18 from every base palette entry in head, torso, upperarm_R"
+    },
+    {
+      "part": "tail+upperarm_R+hand_R+forearm_L",
+      "color": "#a1251f",
+      "nearest_palette_dist": 25.0,
+      "nearest_anchor_before": "#b21517",
+      "sampled_from": "weighted median of 6,181-px of part pixels lying >18 from every base palette entry in tail, upperarm_R, hand_R, forearm_L"
+    },
+    {
+      "part": "torso",
+      "color": "#032b50",
+      "nearest_palette_dist": 82.7,
+      "nearest_anchor_before": "#0e0a05",
+      "sampled_from": "weighted median of 4,673-px of part pixels lying >18 from every base palette entry in torso"
+    },
+    {
+      "part": "torso+upperarm_L",
+      "color": "#b82e26",
+      "nearest_palette_dist": 25.8,
+      "nearest_anchor_before": "#a1251f",
+      "sampled_from": "weighted median of 4,567-px of part pixels lying >18 from every base palette entry in torso, upperarm_L"
+    },
+    {
+      "part": "torso+forearm_L",
+      "color": "#dca049",
+      "nearest_palette_dist": 36.8,
+      "nearest_anchor_before": "#c1893f",
+      "sampled_from": "weighted median of 3,394-px of part pixels lying >18 from every base palette entry in torso, forearm_L"
+    },
+    {
+      "part": "torso",
+      "color": "#881c0c",
+      "nearest_palette_dist": 26.9,
+      "nearest_anchor_before": "#9b090d",
+      "sampled_from": "weighted median of 3,219-px of part pixels lying >18 from every base palette entry in torso"
+    },
+    {
+      "part": "tail+upperarm_L",
+      "color": "#edb56f",
+      "nearest_palette_dist": 39.5,
+      "nearest_anchor_before": "#f8db6e",
+      "sampled_from": "weighted median of 1,823-px of part pixels lying >18 from every base palette entry in tail, upperarm_L"
+    },
+    {
+      "part": "tail",
+      "color": "#ffedb7",
+      "nearest_palette_dist": 38.1,
+      "nearest_anchor_before": "#feea91",
+      "sampled_from": "weighted median of 1,566-px of part pixels lying >18 from every base palette entry in tail"
+    },
+    {
+      "part": "hand_R+shin_R",
+      "color": "#efaa45",
+      "nearest_palette_dist": 21.4,
+      "nearest_anchor_before": "#dca049",
+      "sampled_from": "weighted median of 846-px of part pixels lying >18 from every base palette entry in hand_R, shin_R"
+    },
+    {
+      "part": "upperarm_R",
+      "color": "#c94f30",
+      "nearest_palette_dist": 38.4,
+      "nearest_anchor_before": "#b82e26",
+      "sampled_from": "weighted median of 676-px of part pixels lying >18 from every base palette entry in upperarm_R"
+    },
+    {
+      "part": "shin_R",
+      "color": "#e9d8d7",
+      "nearest_palette_dist": 44.4,
+      "nearest_anchor_before": "#ffedb7",
+      "sampled_from": "weighted median of 386-px of part pixels lying >18 from every base palette entry in shin_R"
+    }
+  ]
+}

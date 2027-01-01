@@ -1,0 +1,343 @@
+{
+  "character": "gsdrums",
+  "studio_rig": "gsdrums",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/gsdrums/fullres-v1/gsdrums.rig.v2.json",
+  "palette_colors": 22,
+  "parts": {
+    "forearm_L": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/forearm_L.png",
+      "paths": 19,
+      "unique_fills": 8,
+      "fills": [
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#9B090D",
+        "#A1251F",
+        "#DCA049",
+        "#EDB56F",
+        "#EFAA45"
+      ],
+      "size_kb": 9.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.939,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.0,
+        "pct_pixels_off_gt16": 30.96
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/forearm_R.png",
+      "paths": 6,
+      "unique_fills": 5,
+      "fills": [
+        "#0E0A05",
+        "#A1251F",
+        "#B21517",
+        "#C1893F",
+        "#C94F30"
+      ],
+      "size_kb": 2.8,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.948,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.45,
+        "pct_pixels_off_gt16": 4.37
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/hand_L.png",
+      "paths": 16,
+      "unique_fills": 8,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#881C0C",
+        "#9B090D",
+        "#A1251F",
+        "#B21517",
+        "#EFAA45"
+      ],
+      "size_kb": 6.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.79,
+        "pct_pixels_off_gt16": 31.54
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/hand_R.png",
+      "paths": 19,
+      "unique_fills": 9,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#7D282A",
+        "#A1251F",
+        "#B21517",
+        "#EFAA45",
+        "#FFFDFC"
+      ],
+      "size_kb": 10.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.11,
+        "pct_pixels_off_gt16": 7.03
+      }
+    },
+    "head": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/head.png",
+      "paths": 42,
+      "unique_fills": 12,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#9B090D",
+        "#A1251F",
+        "#B21517",
+        "#B82E26",
+        "#D81309",
+        "#F8DB6E",
+        "#FDC512",
+        "#FEEA91"
+      ],
+      "size_kb": 26.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.982,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.17,
+        "pct_pixels_off_gt16": 31.04
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/shin_L.png",
+      "paths": 11,
+      "unique_fills": 6,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#44130E",
+        "#7D282A",
+        "#FDC512",
+        "#FFFDFC"
+      ],
+      "size_kb": 4.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.937,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.46,
+        "pct_pixels_off_gt16": 11.98
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/shin_R.png",
+      "paths": 24,
+      "unique_fills": 9,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#C1893F",
+        "#DCA049",
+        "#EDB56F",
+        "#EFAA45",
+        "#FDC512",
+        "#FFFDFC"
+      ],
+      "size_kb": 8.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.954,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.59,
+        "pct_pixels_off_gt16": 12.3
+      }
+    },
+    "tail": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/tail.png",
+      "paths": 116,
+      "unique_fills": 19,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#881C0C",
+        "#9B090D",
+        "#A1251F",
+        "#B21517",
+        "#B82E26",
+        "#C1893F",
+        "#C94F30",
+        "#DCA049",
+        "#E9D8D7",
+        "#EDB56F",
+        "#EFAA45",
+        "#F8DB6E",
+        "#FDC512",
+        "#FEEA91",
+        "#FFEDB7"
+      ],
+      "size_kb": 77.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.967,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.04,
+        "pct_pixels_off_gt16": 34.34
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/thigh_L.png",
+      "paths": 12,
+      "unique_fills": 7,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#7D282A",
+        "#A1251F",
+        "#FFFDFC"
+      ],
+      "size_kb": 3.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.954,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.88,
+        "pct_pixels_off_gt16": 14.28
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/thigh_R.png",
+      "paths": 15,
+      "unique_fills": 7,
+      "fills": [
+        "#0E0A05",
+        "#250301",
+        "#A1251F",
+        "#DCA049",
+        "#EDB56F",
+        "#EFAA45",
+        "#FFFDFC"
+      ],
+      "size_kb": 5.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.952,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.0,
+        "pct_pixels_off_gt16": 19.08
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/torso.png",
+      "paths": 151,
+      "unique_fills": 20,
+      "fills": [
+        "#032B50",
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#7D282A",
+        "#881C0C",
+        "#9B090D",
+        "#A1251F",
+        "#B21517",
+        "#B82E26",
+        "#C1893F",
+        "#C94F30",
+        "#DCA049",
+        "#EDB56F",
+        "#EFAA45",
+        "#F8DB6E",
+        "#FDC512",
+        "#FEEA91",
+        "#FFEDB7",
+        "#FFFDFC"
+      ],
+      "size_kb": 92.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.971,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.56,
+        "pct_pixels_off_gt16": 14.4
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/upperarm_L.png",
+      "paths": 26,
+      "unique_fills": 14,
+      "fills": [
+        "#0E0A05",
+        "#250301",
+        "#44130E",
+        "#7D282A",
+        "#881C0C",
+        "#A1251F",
+        "#B21517",
+        "#B82E26",
+        "#C1893F",
+        "#EDB56F",
+        "#EFAA45",
+        "#F8DB6E",
+        "#FEEA91",
+        "#FFEDB7"
+      ],
+      "size_kb": 10.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.932,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.17,
+        "pct_pixels_off_gt16": 19.67
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/gsdrums/fullres-v1/parts/upperarm_R.png",
+      "paths": 58,
+      "unique_fills": 15,
+      "fills": [
+        "#0E0A05",
+        "#250301",
+        "#881C0C",
+        "#9B090D",
+        "#A1251F",
+        "#B21517",
+        "#B82E26",
+        "#C1893F",
+        "#C94F30",
+        "#DCA049",
+        "#EDB56F",
+        "#F8DB6E",
+        "#FDC512",
+        "#FEEA91",
+        "#FFEDB7"
+      ],
+      "size_kb": 25.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.976,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 14.17,
+        "pct_pixels_off_gt16": 61.49
+      }
+    }
+  }
+}
