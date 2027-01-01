@@ -1,0 +1,1052 @@
+{
+ "piece": "A Love Note \u2014 protocol rebuild, shot data of record",
+ "version": "2026-12-31 (stand-position correction + foreground wiring + handheld mic + music-timing ruling)",
+ "timing_authority": "Ryan's ruling, 2026-12-31: 'The music is the only timing \u2014 this is the mouth sync and moving in a singing way.' There is NO dialogue timing in this piece. The master track (bible/music/a-love-note-MASTER.mp3, 124.000s) is the sole timing authority: mouth flap reads its vocal envelope per frame, performance motion is keyed to its phrasing, and every shot boundary below is a cut in the picture, never in the music.",
+ "vocal_beat_map": "love-note-rebuild/vocal-beat-map.json",
+ "plate_canvas": [
+  2560,
+  1440
+ ],
+ "output": "1280x720 @ 30 fps, video-only per shot; the master muxes at assembly and is never touched by the render",
+ "cast": {
+  "BLUE": {
+   "character": "Keone",
+   "rig": "yni",
+   "stand": 1,
+   "stand_x_fraction": 0.286,
+   "stand_x_canvas": 732,
+   "body_height_px": 816,
+   "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+   "lora": {
+    "file": "rooster-island-lora/lora-output/rooster_keone_lora.safetensors",
+    "trigger": "rooster_keone",
+    "status": "PRESENT"
+   }
+  },
+  "GREEN": {
+   "character": "Ku",
+   "rig": "yni-green",
+   "stand": 2,
+   "stand_x_fraction": 0.414,
+   "stand_x_canvas": 1060,
+   "body_height_px": 936,
+   "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+   "lora": {
+    "file": null,
+    "trigger": "rooster_ku",
+    "status": "PENDING \u2014 still in the training queue"
+   }
+  },
+  "RED": {
+   "character": "Kimo",
+   "rig": "yni-red",
+   "stand": 3,
+   "stand_x_fraction": 0.547,
+   "stand_x_canvas": 1400,
+   "body_height_px": 768,
+   "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+   "lora": {
+    "file": null,
+    "trigger": "rooster_kimo",
+    "status": "PENDING \u2014 training (was ~75% at the 2026-12-31 audit)"
+   }
+  },
+  "YELLOW": {
+   "character": "Kainoa (Kai)",
+   "rig": "yni-yellow",
+   "stand": 4,
+   "stand_x_fraction": 0.679,
+   "stand_x_canvas": 1738,
+   "body_height_px": 800,
+   "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+   "lora": {
+    "file": null,
+    "trigger": "rooster_kai",
+    "status": "PENDING \u2014 still in the training queue"
+   }
+  }
+ },
+ "shared_shadow_spec": {
+  "type": "contact shadow, floor-locked",
+  "anchor": "soles of both feet, on the stage floor at feet_y",
+  "form": "tight dark core ellipse at the soles + wider soft AO ellipse, multiply, tinted to the plate's floor tone (never pure black), core opacity ~0.5 as the starting point matched to the plate's painted spotlight pools",
+  "follows_dy": false,
+  "note": "shadows stay on the floor; nobody jumps or leaves the floor in this piece, so no shrink/fade case arises"
+ },
+ "stand_positions_source": "pole positions measured on LN-00 by the occlusion audit (2026-12-31): x = 0.286 / 0.414 / 0.547 / 0.679 of frame width \u2014 supersedes the base-center numbers in the earlier REBUILD-MAP",
+ "shots": [
+  {
+   "id": "S01",
+   "t_start": 0.0,
+   "t_end": 13.5,
+   "duration": 13.5,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "overlay:title (Luckiest Guy, edit pass)"
+   ],
+   "performers": [],
+   "camera": {
+    "move": "pan_open",
+    "window": "slow pan left then return, z=1.15 (coded)",
+    "guard": "n/a \u2014 no subjects",
+    "open_ruling": false
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "no performers \u2014 house moment on the intro; the music alone carries the shot",
+    "camera_note": "pan is timed to the intro's 13.50s; the title fades in over it (edit overlay)"
+   }
+  },
+  {
+   "id": "S02",
+   "t_start": 13.5,
+   "t_end": 22.0,
+   "duration": 8.5,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: BLUE, GREEN, RED, YELLOW (own stands, left to right)",
+    "foreground: love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png",
+    "overlay: Negron face LN-12 at ~50% (edit effect)"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 732,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "GREEN",
+     "character": "Ku",
+     "rig": "yni-green",
+     "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+     "stand_x_fraction": 0.414,
+     "stand_x_canvas": 1060,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 936,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "RED",
+     "character": "Kimo",
+     "rig": "yni-red",
+     "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+     "stand_x_fraction": 0.547,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 768,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1738,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "full-stage wide, z=1.05 per REBUILD-MAP (render code currently holds z=1.0 \u2014 variance flagged in BUNDLE.md)",
+    "guard": "PASS as authored \u2014 all four full bodies + headroom in frame for the whole block",
+    "open_ruling": false
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P01"
+    ],
+    "dead_air_windows": [
+     "W2"
+    ],
+    "mouths_forced_closed_in_dead_air": true,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "all four sing the chorus \u2014 sing/sing-alt sway on the phrasing (0.8s oscillation under P01); in W2 the mouths close and the sway drops to listening idle: nobody sings into the break",
+    "edit_note": "Negron overlay is an edit effect and does not flap; per FLOW-DEADAIR-SPEC its fade-out must complete by 18.3s, when the vocal drops"
+   }
+  },
+  {
+   "id": "S03",
+   "t_start": 22.0,
+   "t_end": 25.0,
+   "duration": 3.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: BLUE"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 732,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "tight front-face window (v4)",
+    "guard": "not applicable until the ruling lands",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P02"
+    ],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "BLUE front face, eyes closed, emotive \u2014 subtle head sway on the phrasing of P02; no mic in frame",
+    "eye_note": "eyes-closed performance \u2014 the full-res package has no eye_closed parts yet (named gap, BUNDLE.md)"
+   }
+  },
+  {
+   "id": "S04",
+   "t_start": 25.0,
+   "t_end": 36.25,
+   "duration": 11.25,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: BLUE",
+    "prop: handheld mic on BLUE hand_R"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 732,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "push_in (gentle, v4 drift)",
+    "window": "close-up window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07"
+    ],
+    "dead_air_windows": [
+     "W6"
+    ],
+    "mouths_forced_closed_in_dead_air": true,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "BLUE verse solo \u2014 mic raised to the mouth at phrase onsets (P03-P07), sway keyed to the phrasing; in W6 the mouth closes and the head nods through the break, mic still in hand",
+    "prop": {
+     "prop": "love-note-rebuild/props/microphone-handheld.png",
+     "prop_size_px": [
+      75,
+      108
+     ],
+     "parent": "hand_R prop anchor (grip_point_master per package manifest \u2014 see cast prop_anchors in BUNDLE.md)",
+     "prop_grip_local": [
+      10,
+      91
+     ],
+     "source": "paper-doll cut from the approved LN-00 plate's own stand-1 mic (plate bbox x525-600, y441-549), 2026-12-31, QC over magenta PASS"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "t_start": 36.25,
+   "t_end": 45.25,
+   "duration": 9.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: BLUE, GREEN (shared stand 2)",
+    "foreground: love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 1060,
+     "offset_x_canvas": -190,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "GREEN",
+     "character": "Ku",
+     "rig": "yni-green",
+     "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+     "stand_x_fraction": 0.414,
+     "stand_x_canvas": 1060,
+     "offset_x_canvas": 190,
+     "feet_y_canvas": 1288,
+     "body_height_px": 936,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "two-shot window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P08",
+     "P09"
+    ],
+    "dead_air_windows": [
+     "W1"
+    ],
+    "mouths_forced_closed_in_dead_air": true,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "close harmony at one stand mic \u2014 both sway together on P08/P09; W1 (3.71s, the worst window in v4) is a listening beat: mouths closed, nodding idle only",
+    "staging_note": "shared-stand placement authored for the rebuild (BLUE steps to GREEN's stand); offsets are staging data, not storyboard fact"
+   }
+  },
+  {
+   "id": "S06",
+   "t_start": 45.25,
+   "t_end": 61.25,
+   "duration": 16.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: GREEN",
+    "prop: handheld mic on GREEN hand_R"
+   ],
+   "performers": [
+    {
+     "color": "GREEN",
+     "character": "Ku",
+     "rig": "yni-green",
+     "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+     "stand_x_fraction": 0.414,
+     "stand_x_canvas": 1060,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 936,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "drift (slow, v4)",
+    "window": "close-up window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17"
+    ],
+    "dead_air_windows": [
+     "W4",
+     "W5"
+    ],
+    "mouths_forced_closed_in_dead_air": true,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "GREEN verse solo, the longest solo \u2014 mic gestures at phrase onsets (P10-P17), tall easy sway; W4 and W5 are closed-mouth nodding stretches inside the take",
+    "prop": {
+     "prop": "love-note-rebuild/props/microphone-handheld.png",
+     "prop_size_px": [
+      75,
+      108
+     ],
+     "parent": "hand_R prop anchor (grip_point_master per package manifest \u2014 see cast prop_anchors in BUNDLE.md)",
+     "prop_grip_local": [
+      10,
+      91
+     ],
+     "source": "paper-doll cut from the approved LN-00 plate's own stand-1 mic (plate bbox x525-600, y441-549), 2026-12-31, QC over magenta PASS"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "t_start": 61.25,
+   "t_end": 70.25,
+   "duration": 9.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: RED, YELLOW (shared stand 3)",
+    "foreground: love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png"
+   ],
+   "performers": [
+    {
+     "color": "RED",
+     "character": "Kimo",
+     "rig": "yni-red",
+     "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+     "stand_x_fraction": 0.547,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": -180,
+     "feet_y_canvas": 1288,
+     "body_height_px": 768,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 180,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "two-shot window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P18",
+     "P19",
+     "P20",
+     "P21"
+    ],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": [
+     [
+      66.9,
+      68.55
+     ]
+    ]
+   },
+   "singing_movement": {
+    "summary": "harmony two-shot \u2014 unison sway on P18-P21; the held span inside P20 (66.90-68.55) is a held-note posture: oscillation damps, the sing pose holds until the phrase releases",
+    "staging_note": "shared-stand placement authored for the rebuild (YELLOW steps to RED's stand)"
+   }
+  },
+  {
+   "id": "S08",
+   "t_start": 70.25,
+   "t_end": 80.25,
+   "duration": 10.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "mid-layer: silhouette (LN-10 arch extraction)",
+    "characters: BLUE, GREEN, RED, YELLOW (own stands)",
+    "foreground: love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 732,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "GREEN",
+     "character": "Ku",
+     "rig": "yni-green",
+     "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+     "stand_x_fraction": 0.414,
+     "stand_x_canvas": 1060,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 936,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "RED",
+     "character": "Kimo",
+     "rig": "yni-red",
+     "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+     "stand_x_fraction": 0.547,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 768,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1738,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "full-stage wide, z=1.05 per REBUILD-MAP (render code currently holds z=1.0 \u2014 variance flagged in BUNDLE.md)",
+    "guard": "PASS as authored \u2014 all four full bodies + headroom in frame for the whole block",
+    "open_ruling": false
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P22"
+    ],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "silhouette wide \u2014 sustained harmony (P22, one block): group sway at low amplitude throughout; mouths ride the envelope, no dead air in the shot"
+   }
+  },
+  {
+   "id": "S09",
+   "t_start": 80.25,
+   "t_end": 88.25,
+   "duration": 8.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: RED",
+    "prop: handheld mic on RED hand_R"
+   ],
+   "performers": [
+    {
+     "color": "RED",
+     "character": "Kimo",
+     "rig": "yni-red",
+     "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+     "stand_x_fraction": 0.547,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 768,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "close-up window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P23",
+     "P24",
+     "P25",
+     "P26"
+    ],
+    "dead_air_windows": [
+     "W7"
+    ],
+    "mouths_forced_closed_in_dead_air": true,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "RED bridge solo \u2014 mic gestures on P23-P26; W7 is a 1.29s closed-mouth breath inside the phrase run",
+    "prop": {
+     "prop": "love-note-rebuild/props/microphone-handheld.png",
+     "prop_size_px": [
+      75,
+      108
+     ],
+     "parent": "hand_R prop anchor (grip_point_master per package manifest \u2014 see cast prop_anchors in BUNDLE.md)",
+     "prop_grip_local": [
+      10,
+      91
+     ],
+     "source": "paper-doll cut from the approved LN-00 plate's own stand-1 mic (plate bbox x525-600, y441-549), 2026-12-31, QC over magenta PASS"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "t_start": 88.25,
+   "t_end": 96.25,
+   "duration": 8.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters (back to front): BLUE, YELLOW, GREEN, RED \u2014 tight cluster at stand 3",
+    "foreground: love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": -330,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "GREEN",
+     "character": "Ku",
+     "rig": "yni-green",
+     "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+     "stand_x_fraction": 0.414,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": -120,
+     "feet_y_canvas": 1288,
+     "body_height_px": 936,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "RED",
+     "character": "Kimo",
+     "rig": "yni-red",
+     "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+     "stand_x_fraction": 0.547,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 60,
+     "feet_y_canvas": 1288,
+     "body_height_px": 768,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 260,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "tight group window (v4)",
+    "guard": "held \u2014 the strongest Gap-2 case",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P27",
+     "P28",
+     "P29"
+    ],
+    "dead_air_windows": [
+     "W3"
+    ],
+    "mouths_forced_closed_in_dead_air": true,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "bridge harmony peak \u2014 all four clustered at one mic, unison sway on P27-P29; W3 (3.13s) is the breath between phrases: mouths closed, heads together, stillness",
+    "staging_note": "cluster offsets and draw order authored for the rebuild: outer pair (BLUE, YELLOW) behind, inner pair (GREEN, RED) in front, stand owner RED nearest the mic"
+   }
+  },
+  {
+   "id": "S11",
+   "t_start": 96.25,
+   "t_end": 103.25,
+   "duration": 7.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: BLUE, GREEN, RED, YELLOW (own stands)",
+    "foreground: love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png"
+   ],
+   "performers": [
+    {
+     "color": "BLUE",
+     "character": "Keone",
+     "rig": "yni",
+     "rig_package": "animator-program/studio/rigs/yni/fullres-v1",
+     "stand_x_fraction": 0.286,
+     "stand_x_canvas": 732,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 816,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "GREEN",
+     "character": "Ku",
+     "rig": "yni-green",
+     "rig_package": "animator-program/studio/rigs/yni-green/fullres-v1",
+     "stand_x_fraction": 0.414,
+     "stand_x_canvas": 1060,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 936,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "RED",
+     "character": "Kimo",
+     "rig": "yni-red",
+     "rig_package": "animator-program/studio/rigs/yni-red/fullres-v1",
+     "stand_x_fraction": 0.547,
+     "stand_x_canvas": 1400,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 768,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    },
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1738,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "full-stage wide, z=1.05 per REBUILD-MAP (render code currently holds z=1.0 \u2014 variance flagged in BUNDLE.md)",
+    "guard": "PASS as authored \u2014 all four full bodies + headroom in frame for the whole block",
+    "open_ruling": false
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P30",
+     "P31"
+    ],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": [
+     [
+      96.9,
+      98.6
+     ],
+     [
+      100.95,
+      103.25
+     ]
+    ]
+   },
+   "singing_movement": {
+    "summary": "outro wide \u2014 P30 opens on the HELD NOTE (96.90-98.60): sing pose held, oscillation stilled, then the band eases into smiles through the decay (98.7-100.0, per the dead-air spec the picture already does the right thing there); sway resumes with the vocal re-entry in P31 at 100.1"
+   }
+  },
+  {
+   "id": "S12",
+   "t_start": 103.25,
+   "t_end": 111.25,
+   "duration": 8.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: YELLOW",
+    "prop: handheld mic on YELLOW hand_R"
+   ],
+   "performers": [
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1738,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "close-up window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P32",
+     "P33",
+     "P34"
+    ],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": [
+     [
+      105.9,
+      109.55
+     ]
+    ]
+   },
+   "singing_movement": {
+    "summary": "YELLOW feature A \u2014 final chorus: mic gestures on P32-P34; the held span inside P34 (105.90-109.55) is a held-note posture; the 105.0-105.95 notch is sub-threshold, no action (dead-air spec)",
+    "prop": {
+     "prop": "love-note-rebuild/props/microphone-handheld.png",
+     "prop_size_px": [
+      75,
+      108
+     ],
+     "parent": "hand_R prop anchor (grip_point_master per package manifest \u2014 see cast prop_anchors in BUNDLE.md)",
+     "prop_grip_local": [
+      10,
+      91
+     ],
+     "source": "paper-doll cut from the approved LN-00 plate's own stand-1 mic (plate bbox x525-600, y441-549), 2026-12-31, QC over magenta PASS"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "t_start": 111.25,
+   "t_end": 119.25,
+   "duration": 8.0,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: YELLOW",
+    "prop: handheld mic on YELLOW hand_R"
+   ],
+   "performers": [
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1738,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "close-up window (v4)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [
+     "P35",
+     "P36",
+     "P37"
+    ],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "YELLOW feature B, the reprise \u2014 singing open on P35-P37, sway on the phrasing; the 114.3-115.05 notch is sub-threshold, no action",
+    "prop": {
+     "prop": "love-note-rebuild/props/microphone-handheld.png",
+     "prop_size_px": [
+      75,
+      108
+     ],
+     "parent": "hand_R prop anchor (grip_point_master per package manifest \u2014 see cast prop_anchors in BUNDLE.md)",
+     "prop_grip_local": [
+      10,
+      91
+     ],
+     "source": "paper-doll cut from the approved LN-00 plate's own stand-1 mic (plate bbox x525-600, y441-549), 2026-12-31, QC over magenta PASS"
+    }
+   }
+  },
+  {
+   "id": "S14",
+   "t_start": 119.25,
+   "t_end": 124.0,
+   "duration": 4.75,
+   "plate": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "layers_back_to_front": [
+    "plate",
+    "characters: YELLOW",
+    "prop: handheld mic on YELLOW hand_R (lowered)"
+   ],
+   "performers": [
+    {
+     "color": "YELLOW",
+     "character": "Kainoa (Kai)",
+     "rig": "yni-yellow",
+     "rig_package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+     "stand_x_fraction": 0.679,
+     "stand_x_canvas": 1738,
+     "offset_x_canvas": 0,
+     "feet_y_canvas": 1288,
+     "body_height_px": 800,
+     "dy": 0,
+     "dy_note": "standing on the stage floor at his stand; nobody is seated or raised in this piece",
+     "shadow": "contact-shadow spec (shared, below)"
+    }
+   ],
+   "camera": {
+    "move": "hold",
+    "window": "static close window (v4) + fade to black over the tail (post fade)",
+    "guard": "held",
+    "open_ruling": true,
+    "ruling_note": "HELD on Ryan's open camera ruling (REBUILD-MAP Gap 2): the full staging is authored; the camera window carried here is v4's, the storyboard of record. The Master full-in-frame rule and v4's close grammar cannot both be obeyed; the build does not choose between them."
+   },
+   "mouth_sync": {
+    "driver": "master vocal envelope, per frame (work/vocal-envelope.json); NO dialogue timing exists in this piece",
+    "phrases": [],
+    "dead_air_windows": [],
+    "mouths_forced_closed_in_dead_air": false,
+    "held_notes": []
+   },
+   "singing_movement": {
+    "summary": "the held last moment \u2014 NO vocal in this shot (instrumental outro): mic lowered, eyes gently closed, soft smile, stillness; the picture fades to black on the music's own fade",
+    "eye_note": "eyes-closed hold \u2014 the full-res package has no eye_closed parts yet (named gap, BUNDLE.md); dy stays 0, the lowering is the arm + prop, not a body offset",
+    "prop": {
+     "prop": "love-note-rebuild/props/microphone-handheld.png",
+     "prop_size_px": [
+      75,
+      108
+     ],
+     "parent": "hand_R prop anchor (grip_point_master per package manifest \u2014 see cast prop_anchors in BUNDLE.md)",
+     "prop_grip_local": [
+      10,
+      91
+     ],
+     "source": "paper-doll cut from the approved LN-00 plate's own stand-1 mic (plate bbox x525-600, y441-549), 2026-12-31, QC over magenta PASS"
+    }
+   }
+  }
+ ]
+}

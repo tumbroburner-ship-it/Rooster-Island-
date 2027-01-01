@@ -1,0 +1,697 @@
+{
+ "piece": "A Love Note \u2014 Cover Take 1 (master of record)",
+ "timing_authority": "Ryan's ruling, 2026-12-31: 'The music is the only timing \u2014 this is the mouth sync and moving in a singing way.' There is NO dialogue timing in this piece. The master track (bible/music/a-love-note-MASTER.mp3, 124.000s) is the sole timing authority: mouth flap reads its vocal envelope per frame, performance motion is keyed to its phrasing, and every shot boundary below is a cut in the picture, never in the music.",
+ "sources": {
+  "master": "bible/music/a-love-note-MASTER.mp3",
+  "vocal_envelope": "love-note-rebuild/work/vocal-envelope.json (30 fps level from the master; dead-air windows W1-W7 already zeroed)",
+  "vocal_regions": "side-projects/yni-lounge-video/FLOW-DEADAIR-SPEC.md (spectrogram-verified vocal map; segment table)",
+  "phrase_boundaries": "computed 2026-12-31 from the master: vocal-band (250-3400 Hz) energy dips >=0.3s inside the spec's vocal regions mark breaths/phrase ends"
+ },
+ "dead_air_windows": [
+  {
+   "id": "W2",
+   "start": 18.29,
+   "end": 21.67,
+   "shot": "S02"
+  },
+  {
+   "id": "W6",
+   "start": 32.08,
+   "end": 33.71,
+   "shot": "S04"
+  },
+  {
+   "id": "W1",
+   "start": 37.29,
+   "end": 41.0,
+   "shot": "S05"
+  },
+  {
+   "id": "W4",
+   "start": 51.71,
+   "end": 53.42,
+   "shot": "S06"
+  },
+  {
+   "id": "W5",
+   "start": 54.42,
+   "end": 56.58,
+   "shot": "S06"
+  },
+  {
+   "id": "W7",
+   "start": 82.79,
+   "end": 84.08,
+   "shot": "S09"
+  },
+  {
+   "id": "W3",
+   "start": 90.08,
+   "end": 93.21,
+   "shot": "S10"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "P01",
+   "start": 13.5,
+   "end": 18.29,
+   "dur": 4.79,
+   "peak": 1.0,
+   "held_note": null,
+   "shot": "S02",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P02",
+   "start": 22.0,
+   "end": 25.0,
+   "dur": 3.0,
+   "peak": 0.97,
+   "held_note": null,
+   "shot": "S03",
+   "on_camera_singers": [
+    "BLUE"
+   ],
+   "off_camera": [
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P03",
+   "start": 25.0,
+   "end": 28.85,
+   "dur": 3.85,
+   "peak": 0.93,
+   "held_note": null,
+   "shot": "S04",
+   "on_camera_singers": [
+    "BLUE"
+   ],
+   "off_camera": [
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P04",
+   "start": 28.85,
+   "end": 29.65,
+   "dur": 0.8,
+   "peak": 0.63,
+   "held_note": null,
+   "shot": "S04",
+   "on_camera_singers": [
+    "BLUE"
+   ],
+   "off_camera": [
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P05",
+   "start": 29.95,
+   "end": 30.9,
+   "dur": 0.95,
+   "peak": 0.96,
+   "held_note": null,
+   "shot": "S04",
+   "on_camera_singers": [
+    "BLUE"
+   ],
+   "off_camera": [
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P06",
+   "start": 30.9,
+   "end": 32.08,
+   "dur": 1.18,
+   "peak": 0.76,
+   "held_note": null,
+   "shot": "S04",
+   "on_camera_singers": [
+    "BLUE"
+   ],
+   "off_camera": [
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P07",
+   "start": 33.71,
+   "end": 36.25,
+   "dur": 2.54,
+   "peak": 0.86,
+   "held_note": null,
+   "shot": "S04",
+   "on_camera_singers": [
+    "BLUE"
+   ],
+   "off_camera": [
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P08",
+   "start": 36.25,
+   "end": 37.29,
+   "dur": 1.04,
+   "peak": 0.9,
+   "held_note": null,
+   "shot": "S05",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN"
+   ],
+   "off_camera": [
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P09",
+   "start": 41.55,
+   "end": 45.25,
+   "dur": 3.7,
+   "peak": 1.0,
+   "held_note": null,
+   "shot": "S05",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN"
+   ],
+   "off_camera": [
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P10",
+   "start": 45.25,
+   "end": 48.8,
+   "dur": 3.55,
+   "peak": 0.96,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P11",
+   "start": 48.8,
+   "end": 49.5,
+   "dur": 0.7,
+   "peak": 0.39,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P12",
+   "start": 49.5,
+   "end": 51.71,
+   "dur": 2.21,
+   "peak": 0.85,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P13",
+   "start": 53.42,
+   "end": 54.42,
+   "dur": 1.0,
+   "peak": 0.7,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P14",
+   "start": 56.58,
+   "end": 58.93,
+   "dur": 2.35,
+   "peak": 0.85,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P15",
+   "start": 58.93,
+   "end": 59.68,
+   "dur": 0.75,
+   "peak": 0.48,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P16",
+   "start": 60.03,
+   "end": 60.58,
+   "dur": 0.55,
+   "peak": 0.61,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P17",
+   "start": 60.58,
+   "end": 61.25,
+   "dur": 0.67,
+   "peak": 0.73,
+   "held_note": null,
+   "shot": "S06",
+   "on_camera_singers": [
+    "GREEN"
+   ],
+   "off_camera": [
+    "BLUE",
+    "RED",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P18",
+   "start": 61.25,
+   "end": 62.3,
+   "dur": 1.05,
+   "peak": 0.72,
+   "held_note": null,
+   "shot": "S07",
+   "on_camera_singers": [
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN"
+   ]
+  },
+  {
+   "id": "P19",
+   "start": 62.3,
+   "end": 63.2,
+   "dur": 0.9,
+   "peak": 0.69,
+   "held_note": null,
+   "shot": "S07",
+   "on_camera_singers": [
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN"
+   ]
+  },
+  {
+   "id": "P20",
+   "start": 63.2,
+   "end": 69.4,
+   "dur": 6.2,
+   "peak": 0.86,
+   "held_note": [
+    66.9,
+    68.55
+   ],
+   "shot": "S07",
+   "on_camera_singers": [
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN"
+   ]
+  },
+  {
+   "id": "P21",
+   "start": 69.4,
+   "end": 69.95,
+   "dur": 0.55,
+   "peak": 0.59,
+   "held_note": null,
+   "shot": "S07",
+   "on_camera_singers": [
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN"
+   ]
+  },
+  {
+   "id": "P22",
+   "start": 70.25,
+   "end": 80.25,
+   "dur": 10.0,
+   "peak": 1.0,
+   "held_note": null,
+   "shot": "S08",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P23",
+   "start": 80.25,
+   "end": 82.79,
+   "dur": 2.54,
+   "peak": 0.71,
+   "held_note": null,
+   "shot": "S09",
+   "on_camera_singers": [
+    "RED"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P24",
+   "start": 84.08,
+   "end": 86.13,
+   "dur": 2.05,
+   "peak": 0.89,
+   "held_note": null,
+   "shot": "S09",
+   "on_camera_singers": [
+    "RED"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P25",
+   "start": 86.13,
+   "end": 86.53,
+   "dur": 0.4,
+   "peak": 0.98,
+   "held_note": null,
+   "shot": "S09",
+   "on_camera_singers": [
+    "RED"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P26",
+   "start": 86.53,
+   "end": 88.25,
+   "dur": 1.72,
+   "peak": 0.88,
+   "held_note": null,
+   "shot": "S09",
+   "on_camera_singers": [
+    "RED"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "YELLOW"
+   ]
+  },
+  {
+   "id": "P27",
+   "start": 88.25,
+   "end": 90.08,
+   "dur": 1.83,
+   "peak": 0.78,
+   "held_note": null,
+   "shot": "S10",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P28",
+   "start": 93.21,
+   "end": 94.41,
+   "dur": 1.2,
+   "peak": 0.91,
+   "held_note": null,
+   "shot": "S10",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P29",
+   "start": 94.66,
+   "end": 96.25,
+   "dur": 1.59,
+   "peak": 0.58,
+   "held_note": null,
+   "shot": "S10",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P30",
+   "start": 96.25,
+   "end": 99.25,
+   "dur": 3.0,
+   "peak": 0.96,
+   "held_note": [
+    96.9,
+    98.6
+   ],
+   "held_note_source": "FLOW-DEADAIR-SPEC row 11",
+   "shot": "S11",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P31",
+   "start": 99.95,
+   "end": 103.25,
+   "dur": 3.3,
+   "peak": 0.97,
+   "held_note": [
+    100.95,
+    103.25
+   ],
+   "shot": "S11",
+   "on_camera_singers": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW"
+   ],
+   "off_camera": []
+  },
+  {
+   "id": "P32",
+   "start": 103.25,
+   "end": 105.3,
+   "dur": 2.05,
+   "peak": 0.91,
+   "held_note": null,
+   "shot": "S12",
+   "on_camera_singers": [
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "RED"
+   ]
+  },
+  {
+   "id": "P33",
+   "start": 105.3,
+   "end": 105.85,
+   "dur": 0.55,
+   "peak": 0.8,
+   "held_note": null,
+   "shot": "S12",
+   "on_camera_singers": [
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "RED"
+   ]
+  },
+  {
+   "id": "P34",
+   "start": 105.85,
+   "end": 111.25,
+   "dur": 5.4,
+   "peak": 0.94,
+   "held_note": [
+    105.9,
+    109.55
+   ],
+   "shot": "S12",
+   "on_camera_singers": [
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "RED"
+   ]
+  },
+  {
+   "id": "P35",
+   "start": 111.25,
+   "end": 114.6,
+   "dur": 3.35,
+   "peak": 0.83,
+   "held_note": null,
+   "shot": "S13",
+   "on_camera_singers": [
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "RED"
+   ]
+  },
+  {
+   "id": "P36",
+   "start": 114.6,
+   "end": 115.4,
+   "dur": 0.8,
+   "peak": 1.0,
+   "held_note": null,
+   "shot": "S13",
+   "on_camera_singers": [
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "RED"
+   ]
+  },
+  {
+   "id": "P37",
+   "start": 115.4,
+   "end": 119.25,
+   "dur": 3.85,
+   "peak": 1.0,
+   "held_note": null,
+   "shot": "S13",
+   "on_camera_singers": [
+    "YELLOW"
+   ],
+   "off_camera": [
+    "BLUE",
+    "GREEN",
+    "RED"
+   ]
+  }
+ ],
+ "notes": [
+  "P22 (S08) is one sustained harmony block, 70.25-80.25 \u2014 the dead-air spec clears the shot as vocal/harmony throughout; no internal breath split survives the method, and none is invented.",
+  "P20 carries a detected held span 66.90-68.55 (S07 harmony pad \u2014 matches the spec's row-7 note). P30's held note 96.90-98.60 is the spec's documented held note (row 11), with its decay 98.7-100.0 and vocal re-entry at 100.1. P34 carries a detected held span 105.90-109.55 in the final chorus.",
+  "S01 (intro) and S14 (outro) have NO vocal and no phrases \u2014 the envelope's level there is the band, not a voice. Nobody sings into them.",
+  "Flap itself is per-frame from the envelope (render code); this map is the phrasing layer the performance is keyed to."
+ ]
+}

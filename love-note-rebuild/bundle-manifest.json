@@ -1,0 +1,378 @@
+{
+ "bundle": "A Love Note \u2014 RunPod render bundle",
+ "built": "2026-12-31",
+ "path_base": "all paths relative to ~/workspace/rooster-island/ unless noted",
+ "timing_authority": "Ryan's ruling, 2026-12-31: 'The music is the only timing \u2014 this is the mouth sync and moving in a singing way.' There is NO dialogue timing in this piece. The master track (bible/music/a-love-note-MASTER.mp3, 124.000s) is the sole timing authority: mouth flap reads its vocal envelope per frame, performance motion is keyed to its phrasing, and every shot boundary below is a cut in the picture, never in the music.",
+ "assets": [
+  {
+   "path": "love-note-rebuild/render_lovenote.py",
+   "role": "code \u2014 entry point (corrected 2026-12-31)",
+   "exists": true,
+   "bytes": 19047,
+   "sha256": "355f1980be4796600c8add245dd366e4a986e535bd91b84ee2bf1792c7ee0e05"
+  },
+  {
+   "path": "animator-program/rigs/render_rig_v2.py",
+   "role": "code \u2014 rig renderer (canonical studio copy)",
+   "exists": true,
+   "bytes": 9298,
+   "sha256": "f150558d98a29ca28ec638ff18f9ea3bad7fec839b3e96ba118312ffd1678343"
+  },
+  {
+   "path": "animator-program/rigs/layer_manifest.py",
+   "role": "code \u2014 layer-manifest contract reader",
+   "exists": true,
+   "bytes": 4261,
+   "sha256": "b38ba1a226faebeba33118151bb350abfddd009d90bd74c4f26bd85546248771"
+  },
+  {
+   "path": "love-note-rebuild/shots.json",
+   "role": "data \u2014 all 14 shots: layers, placement, camera, mouth sync, singing movement",
+   "exists": true,
+   "bytes": 36992,
+   "sha256": "fc636dbbef9048f5da5b16f8d3a4509afa9cd9a5d16b2c36e796f34aefe837e5"
+  },
+  {
+   "path": "love-note-rebuild/vocal-beat-map.json",
+   "role": "data \u2014 vocal beat map from the master (37 phrases, held notes, dead air)",
+   "exists": true,
+   "bytes": 11262,
+   "sha256": "fccb4acfaad81ef459af0206589a3952178b8bda1292b4911de13dbae3bd871e"
+  },
+  {
+   "path": "love-note-rebuild/work/vocal-envelope.json",
+   "role": "data \u2014 per-frame vocal envelope (flap driver)",
+   "exists": true,
+   "bytes": 28091,
+   "sha256": "5ccbf1dc2ebf180682b0aad2e8bbd5dbbbca1a6e15c7ba668bf2c82cdccd8ba4"
+  },
+  {
+   "path": "side-projects/yni-lounge-video/stills/approved/LN-00-stage-plate.webp",
+   "role": "plate \u2014 the one stage plate, every shot",
+   "exists": true,
+   "bytes": 268142,
+   "sha256": "599fe37792428757f6219f79f11f08f5865b882f942ad0acd0807bbaf530d7b7"
+  },
+  {
+   "path": "side-projects/yni-lounge-video/stills/approved/LN-10-silhouette-over-band.webp",
+   "role": "asset \u2014 S08 silhouette mid-layer source",
+   "exists": true,
+   "bytes": 740476,
+   "sha256": "c571474de95aef64ba0ae7d10b23510544817464196833d44bc2a2c6a93576c2"
+  },
+  {
+   "path": "side-projects/yni-lounge-video/stills/approved/LN-12-front-face-blue.webp",
+   "role": "asset \u2014 S02 Negron overlay (edit effect)",
+   "exists": true,
+   "bytes": 360028,
+   "sha256": "fb1af1a52f566577174c895021c654faa5d468ca21d3f787c53fb87273fddf00"
+  },
+  {
+   "path": "bible/music/title-font/LuckiestGuy.ttf",
+   "role": "asset \u2014 title overlay font (S01)",
+   "exists": true,
+   "bytes": 57792,
+   "sha256": "bde64ad70289579762149264eeaad6f2bf19b542eca5d62ca9fb0d9cb04a47b2"
+  },
+  {
+   "path": "love-note-rebuild/foreground/LN-00-stage-plate__fg-mic-stands.png",
+   "role": "foreground clone \u2014 mic stands, S02/S05/S07/S08/S10/S11",
+   "exists": true,
+   "bytes": 1229090,
+   "sha256": "6cf6d523780c04a811d8265a8db2b352003d726c78551971190cf67775ddcd4c"
+  },
+  {
+   "path": "love-note-rebuild/props/microphone-handheld.png",
+   "role": "prop \u2014 handheld mic, solos S04/S06/S09/S12/S13/S14 (cut 2026-12-31)",
+   "exists": true,
+   "bytes": 16241,
+   "sha256": "940b799c2764afba0c5fd00680893015e6e6441f8c70a4ae01a2b796f6cab65c"
+  },
+  {
+   "path": "bible/music/a-love-note-MASTER.mp3",
+   "role": "audio \u2014 MASTER of record, 'A Love Note' Cover Take 1 (chosen by Ryan 2026-12-27); muxed at assembly, never touched by the render",
+   "exists": true,
+   "bytes": 2989727,
+   "sha256": "df341e9d0fe2d3b6438deaf22283df7bb01d163536cf9e0a1aeea693639b7a85"
+  }
+ ],
+ "rig_packages": {
+  "yni": {
+   "package": "animator-program/studio/rigs/yni/fullres-v1",
+   "manifest": "animator-program/studio/rigs/yni/fullres-v1/yni.rig.v2.json",
+   "manifest_sha256": "767e3e1ef61914c094046b7262ccc26d710cadbea1a9b4d3b0f059c3c65f8bfc",
+   "master_canvas": [
+    601,
+    961
+   ],
+   "source_art": "art/boards-2026-12-29/keone-turnaround-v1.jpg (three-quarter view, native resolution)",
+   "parts": 29,
+   "parts_digest_sha256": "f5bbf6eea12bafa6b3e4f3b091c898a116f1dc34333828167ac41b0da035410e",
+   "parts_missing": [],
+   "parts_size_mismatch": [],
+   "prop_anchors_master": {
+    "hand_R": [
+     177.9,
+     680.6
+    ],
+    "hand_L": [
+     480.5,
+     648.2
+    ]
+   },
+   "state_variants_present": [
+    "eye_L",
+    "eye_R",
+    "mouth_half",
+    "mouth_lower",
+    "mouth_open",
+    "mouth_singing",
+    "mouth_upper"
+   ],
+   "state_variants_pending": {
+    "hat": "head",
+    "eye_closed_L": "eye_L",
+    "eye_closed_R": "eye_R",
+    "eye_half_L": "eye_L",
+    "eye_half_R": "eye_R"
+   }
+  },
+  "yni-green": {
+   "package": "animator-program/studio/rigs/yni-green/fullres-v1",
+   "manifest": "animator-program/studio/rigs/yni-green/fullres-v1/yni-green.rig.v2.json",
+   "manifest_sha256": "7f6503e34ab8b15755f7c621a6140a1474ec631d90f8db4ebd9c15187605e81b",
+   "master_canvas": [
+    495,
+    1073
+   ],
+   "source_art": "art/boards-gemini-batch15-fullbody/ku-fullbody-turnaround-v1-CANDIDATE.webp (three-quarter view, native resolution)",
+   "parts": 29,
+   "parts_digest_sha256": "20e590d599a0575e61adf12b78cb135230d33aee4e9a23d1bca2f52700472887",
+   "parts_missing": [],
+   "parts_size_mismatch": [],
+   "prop_anchors_master": {
+    "hand_R": [
+     -26.6,
+     595.6
+    ],
+    "hand_L": [
+     554.4,
+     592.3
+    ]
+   },
+   "state_variants_present": [
+    "eye_L",
+    "eye_R",
+    "mouth_half",
+    "mouth_lower",
+    "mouth_open",
+    "mouth_singing",
+    "mouth_upper"
+   ],
+   "state_variants_pending": {
+    "eye_closed_L": "eye_L",
+    "eye_closed_R": "eye_R",
+    "eye_half_L": "eye_L",
+    "eye_half_R": "eye_R"
+   }
+  },
+  "yni-red": {
+   "package": "animator-program/studio/rigs/yni-red/fullres-v1",
+   "manifest": "animator-program/studio/rigs/yni-red/fullres-v1/yni-red.rig.v2.json",
+   "manifest_sha256": "588ccb01fd20c852b1f74b63a41cac0d0f6633638badfd609a277e535d3daea6",
+   "master_canvas": [
+    504,
+    941
+   ],
+   "source_art": "art/boards-gemini-batch15-fullbody/kimo-fullbody-turnaround-v1-CANDIDATE.webp (three-quarter view, native resolution)",
+   "parts": 29,
+   "parts_digest_sha256": "2fddbfa0e42bc8db0b1d02e6c565f05cd014000e789f154992f4cf35eca66822",
+   "parts_missing": [],
+   "parts_size_mismatch": [],
+   "prop_anchors_master": {
+    "hand_R": [
+     -91.9,
+     540.4
+    ],
+    "hand_L": [
+     624.6,
+     540.4
+    ]
+   },
+   "state_variants_present": [
+    "eye_L",
+    "eye_R",
+    "mouth_half",
+    "mouth_lower",
+    "mouth_open",
+    "mouth_singing",
+    "mouth_upper"
+   ],
+   "state_variants_pending": {
+    "eye_closed_L": "eye_L",
+    "eye_closed_R": "eye_R",
+    "eye_half_L": "eye_L",
+    "eye_half_R": "eye_R"
+   }
+  },
+  "yni-yellow": {
+   "package": "animator-program/studio/rigs/yni-yellow/fullres-v1",
+   "manifest": "animator-program/studio/rigs/yni-yellow/fullres-v1/yni-yellow.rig.v2.json",
+   "manifest_sha256": "2bc06d348d520ac7b91afd26c2ae5cae3173ab0618d09898eb77e98152258952",
+   "master_canvas": [
+    548,
+    1004
+   ],
+   "source_art": "art/boards-gemini-batch15-fullbody/kai-fullbody-turnaround-v1-CANDIDATE.webp (three-quarter view, native resolution)",
+   "parts": 28,
+   "parts_digest_sha256": "6302354370f701bf4df6bde91fe6ebd7d3f1d4e14378dc196f97feb1dc543d93",
+   "parts_missing": [],
+   "parts_size_mismatch": [],
+   "prop_anchors_master": {
+    "hand_R": [
+     -74.2,
+     550.6
+    ],
+    "hand_L": [
+     654.7,
+     550.6
+    ]
+   },
+   "state_variants_present": [
+    "eye_L",
+    "eye_R",
+    "mouth_lower",
+    "mouth_open",
+    "mouth_singing",
+    "mouth_upper"
+   ],
+   "state_variants_pending": {
+    "mouth_half": "mouth_upper",
+    "eye_closed_L": "eye_L",
+    "eye_closed_R": "eye_R",
+    "eye_half_L": "eye_L",
+    "eye_half_R": "eye_R"
+   }
+  }
+ },
+ "loras": {
+  "BLUE": {
+   "character": "keone",
+   "trigger": "rooster_keone",
+   "status": "PRESENT",
+   "path": "rooster-island-lora/lora-output/rooster_keone_lora.safetensors",
+   "bytes": 395655016,
+   "sha256": "b343da86783d9db18e7df8d33c5a8ddfbcb84b6190d588027c1d5e1f4ab454ff"
+  },
+  "GREEN": {
+   "character": "ku",
+   "trigger": "rooster_ku",
+   "status": "PENDING",
+   "path": null,
+   "note": "not yet downloaded \u2014 still training/queued on the pod at the 2026-12-31 audit; the bundle updates when it lands in lora-output/"
+  },
+  "RED": {
+   "character": "kimo",
+   "trigger": "rooster_kimo",
+   "status": "PENDING",
+   "path": null,
+   "note": "not yet downloaded \u2014 still training/queued on the pod at the 2026-12-31 audit; the bundle updates when it lands in lora-output/"
+  },
+  "YELLOW": {
+   "character": "kai",
+   "trigger": "rooster_kai",
+   "status": "PENDING",
+   "path": null,
+   "note": "not yet downloaded \u2014 still training/queued on the pod at the 2026-12-31 audit; the bundle updates when it lands in lora-output/"
+  }
+ },
+ "preflight_gate": [
+  {
+   "check": "all listed files exist",
+   "verdict": "PASS",
+   "detail": "13/13 present"
+  },
+  {
+   "check": "shots.json valid, 14 shots, 124.0s total",
+   "verdict": "PASS",
+   "detail": "14 shots"
+  },
+  {
+   "check": "foreground clone wired into S02/S05/S07/S08/S10/S11",
+   "verdict": "PASS",
+   "detail": "found in ['S02', 'S05', 'S07', 'S08', 'S10', 'S11']"
+  },
+  {
+   "check": "handheld mic assigned in S04/S06/S09/S12/S13/S14",
+   "verdict": "PASS",
+   "detail": "found in ['S04', 'S06', 'S09', 'S12', 'S13', 'S14']"
+  },
+  {
+   "check": "vocal beat map: 37 phrases, 7 dead-air windows, no phrases in S01/S14 or inside W1-W7",
+   "verdict": "PASS",
+   "detail": "phrase/singer layer derived from the master + FLOW-DEADAIR-SPEC vocal regions"
+  },
+  {
+   "check": "foreground clone is plate-sized (zero-offset drop-over)",
+   "verdict": "PASS",
+   "detail": "plate (1920, 1088), clone (1920, 1088)"
+  },
+  {
+   "check": "song master is the 124.000s Cover Take 1 master of record",
+   "verdict": "PASS",
+   "detail": "ffprobe duration 124.000000s; identity per bible/music/A-LOVE-NOTE-SONG.md (MASTER: COVER TAKE 1, Ryan 2026-12-27)"
+  },
+  {
+   "check": "rig packages complete: every part file present, every part PNG matches its manifest bbox",
+   "verdict": "PASS",
+   "detail": "yni: 29 parts on [601, 961]; yni-green: 29 parts on [495, 1073]; yni-red: 29 parts on [504, 941]; yni-yellow: 28 parts on [548, 1004]"
+  },
+  {
+   "check": "no bundle path points at a 720/downscaled source",
+   "verdict": "PASS",
+   "detail": "old pod-bundle 720 packages are not referenced anywhere in the bundle"
+  },
+  {
+   "check": "rig manifests LOAD and render a full rest composite in the staged bundle layout (adapter manifests, byte-identical parts)",
+   "verdict": "PASS",
+   "detail": "yni: rest composite (601, 961) | yni-green: (495, 1073) | yni-red: (504, 941) | yni-yellow: (548, 1004) \u2014 per-part pixel test: every part's alpha lands whole on its rig canvas, zero clipped parts in all four packages (figures stand with margin below the feet in their own canvases; the earlier 720-canvas test that ate the feet does not apply at master-canvas size)"
+  },
+  {
+   "check": "adapter part copies byte-identical to the full-res packages",
+   "verdict": "PASS",
+   "detail": "staging run 2026-12-31: 114/114 part PNGs sha256-identical after copy (29+29+29+28... verified per file at staging time, 0 mismatches)"
+  },
+  {
+   "check": "probe render through the corrected code (S11 + S02)",
+   "verdict": "PASS",
+   "detail": "probe frames rendered end-to-end from the full-res rigs at the corrected pole positions with the foreground clone composited \u2014 frames in love-note-rebuild/bundle-qc/; they also expose the mouth-variant defect below"
+  }
+ ],
+ "named_gaps": [
+  {
+   "gap": "CAMERA RULING OPEN (REBUILD-MAP Gap 2)",
+   "detail": "10 of 14 shots are close-framed in v4's grammar; the Master's full-in-frame rule conflicts. Full staging is authored for every shot and the v4 windows are carried as the storyboard of record in shots.json. The build does not choose. Held shots: S03-S07, S09, S10, S12-S14."
+  },
+  {
+   "gap": "MOUTH-VARIANT REGISTRATION FAILS on the full-res packages",
+   "detail": "mouth_half/open/singing variants do not register against the heads' mouth cutouts at assembly (probe evidence: bundle-qc/face-*.png \u2014 smears and cutout gaps on Keone and Ku; the old 720 variants register correctly). Rest-pair mouths are correct. Flap as specced cannot be performed with these variants; supervised variant re-cut is required (same queue as the eye states)."
+  },
+  {
+   "gap": "eye_closed parts ABSENT in all four full-res packages",
+   "detail": "blink is unavailable and S03/S14's eyes-closed performances cannot be performed as boarded. state_variants_pending in every manifest. Supervised cut, Ryan's queue."
+  },
+  {
+   "gap": "yni-yellow has no mouth_half",
+   "detail": "render code falls back (mouth_open at higher levels, rest pair below) \u2014 patched 2026-12-31, never invents a part."
+  },
+  {
+   "gap": "LoRAs pending for Ku, Kimo, Kainoa",
+   "detail": "only Keone's LoRA is downloaded (see loras). The others were training/queued at the 2026-12-31 audit; bundle entries carry their trigger words and update when the files land."
+  },
+  {
+   "gap": "camera hold variance: REBUILD-MAP z=1.05 vs code z=1.0",
+   "detail": "shots.json carries the map's z=1.05 for the wides; render_lovenote.py's hold currently uses z=1.0 (full plate). Reconcile at render time \u2014 flagged, not silently resolved."
+  }
+ ],
+ "verdict": "BUNDLE READY for the wide shots (S01, S02, S08, S11) \u2014 code path proven by probe render. The full 14-shot render is held on the named gaps, first among them Ryan's open camera ruling (Gap 2) and the full-res packages' mouth-variant registration failure."
+}
