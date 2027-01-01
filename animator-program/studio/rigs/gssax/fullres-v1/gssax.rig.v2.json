@@ -1,0 +1,612 @@
+{
+ "character": "Gold Stars - Sax",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/boards-gemini-batch16-band/goldstars-sax-fullbody-turnaround-v1-CANDIDATE.webp (three-quarter view, native resolution)",
+ "master_canvas": [
+  601,
+  1042
+ ],
+ "root_pivot_master": [
+  252.0,
+  757.0
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "shin_L",
+   "torso",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "tie",
+   "head",
+   "prop"
+  ],
+  "pose_overrides": {
+   "sway": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "prop"
+    ],
+    "crossing": null,
+    "angles": "test_poses['sway']"
+   },
+   "bob": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "prop"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bob']"
+   },
+   "step": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "shin_L",
+     "torso",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "tie",
+     "head",
+     "prop"
+    ],
+    "crossing": null,
+    "angles": "test_poses['step']"
+   }
+  },
+  "prop_parenting": {
+   "prop": {
+    "parent": "hand_R",
+    "follows": [
+     "hand_R",
+     "hand_L"
+    ],
+    "grip_hands": [
+     "hand_R",
+     "hand_L"
+    ],
+    "note": "spec note: 'the sax parents across both hands' \u2014 primary parent hand_R, also follows hand_L. Front-most layer: mouthpiece stays visible at the head (B9)."
+   }
+  }
+ },
+ "state_variants_pending": {},
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     187.0,
+     457.0
+    ],
+    [
+     228.0,
+     614.0
+    ],
+    [
+     309.0,
+     653.0
+    ],
+    [
+     330.0,
+     670.0
+    ]
+   ],
+   "radii": [
+    55.440000000000005,
+    41.580000000000005
+   ],
+   "overlap_px": {
+    "upperarm_R": 14183,
+    "forearm_R": 5977,
+    "hand_R": 1278
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     422.0,
+     447.0
+    ],
+    [
+     509.0,
+     580.0
+    ],
+    [
+     493.0,
+     550.0
+    ],
+    [
+     485.0,
+     525.0
+    ]
+   ],
+   "radii": [
+    55.440000000000005,
+    41.580000000000005
+   ],
+   "overlap_px": {
+    "upperarm_L": 2639,
+    "forearm_L": 112,
+    "hand_L": 204
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     187.0,
+     806.0
+    ],
+    [
+     192.0,
+     879.0
+    ],
+    [
+     173.0,
+     948.0
+    ]
+   ],
+   "radii": [
+    49.896
+   ],
+   "overlap_px": {
+    "thigh_R": 1854,
+    "shin_R": 1747
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     352.0,
+     801.0
+    ],
+    [
+     368.0,
+     879.0
+    ],
+    [
+     387.0,
+     938.0
+    ]
+   ],
+   "radii": [
+    49.896
+   ],
+   "overlap_px": {
+    "thigh_L": 14,
+    "shin_L": 998
+   }
+  }
+ },
+ "neck_skirt_px": 1732,
+ "completion_px": 89397,
+ "gate1": {
+  "part_pixels_sum": 336436,
+  "missed_silhouette_px": 0,
+  "coverage_px": 322857,
+  "silhouette_px": 322857,
+  "flat_diff_px": 0,
+  "flat_diff_gt8_px": 0,
+  "flat_max_diff": 0
+ },
+ "notes": [
+  "CANDIDATE card - approval is Ryan's call; rig built ready.",
+  "The saxophone is a PROP (excluded); his hands grip it inside the excluded zone, so the hand parts end at the instrument's edge - in layout the sax parents across both hands. Body behind the sax is completed and flagged. Ram skeleton unit 1 of 3. thigh_L is PARTIAL - its upper outer section is behind the sax in the card; flagged, not invented.",
+  "The instrument is a PROP PART (own layer, z 15: above the torso, below the gripping hands); it can be hidden/replaced in layout without touching the character.",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md.",
+  "FULLRES-V1 rebuild 2026-12-31: re-cut from the board figure at native resolution (scale x1.386 vs the retired 720 canvas, silhouette fit IoU 0.950); established part list reused exactly; joints from visual grounding where filed.",
+  "prop_trim 2027-01-01: evicted 18080 body pixels from prop (outside the hand-drawn instrument outline) to nearest body parts (forearm_R +2056, hand_L +829, shin_L +1162, thigh_L +2798, torso +8998, upperarm_L +2213, upperarm_R +24). Ownership only, G1 re-verified missed=0.",
+  "add_completion 2027-01-01: under-prop completion added (forearm_R +2496, hand_L +1933, thigh_L +5527, torso +34284, upperarm_L +7198); hidden at rest, full G1 re-verified missed=0 gt8=0.",
+  "supervised cut 2027-01-01 (patch method v5.5): eye_closed_R, eye_closed_L built as head-parented patches over the assembled eye (supervisor-read ink boxes; arcs: R=('derived',), L=('derived',)). Pending visual blink-test verdict in SUPERVISED-CUTS-LOG.md."
+ ],
+ "parts": {
+  "forearm_L": {
+   "file": "parts/forearm_L.png",
+   "bbox_master": [
+    505,
+    521,
+    523,
+    547
+   ],
+   "pivot_master": [
+    509.0,
+    580.0
+   ],
+   "pivot_part": [
+    4.0,
+    59.0
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 66
+  },
+  "forearm_R": {
+   "file": "parts/forearm_R.png",
+   "bbox_master": [
+    169,
+    545,
+    436,
+    711
+   ],
+   "pivot_master": [
+    228.0,
+    614.0
+   ],
+   "pivot_part": [
+    59.0,
+    69.0
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 19308
+  },
+  "hand_L": {
+   "file": "parts/hand_L.png",
+   "bbox_master": [
+    422,
+    489,
+    528,
+    637
+   ],
+   "pivot_master": [
+    493.0,
+    550.0
+   ],
+   "pivot_part": [
+    71.0,
+    61.0
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 2966,
+   "grip_point_master": [
+    499.0,
+    504.0
+   ]
+  },
+  "hand_R": {
+   "file": "parts/hand_R.png",
+   "bbox_master": [
+    264,
+    608,
+    317,
+    730
+   ],
+   "pivot_master": [
+    309.0,
+    653.0
+   ],
+   "pivot_part": [
+    45.0,
+    45.0
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 3788,
+   "grip_point_master": [
+    293.9,
+    661.5
+   ]
+  },
+  "head": {
+   "file": "parts/head.png",
+   "bbox_master": [
+    34,
+    34,
+    522,
+    439
+   ],
+   "pivot_master": [
+    325.0,
+    413.0
+   ],
+   "pivot_part": [
+    291.0,
+    379.0
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 140424
+  },
+  "prop": {
+   "file": "parts/prop.png",
+   "bbox_master": [
+    308,
+    461,
+    564,
+    827
+   ],
+   "pivot_master": [
+    279.957406836603,
+    639.3210470271689
+   ],
+   "pivot_part": [
+    -28.042593163396987,
+    178.3210470271689
+   ],
+   "parent": "hand_R",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 53260
+  },
+  "shin_L": {
+   "file": "parts/shin_L.png",
+   "bbox_master": [
+    320,
+    834,
+    468,
+    1000
+   ],
+   "pivot_master": [
+    368.0,
+    879.0
+   ],
+   "pivot_part": [
+    48.0,
+    45.0
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 10583
+  },
+  "shin_R": {
+   "file": "parts/shin_R.png",
+   "bbox_master": [
+    82,
+    826,
+    236,
+    1008
+   ],
+   "pivot_master": [
+    192.0,
+    879.0
+   ],
+   "pivot_part": [
+    110.0,
+    53.0
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 13509
+  },
+  "thigh_L": {
+   "file": "parts/thigh_L.png",
+   "bbox_master": [
+    287,
+    736,
+    428,
+    894
+   ],
+   "pivot_master": [
+    352.0,
+    801.0
+   ],
+   "pivot_part": [
+    65.0,
+    65.0
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 11485
+  },
+  "thigh_R": {
+   "file": "parts/thigh_R.png",
+   "bbox_master": [
+    126,
+    736,
+    297,
+    890
+   ],
+   "pivot_master": [
+    187.0,
+    806.0
+   ],
+   "pivot_part": [
+    61.0,
+    70.0
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 15036
+  },
+  "tie": {
+   "file": "parts/tie.png",
+   "bbox_master": [
+    213,
+    383,
+    292,
+    597
+   ],
+   "pivot_master": [
+    273.02740683660306,
+    470.22904702716886
+   ],
+   "pivot_part": [
+    60.02740683660306,
+    87.22904702716886
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 1606
+  },
+  "torso": {
+   "file": "parts/torso.png",
+   "bbox_master": [
+    91,
+    410,
+    567,
+    816
+   ],
+   "pivot_master": [
+    293.817406836603,
+    678.1290470271689
+   ],
+   "pivot_part": [
+    202.81740683660303,
+    268.1290470271689
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 106731
+  },
+  "upperarm_L": {
+   "file": "parts/upperarm_L.png",
+   "bbox_master": [
+    338,
+    410,
+    556,
+    644
+   ],
+   "pivot_master": [
+    422.0,
+    447.0
+   ],
+   "pivot_part": [
+    84.0,
+    37.0
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 16333
+  },
+  "upperarm_R": {
+   "file": "parts/upperarm_R.png",
+   "bbox_master": [
+    95,
+    410,
+    321,
+    683
+   ],
+   "pivot_master": [
+    187.0,
+    457.0
+   ],
+   "pivot_part": [
+    92.0,
+    47.0
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 30738
+  },
+  "eye_closed_R": {
+   "file": "parts/eye_closed_R.png",
+   "bbox_master": [
+    274,
+    174,
+    388,
+    258
+   ],
+   "pivot_master": [
+    331.0,
+    210.0
+   ],
+   "pivot_part": [
+    57.0,
+    36.0
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 4106
+  },
+  "eye_closed_L": {
+   "file": "parts/eye_closed_L.png",
+   "bbox_master": [
+    373,
+    167,
+    463,
+    258
+   ],
+   "pivot_master": [
+    417.5,
+    212.5
+   ],
+   "pivot_part": [
+    44.5,
+    45.5
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 4018
+  }
+ },
+ "build": {
+  "kind": "fullres-v1",
+  "view": "three-quarter",
+  "scale_from_720": 1.386,
+  "affine_iou": 0.95,
+  "empty_parts": [],
+  "feet": {}
+ },
+ "prop_anchors": {
+  "hand_R": {
+   "grip_point_master": [
+    293.9,
+    661.5
+   ],
+   "source": "geometry-derived: centroid of hand alpha core (add_prop_anchors method, core radius scaled)"
+  },
+  "hand_L": {
+   "grip_point_master": [
+    499.0,
+    504.0
+   ],
+   "source": "geometry-derived: centroid of hand alpha core (add_prop_anchors method, core radius scaled)"
+  }
+ },
+ "state_variants_built": [
+  "eye_closed_R",
+  "eye_closed_L"
+ ]
+}
