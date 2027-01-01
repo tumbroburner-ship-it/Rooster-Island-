@@ -1,0 +1,24 @@
+{
+  "character": "gsbass",
+  "colors": [
+    "#ffffff",
+    "#1b1c17",
+    "#dfcfad",
+    "#060905",
+    "#f8e6ba",
+    "#918c7b",
+    "#3c3a2e"
+  ],
+  "source": [
+    "goldstars-bass-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "thigh_L",
+      "color": "#3c3a2e",
+      "nearest_palette_dist": 50.2,
+      "nearest_anchor_before": "#1b1c17",
+      "sampled_from": "weighted median of 704-px of part pixels lying >18 from every base palette entry in thigh_L"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "character": "gsbass",
+  "studio_rig": "gsbass",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/gsbass/fullres-v1/gsbass.rig.v2.json",
+  "palette_colors": 7,
+  "parts": {
+    "forearm_L": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/forearm_L.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#918C7B"
+      ],
+      "size_kb": 2.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.63,
+        "pct_pixels_off_gt16": 6.79
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/forearm_R.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#1B1C17",
+        "#3C3A2E",
+        "#918C7B"
+      ],
+      "size_kb": 1.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.945,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.43,
+        "pct_pixels_off_gt16": 12.25
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/hand_L.png",
+      "paths": 6,
+      "unique_fills": 4,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#DFCFAD",
+        "#F8E6BA"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.931,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.81,
+        "pct_pixels_off_gt16": 8.29
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/hand_R.png",
+      "paths": 4,
+      "unique_fills": 3,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#DFCFAD"
+      ],
+      "size_kb": 2.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.939,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.52,
+        "pct_pixels_off_gt16": 6.93
+      }
+    },
+    "head": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/head.png",
+      "paths": 23,
+      "unique_fills": 6,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#918C7B",
+        "#DFCFAD",
+        "#F8E6BA",
+        "#FFFFFF"
+      ],
+      "size_kb": 20.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.982,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.62,
+        "pct_pixels_off_gt16": 15.96
+      }
+    },
+    "prop": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/prop.png",
+      "paths": 62,
+      "unique_fills": 6,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#3C3A2E",
+        "#918C7B",
+        "#DFCFAD",
+        "#F8E6BA"
+      ],
+      "size_kb": 43.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.959,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.09,
+        "pct_pixels_off_gt16": 9.32
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/shin_L.png",
+      "paths": 8,
+      "unique_fills": 5,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#918C7B",
+        "#DFCFAD",
+        "#F8E6BA"
+      ],
+      "size_kb": 5.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.962,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.84,
+        "pct_pixels_off_gt16": 16.3
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/shin_R.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#DFCFAD"
+      ],
+      "size_kb": 3.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.967,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.25,
+        "pct_pixels_off_gt16": 13.72
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/thigh_L.png",
+      "paths": 42,
+      "unique_fills": 6,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#3C3A2E",
+        "#918C7B",
+        "#DFCFAD",
+        "#F8E6BA"
+      ],
+      "size_kb": 24.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.56,
+        "pct_pixels_off_gt16": 13.46
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/thigh_R.png",
+      "paths": 5,
+      "unique_fills": 4,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#DFCFAD",
+        "#F8E6BA"
+      ],
+      "size_kb": 2.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.967,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.78,
+        "pct_pixels_off_gt16": 10.24
+      }
+    },
+    "tie": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/tie.png",
+      "paths": 2,
+      "unique_fills": 2,
+      "fills": [
+        "#060905",
+        "#3C3A2E"
+      ],
+      "size_kb": 0.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.0,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.33,
+        "pct_pixels_off_gt16": 2.11
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/torso.png",
+      "paths": 93,
+      "unique_fills": 6,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#3C3A2E",
+        "#918C7B",
+        "#DFCFAD",
+        "#F8E6BA"
+      ],
+      "size_kb": 55.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.963,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.18,
+        "pct_pixels_off_gt16": 5.57
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/upperarm_L.png",
+      "paths": 7,
+      "unique_fills": 4,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#F8E6BA",
+        "#FFFFFF"
+      ],
+      "size_kb": 10.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.976,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.94,
+        "pct_pixels_off_gt16": 6.73
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/gsbass/fullres-v1/parts/upperarm_R.png",
+      "paths": 4,
+      "unique_fills": 3,
+      "fills": [
+        "#060905",
+        "#1B1C17",
+        "#3C3A2E"
+      ],
+      "size_kb": 3.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.89,
+        "pct_pixels_off_gt16": 3.96
+      }
+    }
+  }
+}
