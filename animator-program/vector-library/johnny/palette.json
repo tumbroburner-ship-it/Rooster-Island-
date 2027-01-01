@@ -1,0 +1,61 @@
+{
+  "character": "johnny",
+  "colors": [
+    "#fdfdfd",
+    "#212626",
+    "#64ad30",
+    "#378325",
+    "#040503",
+    "#af4929",
+    "#161918",
+    "#568f39",
+    "#2b4328",
+    "#b78454",
+    "#85ae3e",
+    "#e7eddd",
+    "#352622",
+    "#677172",
+    "#fe881d",
+    "#54453a",
+    "#f2f2f0",
+    "#73a945",
+    "#595a52",
+    "#f63b0f",
+    "#fda63b",
+    "#181800"
+  ],
+  "source": [
+    "johnny-turnaround-v1.webp",
+    "johnny-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "eye_L+shin_R+pompadour+beak_lower+beak_half+beak_open",
+      "color": "#595a52",
+      "nearest_palette_dist": 31.9,
+      "nearest_anchor_before": "#54453a",
+      "sampled_from": "weighted median of 4,550-px of part pixels lying >18 from every base palette entry in eye_L, shin_R, pompadour, beak_lower, beak_half, beak_open"
+    },
+    {
+      "part": "tail+torso",
+      "color": "#f63b0f",
+      "nearest_palette_dist": 76.9,
+      "nearest_anchor_before": "#af4929",
+      "sampled_from": "weighted median of 4,539-px of part pixels lying >18 from every base palette entry in tail, torso"
+    },
+    {
+      "part": "eye_L+head",
+      "color": "#fda63b",
+      "nearest_palette_dist": 42.0,
+      "nearest_anchor_before": "#fe881d",
+      "sampled_from": "weighted median of 2,616-px of part pixels lying >18 from every base palette entry in eye_L, head"
+    },
+    {
+      "part": "tail",
+      "color": "#181800",
+      "nearest_palette_dist": 24.1,
+      "nearest_anchor_before": "#161918",
+      "sampled_from": "weighted median of 1,654-px of part pixels lying >18 from every base palette entry in tail"
+    }
+  ]
+}

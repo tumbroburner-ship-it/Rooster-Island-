@@ -1,0 +1,375 @@
+{
+  "character": "johnny",
+  "studio_rig": "johnny",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/johnny/fullres-v1/johnny.rig.v2.json",
+  "palette_colors": 22,
+  "parts": {
+    "beak_lower": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/beak_lower.png",
+      "paths": 16,
+      "unique_fills": 9,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#2B4328",
+        "#352622",
+        "#54453A",
+        "#595A52",
+        "#677172",
+        "#B78454",
+        "#F2F2F0"
+      ],
+      "size_kb": 4.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.936,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.96,
+        "pct_pixels_off_gt16": 16.82
+      }
+    },
+    "beak_upper": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/beak_upper.png",
+      "paths": 8,
+      "unique_fills": 6,
+      "fills": [
+        "#161918",
+        "#212626",
+        "#54453A",
+        "#595A52",
+        "#677172",
+        "#B78454"
+      ],
+      "size_kb": 2.3,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.906,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.95,
+        "pct_pixels_off_gt16": 12.93
+      }
+    },
+    "eye_L": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/eye_L.png",
+      "paths": 40,
+      "unique_fills": 16,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#54453A",
+        "#568F39",
+        "#595A52",
+        "#677172",
+        "#AF4929",
+        "#B78454",
+        "#F2F2F0",
+        "#F63B0F",
+        "#FDA63B",
+        "#FE881D"
+      ],
+      "size_kb": 15.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.944,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.17,
+        "pct_pixels_off_gt16": 24.56
+      }
+    },
+    "head": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/head.png",
+      "paths": 73,
+      "unique_fills": 17,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#378325",
+        "#54453A",
+        "#568F39",
+        "#595A52",
+        "#64AD30",
+        "#677172",
+        "#73A945",
+        "#85AE3E",
+        "#F63B0F",
+        "#FDA63B",
+        "#FE881D"
+      ],
+      "size_kb": 35.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.69,
+        "pct_pixels_off_gt16": 10.38
+      }
+    },
+    "pompadour": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/pompadour.png",
+      "paths": 94,
+      "unique_fills": 14,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#378325",
+        "#54453A",
+        "#568F39",
+        "#595A52",
+        "#64AD30",
+        "#677172",
+        "#E7EDDD",
+        "#F2F2F0"
+      ],
+      "size_kb": 46.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.67,
+        "pct_pixels_off_gt16": 21.19
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/shin_L.png",
+      "paths": 38,
+      "unique_fills": 9,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#212626",
+        "#352622",
+        "#595A52",
+        "#677172",
+        "#B78454",
+        "#E7EDDD",
+        "#FDA63B"
+      ],
+      "size_kb": 11.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.922,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.24,
+        "pct_pixels_off_gt16": 16.26
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/shin_R.png",
+      "paths": 60,
+      "unique_fills": 12,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#378325",
+        "#54453A",
+        "#595A52",
+        "#677172",
+        "#B78454",
+        "#E7EDDD",
+        "#F2F2F0",
+        "#FDFDFD"
+      ],
+      "size_kb": 24.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.96,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 14.3,
+        "pct_pixels_off_gt16": 33.32
+      }
+    },
+    "tail": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/tail.png",
+      "paths": 79,
+      "unique_fills": 15,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#378325",
+        "#568F39",
+        "#595A52",
+        "#64AD30",
+        "#677172",
+        "#AF4929",
+        "#E7EDDD",
+        "#F63B0F",
+        "#FDFDFD"
+      ],
+      "size_kb": 43.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.4,
+        "pct_pixels_off_gt16": 24.79
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/thigh_L.png",
+      "paths": 5,
+      "unique_fills": 5,
+      "fills": [
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#378325"
+      ],
+      "size_kb": 1.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.893,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.26,
+        "pct_pixels_off_gt16": 29.89
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/thigh_R.png",
+      "paths": 30,
+      "unique_fills": 12,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#378325",
+        "#54453A",
+        "#568F39",
+        "#595A52",
+        "#64AD30",
+        "#677172",
+        "#B78454",
+        "#F2F2F0"
+      ],
+      "size_kb": 8.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.968,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.1,
+        "pct_pixels_off_gt16": 22.51
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/torso.png",
+      "paths": 38,
+      "unique_fills": 12,
+      "fills": [
+        "#161918",
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#378325",
+        "#54453A",
+        "#568F39",
+        "#64AD30",
+        "#85AE3E",
+        "#AF4929",
+        "#F63B0F"
+      ],
+      "size_kb": 23.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.987,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.25,
+        "pct_pixels_off_gt16": 13.41
+      }
+    },
+    "wing_R": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/wing_R.png",
+      "paths": 29,
+      "unique_fills": 12,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#181800",
+        "#212626",
+        "#2B4328",
+        "#378325",
+        "#54453A",
+        "#568F39",
+        "#64AD30",
+        "#677172",
+        "#73A945",
+        "#85AE3E"
+      ],
+      "size_kb": 9.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.949,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.51,
+        "pct_pixels_off_gt16": 20.06
+      }
+    },
+    "beak_half": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/beak_half.png",
+      "paths": 41,
+      "unique_fills": 8,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#212626",
+        "#352622",
+        "#54453A",
+        "#595A52",
+        "#677172",
+        "#B78454"
+      ],
+      "size_kb": 12.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.952,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.85,
+        "pct_pixels_off_gt16": 24.12
+      }
+    },
+    "beak_open": {
+      "source": "studio/rigs/johnny/fullres-v1/parts/beak_open.png",
+      "paths": 50,
+      "unique_fills": 9,
+      "fills": [
+        "#040503",
+        "#161918",
+        "#212626",
+        "#2B4328",
+        "#352622",
+        "#54453A",
+        "#595A52",
+        "#677172",
+        "#B78454"
+      ],
+      "size_kb": 15.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.955,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.93,
+        "pct_pixels_off_gt16": 24.16
+      }
+    }
+  }
+}
