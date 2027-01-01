@@ -1,0 +1,61 @@
+{
+  "character": "harmony",
+  "colors": [
+    "#ffffff",
+    "#b65729",
+    "#94ad39",
+    "#51504c",
+    "#0e0a07",
+    "#e6dc7b",
+    "#36372a",
+    "#899b42",
+    "#ad9341",
+    "#9c5733",
+    "#bcc56e",
+    "#f5f0d1",
+    "#6b4531",
+    "#ebe087",
+    "#020303",
+    "#5a3227",
+    "#919048",
+    "#bf603b",
+    "#9baf55",
+    "#db7d6d",
+    "#6c3130",
+    "#f18c2a"
+  ],
+  "source": [
+    "harmony-turnaround-v1.jpg",
+    "harmony-face-parts-v1.jpg"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "mouth_open+mouth_half+foot_L+eye_L+hand_R+eye_R",
+      "color": "#9baf55",
+      "nearest_palette_dist": 28.6,
+      "nearest_anchor_before": "#94ad39",
+      "sampled_from": "weighted median of 6,545-px of part pixels lying >18 from every base palette entry in mouth_open, mouth_half, foot_L, eye_L, hand_R, eye_R"
+    },
+    {
+      "part": "mouth_open+mouth_half",
+      "color": "#db7d6d",
+      "nearest_palette_dist": 64.2,
+      "nearest_anchor_before": "#bf603b",
+      "sampled_from": "weighted median of 3,813-px of part pixels lying >18 from every base palette entry in mouth_open, mouth_half"
+    },
+    {
+      "part": "mouth_open+mouth_half",
+      "color": "#6c3130",
+      "nearest_palette_dist": 19.9,
+      "nearest_anchor_before": "#5a3227",
+      "sampled_from": "weighted median of 3,473-px of part pixels lying >18 from every base palette entry in mouth_open, mouth_half"
+    },
+    {
+      "part": "foot_L+foot_R",
+      "color": "#f18c2a",
+      "nearest_palette_dist": 68.9,
+      "nearest_anchor_before": "#bf603b",
+      "sampled_from": "weighted median of 2,811-px of part pixels lying >18 from every base palette entry in foot_L, foot_R"
+    }
+  ]
+}
