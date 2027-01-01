@@ -1,0 +1,48 @@
+# color-variants.yaml — Half-Conch Hustle overrides
+# YNI name<->color per Ryan's ruling of 2026-12-30 (bible/characters/yni.md):
+#   blue = KEONE (bass), red = KIMO (drums), green = KU (keys), yellow = KAINOA (guitar).
+# The four Guyz are individual bodies with individual rigs — NOT one shared body recolored.
+# Tints below are jacket/accent modulate values (RGB 0-1) applied to each character's own rig.
+
+color_variants:
+  KEONE:
+    base_rig: keone
+    tint: [0.25, 0.55, 0.95]
+    accent: [0.9, 0.9, 1.0]
+    note: "Blue jacket — Keone, bass"
+
+  KIMO:
+    base_rig: kimo
+    tint: [0.95, 0.35, 0.30]
+    accent: [1.0, 0.85, 0.2]
+    note: "Red jacket — Kimo, drums"
+
+  KU:
+    base_rig: ku
+    tint: [0.30, 0.75, 0.40]
+    accent: [0.85, 1.0, 0.7]
+    note: "Green jacket — Ku, keys"
+
+  KAINOA:
+    base_rig: kainoa
+    tint: [0.95, 0.85, 0.25]
+    accent: [1.0, 0.95, 0.6]
+    note: "Yellow jacket — Kainoa, guitar"
+
+  PAKA:
+    base_rig: paka
+    tint: [1.0, 0.95, 0.9]
+    accent: [0.95, 0.4, 0.55]
+    note: "Flower over left eye, cream lei"
+
+  ZERO:
+    base_rig: zero
+    tint: [0.85, 0.82, 0.78]
+    accent: [0.4, 0.35, 0.3]
+    note: "Dusty jacket"
+
+  ALTON:
+    base_rig: alton
+    tint: [0.95, 0.9, 0.75]
+    accent: [0.9, 0.7, 0.2]
+    note: "Stage O.S. — optional soft modulate if ever visible"

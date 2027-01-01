@@ -1,101 +1,245 @@
 # formations.yaml — Half-Conch Hustle
 # Slot order is left-to-right / front-to-back as needed by the stage.
-# Color variants and exact offsets live in the engine / color-variants.yaml.
+# position = normalized 0-1 (left-to-right, top-to-bottom); godot_position = pixels on the 1280x720 stage (origin top-left, Y-down), offset relative to the formation root, z_index = draw-order hint (higher = in front).
+# Color variants live in color-variants.yaml.
 
 formations:
   yni-booth:
-    description: "Four YNI Guyz seated in the corner booth, matching jackets, map and bottle on table."
+    description: Four YNI Guyz seated in the corner booth, matching jackets, map and
+      bottle on table.
     slots:
-      - id: keone
-        character: KEONE
-        position: [0.25, 0.65]
-        facing: right
-        pose: seated
-      - id: ku
-        character: KU
-        position: [0.40, 0.62]
-        facing: right
-        pose: seated
-      - id: kimo
-        character: KIMO
-        position: [0.55, 0.62]
-        facing: left
-        pose: seated
-      - id: kainoa
-        character: KAINOA
-        position: [0.70, 0.65]
-        facing: left
-        pose: seated
-
+    - id: keone
+      character: KEONE
+      position:
+      - 0.25
+      - 0.65
+      facing: right
+      pose: seated
+      godot_position:
+      - 320
+      - 470
+      offset:
+      - 0
+      - 0
+      z_index: 10
+    - id: ku
+      character: KU
+      position:
+      - 0.4
+      - 0.62
+      facing: right
+      pose: seated
+      godot_position:
+      - 480
+      - 455
+      offset:
+      - 0
+      - 0
+      z_index: 11
+    - id: kimo
+      character: KIMO
+      position:
+      - 0.55
+      - 0.62
+      facing: left
+      pose: seated
+      godot_position:
+      - 640
+      - 455
+      offset:
+      - 0
+      - 0
+      z_index: 11
+    - id: kainoa
+      character: KAINOA
+      position:
+      - 0.7
+      - 0.65
+      facing: left
+      pose: seated
+      godot_position:
+      - 800
+      - 470
+      offset:
+      - 0
+      - 0
+      z_index: 10
   paka-vs-yni:
-    description: "Paka turned toward the booth; YNI Guyz frozen mid-scheme."
+    description: Paka turned toward the booth; YNI Guyz frozen mid-scheme.
     slots:
-      - id: paka
-        character: PAKA
-        position: [0.30, 0.55]
-        facing: right
-        pose: stand-turn
-      - id: keone
-        character: KEONE
-        position: [0.55, 0.60]
-        facing: left
-        pose: freeze
-      - id: ku
-        character: KU
-        position: [0.65, 0.58]
-        facing: left
-        pose: freeze
-      - id: kimo
-        character: KIMO
-        position: [0.75, 0.58]
-        facing: left
-        pose: freeze
-      - id: kainoa
-        character: KAINOA
-        position: [0.85, 0.62]
-        facing: left
-        pose: freeze
-
+    - id: paka
+      character: PAKA
+      position:
+      - 0.3
+      - 0.55
+      facing: right
+      pose: stand-turn
+      godot_position:
+      - 380
+      - 400
+      offset:
+      - 0
+      - 0
+      z_index: 15
+    - id: keone
+      character: KEONE
+      position:
+      - 0.55
+      - 0.6
+      facing: left
+      pose: freeze
+      godot_position:
+      - 700
+      - 435
+      offset:
+      - 0
+      - 0
+      z_index: 10
+    - id: ku
+      character: KU
+      position:
+      - 0.65
+      - 0.58
+      facing: left
+      pose: freeze
+      godot_position:
+      - 780
+      - 420
+      offset:
+      - 0
+      - 0
+      z_index: 11
+    - id: kimo
+      character: KIMO
+      position:
+      - 0.75
+      - 0.58
+      facing: left
+      pose: freeze
+      godot_position:
+      - 860
+      - 420
+      offset:
+      - 0
+      - 0
+      z_index: 11
+    - id: kainoa
+      character: KAINOA
+      position:
+      - 0.85
+      - 0.62
+      facing: left
+      pose: freeze
+      godot_position:
+      - 940
+      - 445
+      offset:
+      - 0
+      - 0
+      z_index: 10
   stage-os:
-    description: "Off-screen stage source for Alton (O.S. singing). No on-stage body required."
+    description: Off-screen stage source for Alton (O.S. singing). No on-stage body
+      required.
     slots:
-      - id: alton
-        character: ALTON
-        position: [0.10, 0.20]   # stage left, out of frame or soft-focus
-        facing: right
-        pose: singing
-        visible: false
-
+    - id: alton
+      character: ALTON
+      position:
+      - 0.1
+      - 0.2
+      facing: right
+      pose: singing
+      visible: false
+      godot_position:
+      - 120
+      - 180
+      offset:
+      - 0
+      - 0
+      z_index: 5
   standoff:
-    description: "Paka and Zero facing off over the package; YNI Guyz stepping closer."
+    description: Paka and Zero facing off over the package; YNI Guyz stepping closer.
     slots:
-      - id: paka
-        character: PAKA
-        position: [0.35, 0.55]
-        facing: right
-        pose: stand
-      - id: zero
-        character: ZERO
-        position: [0.50, 0.55]
-        facing: left
-        pose: stand
-      - id: keone
-        character: KEONE
-        position: [0.65, 0.58]
-        facing: left
-        pose: step-forward
-      - id: ku
-        character: KU
-        position: [0.72, 0.60]
-        facing: left
-        pose: step-forward
-      - id: kimo
-        character: KIMO
-        position: [0.78, 0.60]
-        facing: left
-        pose: step-forward
-      - id: kainoa
-        character: KAINOA
-        position: [0.85, 0.62]
-        facing: left
-        pose: seated-watch
+    - id: paka
+      character: PAKA
+      position:
+      - 0.35
+      - 0.55
+      facing: right
+      pose: stand
+      godot_position:
+      - 420
+      - 400
+      offset:
+      - 0
+      - 0
+      z_index: 15
+    - id: zero
+      character: ZERO
+      position:
+      - 0.5
+      - 0.55
+      facing: left
+      pose: stand
+      godot_position:
+      - 560
+      - 400
+      offset:
+      - 0
+      - 0
+      z_index: 14
+    - id: keone
+      character: KEONE
+      position:
+      - 0.65
+      - 0.58
+      facing: left
+      pose: step-forward
+      godot_position:
+      - 760
+      - 420
+      offset:
+      - 0
+      - 0
+      z_index: 12
+    - id: ku
+      character: KU
+      position:
+      - 0.72
+      - 0.6
+      facing: left
+      pose: step-forward
+      godot_position:
+      - 840
+      - 430
+      offset:
+      - 0
+      - 0
+      z_index: 11
+    - id: kimo
+      character: KIMO
+      position:
+      - 0.78
+      - 0.6
+      facing: left
+      pose: step-forward
+      godot_position:
+      - 920
+      - 430
+      offset:
+      - 0
+      - 0
+      z_index: 11
+    - id: kainoa
+      character: KAINOA
+      position:
+      - 0.85
+      - 0.62
+      facing: left
+      pose: seated-watch
+      godot_position:
+      - 1000
+      - 445
+      offset:
+      - 0
+      - 0
+      z_index: 10
