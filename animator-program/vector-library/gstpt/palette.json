@@ -1,0 +1,99 @@
+{
+  "character": "gstpt",
+  "colors": [
+    "#fffdfc",
+    "#34383b",
+    "#090805",
+    "#cba460",
+    "#ede0c3",
+    "#ddb56a",
+    "#eacb7a",
+    "#76694c",
+    "#2a2c2b",
+    "#f9cd25",
+    "#1a1813",
+    "#f0ead6",
+    "#424848",
+    "#f2b518",
+    "#c9900a",
+    "#f4d65d",
+    "#423609",
+    "#d9b74a",
+    "#e0ded5"
+  ],
+  "source": [
+    "goldstars-trumpet-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "head+prop",
+      "color": "#f9cd25",
+      "nearest_palette_dist": 78.5,
+      "nearest_anchor_before": "#ddb56a",
+      "sampled_from": "weighted median of 6,360-px of part pixels lying >18 from every base palette entry in head, prop"
+    },
+    {
+      "part": "head+torso",
+      "color": "#1a1813",
+      "nearest_palette_dist": 27.2,
+      "nearest_anchor_before": "#090805",
+      "sampled_from": "weighted median of 5,434-px of part pixels lying >18 from every base palette entry in head, torso"
+    },
+    {
+      "part": "head+shin_L",
+      "color": "#f0ead6",
+      "nearest_palette_dist": 21.9,
+      "nearest_anchor_before": "#ede0c3",
+      "sampled_from": "weighted median of 3,832-px of part pixels lying >18 from every base palette entry in head, shin_L"
+    },
+    {
+      "part": "shin_L+shin_R",
+      "color": "#424848",
+      "nearest_palette_dist": 24.8,
+      "nearest_anchor_before": "#34383b",
+      "sampled_from": "weighted median of 3,432-px of part pixels lying >18 from every base palette entry in shin_L, shin_R"
+    },
+    {
+      "part": "prop",
+      "color": "#f2b518",
+      "nearest_palette_dist": 28.2,
+      "nearest_anchor_before": "#f9cd25",
+      "sampled_from": "weighted median of 2,372-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#c9900a",
+      "nearest_palette_dist": 57.0,
+      "nearest_anchor_before": "#f2b518",
+      "sampled_from": "weighted median of 1,627-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#f4d65d",
+      "nearest_palette_dist": 32.6,
+      "nearest_anchor_before": "#eacb7a",
+      "sampled_from": "weighted median of 887-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#423609",
+      "nearest_palette_dist": 42.8,
+      "nearest_anchor_before": "#2a2c2b",
+      "sampled_from": "weighted median of 865-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "prop",
+      "color": "#d9b74a",
+      "nearest_palette_dist": 32.3,
+      "nearest_anchor_before": "#cba460",
+      "sampled_from": "weighted median of 447-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "shin_R",
+      "color": "#e0ded5",
+      "nearest_palette_dist": 20.0,
+      "nearest_anchor_before": "#f0ead6",
+      "sampled_from": "weighted median of 441-px of part pixels lying >18 from every base palette entry in shin_R"
+    }
+  ]
+}
