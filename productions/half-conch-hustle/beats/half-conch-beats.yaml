@@ -2,6 +2,7 @@ production: half-conch-hustle
 title: Mango's Bar - The Half-Conch Hustle
 source: screenplay.fountain
 total_seconds: 68.9
+bpm: 120
 beats:
 - kind: scene
   heading: EXT. MANGO'S BAR - DUSK
@@ -11,14 +12,22 @@ beats:
   light: dusk, pier lights flickering on
 - kind: action
   scene: EXT. MANGO'S BAR - DUSK
+  section: exterior
   text: The jukebox is mid-ska. TOASTER ALTON & THE GOLD STARS are on the small stage,
     horns bright. Outside, the pier lights flicker on.
   beat: 1
   start: 0.0
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 2.5
   rigs: []
   music: null
+  camera: hold
+  formation: null
+  prop: null
+  freeze: null
+  fade: null
 - kind: scene
   heading: INT. MANGO'S BAR - CONTINUOUS
   location: mangos-bar-interior
@@ -27,11 +36,14 @@ beats:
   light: bar practicals, stage spill
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: The YNI GUYZ (KEONE, KU, KIMO, KAINOA) occupy the corner booth in matching
     jackets. A half-empty bottle and a folded paper map sit between them.
   beat: 2
   start: 2.5
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 5.0
   rigs:
   - KAINOA
@@ -39,59 +51,103 @@ beats:
   - KIMO
   - KU
   music: MANGOS-TENSION
+  camera: hold
+  formation: yni-booth
+  prop:
+  - bottle
+  - map
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: KEONE
   parenthetical: low
   line: Half the conch is already in play. We just need the other half before dawn.
   beat: 3
   start: 5.0
   duration: 6.0
+  duration_beats: 12.0
+  duration_bars: 3.0
   end: 11.0
   rigs:
   - KEONE
   music: MANGOS-TENSION
+  camera: push-in
+  formation: yni-booth
+  prop: null
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: KAINOA
   parenthetical: grinning
   line: And who holds the other half?
   beat: 4
   start: 11.0
   duration: 2.4
+  duration_beats: 4.8
+  duration_bars: 1.2
   end: 13.4
   rigs:
   - KAINOA
   music: MANGOS-TENSION
+  camera: hold
+  formation: yni-booth
+  prop: null
+  freeze: null
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: The door swings. PAKA steps in, flower over her left eye, lei loose. She clocks
     the booth and keeps walking to the bar.
   beat: 5
   start: 13.4
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 15.9
   rigs:
   - PAKA
   music: MANGOS-TENSION
+  camera: pan-right
+  formation: null
+  prop:
+  - flower
+  - lei
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: PAKA
   parenthetical: to the bartender, loud enough
   line: Ron Rico's sister needs a quiet corner. The loud ones can keep the booth.
   beat: 6
   start: 15.9
   duration: 5.6
+  duration_beats: 11.2
+  duration_bars: 2.8
   end: 21.5
   rigs:
   - PAKA
   music: MANGOS-TENSION
+  camera: hold
+  formation: null
+  prop: null
+  freeze: null
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: She turns. The YNI Guyz freeze mid-scheme.
   beat: 7
   start: 21.5
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 24.0
   rigs:
   - PAKA
@@ -100,76 +156,135 @@ beats:
   - KIMO
   - KU
   music: MANGOS-TENSION
+  camera: hold
+  formation: paka-vs-yni
+  prop: null
+  freeze:
+    at_beat: 0
+    hold_beats: 2
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: ZERO enters from the side door, dust on his jacket, a small wrapped package
     under one arm. He stops when he sees Paka.
   beat: 8
   start: 24.0
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 26.5
   rigs:
   - ZERO
   music: MANGOS-TENSION
+  camera: pan-left
+  formation: null
+  prop:
+  - package
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: ZERO
   parenthetical: null
   line: Paka. Didn't expect you on the dry side tonight.
   beat: 9
   start: 26.5
   duration: 3.6
+  duration_beats: 7.2
+  duration_bars: 1.8
   end: 30.1
   rigs:
   - ZERO
   music: MANGOS-TENSION
+  camera: push-in
+  formation: null
+  prop:
+  - package
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: PAKA
   parenthetical: null
   line: Didn't expect you still breathing with that package.
   beat: 10
   start: 30.1
   duration: 3.2
+  duration_beats: 6.4
+  duration_bars: 1.6
   end: 33.3
   rigs:
   - PAKA
   music: MANGOS-TENSION
+  camera: hold
+  formation: null
+  prop: null
+  freeze: null
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: The package shifts. Something inside clinks—hard, hollow, conch-like.
   beat: 11
   start: 33.3
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 35.8
   rigs: []
   music: MANGOS-TENSION
+  camera: push-in
+  formation: null
+  prop:
+  - package
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: KEONE
   parenthetical: standing
   line: Now that is interesting.
   beat: 12
   start: 35.8
   duration: 1.6
+  duration_beats: 3.2
+  duration_bars: 0.8
   end: 37.4
   rigs:
   - KEONE
   music: MANGOS-TENSION
+  camera: hold
+  formation: yni-booth
+  prop: null
+  freeze: null
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: KU and KIMO rise with him. KAINOA stays seated, watching the exits.
   beat: 13
   start: 37.4
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 39.9
   rigs:
   - KAINOA
   - KIMO
   - KU
   music: MANGOS-TENSION
+  camera: hold
+  formation: yni-booth
+  prop: null
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: ALTON (O.S.)
   parenthetical: from the stage, singing over the band
   line: Listen up the answer rise past the beach, double cross always in reach. On
@@ -177,17 +292,27 @@ beats:
   beat: 14
   start: 39.9
   duration: 10.0
+  duration_beats: 20.0
+  duration_bars: 5.0
   end: 49.9
   rigs:
   - ALTON
   music: MANGOS-TENSION
+  camera: hold
+  formation: stage-os
+  prop: null
+  freeze: null
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: The horns punch. Paka's hand goes to the package. Zero doesn't let go. The
     YNI Guyz step closer. The bar noise drops just enough.
   beat: 15
   start: 49.9
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 52.4
   rigs:
   - PAKA
@@ -197,8 +322,15 @@ beats:
   - KIMO
   - KU
   music: MANGOS-TENSION
+  camera: hold
+  formation: standoff
+  prop:
+  - package
+  freeze: null
+  fade: null
 - kind: dialogue
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   character: PAKA
   parenthetical: null
   line: Winner never wins big. But tonight somebody's leaving with less than they
@@ -206,21 +338,38 @@ beats:
   beat: 16
   start: 52.4
   duration: 6.0
+  duration_beats: 12.0
+  duration_bars: 3.0
   end: 58.4
   rigs:
   - PAKA
   music: MANGOS-TENSION
+  camera: push-in
+  formation: standoff
+  prop: null
+  freeze: null
+  fade: null
 - kind: action
   scene: INT. MANGO'S BAR - CONTINUOUS
+  section: interior
   text: She smiles. Zero smiles back. The map on the table is upside-down.
   beat: 17
   start: 58.4
   duration: 2.5
+  duration_beats: 5.0
+  duration_bars: 1.25
   end: 60.9
   rigs:
   - PAKA
   - ZERO
   music: MANGOS-TENSION
+  camera: hold
+  formation: standoff
+  prop:
+  - map
+  freeze: null
+  fade:
+    duration_beats: 1
 - kind: scene
   heading: RADIO FREE ROOSTER BREAK (VOICE ONLY)
   location: voice-only
@@ -229,6 +378,7 @@ beats:
   light: null
 - kind: dialogue
   scene: RADIO FREE ROOSTER BREAK (VOICE ONLY)
+  section: voice-break
   character: MEDIUM RARE (V.O.)
   parenthetical: null
   line: This is Radio Free Rooster. Clear skies. Conch at dawn. Same time tomorrow—if
@@ -236,6 +386,14 @@ beats:
   beat: 18
   start: 60.9
   duration: 8.0
+  duration_beats: 16.0
+  duration_bars: 4.0
   end: 68.9
   rigs: []
   music: null
+  camera: hold
+  formation: null
+  prop: null
+  freeze: null
+  fade:
+    duration_beats: 2

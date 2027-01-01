@@ -89,6 +89,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "The jukebox is mid-ska. TOASTER ALTON & THE GOLD STARS are on the small stage, horns bright. Outside, the pier lights flicker on."
 - **On screen / rigs:** No floor characters. Alton & the Gold Stars are inside/on stage — heard, not featured. Pier lights flicker (plate lighting effect, not a character).
 - **Camera:** Wide establishing shot, full exterior in frame.
+- **Camera / formation:** `hold` / none
 - **Music:** Gold Stars ska leaking outside, horns bright.
 - **Voice:** None.
 - **Sound design:** Ska muffled through the bar walls; pier-light electrical flicker; dusk ambience (water, distant gulls) under.
@@ -99,6 +100,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "The YNI GUYZ (KEONE, KU, KIMO, KAINOA) occupy the corner booth in matching jackets. A half-empty bottle and a folded paper map sit between them."
 - **On screen / rigs:** KEONE, KU, KIMO, KAINOA — four distinct rigs, seated in the corner booth, matching jackets.
 - **Camera:** Wide-to-medium interior establish; all four Guyz fully in frame.
+- **Camera / formation:** `hold` / `yni-booth`
 - **Music:** MANGO'S TENSION enters under; Gold Stars live on stage in the room.
 - **Voice:** None.
 - **Sound design:** Bar room tone; stage band at room distance; glassware murmur.
@@ -108,6 +110,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** KEONE *(low)* — "Half the conch is already in play. We just need the other half before dawn."
 - **On screen / rigs:** KEONE speaking; the other three Guyz in booth coverage.
 - **Camera:** Medium on Keone over the booth table; map in frame if the framing allows without crowding.
+- **Camera / formation:** `push-in` / `yni-booth`
 - **Music:** MANGO'S TENSION under, ducked for dialogue.
 - **Voice:** KEONE — Muse stand-in voice (Keone's consistent voice). Delivered low — a scheme being shared, not announced.
 - **Sound design:** Room tone dips with the "low" delivery; band continues at distance.
@@ -117,6 +120,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** KAINOA *(grinning)* — "And who holds the other half?"
 - **On screen / rigs:** KAINOA speaking, grinning; booth coverage.
 - **Camera:** Cut or pan to Kainoa, medium.
+- **Camera / formation:** `hold` / `yni-booth`
 - **Music:** MANGO'S TENSION under.
 - **Voice:** KAINOA — Muse stand-in voice (Kainoa's consistent voice).
 - **Sound design:** Room tone steady.
@@ -126,6 +130,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "The door swings. PAKA steps in, flower over her left eye, lei loose. She clocks the booth and keeps walking to the bar."
 - **On screen / rigs:** PAKA — full entrance: door, walk to bar, one look at the booth.
 - **Camera:** Frame holds door-to-bar path; Paka fully in frame for the whole walk (Camera Framing Rule — the camera window moves, she is never cropped).
+- **Camera / formation:** `pan-right` / none
 - **Music:** MANGO'S TENSION — her leitmotif is already running; it owns the entrance.
 - **Voice:** None.
 - **Sound design:** Door swing; room noise subtly thins as she crosses; her footsteps.
@@ -135,6 +140,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** PAKA *(to the bartender, loud enough)* — "Ron Rico's sister needs a quiet corner. The loud ones can keep the booth."
 - **On screen / rigs:** PAKA at the bar, speaking to the bartender (off-screen/out-of-frame recipient); the booth hears it.
 - **Camera:** Medium on Paka at the bar; booth may sit in background depth.
+- **Camera / formation:** `hold` / none
 - **Music:** MANGO'S TENSION under, ducked.
 - **Voice:** PAKA — Muse stand-in voice (Paka's consistent voice). "Loud enough" — pitched to carry to the booth, not a shout.
 - **Sound design:** Delivery carries over room tone; a beat of room reaction after "the loud ones."
@@ -144,6 +150,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "She turns. The YNI Guyz freeze mid-scheme."
 - **On screen / rigs:** PAKA turning; KEONE, KU, KIMO, KAINOA frozen mid-gesture.
 - **Camera:** Two-shot relationship — Paka's turn and the booth's freeze must read in one beat (wider framing or a fast pan; nobody cropped).
+- **Camera / formation:** `hold` / `paka-vs-yni`
 - **Music:** MANGO'S TENSION holds.
 - **Voice:** None.
 - **Sound design:** Booth scheming murmur cuts off with the freeze; room tone carries.
@@ -153,6 +160,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "ZERO enters from the side door, dust on his jacket, a small wrapped package under one arm. He stops when he sees Paka."
 - **On screen / rigs:** ZERO — entrance from the side door, package rigged under one arm; stop on seeing Paka. PAKA in frame or eyeline target.
 - **Camera:** Side-door framing; Zero fully in frame; his stop lands inside the beat.
+- **Camera / formation:** `pan-left` / none
 - **Music:** MANGO'S TENSION under.
 - **Voice:** None.
 - **Sound design:** Side door; dust-off movement is silent — room tone and band carry; a small cloth/paper shift from the package as he stops.
@@ -162,6 +170,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** ZERO — "Paka. Didn't expect you on the dry side tonight."
 - **On screen / rigs:** ZERO speaking; PAKA receiving.
 - **Camera:** Medium two-shot, Zero and Paka.
+- **Camera / formation:** `push-in` / none
 - **Music:** MANGO'S TENSION under, ducked.
 - **Voice:** ZERO — Muse stand-in voice (Zero's consistent voice).
 - **Sound design:** Room tone low; the room is listening now.
@@ -171,6 +180,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** PAKA — "Didn't expect you still breathing with that package."
 - **On screen / rigs:** PAKA speaking; ZERO holding the package, receiving.
 - **Camera:** Medium two-shot, favoring Paka.
+- **Camera / formation:** `hold` / none
 - **Music:** MANGO'S TENSION under, ducked.
 - **Voice:** PAKA — Muse stand-in voice (consistent with beat 6).
 - **Sound design:** Room tone low; package cloth micro-shift as her eyes go to it.
@@ -180,6 +190,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "The package shifts. Something inside clinks—hard, hollow, conch-like."
 - **On screen / rigs:** The package (prop rig on Zero's arm) — the shift is a small keyframed move, not a still swap.
 - **Camera:** Tighten toward the package if framing allows; Zero's arm and the package fully in frame.
+- **Camera / formation:** `push-in` / none
 - **Music:** MANGO'S TENSION — the clink lands on the underscore, not under band noise.
 - **Voice:** None.
 - **Sound design:** **The clink is the beat.** Hard, hollow, conch-like — shell on shell. Everything else ducks for it.
@@ -189,6 +200,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** KEONE *(standing)* — "Now that is interesting."
 - **On screen / rigs:** KEONE rising from the booth as he speaks.
 - **Camera:** Booth framing widens or tilts to keep standing Keone fully in frame (camera window adjusts; he is not cropped at the head).
+- **Camera / formation:** `hold` / `yni-booth`
 - **Music:** MANGO'S TENSION under.
 - **Voice:** KEONE — Muse stand-in voice (consistent with beat 3).
 - **Sound design:** Booth bench/seat movement under the line.
@@ -198,6 +210,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "KU and KIMO rise with him. KAINOA stays seated, watching the exits."
 - **On screen / rigs:** KU and KIMO rising; KAINOA seated, eyes on the exits; KEONE standing.
 - **Camera:** Booth wide enough for three standing + one seated, all fully in frame.
+- **Camera / formation:** `hold` / `yni-booth`
 - **Music:** MANGO'S TENSION under.
 - **Voice:** None.
 - **Sound design:** Two more bodies rising — bench, jackets, tableware micro-noise; the bottle and map do not move.
@@ -207,6 +220,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** ALTON (O.S.) *(from the stage, singing over the band)* — "Listen up the answer rise past the beach, double cross always in reach. On hardest Island that is the way. Easy easy nice and easy."
 - **On screen / rigs:** ALTON — O.S. only, on the stage, not featured in frame. The floor holds: Paka, Zero, the Guyz mid-standoff; all eyes where they were — the song comments, nobody reacts to it as dialogue.
 - **Camera:** Hold the standoff framing; do not cut away to a featured Alton close-up (he is O.S. by the screenplay). A slow push is permitted if it keeps everyone fully in frame.
+- **Camera / formation:** `hold` / `stage-os`
 - **Music:** Band + vocal over the top; MANGO'S TENSION weaves under. Per Ryan's mix ruling the vocal version fades and the instrumental rides the scene — the fade runs across this beat and completes as the horns punch into beat 15.
 - **Voice:** ALTON — SUNG, never spoken. Source: Suno "Alton Line Vocal" takes (see §8 gap on downloads). The lyric is Ryan's verbatim text — no word may be altered, "corrected," or re-ordered.
 - **Sound design:** Vocal sits on top of the horns, not buried in them; stage sound swells toward the floor; room tone begins its drop under the standoff; horns bright under the vocal tail.
@@ -216,6 +230,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "The horns punch. Paka's hand goes to the package. Zero doesn't let go. The YNI Guyz step closer. The bar noise drops just enough."
 - **On screen / rigs:** PAKA hand to the package (prop contact); ZERO holding on; KEONE, KU, KIMO stepping closer; KAINOA — screenplay does not move him; he stays where beat 13 left him unless framing shows otherwise.
 - **Camera:** The scene's tightest grouping — Paka, Zero, the package, and the closing Guyz all fully in frame. This is the framing the Camera Framing Rule is audited hardest against.
+- **Camera / formation:** `hold` / `standoff`
 - **Music:** Horn punch (band), then MANGO'S TENSION alone in the dropped room noise.
 - **Voice:** None.
 - **Sound design:** Horn punch → bar noise drops "just enough" — the room goes quiet around the standoff; the package cloth strains.
@@ -225,6 +240,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** PAKA — "Winner never wins big. But tonight somebody's leaving with less than they came in with."
 - **On screen / rigs:** PAKA speaking, hand still at the package; ZERO smiling held for beat 17; Guyz close.
 - **Camera:** Medium close on Paka within the group framing; nobody cropped.
+- **Camera / formation:** `push-in` / `standoff`
 - **Music:** MANGO'S TENSION under, ducked — this is her line and her cue.
 - **Voice:** PAKA — Muse stand-in voice (consistent with beats 6 & 10). Even, smiling menace — not raised.
 - **Sound design:** Room at its quietest; her line carries the room.
@@ -234,6 +250,7 @@ Key props (continuity-tracked through the scene):
 - **Action (verbatim):** "She smiles. Zero smiles back. The map on the table is upside-down."
 - **On screen / rigs:** PAKA smiling; ZERO smiling back; the MAP on the booth table — upside-down.
 - **Camera:** The smiles first, then the map must read — framing or a tilt down to the table that keeps the map legible as upside-down.
+- **Camera / formation:** `hold` / `standoff`
 - **Music:** MANGO'S TENSION tail begins.
 - **Voice:** None.
 - **Sound design:** Near-quiet room; the scene exhales.
@@ -243,6 +260,7 @@ Key props (continuity-tracked through the scene):
 - **Dialogue (verbatim):** MEDIUM RARE (V.O.) — "This is Radio Free Rooster. Clear skies. Conch at dawn. Same time tomorrow—if anybody still has a piece of it."
 - **On screen / rigs:** NONE. Voice only — Medium Rare is never depicted; no booth, no mic, no figure on screen. Picture is out (CUT TO: from the bar).
 - **Camera:** None (no picture).
+- **Camera / formation:** `hold` / none
 - **Music:** MANGO'S TENSION tail, vinyl break under the voice.
 - **Voice:** MEDIUM RARE — **Ryan's own voice clone + the standardized radio pass.** Lower and slower register per canon — not a DJ shout.
 - **Sound design:** Vinyl break texture; the clone runs the broadcast chain (radio pass standard) — no re-record in a "radio voice."
