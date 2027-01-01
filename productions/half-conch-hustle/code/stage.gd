@@ -3,30 +3,78 @@
 # (0-1) and godot_position (1280x720 px) — the loader below must read godot_position.
 # Rig scenes are per-character (rigs/keone.tscn, rigs/kimo.tscn, rigs/ku.tscn, rigs/kainoa.tscn);
 # there is no shared yni scene — the Guyz are individual bodies.
-# Tints come from beats/color-variants.yaml (Keone blue, Kimo red, Ku green, Kainoa yellow).
+# CHARACTER COLORS: beats/color-variants.yaml is the palette of record and the SINGLE source
+# for character colors in code. Its tints are measured from each character's own rig art
+# (Keone blue, Kimo red, Ku green, Kainoa yellow — values live in the palette file only).
+# Code must NEVER hardcode a character color — load the palette and look the character up.
 
 extends Node2D
 
 @export var beat_sheet: Resource   # or load the JSON/YAML at runtime
 @export var formations: Resource
+@export_file("*.yaml") var palette_path := "res://beats/color-variants.yaml"  # palette of record
+
+var palette: Dictionary = {}  # character id ("KEONE") -> Color, filled by load_palette()
 
 func _ready():
+    palette = load_palette(palette_path)
     # Example: instantiate one formation
     call_deferred("load_formation", "standoff")
 
-func load_formation(name: String):
-    var form = formations.get_formation(name)
+# Minimal reader for the palette of record's fixed layout:
+#   color_variants:
+#     KEONE:
+#       tint: [r, g, b]
+#       hex: "#RRGGBB"
+# The tint triple wins; hex is the fallback if a tint is ever missing.
+func load_palette(path: String) -> Dictionary:
+    var result: Dictionary = {}
+    var file := FileAccess.open(path, FileAccess.READ)
+    if file == null:
+        push_warning("stage.gd: palette not found at %s — characters keep default colors" % path)
+        return result
+    var char_re := RegEx.new()
+    char_re.compile("^  ([A-Z_]+):$")
+    var tint_re := RegEx.new()
+    tint_re.compile("^\\s+tint:\\s*\\[([0-9.]+),\\s*([0-9.]+),\\s*([0-9.]+)\\]")
+    var hex_re := RegEx.new()
+    hex_re.compile("^\\s+hex:\\s*\"(#[0-9A-Fa-f]{6})\"")
+    var current := ""
+    while not file.eof_reached():
+        var line := file.get_line()
+        var m := char_re.search(line)
+        if m:
+            current = m.get_string(1)
+            continue
+        if current == "":
+            continue
+        m = tint_re.search(line)
+        if m:
+            result[current] = Color(float(m.get_string(1)), float(m.get_string(2)), float(m.get_string(3)))
+            continue
+        m = hex_re.search(line)
+        if m and not result.has(current):
+            result[current] = Color.html(m.get_string(1))
+    return result
+
+func palette_color(character_id: String) -> Color:
+    # Palette of record only — no character colors hardcoded here.
+    # A character missing from the palette is left at the default white modulate.
+    return palette.get(character_id.to_upper(), Color.WHITE)
+
+func load_formation(formation_name: String):
+    var form = formations.get_formation(formation_name)
     for slot in form.slots:
-        var char = load_character(slot.character)
-        char.position = Vector2(slot.position[0], slot.position[1])
-        char.z_index = slot.z_index
-        char.modulate = Color(slot.get("tint", Color.WHITE))  # from color-variants
+        var char_node = load_character(slot.character)
+        char_node.position = Vector2(slot.position[0], slot.position[1])
+        char_node.z_index = slot.z_index
+        char_node.modulate = palette_color(slot.character)  # from beats/color-variants.yaml
         if slot.get("visible", true) == false:
-            char.visible = false
-        add_child(char)
+            char_node.visible = false
+        add_child(char_node)
         # Optional: play pose
-        if char.has_method("play_pose"):
-            char.play_pose(slot.pose)
+        if char_node.has_method("play_pose"):
+            char_node.play_pose(slot.pose)
 
 func load_character(id: String) -> Node2D:
     # Swap for your actual rig loader (AnimatedSprite2D or custom rig scene)
