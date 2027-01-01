@@ -1,0 +1,814 @@
+{
+ "character": "Ika",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/boards-gemini-batch1/ika-turnaround-v1.jpg (three-quarter view, native resolution)",
+ "master_canvas": [
+  621,
+  1191
+ ],
+ "root_pivot_master": [
+  434.99827637716567,
+  961.1003259219087
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "thigh_R",
+   "thigh_L",
+   "shin_R",
+   "foot_R",
+   "shin_L",
+   "foot_L",
+   "torso",
+   "belly",
+   "shirt",
+   "upperarm_R",
+   "upperarm_L",
+   "forearm_R",
+   "forearm_L",
+   "hand_R",
+   "hand_L",
+   "head",
+   "beak_upper",
+   "beak_lower",
+   "eye_L",
+   "eye_R",
+   "scrunchie"
+  ],
+  "pose_overrides": {
+   "fold": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "foot_R",
+     "shin_L",
+     "foot_L",
+     "torso",
+     "belly",
+     "shirt",
+     "upperarm_L",
+     "forearm_L",
+     "upperarm_R",
+     "forearm_R",
+     "hand_L",
+     "hand_R",
+     "head",
+     "scrunchie"
+    ],
+    "crossing": {
+     "on_top_chain": "R",
+     "detail": "crossed-arm stack: R chain interleaved above L (forearm_R over forearm_L, hand_R over hand_L)"
+    },
+    "angles": "test_poses['fold']"
+   },
+   "raise": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "foot_R",
+     "shin_L",
+     "foot_L",
+     "torso",
+     "belly",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "scrunchie"
+    ],
+    "crossing": null,
+    "angles": "test_poses['raise']"
+   },
+   "crouch": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "thigh_R",
+     "thigh_L",
+     "shin_R",
+     "foot_R",
+     "shin_L",
+     "foot_L",
+     "torso",
+     "belly",
+     "shirt",
+     "upperarm_R",
+     "upperarm_L",
+     "forearm_R",
+     "forearm_L",
+     "hand_R",
+     "hand_L",
+     "head",
+     "scrunchie"
+    ],
+    "crossing": null,
+    "angles": "test_poses['crouch']"
+   }
+  }
+ },
+ "state_variants_pending": {},
+ "chains": {
+  "arm_R": {
+   "joints": [
+    [
+     247.60099914944283,
+     670.1883622255391
+    ],
+    [
+     170.85735228475636,
+     791.5504084301596
+    ],
+    [
+     153.00999254878275,
+     873.648263215638
+    ],
+    [
+     163.7184083903669,
+     916.4819265819748
+    ]
+   ],
+   "radii": [
+    74.95891089108912,
+    60.681023102310235
+   ],
+   "overlap_px": {
+    "upperarm_R": 11817,
+    "forearm_R": 533,
+    "hand_R": 8271
+   }
+  },
+  "arm_L": {
+   "joints": [
+    [
+     574.2076823177597,
+     670.1883622255391
+    ],
+    [
+     667.0139529448223,
+     755.8556889582123
+    ],
+    [
+     620.6108176312911,
+     830.8145998493014
+    ],
+    [
+     570.6382103705649,
+     852.2314315324697
+    ]
+   ],
+   "radii": [
+    74.95891089108912,
+    60.681023102310235
+   ],
+   "overlap_px": {
+    "upperarm_L": 12,
+    "forearm_L": 4,
+    "hand_L": 2157
+   }
+  },
+  "leg_R": {
+   "joints": [
+    [
+     331.48358990851875,
+     970.0240057898955
+    ],
+    [
+     324.34464601412935,
+     1066.3997483641529
+    ],
+    [
+     331.48358990851875,
+     1144.9281312024368
+    ]
+   ],
+   "radii": [
+    60.681023102310235
+   ],
+   "overlap_px": {
+    "thigh_R": 1603,
+    "shin_R": 947
+   }
+  },
+  "leg_L": {
+   "joints": [
+    [
+     520.6656031098389,
+     970.0240057898955
+    ],
+    [
+     524.2350750570336,
+     1066.3997483641529
+    ],
+    [
+     534.9434908986177,
+     1144.9281312024368
+    ]
+   ],
+   "radii": [
+    60.681023102310235
+   ],
+   "overlap_px": {
+    "thigh_L": 2297,
+    "shin_L": 0
+   }
+  }
+ },
+ "neck_skirt_px": 14669,
+ "completion_px": 75226,
+ "gate1": {
+  "part_pixels_sum": 371945,
+  "missed_silhouette_px": 0,
+  "coverage_px": 337777,
+  "silhouette_px": 337777,
+  "flat_diff_px": 0,
+  "flat_diff_gt8_px": 0,
+  "flat_max_diff": 0
+ },
+ "notes": [
+  "Separated from the shared Mona+Ika card; Mona's head fragment and the map (prop) excluded by mask. His right hand held the map's lower edge - covered fingers are completed, flagged.",
+  "Beak is open in the card; kept as one head part (split is a drawing job, catalogued).",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md.",
+  "Feet separated 2026-12-30 (Phase 1 rig completion): foot_L/foot_R cut from the rig's own shin pixels at the width-profile hinge; shin carries a completion skirt in its own colours.",
+  "Face parts cut 2026-12-30 (Phase 2 rig completion) from the batch-9 redo sheet: beak pair split from the sheet's closed beak on its seam, half/open beak variants, eye + closed-eye + brow parts; head blanked over the baked features in its own flat colour (blanked beak seat = mouth cavity).",
+  "Face parts cut 2026-12-30 (Phase 2 rig completion): beak pair split on its seam, eye + closed-eye parts; all head blanking is mask-only with local fill (no window fills).",
+  "FULLRES-V1 rebuild 2026-12-31: re-cut from the board figure at native resolution (scale x1.785 vs the retired 720 canvas, silhouette fit IoU 0.668); established part list reused exactly; joints from visual grounding where filed.",
+  "build_variants 2027-01-01: cut 2 variants from boards-gemini-batch1/ika-face-parts-v1.jpg (old masks as shape guides only).",
+  "build_variants 2027-01-01: cut 2 variants from boards-gemini-batch1/ika-face-parts-v1.jpg (old masks as shape guides only).",
+  "eye variants stripped 2027-01-01: matcher-built ['eye_closed_L', 'eye_closed_R'] failed visual QC on spot checks (wrong components); eye states remain pending a supervised cut.",
+  "supervised cut 2027-01-01 (patch method v5.5): eye_closed_R, eye_closed_L built as head-parented patches over the assembled eye (supervisor-read ink boxes; arcs: R=('derived',), L=('derived',)). Pending visual blink-test verdict in SUPERVISED-CUTS-LOG.md."
+ ],
+ "parts": {
+  "beak_lower": {
+   "file": "parts/beak_lower.png",
+   "bbox_master": [
+    193,
+    342,
+    461,
+    505
+   ],
+   "pivot_master": [
+    377.88672522205013,
+    384.63060644996153
+   ],
+   "pivot_part": [
+    184.88672522205013,
+    42.63060644996153
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 17,
+   "pixels": 24609
+  },
+  "beak_upper": {
+   "file": "parts/beak_upper.png",
+   "bbox_master": [
+    180,
+    309,
+    350,
+    350
+   ],
+   "pivot_master": [
+    377.88672522205013,
+    384.63060644996153
+   ],
+   "pivot_part": [
+    197.88672522205013,
+    75.63060644996153
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 16,
+   "pixels": 2425
+  },
+  "belly": {
+   "file": "parts/belly.png",
+   "bbox_master": [
+    266,
+    896,
+    430,
+    1004
+   ],
+   "pivot_master": [
+    434.99827637716567,
+    961.1003259219087
+   ],
+   "pivot_part": [
+    168.99827637716567,
+    65.10032592190873
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 823
+  },
+  "eye_L": {
+   "file": "parts/eye_L.png",
+   "bbox_master": [
+    204,
+    232,
+    294,
+    346
+   ],
+   "pivot_master": [
+    233.32311136066392,
+    327.519055294846
+   ],
+   "pivot_part": [
+    29.323111360663916,
+    95.519055294846
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 18,
+   "pixels": 6310
+  },
+  "eye_R": {
+   "file": "parts/eye_R.png",
+   "bbox_master": [
+    288,
+    226,
+    455,
+    433
+   ],
+   "pivot_master": [
+    399.30355690521844,
+    327.519055294846
+   ],
+   "pivot_part": [
+    111.30355690521844,
+    101.519055294846
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 19,
+   "pixels": 17355
+  },
+  "foot_L": {
+   "file": "parts/foot_L.png",
+   "bbox_master": [
+    470,
+    1059,
+    559,
+    1115
+   ],
+   "pivot_master": [
+    534.9434908986177,
+    1144.9281312024368
+   ],
+   "pivot_part": [
+    64.94349089861771,
+    85.92813120243682
+   ],
+   "parent": "shin_L",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 2393
+  },
+  "foot_R": {
+   "file": "parts/foot_R.png",
+   "bbox_master": [
+    155,
+    1034,
+    482,
+    1157
+   ],
+   "pivot_master": [
+    331.48358990851875,
+    1144.9281312024368
+   ],
+   "pivot_part": [
+    176.48358990851875,
+    110.92813120243682
+   ],
+   "parent": "shin_R",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 12179
+  },
+  "forearm_L": {
+   "file": "parts/forearm_L.png",
+   "bbox_master": [
+    565,
+    764,
+    587,
+    790
+   ],
+   "pivot_master": [
+    667.0139529448223,
+    755.8556889582123
+   ],
+   "pivot_part": [
+    102.01395294482234,
+    -8.14431104178766
+   ],
+   "parent": "upperarm_L",
+   "rest_rotation_deg": 0,
+   "z": 12,
+   "pixels": 139
+  },
+  "forearm_R": {
+   "file": "parts/forearm_R.png",
+   "bbox_master": [
+    38,
+    713,
+    306,
+    882
+   ],
+   "pivot_master": [
+    170.85735228475636,
+    791.5504084301596
+   ],
+   "pivot_part": [
+    132.85735228475636,
+    78.55040843015956
+   ],
+   "parent": "upperarm_R",
+   "rest_rotation_deg": 0,
+   "z": 11,
+   "pixels": 23230
+  },
+  "hand_L": {
+   "file": "parts/hand_L.png",
+   "bbox_master": [
+    493,
+    759,
+    587,
+    887
+   ],
+   "pivot_master": [
+    620.6108176312911,
+    830.8145998493014
+   ],
+   "pivot_part": [
+    127.61081763129107,
+    71.81459984930143
+   ],
+   "parent": "forearm_L",
+   "rest_rotation_deg": 0,
+   "z": 14,
+   "pixels": 7374,
+   "grip_point_master": [
+    590.3,
+    820.1
+   ]
+  },
+  "hand_R": {
+   "file": "parts/hand_R.png",
+   "bbox_master": [
+    103,
+    809,
+    325,
+    980
+   ],
+   "pivot_master": [
+    153.00999254878275,
+    873.648263215638
+   ],
+   "pivot_part": [
+    50.00999254878275,
+    64.64826321563805
+   ],
+   "parent": "forearm_R",
+   "rest_rotation_deg": 0,
+   "z": 13,
+   "pixels": 15148,
+   "grip_point_master": [
+    302.9,
+    895.1
+   ]
+  },
+  "head": {
+   "file": "parts/head.png",
+   "bbox_master": [
+    92,
+    34,
+    567,
+    670
+   ],
+   "pivot_master": [
+    426.07459650917883,
+    627.3546988592025
+   ],
+   "pivot_part": [
+    334.07459650917883,
+    593.3546988592025
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 15,
+   "pixels": 118594
+  },
+  "scrunchie": {
+   "file": "parts/scrunchie.png",
+   "bbox_master": [
+    438,
+    194,
+    489,
+    226
+   ],
+   "pivot_master": [
+    426.07459650917883,
+    627.3546988592025
+   ],
+   "pivot_part": [
+    -11.925403490821168,
+    433.3546988592025
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 20,
+   "pixels": 277
+  },
+  "shin_L": {
+   "file": "parts/shin_L.png",
+   "bbox_master": [
+    466,
+    1026,
+    560,
+    1072
+   ],
+   "pivot_master": [
+    524.2350750570336,
+    1066.3997483641529
+   ],
+   "pivot_part": [
+    58.235075057033555,
+    40.399748364152856
+   ],
+   "parent": "thigh_L",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 2297
+  },
+  "shin_R": {
+   "file": "parts/shin_R.png",
+   "bbox_master": [
+    215,
+    1023,
+    390,
+    1081
+   ],
+   "pivot_master": [
+    324.34464601412935,
+    1066.3997483641529
+   ],
+   "pivot_part": [
+    109.34464601412935,
+    43.399748364152856
+   ],
+   "parent": "thigh_R",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 1945
+  },
+  "shirt": {
+   "file": "parts/shirt.png",
+   "bbox_master": [
+    216,
+    639,
+    583,
+    979
+   ],
+   "pivot_master": [
+    434.99827637716567,
+    961.1003259219087
+   ],
+   "pivot_part": [
+    218.99827637716567,
+    322.10032592190873
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 1133
+  },
+  "thigh_L": {
+   "file": "parts/thigh_L.png",
+   "bbox_master": [
+    463,
+    1025,
+    560,
+    1071
+   ],
+   "pivot_master": [
+    520.6656031098389,
+    970.0240057898955
+   ],
+   "pivot_part": [
+    57.66560310983891,
+    -54.975994210104545
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 2297
+  },
+  "thigh_R": {
+   "file": "parts/thigh_R.png",
+   "bbox_master": [
+    199,
+    948,
+    473,
+    1081
+   ],
+   "pivot_master": [
+    331.48358990851875,
+    970.0240057898955
+   ],
+   "pivot_part": [
+    132.48358990851875,
+    22.024005789895455
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 12414
+  },
+  "torso": {
+   "file": "parts/torso.png",
+   "bbox_master": [
+    36,
+    477,
+    585,
+    995
+   ],
+   "pivot_master": [
+    434.99827637716567,
+    961.1003259219087
+   ],
+   "pivot_part": [
+    398.99827637716567,
+    484.10032592190873
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 72865
+  },
+  "upperarm_L": {
+   "file": "parts/upperarm_L.png",
+   "bbox_master": [
+    492,
+    637,
+    586,
+    774
+   ],
+   "pivot_master": [
+    574.2076823177597,
+    670.1883622255391
+   ],
+   "pivot_part": [
+    82.20768231775969,
+    33.188362225539095
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 10,
+   "pixels": 7544
+  },
+  "upperarm_R": {
+   "file": "parts/upperarm_R.png",
+   "bbox_master": [
+    34,
+    637,
+    331,
+    850
+   ],
+   "pivot_master": [
+    247.60099914944283,
+    670.1883622255391
+   ],
+   "pivot_part": [
+    213.60099914944283,
+    33.188362225539095
+   ],
+   "parent": "torso",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 40594
+  },
+  "beak_half": {
+   "file": "parts/beak_half.png",
+   "bbox_master": [
+    95,
+    311,
+    332,
+    513
+   ],
+   "pivot_master": [
+    311.7508896797153,
+    378.7304347826087
+   ],
+   "pivot_part": [
+    216.75088967971533,
+    67.73043478260871
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 28388
+  },
+  "beak_open": {
+   "file": "parts/beak_open.png",
+   "bbox_master": [
+    95,
+    311,
+    298,
+    537
+   ],
+   "pivot_master": [
+    311.7508896797153,
+    378.7304347826087
+   ],
+   "pivot_part": [
+    216.75088967971533,
+    67.73043478260871
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 25974
+  },
+  "eye_closed_R": {
+   "file": "parts/eye_closed_R.png",
+   "bbox_master": [
+    279,
+    216,
+    405,
+    370
+   ],
+   "pivot_master": [
+    399.30355690521844,
+    327.519055294846
+   ],
+   "pivot_part": [
+    120.30355690521844,
+    111.519055294846
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 13293
+  },
+  "eye_closed_L": {
+   "file": "parts/eye_closed_L.png",
+   "bbox_master": [
+    372,
+    216,
+    479,
+    340
+   ],
+   "pivot_master": [
+    233.32311136066392,
+    327.519055294846
+   ],
+   "pivot_part": [
+    -138.67688863933608,
+    111.519055294846
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 9294
+  }
+ },
+ "build": {
+  "kind": "fullres-v1",
+  "view": "three-quarter",
+  "scale_from_720": 1.7847,
+  "affine_iou": 0.668,
+  "empty_parts": [
+   "tail"
+  ],
+  "feet": {
+   "foot_R": "region",
+   "foot_L": "region"
+  }
+ },
+ "prop_anchors": {
+  "hand_R": {
+   "grip_point_master": [
+    302.9,
+    895.1
+   ],
+   "source": "carried from the 720 package, mapped by the rebuild affine"
+  },
+  "hand_L": {
+   "grip_point_master": [
+    590.3,
+    820.1
+   ],
+   "source": "carried from the 720 package, mapped by the rebuild affine"
+  }
+ },
+ "state_variants_built": [
+  "eye_closed_R",
+  "eye_closed_L"
+ ]
+}
