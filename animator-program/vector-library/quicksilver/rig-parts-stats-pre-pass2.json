@@ -1,0 +1,445 @@
+{
+  "character": "quicksilver",
+  "studio_rig": "quicksilver",
+  "rig_file": "studio/rigs/quicksilver/quicksilver.rig.v2.json",
+  "palette_colors": 19,
+  "palette_anchors": {
+    "shorts": [
+      {
+        "color": "#dc6a87",
+        "nearest_dist": 8.1,
+        "added": false
+      },
+      {
+        "color": "#eb6a8e",
+        "nearest_dist": 24.3,
+        "added": true
+      },
+      {
+        "color": "#d98194",
+        "nearest_dist": 27.8,
+        "added": true
+      },
+      {
+        "color": "#e76388",
+        "nearest_dist": 10.0,
+        "added": false
+      },
+      {
+        "color": "#d8758d",
+        "nearest_dist": 13.9,
+        "added": false
+      },
+      {
+        "color": "#d56581",
+        "nearest_dist": 7.1,
+        "added": false
+      }
+    ],
+    "head": [
+      {
+        "color": "#c5ac7f",
+        "nearest_dist": 1.0,
+        "added": false
+      },
+      {
+        "color": "#080c02",
+        "nearest_dist": 9.1,
+        "added": false
+      },
+      {
+        "color": "#413f29",
+        "nearest_dist": 4.4,
+        "added": false
+      },
+      {
+        "color": "#1a1705",
+        "nearest_dist": 5.5,
+        "added": false
+      },
+      {
+        "color": "#957452",
+        "nearest_dist": 26.3,
+        "added": true
+      },
+      {
+        "color": "#baa178",
+        "nearest_dist": 16.4,
+        "added": false
+      }
+    ]
+  },
+  "anchors_added": [
+    {
+      "part": "shorts",
+      "color": "#eb6a8e",
+      "nearest_palette_dist": 24.3
+    },
+    {
+      "part": "shorts",
+      "color": "#d98194",
+      "nearest_palette_dist": 27.8
+    },
+    {
+      "part": "head",
+      "color": "#957452",
+      "nearest_palette_dist": 26.3
+    }
+  ],
+  "parts": {
+    "tail": {
+      "source": "studio/rigs/quicksilver/parts/tail.png",
+      "paths": 18,
+      "unique_fills": 8,
+      "fills": [
+        "#161E0E",
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#423C26",
+        "#574429",
+        "#A89B78",
+        "#C4AC7F"
+      ],
+      "size_kb": 6.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.925,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 14.19,
+        "pct_pixels_off_gt16": 23.45
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/quicksilver/parts/torso.png",
+      "paths": 45,
+      "unique_fills": 14,
+      "fills": [
+        "#110D02",
+        "#161E0E",
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#423C26",
+        "#574429",
+        "#5E593F",
+        "#796648",
+        "#957452",
+        "#A89B78",
+        "#C4AC7F",
+        "#D66C82",
+        "#D98194"
+      ],
+      "size_kb": 16.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.956,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.89,
+        "pct_pixels_off_gt16": 27.87
+      }
+    },
+    "shorts": {
+      "source": "studio/rigs/quicksilver/parts/shorts.png",
+      "paths": 16,
+      "unique_fills": 6,
+      "fills": [
+        "#261E15",
+        "#A89B78",
+        "#C4AC7F",
+        "#D66C82",
+        "#D98194",
+        "#EB6A8E"
+      ],
+      "size_kb": 2.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.904,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.11,
+        "pct_pixels_off_gt16": 5.83
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/quicksilver/parts/thigh_R.png",
+      "paths": 7,
+      "unique_fills": 5,
+      "fills": [
+        "#1F1504",
+        "#323421",
+        "#423C26",
+        "#574429",
+        "#C4AC7F"
+      ],
+      "size_kb": 1.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.919,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.69,
+        "pct_pixels_off_gt16": 14.71
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/quicksilver/parts/thigh_L.png",
+      "paths": 5,
+      "unique_fills": 4,
+      "fills": [
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#C4AC7F"
+      ],
+      "size_kb": 1.3,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.889,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.79,
+        "pct_pixels_off_gt16": 17.3
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/quicksilver/parts/shin_R.png",
+      "paths": 6,
+      "unique_fills": 6,
+      "fills": [
+        "#261E15",
+        "#323421",
+        "#423C26",
+        "#A89B78",
+        "#C4AC7F",
+        "#CAB58E"
+      ],
+      "size_kb": 1.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.937,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 17.34,
+        "pct_pixels_off_gt16": 33.93
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/quicksilver/parts/shin_L.png",
+      "paths": 4,
+      "unique_fills": 3,
+      "fills": [
+        "#261E15",
+        "#423C26",
+        "#C4AC7F"
+      ],
+      "size_kb": 1.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.861,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 15.12,
+        "pct_pixels_off_gt16": 28.32
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/quicksilver/parts/upperarm_R.png",
+      "paths": 18,
+      "unique_fills": 6,
+      "fills": [
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#A89B78",
+        "#C4AC7F",
+        "#CAB58E"
+      ],
+      "size_kb": 4.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.961,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.64,
+        "pct_pixels_off_gt16": 24.3
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/quicksilver/parts/forearm_R.png",
+      "paths": 7,
+      "unique_fills": 6,
+      "fills": [
+        "#110D02",
+        "#261E15",
+        "#574429",
+        "#A89B78",
+        "#C4AC7F",
+        "#D66C82"
+      ],
+      "size_kb": 3.2,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.96,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.23,
+        "pct_pixels_off_gt16": 13.42
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/quicksilver/parts/hand_R.png",
+      "paths": 24,
+      "unique_fills": 8,
+      "fills": [
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#423C26",
+        "#574429",
+        "#A89B78",
+        "#C4AC7F",
+        "#D66C82"
+      ],
+      "size_kb": 4.4,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.9,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.53,
+        "pct_pixels_off_gt16": 23.74
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/quicksilver/parts/upperarm_L.png",
+      "paths": 12,
+      "unique_fills": 8,
+      "fills": [
+        "#110D02",
+        "#161E0E",
+        "#1F1504",
+        "#323421",
+        "#796648",
+        "#8A876B",
+        "#A89B78",
+        "#C4AC7F"
+      ],
+      "size_kb": 2.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.956,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.36,
+        "pct_pixels_off_gt16": 15.76
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/quicksilver/parts/forearm_L.png",
+      "paths": 16,
+      "unique_fills": 8,
+      "fills": [
+        "#1F1504",
+        "#261E15",
+        "#423C26",
+        "#5E593F",
+        "#8A876B",
+        "#A7835E",
+        "#A89B78",
+        "#C4AC7F"
+      ],
+      "size_kb": 4.4,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.939,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.68,
+        "pct_pixels_off_gt16": 16.7
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/quicksilver/parts/hand_L.png",
+      "paths": 8,
+      "unique_fills": 6,
+      "fills": [
+        "#161E0E",
+        "#1F1504",
+        "#323421",
+        "#423C26",
+        "#A89B78",
+        "#C4AC7F"
+      ],
+      "size_kb": 2.2,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.958,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.52,
+        "pct_pixels_off_gt16": 13.37
+      }
+    },
+    "head": {
+      "source": "studio/rigs/quicksilver/parts/head.png",
+      "paths": 82,
+      "unique_fills": 14,
+      "fills": [
+        "#161E0E",
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#423C26",
+        "#574429",
+        "#796648",
+        "#8A876B",
+        "#957452",
+        "#A7835E",
+        "#A89B78",
+        "#C4AC7F",
+        "#CAB58E",
+        "#D2C2A0"
+      ],
+      "size_kb": 39.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.968,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 15.2,
+        "pct_pixels_off_gt16": 29.97
+      }
+    },
+    "foot_L": {
+      "source": "studio/rigs/quicksilver/parts/foot_L.png",
+      "paths": 4,
+      "unique_fills": 4,
+      "fills": [
+        "#261E15",
+        "#423C26",
+        "#A89B78",
+        "#C4AC7F"
+      ],
+      "size_kb": 1.3,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.891,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 19.84,
+        "pct_pixels_off_gt16": 42.53
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/quicksilver/parts/foot_R.png",
+      "paths": 18,
+      "unique_fills": 8,
+      "fills": [
+        "#1F1504",
+        "#261E15",
+        "#323421",
+        "#423C26",
+        "#A7835E",
+        "#A89B78",
+        "#C4AC7F",
+        "#CAB58E"
+      ],
+      "size_kb": 4.1,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.947,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 18.55,
+        "pct_pixels_off_gt16": 38.21
+      }
+    }
+  }
+}

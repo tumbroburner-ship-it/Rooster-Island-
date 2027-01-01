@@ -1,0 +1,77 @@
+{
+  "character": "quicksilver",
+  "colors": [
+    "#c4ac7f",
+    "#1f1504",
+    "#110d02",
+    "#5e593f",
+    "#423c26",
+    "#d66c82",
+    "#323421",
+    "#a7835e",
+    "#cab58e",
+    "#796648",
+    "#261e15",
+    "#8a876b",
+    "#a89b78",
+    "#161e0e",
+    "#d2c2a0",
+    "#574429",
+    "#eb6a8e",
+    "#d98194",
+    "#957452",
+    "#000000",
+    "#585957",
+    "#7c4747",
+    "#d48077",
+    "#6d3b3c"
+  ],
+  "source": [
+    "art/meouii-cats-limu-cove.jpg (group anchor of record; norm by build_cat_norms.py, native scale)",
+    "studio rig part PNGs (this character's own cut parts; palette sampled from them)"
+  ],
+  "anchors_added_2026-12-30": [
+    {
+      "part": "shorts",
+      "color": "#eb6a8e",
+      "nearest_palette_dist": 24.3
+    },
+    {
+      "part": "shorts",
+      "color": "#d98194",
+      "nearest_palette_dist": 27.8
+    },
+    {
+      "part": "head",
+      "color": "#957452",
+      "nearest_palette_dist": 26.3
+    }
+  ],
+  "anchors_added_pass2_2026-12-30": [
+    {
+      "part": "mouth",
+      "color": "#000000",
+      "nearest_palette_dist": 21.5
+    },
+    {
+      "part": "mouth",
+      "color": "#585957",
+      "nearest_palette_dist": 24.7
+    },
+    {
+      "part": "mouth_half",
+      "color": "#7c4747",
+      "nearest_palette_dist": 31.2
+    },
+    {
+      "part": "mouth_open",
+      "color": "#d48077",
+      "nearest_palette_dist": 22.9
+    },
+    {
+      "part": "mouth_open",
+      "color": "#6d3b3c",
+      "nearest_palette_dist": 22.1
+    }
+  ]
+}
