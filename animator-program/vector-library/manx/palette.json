@@ -1,0 +1,61 @@
+{
+  "character": "manx",
+  "colors": [
+    "#ffffff",
+    "#f9cc33",
+    "#824a96",
+    "#f4bb6d",
+    "#10050b",
+    "#fae1b2",
+    "#d4965c",
+    "#864d6c",
+    "#8f656d",
+    "#f5cc53",
+    "#6a416c",
+    "#fad766",
+    "#f7f2e2",
+    "#f1b060",
+    "#030303",
+    "#fbe7c2",
+    "#c18559",
+    "#e1b57e",
+    "#844f82",
+    "#2c1f1c",
+    "#865a58",
+    "#da8f47"
+  ],
+  "source": [
+    "manx-turnaround-v1.jpg",
+    "manx-face-parts-v1.jpg"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "muumuu+torso+upperarm_R+forearm_R",
+      "color": "#844f82",
+      "nearest_palette_dist": 20.3,
+      "nearest_anchor_before": "#824a96",
+      "sampled_from": "weighted median of 7,846-px of part pixels lying >18 from every base palette entry in muumuu, torso, upperarm_R, forearm_R"
+    },
+    {
+      "part": "muumuu+head+mouth_open",
+      "color": "#2c1f1c",
+      "nearest_palette_dist": 41.6,
+      "nearest_anchor_before": "#10050b",
+      "sampled_from": "weighted median of 7,524-px of part pixels lying >18 from every base palette entry in muumuu, head, mouth_open"
+    },
+    {
+      "part": "head+torso+thigh_L",
+      "color": "#865a58",
+      "nearest_palette_dist": 23.6,
+      "nearest_anchor_before": "#864d6c",
+      "sampled_from": "weighted median of 4,935-px of part pixels lying >18 from every base palette entry in head, torso, thigh_L"
+    },
+    {
+      "part": "head+forearm_R+hand_R+thigh_L+thigh_R+shin_L",
+      "color": "#da8f47",
+      "nearest_palette_dist": 23.2,
+      "nearest_anchor_before": "#d4965c",
+      "sampled_from": "weighted median of 4,513-px of part pixels lying >18 from every base palette entry in head, forearm_R, hand_R, thigh_L, thigh_R, shin_L"
+    }
+  ]
+}
