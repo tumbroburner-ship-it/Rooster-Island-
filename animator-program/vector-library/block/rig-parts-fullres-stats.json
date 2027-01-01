@@ -1,0 +1,358 @@
+{
+  "character": "block",
+  "studio_rig": "block",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/block/fullres-v1/block.rig.v2.json",
+  "palette_colors": 13,
+  "parts": {
+    "foot_L": {
+      "source": "studio/rigs/block/fullres-v1/parts/foot_L.png",
+      "paths": 16,
+      "unique_fills": 5,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#BC6C15",
+        "#C86D13",
+        "#CE873B"
+      ],
+      "size_kb": 5.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.959,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.01,
+        "pct_pixels_off_gt16": 21.33
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/block/fullres-v1/parts/foot_R.png",
+      "paths": 16,
+      "unique_fills": 6,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#5B401E",
+        "#BC6C15",
+        "#C86D13",
+        "#CE873B"
+      ],
+      "size_kb": 7.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.97,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.02,
+        "pct_pixels_off_gt16": 18.95
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/block/fullres-v1/parts/forearm_L.png",
+      "paths": 1,
+      "unique_fills": 1,
+      "fills": [
+        "#34963C"
+      ],
+      "size_kb": 0.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.983,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 0.22,
+        "pct_pixels_off_gt16": 0.27
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/block/fullres-v1/parts/forearm_R.png",
+      "paths": 5,
+      "unique_fills": 3,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C"
+      ],
+      "size_kb": 4.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.05,
+        "pct_pixels_off_gt16": 3.86
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/block/fullres-v1/parts/hand_L.png",
+      "paths": 5,
+      "unique_fills": 4,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C",
+        "#FDF9E1"
+      ],
+      "size_kb": 2.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.946,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.32,
+        "pct_pixels_off_gt16": 7.38
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/block/fullres-v1/parts/hand_R.png",
+      "paths": 4,
+      "unique_fills": 3,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.951,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.09,
+        "pct_pixels_off_gt16": 9.23
+      }
+    },
+    "head": {
+      "source": "studio/rigs/block/fullres-v1/parts/head.png",
+      "paths": 18,
+      "unique_fills": 6,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C",
+        "#C86D13",
+        "#DFC681",
+        "#FDF9E1"
+      ],
+      "size_kb": 15.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.977,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.19,
+        "pct_pixels_off_gt16": 10.66
+      }
+    },
+    "mouth": {
+      "source": "studio/rigs/block/fullres-v1/parts/mouth.png",
+      "paths": 16,
+      "unique_fills": 5,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C",
+        "#BC6C15",
+        "#C86D13"
+      ],
+      "size_kb": 9.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.02,
+        "pct_pixels_off_gt16": 12.57
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/block/fullres-v1/parts/shin_L.png",
+      "paths": 8,
+      "unique_fills": 4,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#BC6C15",
+        "#C86D13"
+      ],
+      "size_kb": 4.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.961,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.83,
+        "pct_pixels_off_gt16": 12.94
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/block/fullres-v1/parts/shin_R.png",
+      "paths": 4,
+      "unique_fills": 4,
+      "fills": [
+        "#1A1A16",
+        "#5B401E",
+        "#BC6C15",
+        "#C86D13"
+      ],
+      "size_kb": 2.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.96,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.83,
+        "pct_pixels_off_gt16": 9.2
+      }
+    },
+    "tank": {
+      "source": "studio/rigs/block/fullres-v1/parts/tank.png",
+      "paths": 13,
+      "unique_fills": 5,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C",
+        "#668838",
+        "#FFFFFF"
+      ],
+      "size_kb": 8.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.94,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.26,
+        "pct_pixels_off_gt16": 2.27
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/block/fullres-v1/parts/thigh_L.png",
+      "paths": 13,
+      "unique_fills": 5,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#5B401E",
+        "#BC6C15",
+        "#C86D13"
+      ],
+      "size_kb": 8.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.976,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.22,
+        "pct_pixels_off_gt16": 10.04
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/block/fullres-v1/parts/thigh_R.png",
+      "paths": 12,
+      "unique_fills": 5,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#BC6C15",
+        "#C86D13",
+        "#FFFFFF"
+      ],
+      "size_kb": 8.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.981,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.59,
+        "pct_pixels_off_gt16": 8.37
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/block/fullres-v1/parts/torso.png",
+      "paths": 22,
+      "unique_fills": 7,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C",
+        "#5B401E",
+        "#884E15",
+        "#C86D13",
+        "#FFFFFF"
+      ],
+      "size_kb": 15.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.974,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.43,
+        "pct_pixels_off_gt16": 3.14
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/block/fullres-v1/parts/upperarm_L.png",
+      "paths": 10,
+      "unique_fills": 4,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C",
+        "#C86D13"
+      ],
+      "size_kb": 3.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.959,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.77,
+        "pct_pixels_off_gt16": 4.96
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/block/fullres-v1/parts/upperarm_R.png",
+      "paths": 6,
+      "unique_fills": 3,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#34963C"
+      ],
+      "size_kb": 4.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.88,
+        "pct_pixels_off_gt16": 7.3
+      }
+    },
+    "mouth_half": {
+      "source": "studio/rigs/block/fullres-v1/parts/mouth_half.png",
+      "paths": 15,
+      "unique_fills": 6,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#884E15",
+        "#BC6C15",
+        "#C86D13",
+        "#CE873B"
+      ],
+      "size_kb": 8.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.981,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.58,
+        "pct_pixels_off_gt16": 10.61
+      }
+    },
+    "mouth_open": {
+      "source": "studio/rigs/block/fullres-v1/parts/mouth_open.png",
+      "paths": 12,
+      "unique_fills": 3,
+      "fills": [
+        "#070603",
+        "#1A1A16",
+        "#BC6C15"
+      ],
+      "size_kb": 8.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.983,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.27,
+        "pct_pixels_off_gt16": 21.39
+      }
+    }
+  }
+}

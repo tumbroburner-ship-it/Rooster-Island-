@@ -1,0 +1,31 @@
+{
+  "character": "block",
+  "colors": [
+    "#ffffff",
+    "#1a1a16",
+    "#c86d13",
+    "#34963c",
+    "#070603",
+    "#72b074",
+    "#5b401e",
+    "#668838",
+    "#bc6c15",
+    "#dfc681",
+    "#884e15",
+    "#fdf9e1",
+    "#ce873b"
+  ],
+  "source": [
+    "block-turnaround-v1.webp",
+    "block-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "foot_R+foot_L",
+      "color": "#ce873b",
+      "nearest_palette_dist": 48.5,
+      "nearest_anchor_before": "#c86d13",
+      "sampled_from": "weighted median of 987-px of part pixels lying >18 from every base palette entry in foot_R, foot_L"
+    }
+  ]
+}
