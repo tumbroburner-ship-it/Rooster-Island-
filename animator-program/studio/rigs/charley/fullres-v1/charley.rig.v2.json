@@ -1,0 +1,369 @@
+{
+ "character": "Toothpick Charley",
+ "format": "layered PNG parts + JSON rig (v2, clean cutout)",
+ "source_art": "art/boards-gemini-batch6/charley-turnaround-v1.webp (three-quarter view, native resolution)",
+ "master_canvas": [
+  484,
+  972
+ ],
+ "root_pivot_master": [
+  278.24505607588947,
+  558.7625512836205
+ ],
+ "layer_manifest": {
+  "rest_z_order_back_to_front": [
+   "fin_dorsal",
+   "tail_fin",
+   "body_lower",
+   "body_upper",
+   "fin_pec_R",
+   "fin_pec_L",
+   "head",
+   "mouth",
+   "eye_L",
+   "hat"
+  ],
+  "pose_overrides": {
+   "bend_R": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bend_R']"
+   },
+   "bend_L": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['bend_L']"
+   },
+   "fin_wave": {
+    "kind": "z_order_override",
+    "z_order_back_to_front": [
+     "fin_dorsal",
+     "tail_fin",
+     "body_lower",
+     "body_upper",
+     "fin_pec_R",
+     "fin_pec_L",
+     "head",
+     "hat"
+    ],
+    "crossing": null,
+    "angles": "test_poses['fin_wave']"
+   }
+  }
+ },
+ "state_variants_pending": {},
+ "chains": {
+  "body": {
+   "joints": [
+    [
+     264.22070824980256,
+     757.4408121531857
+    ],
+    [
+     266.5580995541503,
+     634.7277686749248
+    ],
+    [
+     278.24505607588947,
+     430.20602954449
+    ],
+    [
+     284.08853433675904,
+     266.58863824014225
+    ]
+   ],
+   "radii": [
+    81.80869565217391,
+    70.12173913043478
+   ],
+   "overlap_px": {
+    "body_lower": 29,
+    "body_upper": 9799
+   }
+  }
+ },
+ "neck_skirt_px": 2178,
+ "completion_px": 0,
+ "gate1": {
+  "part_pixels_sum": 224693,
+  "missed_silhouette_px": 0,
+  "coverage_px": 212746,
+  "silhouette_px": 212746,
+  "flat_diff_px": 0,
+  "flat_diff_gt8_px": 0,
+  "flat_max_diff": 0
+ },
+ "notes": [
+  "BEND BAND LIMIT: rigid-part FK on a wide two-segment body holds to about +/-6 deg at the waist; beyond that a corner wedge opens (the professional fix is a mesh deformer or drawn bend substitutions - named program requirement in CUTOUT-PROGRAM). His screen business is upright posturing and fin gestures, inside the band.",
+  "FISH RIG: no arms/legs - the body is a two-segment chain (upper/lower) with the tail fin as the base segment's tip, pectoral fins as flappers, dorsal fin fixed to the back. The fedora is its own part on the head. The toothpick in his mouth is part of the head art (too thin to separate).",
+  "Layer contract re-emitted 2026-12-28 (Claude audit fixes): the manifest is the contract \u2014 see specs.py LAYER CONTRACT and AUDIT-FIXES-2026-12-28.md.",
+  "Face parts cut 2026-12-30 (Phase 2 rig completion) from the batch-10 redo sheet: mouth set + eye sets (+ brows where carried); all head blanking mask-only with local fill.",
+  "FULLRES-V1 rebuild 2026-12-31: re-cut from the board figure at native resolution (scale x1.169 vs the retired 720 canvas, silhouette fit IoU 0.708); established part list reused exactly; joints from visual grounding where filed.",
+  "build_variants 2027-01-01: cut 0 variants from boards-gemini-batch10-redos-b/charley-face-parts-v2.webp (old masks as shape guides only).",
+  "supervised cut 2027-01-01 (patch method v5.5): eye_closed_L built as head-parented patches over the assembled eye (supervisor-read ink boxes; arcs: L=('derived',)). Pending visual blink-test verdict in SUPERVISED-CUTS-LOG.md."
+ ],
+ "parts": {
+  "body_lower": {
+   "file": "parts/body_lower.png",
+   "bbox_master": [
+    55,
+    619,
+    338,
+    814
+   ],
+   "pivot_master": [
+    264.22070824980256,
+    757.4408121531857
+   ],
+   "pivot_part": [
+    209.22070824980256,
+    138.44081215318568
+   ],
+   "parent": "root",
+   "rest_rotation_deg": 0,
+   "z": 2,
+   "pixels": 28525
+  },
+  "body_upper": {
+   "file": "parts/body_upper.png",
+   "bbox_master": [
+    56,
+    439,
+    405,
+    721
+   ],
+   "pivot_master": [
+    266.5580995541503,
+    634.7277686749248
+   ],
+   "pivot_part": [
+    210.55809955415032,
+    195.72776867492485
+   ],
+   "parent": "body_lower",
+   "rest_rotation_deg": 0,
+   "z": 3,
+   "pixels": 32366
+  },
+  "eye_L": {
+   "file": "parts/eye_L.png",
+   "bbox_master": [
+    318,
+    241,
+    420,
+    315
+   ],
+   "pivot_master": [
+    369.40331694545466,
+    278.27559476188134
+   ],
+   "pivot_part": [
+    51.40331694545466,
+    37.27559476188134
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 8,
+   "pixels": 3855
+  },
+  "fin_dorsal": {
+   "file": "parts/fin_dorsal.png",
+   "bbox_master": [
+    34,
+    236,
+    202,
+    570
+   ],
+   "pivot_master": [
+    184.74940390197648,
+    430.20602954449
+   ],
+   "pivot_part": [
+    150.74940390197648,
+    194.20602954448998
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 34271
+  },
+  "fin_pec_L": {
+   "file": "parts/fin_pec_L.png",
+   "bbox_master": [
+    338,
+    473,
+    410,
+    591
+   ],
+   "pivot_master": [
+    377.5841865106721,
+    500.32776867492476
+   ],
+   "pivot_part": [
+    39.58418651067211,
+    27.327768674924755
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 5,
+   "pixels": 4959
+  },
+  "fin_pec_R": {
+   "file": "parts/fin_pec_R.png",
+   "bbox_master": [
+    151,
+    438,
+    283,
+    611
+   ],
+   "pivot_master": [
+    208.12331694545472,
+    465.2668991097074
+   ],
+   "pivot_part": [
+    57.12331694545472,
+    27.266899109707424
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 4,
+   "pixels": 15503
+  },
+  "hat": {
+   "file": "parts/hat.png",
+   "bbox_master": [
+    151,
+    34,
+    450,
+    254
+   ],
+   "pivot_master": [
+    289.9320125976286,
+    432.54342084883785
+   ],
+   "pivot_part": [
+    138.9320125976286,
+    398.54342084883785
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 9,
+   "pixels": 35853
+  },
+  "head": {
+   "file": "parts/head.png",
+   "bbox_master": [
+    73,
+    85,
+    425,
+    466
+   ],
+   "pivot_master": [
+    289.9320125976286,
+    432.54342084883785
+   ],
+   "pivot_part": [
+    216.9320125976286,
+    347.54342084883785
+   ],
+   "parent": "body_upper",
+   "rest_rotation_deg": 0,
+   "z": 6,
+   "pixels": 54058
+  },
+  "mouth": {
+   "file": "parts/mouth.png",
+   "bbox_master": [
+    340,
+    303,
+    382,
+    342
+   ],
+   "pivot_master": [
+    360.0537517280634,
+    322.68602954449
+   ],
+   "pivot_part": [
+    20.05375172806339,
+    19.686029544489998
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 7,
+   "pixels": 285
+  },
+  "tail_fin": {
+   "file": "parts/tail_fin.png",
+   "bbox_master": [
+    93,
+    801,
+    337,
+    938
+   ],
+   "pivot_master": [
+    264.22070824980256,
+    757.4408121531857
+   ],
+   "pivot_part": [
+    171.22070824980256,
+    -43.559187846814325
+   ],
+   "parent": "body_lower",
+   "rest_rotation_deg": 0,
+   "z": 1,
+   "pixels": 15018
+  },
+  "eye_closed_L": {
+   "file": "parts/eye_closed_L.png",
+   "bbox_master": [
+    217,
+    165,
+    340,
+    258
+   ],
+   "pivot_master": [
+    270.0,
+    203.0
+   ],
+   "pivot_part": [
+    53.0,
+    38.0
+   ],
+   "parent": "head",
+   "rest_rotation_deg": 0,
+   "z": 0,
+   "pixels": 4118
+  }
+ },
+ "build": {
+  "kind": "fullres-v1",
+  "view": "three-quarter",
+  "scale_from_720": 1.1687,
+  "affine_iou": 0.708,
+  "empty_parts": [],
+  "feet": {}
+ },
+ "state_variants_built": [
+  "eye_closed_L"
+ ]
+}
