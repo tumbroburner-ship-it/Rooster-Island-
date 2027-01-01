@@ -1,0 +1,74 @@
+{
+  "character": "gstbone",
+  "colors": [
+    "#ffffff",
+    "#977f65",
+    "#dcb789",
+    "#ecd6b9",
+    "#040502",
+    "#74624c",
+    "#f7b82d",
+    "#d69e4b",
+    "#d18824",
+    "#433a29",
+    "#b4946e",
+    "#1e1d15",
+    "#806e59",
+    "#785932",
+    "#f4d385",
+    "#f9f6e9",
+    "#e6b06e",
+    "#c68c47",
+    "#3d311a",
+    "#a45902",
+    "#d88002",
+    "#fce698"
+  ],
+  "source": [
+    "goldstars-trombone-fullbody-turnaround-v1-CANDIDATE.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "head",
+      "color": "#e6b06e",
+      "nearest_palette_dist": 29.6,
+      "nearest_anchor_before": "#dcb789",
+      "sampled_from": "weighted median of 11,030-px of part pixels lying >18 from every base palette entry in head"
+    },
+    {
+      "part": "head+hand_R",
+      "color": "#c68c47",
+      "nearest_palette_dist": 24.2,
+      "nearest_anchor_before": "#d69e4b",
+      "sampled_from": "weighted median of 9,157-px of part pixels lying >18 from every base palette entry in head, hand_R"
+    },
+    {
+      "part": "head+torso+hand_R",
+      "color": "#3d311a",
+      "nearest_palette_dist": 18.5,
+      "nearest_anchor_before": "#433a29",
+      "sampled_from": "weighted median of 7,294-px of part pixels lying >18 from every base palette entry in head, torso, hand_R"
+    },
+    {
+      "part": "torso+prop",
+      "color": "#a45902",
+      "nearest_palette_dist": 65.4,
+      "nearest_anchor_before": "#785932",
+      "sampled_from": "weighted median of 6,732-px of part pixels lying >18 from every base palette entry in torso, prop"
+    },
+    {
+      "part": "prop",
+      "color": "#d88002",
+      "nearest_palette_dist": 36.1,
+      "nearest_anchor_before": "#d18824",
+      "sampled_from": "weighted median of 4,874-px of part pixels lying >18 from every base palette entry in prop"
+    },
+    {
+      "part": "head",
+      "color": "#fce698",
+      "nearest_palette_dist": 28.0,
+      "nearest_anchor_before": "#f4d385",
+      "sampled_from": "weighted median of 4,141-px of part pixels lying >18 from every base palette entry in head"
+    }
+  ]
+}
