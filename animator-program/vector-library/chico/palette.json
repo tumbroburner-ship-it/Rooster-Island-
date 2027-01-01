@@ -1,0 +1,68 @@
+{
+  "character": "chico",
+  "colors": [
+    "#ffffff",
+    "#d9352c",
+    "#f1932a",
+    "#faf3e6",
+    "#090101",
+    "#270e07",
+    "#fbc240",
+    "#915944",
+    "#e1a14f",
+    "#e35a2b",
+    "#e6c775",
+    "#f6efcc",
+    "#d74a2f",
+    "#bf2d25",
+    "#fcf3b7",
+    "#13110c",
+    "#e19845",
+    "#383a2f",
+    "#bc423b",
+    "#9a9790",
+    "#261e16",
+    "#827462"
+  ],
+  "source": [
+    "chico-turnaround-v1.jpg",
+    "chico-face-parts-v1.jpg"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "torso+forearm_L",
+      "color": "#383a2f",
+      "nearest_palette_dist": 62.2,
+      "nearest_anchor_before": "#270e07",
+      "sampled_from": "weighted median of 4,986-px of part pixels lying >18 from every base palette entry in torso, forearm_L"
+    },
+    {
+      "part": "tank+comb+shorts+beak_upper",
+      "color": "#bc423b",
+      "nearest_palette_dist": 30.7,
+      "nearest_anchor_before": "#bf2d25",
+      "sampled_from": "weighted median of 3,636-px of part pixels lying >18 from every base palette entry in tank, comb, shorts, beak_upper"
+    },
+    {
+      "part": "torso",
+      "color": "#9a9790",
+      "nearest_palette_dist": 93.9,
+      "nearest_anchor_before": "#e6c775",
+      "sampled_from": "weighted median of 3,225-px of part pixels lying >18 from every base palette entry in torso"
+    },
+    {
+      "part": "torso",
+      "color": "#261e16",
+      "nearest_palette_dist": 22.0,
+      "nearest_anchor_before": "#270e07",
+      "sampled_from": "weighted median of 3,130-px of part pixels lying >18 from every base palette entry in torso"
+    },
+    {
+      "part": "torso",
+      "color": "#827462",
+      "nearest_palette_dist": 43.4,
+      "nearest_anchor_before": "#915944",
+      "sampled_from": "weighted median of 2,814-px of part pixels lying >18 from every base palette entry in torso"
+    }
+  ]
+}

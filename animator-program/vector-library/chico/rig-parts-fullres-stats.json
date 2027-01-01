@@ -1,0 +1,689 @@
+{
+  "character": "chico",
+  "studio_rig": "chico",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/chico/fullres-v1/chico.rig.v2.json",
+  "palette_colors": 22,
+  "parts": {
+    "beak_grin": {
+      "source": "studio/rigs/chico/fullres-v1/parts/beak_grin.png",
+      "paths": 12,
+      "unique_fills": 7,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#270E07",
+        "#383A2F",
+        "#E19845",
+        "#F1932A",
+        "#FAF3E6"
+      ],
+      "size_kb": 4.1,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.942,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.55,
+        "pct_pixels_off_gt16": 3.11
+      }
+    },
+    "beak_lower": {
+      "source": "studio/rigs/chico/fullres-v1/parts/beak_lower.png",
+      "paths": 36,
+      "unique_fills": 11,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#9A9790",
+        "#E19845",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 11.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.943,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.18,
+        "pct_pixels_off_gt16": 14.37
+      }
+    },
+    "beak_upper": {
+      "source": "studio/rigs/chico/fullres-v1/parts/beak_upper.png",
+      "paths": 60,
+      "unique_fills": 15,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#BC423B",
+        "#D9352C",
+        "#E19845",
+        "#E1A14F",
+        "#E6C775",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 16.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.0,
+        "pct_pixels_off_gt16": 15.23
+      }
+    },
+    "brow": {
+      "source": "studio/rigs/chico/fullres-v1/parts/brow.png",
+      "paths": 80,
+      "unique_fills": 12,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#E19845",
+        "#E1A14F",
+        "#E6C775",
+        "#F1932A",
+        "#FBC240",
+        "#FCF3B7"
+      ],
+      "size_kb": 23.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.11,
+        "pct_pixels_off_gt16": 24.3
+      }
+    },
+    "comb": {
+      "source": "studio/rigs/chico/fullres-v1/parts/comb.png",
+      "paths": 81,
+      "unique_fills": 15,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#BC423B",
+        "#BF2D25",
+        "#D9352C",
+        "#E19845",
+        "#E6C775",
+        "#F1932A",
+        "#FCF3B7"
+      ],
+      "size_kb": 34.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.963,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.09,
+        "pct_pixels_off_gt16": 18.54
+      }
+    },
+    "eye_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/eye_L.png",
+      "paths": 18,
+      "unique_fills": 11,
+      "fills": [
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#915944",
+        "#BC423B",
+        "#D9352C",
+        "#E19845",
+        "#E1A14F",
+        "#E6C775",
+        "#F1932A",
+        "#FBC240"
+      ],
+      "size_kb": 8.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.96,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.18,
+        "pct_pixels_off_gt16": 9.74
+      }
+    },
+    "eye_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/eye_R.png",
+      "paths": 30,
+      "unique_fills": 13,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#E19845",
+        "#E1A14F",
+        "#F1932A",
+        "#FAF3E6",
+        "#FBC240"
+      ],
+      "size_kb": 7.2,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.955,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.22,
+        "pct_pixels_off_gt16": 22.06
+      }
+    },
+    "foot_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/foot_L.png",
+      "paths": 112,
+      "unique_fills": 13,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#E19845",
+        "#E1A14F",
+        "#E6C775",
+        "#F6EFCC",
+        "#FBC240"
+      ],
+      "size_kb": 40.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.933,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.75,
+        "pct_pixels_off_gt16": 23.08
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/foot_R.png",
+      "paths": 61,
+      "unique_fills": 12,
+      "fills": [
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#E19845",
+        "#E1A14F",
+        "#E6C775",
+        "#FAF3E6",
+        "#FBC240"
+      ],
+      "size_kb": 26.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.945,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.18,
+        "pct_pixels_off_gt16": 23.88
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/forearm_L.png",
+      "paths": 40,
+      "unique_fills": 13,
+      "fills": [
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#BC423B",
+        "#D9352C",
+        "#E19845",
+        "#E6C775",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 15.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.927,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.92,
+        "pct_pixels_off_gt16": 21.68
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/forearm_R.png",
+      "paths": 52,
+      "unique_fills": 14,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#915944",
+        "#9A9790",
+        "#BC423B",
+        "#D74A2F",
+        "#E19845",
+        "#E35A2B",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 22.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.94,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.57,
+        "pct_pixels_off_gt16": 19.94
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/hand_L.png",
+      "paths": 42,
+      "unique_fills": 12,
+      "fills": [
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#915944",
+        "#BC423B",
+        "#D9352C",
+        "#E19845",
+        "#E1A14F",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 16.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.922,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.31,
+        "pct_pixels_off_gt16": 22.4
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/hand_R.png",
+      "paths": 59,
+      "unique_fills": 14,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#D74A2F",
+        "#E19845",
+        "#E35A2B",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 11.9,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.939,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.47,
+        "pct_pixels_off_gt16": 15.11
+      }
+    },
+    "head": {
+      "source": "studio/rigs/chico/fullres-v1/parts/head.png",
+      "paths": 70,
+      "unique_fills": 17,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#D9352C",
+        "#E19845",
+        "#E1A14F",
+        "#E35A2B",
+        "#E6C775",
+        "#F1932A",
+        "#FAF3E6",
+        "#FBC240",
+        "#FCF3B7"
+      ],
+      "size_kb": 36.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.94,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.96,
+        "pct_pixels_off_gt16": 8.84
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/shin_L.png",
+      "paths": 23,
+      "unique_fills": 11,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#E1A14F",
+        "#E6C775",
+        "#F6EFCC",
+        "#FAF3E6",
+        "#FBC240"
+      ],
+      "size_kb": 8.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.922,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 14.34,
+        "pct_pixels_off_gt16": 21.73
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/shin_R.png",
+      "paths": 7,
+      "unique_fills": 5,
+      "fills": [
+        "#090101",
+        "#261E16",
+        "#383A2F",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.921,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 13.37,
+        "pct_pixels_off_gt16": 21.43
+      }
+    },
+    "shorts": {
+      "source": "studio/rigs/chico/fullres-v1/parts/shorts.png",
+      "paths": 69,
+      "unique_fills": 14,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#BC423B",
+        "#BF2D25",
+        "#D9352C",
+        "#E19845",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 41.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.942,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.3,
+        "pct_pixels_off_gt16": 16.62
+      }
+    },
+    "tail": {
+      "source": "studio/rigs/chico/fullres-v1/parts/tail.png",
+      "paths": 11,
+      "unique_fills": 9,
+      "fills": [
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#9A9790",
+        "#E19845",
+        "#F1932A",
+        "#FAF3E6"
+      ],
+      "size_kb": 2.8,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.921,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 0.97,
+        "pct_pixels_off_gt16": 2.41
+      }
+    },
+    "tank": {
+      "source": "studio/rigs/chico/fullres-v1/parts/tank.png",
+      "paths": 96,
+      "unique_fills": 17,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#BC423B",
+        "#BF2D25",
+        "#D74A2F",
+        "#D9352C",
+        "#E19845",
+        "#E35A2B",
+        "#E6C775",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 51.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.925,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.79,
+        "pct_pixels_off_gt16": 15.59
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/thigh_L.png",
+      "paths": 19,
+      "unique_fills": 7,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#383A2F",
+        "#827462",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 7.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.93,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.38,
+        "pct_pixels_off_gt16": 10.96
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/thigh_R.png",
+      "paths": 20,
+      "unique_fills": 9,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#383A2F",
+        "#915944",
+        "#E6C775",
+        "#F6EFCC",
+        "#FAF3E6",
+        "#FFFFFF"
+      ],
+      "size_kb": 7.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.942,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.7,
+        "pct_pixels_off_gt16": 15.55
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/chico/fullres-v1/parts/torso.png",
+      "paths": 76,
+      "unique_fills": 17,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#BC423B",
+        "#BF2D25",
+        "#D74A2F",
+        "#D9352C",
+        "#E19845",
+        "#E6C775",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 66.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.931,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.83,
+        "pct_pixels_off_gt16": 10.69
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/chico/fullres-v1/parts/upperarm_L.png",
+      "paths": 21,
+      "unique_fills": 9,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#E19845",
+        "#F1932A",
+        "#FAF3E6"
+      ],
+      "size_kb": 11.4,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.932,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.36,
+        "pct_pixels_off_gt16": 8.93
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/chico/fullres-v1/parts/upperarm_R.png",
+      "paths": 66,
+      "unique_fills": 16,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#827462",
+        "#915944",
+        "#9A9790",
+        "#BC423B",
+        "#D74A2F",
+        "#E19845",
+        "#E35A2B",
+        "#E6C775",
+        "#F1932A",
+        "#F6EFCC",
+        "#FAF3E6"
+      ],
+      "size_kb": 38.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.961,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.79,
+        "pct_pixels_off_gt16": 17.81
+      }
+    },
+    "beak_open": {
+      "source": "studio/rigs/chico/fullres-v1/parts/beak_open.png",
+      "paths": 85,
+      "unique_fills": 12,
+      "fills": [
+        "#090101",
+        "#13110C",
+        "#261E16",
+        "#270E07",
+        "#383A2F",
+        "#915944",
+        "#D74A2F",
+        "#E19845",
+        "#E1A14F",
+        "#E35A2B",
+        "#E6C775",
+        "#FBC240"
+      ],
+      "size_kb": 46.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.975,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 12.57,
+        "pct_pixels_off_gt16": 25.11
+      }
+    }
+  }
+}
