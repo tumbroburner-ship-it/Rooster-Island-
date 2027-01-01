@@ -1,0 +1,279 @@
+{
+  "character": "charley",
+  "studio_rig": "charley",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/charley/fullres-v1/charley.rig.v2.json",
+  "palette_colors": 24,
+  "parts": {
+    "body_lower": {
+      "source": "studio/rigs/charley/fullres-v1/parts/body_lower.png",
+      "paths": 84,
+      "unique_fills": 16,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E445E",
+        "#1E4B6B",
+        "#262C2E",
+        "#2E536D",
+        "#373937",
+        "#386586",
+        "#3C6F95",
+        "#494844",
+        "#507EA1",
+        "#5A6871",
+        "#688CA7",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4"
+      ],
+      "size_kb": 35.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.966,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.32,
+        "pct_pixels_off_gt16": 12.02
+      }
+    },
+    "body_upper": {
+      "source": "studio/rigs/charley/fullres-v1/parts/body_upper.png",
+      "paths": 47,
+      "unique_fills": 13,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E445E",
+        "#1E4B6B",
+        "#262C2E",
+        "#2E536D",
+        "#386586",
+        "#3C6F95",
+        "#5A6871",
+        "#688CA7",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4"
+      ],
+      "size_kb": 18.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.974,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.22,
+        "pct_pixels_off_gt16": 5.07
+      }
+    },
+    "eye_L": {
+      "source": "studio/rigs/charley/fullres-v1/parts/eye_L.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#1D201E",
+        "#93A6B6",
+        "#D4D4D4"
+      ],
+      "size_kb": 2.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.939,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.19,
+        "pct_pixels_off_gt16": 5.09
+      }
+    },
+    "fin_dorsal": {
+      "source": "studio/rigs/charley/fullres-v1/parts/fin_dorsal.png",
+      "paths": 151,
+      "unique_fills": 18,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E445E",
+        "#1E4B6B",
+        "#262C2E",
+        "#2E536D",
+        "#373937",
+        "#386586",
+        "#3C6F95",
+        "#494844",
+        "#507EA1",
+        "#5A6871",
+        "#688CA7",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4",
+        "#E3E5E7",
+        "#FEF7EB"
+      ],
+      "size_kb": 68.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.974,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.72,
+        "pct_pixels_off_gt16": 20.0
+      }
+    },
+    "fin_pec_L": {
+      "source": "studio/rigs/charley/fullres-v1/parts/fin_pec_L.png",
+      "paths": 42,
+      "unique_fills": 13,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E445E",
+        "#262C2E",
+        "#2E536D",
+        "#373937",
+        "#386586",
+        "#3C6F95",
+        "#507EA1",
+        "#5A6871",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4"
+      ],
+      "size_kb": 13.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.952,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 14.97,
+        "pct_pixels_off_gt16": 27.72
+      }
+    },
+    "fin_pec_R": {
+      "source": "studio/rigs/charley/fullres-v1/parts/fin_pec_R.png",
+      "paths": 5,
+      "unique_fills": 5,
+      "fills": [
+        "#0C0D0B",
+        "#386586",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4"
+      ],
+      "size_kb": 1.8,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.989,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.31,
+        "pct_pixels_off_gt16": 1.71
+      }
+    },
+    "hat": {
+      "source": "studio/rigs/charley/fullres-v1/parts/hat.png",
+      "paths": 55,
+      "unique_fills": 16,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E4B6B",
+        "#262C2E",
+        "#373937",
+        "#386586",
+        "#3C6F95",
+        "#494844",
+        "#507EA1",
+        "#5A6871",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4",
+        "#E3E5E7",
+        "#E5D9C7",
+        "#FEF7EB"
+      ],
+      "size_kb": 37.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.966,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.74,
+        "pct_pixels_off_gt16": 12.92
+      }
+    },
+    "head": {
+      "source": "studio/rigs/charley/fullres-v1/parts/head.png",
+      "paths": 73,
+      "unique_fills": 18,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E445E",
+        "#1E4B6B",
+        "#262C2E",
+        "#2E536D",
+        "#373937",
+        "#386586",
+        "#3C6F95",
+        "#494844",
+        "#507EA1",
+        "#5A6871",
+        "#8097A8",
+        "#93A6B6",
+        "#D4D4D4",
+        "#DAAC70",
+        "#E5D9C7",
+        "#F2B465"
+      ],
+      "size_kb": 37.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.965,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.92,
+        "pct_pixels_off_gt16": 6.49
+      }
+    },
+    "mouth": {
+      "source": "studio/rigs/charley/fullres-v1/parts/mouth.png",
+      "paths": 1,
+      "unique_fills": 1,
+      "fills": [
+        "#D4D4D4"
+      ],
+      "size_kb": 0.6,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.793,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.55,
+        "pct_pixels_off_gt16": 2.2
+      }
+    },
+    "tail_fin": {
+      "source": "studio/rigs/charley/fullres-v1/parts/tail_fin.png",
+      "paths": 70,
+      "unique_fills": 17,
+      "fills": [
+        "#0C0D0B",
+        "#1D201E",
+        "#1E445E",
+        "#1E4B6B",
+        "#262C2E",
+        "#2E536D",
+        "#373937",
+        "#386586",
+        "#3C6F95",
+        "#494844",
+        "#507EA1",
+        "#688CA7",
+        "#93A6B6",
+        "#D4D4D4",
+        "#E3E5E7",
+        "#E5D9C7",
+        "#FEF7EB"
+      ],
+      "size_kb": 30.6,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.68,
+        "pct_pixels_off_gt16": 17.36
+      }
+    }
+  }
+}
