@@ -1,0 +1,67 @@
+{
+  "character": "honu",
+  "colors": [
+    "#ffffff",
+    "#d48644",
+    "#060604",
+    "#27261f",
+    "#13130f",
+    "#49443a",
+    "#ca8d57",
+    "#ab6e38",
+    "#e7d9ca",
+    "#2b2015",
+    "#a26e49",
+    "#ba7640",
+    "#fdf6e3",
+    "#3b362d",
+    "#845431",
+    "#efdabd",
+    "#db9e68",
+    "#b86b57",
+    "#735328",
+    "#3c1c1f",
+    "#824c1a"
+  ],
+  "source": [
+    "honu-turnaround-v1.webp",
+    "honu-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "shin_L+shin_R+thigh_L+thigh_R",
+      "color": "#db9e68",
+      "nearest_palette_dist": 29.7,
+      "nearest_anchor_before": "#ca8d57",
+      "sampled_from": "weighted median of 2,020-px of part pixels lying >18 from every base palette entry in shin_L, shin_R, thigh_L, thigh_R"
+    },
+    {
+      "part": "mouth_half+mouth_open",
+      "color": "#b86b57",
+      "nearest_palette_dist": 25.6,
+      "nearest_anchor_before": "#ba7640",
+      "sampled_from": "weighted median of 1,859-px of part pixels lying >18 from every base palette entry in mouth_half, mouth_open"
+    },
+    {
+      "part": "shin_L",
+      "color": "#735328",
+      "nearest_palette_dist": 19.5,
+      "nearest_anchor_before": "#845431",
+      "sampled_from": "weighted median of 562-px of part pixels lying >18 from every base palette entry in shin_L"
+    },
+    {
+      "part": "mouth_open",
+      "color": "#3c1c1f",
+      "nearest_palette_dist": 20.1,
+      "nearest_anchor_before": "#2b2015",
+      "sampled_from": "weighted median of 427-px of part pixels lying >18 from every base palette entry in mouth_open"
+    },
+    {
+      "part": "thigh_L",
+      "color": "#824c1a",
+      "nearest_palette_dist": 21.7,
+      "nearest_anchor_before": "#735328",
+      "sampled_from": "weighted median of 308-px of part pixels lying >18 from every base palette entry in thigh_L"
+    }
+  ]
+}
