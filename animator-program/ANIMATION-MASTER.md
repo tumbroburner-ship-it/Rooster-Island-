@@ -145,3 +145,70 @@ The camera serves the subjects. Every tracked character stays fully in frame —
 **P3 — EVERY PART CARRIES ITS UNDERLAP.** The area a part covers at rest must stay covered through its full range of motion: the hidden margin behind every joint is painted in, in the part's own colors, before the part is traced. No pivot ever opens a dark spot. QC: sweep each joint through its working range; any uncovered pixel inside the filled rest silhouette fails the part. (Measured by `vector-library/_tools/inpaint_underlap.py`.)
 
 **P4 — THE PALETTE CARRIES THE CHARACTER'S OWN COLORS.** Before tracing, sample the palette anchors from the approved card — eyes, beak/mouth, crest and markings. A color missing from the palette collapses into the nearest palette color, and the trace invents a wrong feature in its place: Zero's eye yellow, unanchored, traced as crest orange — the "red slash" in his eye. QC: palette-check against the card — a modal color in the art with no palette anchor within tolerance fails the package. (Checked by `inpaint_underlap.py --palette-check`.)
+
+## FULL-RES RESTORATION & CLEAN-QUEUE RULE (Ryan, 2026-12-31) — BINDING ON ALL AI ASSISTANTS WORKING ROOSTER ISLAND
+
+**R1 — CHARACTERS ARE RESTORED TO FULL RESOLUTION.** Every character is restored to and worked at the proper full-resolution animation standard — the ~2000px class of the approved boards (2048–2688px). The 720-pixel canvas cuts are retired: they are never a performance source, a tracing source, or a reference for new work again. Any character still standing on 720-derived parts is unfinished by definition, whatever state its files claim.
+
+**R2 — TEST AND AUDIT IN HOUSE BEFORE ART MOVES.** All systems are tested and audited in house — rigs, renderers, programs, pipelines — before their output goes anywhere. No assistant's say-so ships art; the audit is the gate, and a readiness claim measures whether the thing can actually do its job (a rig that can act, a renderer that consumes the real library), not whether its files load.
+
+**R3 — PASSED ART IS FILED; BAD ART IS DELETED.** Art that passes audit goes into its appropriate folder, in its proper place, the moment it passes. Art that fails is deleted off the workspace — not parked, not kept "just in case," not left in a corner folder. The workspace holds passed work and work in progress, nothing else. (Ryan's own ordered deletions and the recoverable-trash record are the only exceptions, and they are his calls, not the assistant's.)
+
+**R4 — NOTHING HANGS AROUND IN A QUEUE.** Every queue drains to zero: no finished work sits unfiled, no failed work sits unexamined, no completed job's leftovers linger. Each extraction starts FRESH from its source after every completion — no stale caches, no carried-over intermediates, no reusing the last job's outputs as this job's inputs. When a job completes, its queue is empty and its sources are clean for the next one.
+
+## A GATE AT EVERY QC SPOT (Ryan, 2026-12-31) — BINDING ON ALL AI ASSISTANTS WORKING ROOSTER ISLAND
+
+**Every stage transition in the pipeline has a gate: a named check, run at that spot, with a PASS/FAIL verdict recorded before work moves forward.** Work that has not passed its gate does not advance, does not get rendered from, and does not get reported as ready. A gate is an inspection of the thing itself (the art, the files, the frames), never the say-so of whoever produced it. The standing gates:
+
+1. **Source gate** — art entering production is an approved design of record, anchored on Ryan's approved art (Style Anchor Rule). Candidates are labeled candidates until Ryan passes them.
+2. **Cut gate** — every paper-doll part passes the alpha check over magenta (no holes, no enclosed background pockets, no fringe, no speckle fields) and the character's rest recomposite is pixel-perfect against the source board.
+3. **Rig gate** — capability, not file-loading: the rig can blink, flap, bend at its joints, and hold its props; pivots measured from the art; parenting chains verified (foot → shin → thigh).
+4. **Payload gate** — what a render will consume is verified before the render: part files byte-identical to the full-res packages (checksums), manifests complete, no derivatives (see NO DOWNSCALE DERIVATIVES).
+5. **Staging gate** — formations measured against real body widths, grounding and contact shadows verified, camera guard passed (every character fully in frame, window adjusted, never the puppet).
+6. **Render gate** — the driver proves its inputs (checksums of the parts in the rigs folder), clears stale outputs, and fails loud: a failed beat stops the run and no completion banner prints over a failure.
+7. **Assembly gate** — the cut is compared against the beat sheet as parsed data (timings, order, content), backgrounds verified to fill the frame edge to edge, audio per the scene's sound rulings.
+8. **Delivery gate** — a finished file is delivered only with its verified repo link or the file itself in front of Ryan; the audit at this gate is never the producer's own claim.
+
+**The clutter clause:** an item that fails a gate is fixed, deleted, or quarantined with its reason AT THAT GATE (R3/R4) — never passed forward on a promise, and never left unlabeled in a workspace, a folder, or on a desktop. Garbage that slips a gate is a gate failure, and the fix is to repair the gate, not just the item. (Ruled after the Half-Conch Draft 1 chain: 720-derived traces, downscaled adapters, a stale-staging render, and cut defects all reached Ryan's eye because the spots where they should have been caught had no gate standing on them.)
+
+## NO DOWNSCALE DERIVATIVES (Ryan, 2026-12-31) — BINDING ON ALL AI ASSISTANTS WORKING ROOSTER ISLAND
+
+**Character art is consumed at full resolution, end to end. There is no excuse for downscale derivatives.** No step in any pipeline — authoring, adapting, staging, rendering — may shrink, resample, or re-encode a character part to a smaller canvas for convenience, speed, or file size. Adaptation for an engine is DATA-ONLY (manifests, part lists, draw order, pivots): the part PNGs an engine consumes are byte-identical copies of the full-res package parts, checksum-verifiable against them. Output size is achieved by the camera and the engine's transforms at render time, never by shrinking the source art. A render found to have consumed downscaled derivatives is a failed render, whatever else it got right. (Ruled after Draft 1 of the Half-Conch Hustle rendered from ~600×960 adapter derivatives of the full-res rigs instead of the rigs themselves.)
+
+## INVERSE KINEMATICS — posing by targets (added 2026-12-31, Ryan's order, from the IK reference he supplied)
+
+**THE IDEA.** Forward kinematics (FK) goes from joint angles to position: set the shoulder, elbow and wrist angles and the hand lands where it lands. Inverse kinematics (IK) runs it backwards: place the end of the chain — hand, foot, tool tip — where the shot needs it, and the solver works out the joint angles that put it there. IK is how a character reaches for a conch, plants a foot, or holds a prop on a mark without hand-tuning every joint. Used across robotics, animation, games and biomechanics; our rigs use it for arms, legs, wings, necks and tails.
+
+**WHY IT IS HARD — THE FOUR FAILURE MODES.**
+- **No solution:** the target is out of reach. The chain cannot stretch; the solver must clamp to full extension toward the target, never invent length.
+- **Several solutions:** a two-link arm reaches the same point elbow-up or elbow-down. Both are correct math; only one is the pose the shot wants.
+- **Infinite solutions:** with spare joints (a human arm, a tail, a spine), the elbow can swivel while the hand stays put. The spare freedom has to be spent on a secondary goal, not left to drift.
+- **Singularities:** at a fully straight arm, one direction of motion is lost and naive solvers demand huge joint speeds. Poses near full extension are where solvers shake, snap or blow up.
+
+**THE WORKHORSE: THE TWO-LINK ARM.** Most cartoon limbs are two links — upperarm/forearm, thigh/shin — with lengths L1 and L2 and a target (x, y):
+
+- c2 = (x² + y² − L1² − L2²) / (2·L1·L2)
+- θ2 = ±acos(c2) — the elbow angle; the ± IS the elbow-up / elbow-down choice
+- θ1 = atan2(y, x) − atan2(L2·sin θ2, L1 + L2·cos θ2) — the shoulder angle
+
+If |c2| > 1 the target is unreachable (see failure mode one). The two-link analytic solution is fast, exact, and returns every solution — it is the default solver for our arms, legs and wings. Analytical solutions only exist for certain structures (the standard general case is a 6-joint arm with a spherical wrist); everything longer or stranger goes numerical.
+
+**NUMERICAL SOLVERS — FOR CHAINS THE FORMULA CAN'T COVER.** Numerical methods iterate from a guess. The key tool is the Jacobian J, which says how small joint changes move the end: Δx ≈ J·Δθ, where e is the error between target and current position.
+
+- **Jacobian transpose** — Δθ = α·Jᵀe. Simple, slow.
+- **Pseudoinverse** — Δθ = J⁺e. Faster, unstable near singularities.
+- **Damped least squares** — Δθ = Jᵀ(JJᵀ + λ²I)⁻¹e. Stable; the good default when a numerical solver is needed.
+- **CCD** — rotate one joint at a time toward the target. Easy; can look curly.
+- **FABRIK** — slide the chain's points along the links, forward and backward. Fast, natural-looking; the pick for tails, spines and necks.
+- **Optimization** — minimize error under constraints. Flexible, costs more.
+
+Learned approaches (neural networks) exist, mostly to supply good starting guesses or natural poses.
+
+**PRACTICAL RULES FOR OUR RIGS.**
+- **Orientation matters as well as position.** A hand holding a book or a gun has an angle, not just a point. (A full 3D pose needs at least 6 degrees of freedom in general.)
+- **Constraints are part of the pose:** joint limits, collisions, balance. A solved angle outside the joint's limits is not a solution.
+- **Spare joints serve secondary goals through the null space** — (I − J⁺J)z: the elbow swivels to a natural rest, the tail settles, while the end stays exactly on target.
+- **Smoothness comes from warm starts:** each frame's solve starts from the previous frame's solution. A solver restarted cold every frame pops.
+- **Pole targets decide the bend.** A pole target tells the rig which way the knee or elbow points — it is how the ± choice above gets art-directed instead of left to the math. Every IK limb on a Rooster Island rig carries a pole: elbows point down/back, knees forward, per the character's anatomy.
+
+**REFERENCE TOOLS** (for study and experiments, not dependencies): robotics — MoveIt, KDL, TRAC-IK, IKFast, Pinocchio, Drake; animation and games — Blender's IK constraint, Unity's Animation Rigging, Unreal's Control Rig; Python experiments — ikpy, PyBullet. In our own stack, IK lives in the Godot rigs project (the Deformation Engine's IK Solver component) — Godot handles this natively; no second animation engine is bought.
