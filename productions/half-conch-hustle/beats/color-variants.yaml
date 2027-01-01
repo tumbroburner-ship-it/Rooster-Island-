@@ -2,47 +2,57 @@
 # YNI name<->color per Ryan's ruling of 2026-12-30 (bible/characters/yni.md):
 #   blue = KEONE (bass), red = KIMO (drums), green = KU (keys), yellow = KAINOA (guitar).
 # The four Guyz are individual bodies with individual rigs — NOT one shared body recolored.
-# Tints below are jacket/accent modulate values (RGB 0-1) applied to each character's own rig.
+# Tints below are MEASURED colors sampled from each character's own full-res rig parts
+# (median of opaque pixels), replacing the earlier approximate values. RGB 0-1 + hex per entry.
 
 color_variants:
   KEONE:
     base_rig: keone
-    tint: [0.25, 0.55, 0.95]
+    tint: [0.224, 0.545, 0.698]
+    hex: "#398BB2"
     accent: [0.9, 0.9, 1.0]
-    note: "Blue jacket — Keone, bass"
+    note: "Blue jacket — Keone, bass. Sampled from yni/fullres-v1/parts/shirt.png (median opaque)."
 
   KIMO:
     base_rig: kimo
-    tint: [0.95, 0.35, 0.30]
+    tint: [0.851, 0.322, 0.165]
+    hex: "#D9522A"
     accent: [1.0, 0.85, 0.2]
-    note: "Red jacket — Kimo, drums"
+    note: "Red jacket — Kimo, drums. Sampled from yni-red/fullres-v1/parts/shirt.png, red-family jacket pixels only (whole-part median is dragged orange-brown by fur in the part; red-family median is #D9522A, hue 14 deg)."
 
   KU:
     base_rig: ku
-    tint: [0.30, 0.75, 0.40]
+    tint: [0.376, 0.651, 0.263]
+    hex: "#60A643"
     accent: [0.85, 1.0, 0.7]
-    note: "Green jacket — Ku, keys"
+    note: "Green jacket — Ku, keys. Sampled from yni-green/fullres-v1/parts/shirt.png (median opaque)."
 
   KAINOA:
     base_rig: kainoa
-    tint: [0.95, 0.85, 0.25]
+    tint: [0.961, 0.757, 0.188]
+    hex: "#F5C130"
     accent: [1.0, 0.95, 0.6]
-    note: "Yellow jacket — Kainoa, guitar"
+    note: "Yellow jacket — Kainoa, guitar. Sampled from yni-yellow/fullres-v1/parts/shirt.png (median opaque)."
 
   PAKA:
     base_rig: paka
-    tint: [1.0, 0.95, 0.9]
-    accent: [0.95, 0.4, 0.55]
-    note: "Flower over left eye, cream lei"
+    tint: [0.961, 0.882, 0.729]
+    hex: "#F5E1BA"
+    accent: [0.922, 0.690, 0.220]
+    accent_hex: "#EBB038"
+    note: "Lei is a smooth cream band — sampled from paka/fullres-v1/parts/lei.png (median opaque). Flower over left eye is golden — sampled from paka/fullres-v1/parts/flower.png (median opaque), carried in accent."
 
   ZERO:
     base_rig: zero
-    tint: [0.85, 0.82, 0.78]
+    tint: [0.796, 0.322, 0.204]
+    hex: "#CB5234"
     accent: [0.4, 0.35, 0.3]
-    note: "Dusty jacket"
+    note: "Rust shirt — sampled from zero/fullres-v1/parts/shirt.png (median opaque)."
 
   ALTON:
     base_rig: alton
-    tint: [0.95, 0.9, 0.75]
-    accent: [0.9, 0.7, 0.2]
-    note: "Stage O.S. — optional soft modulate if ever visible"
+    tint: [0.980, 0.910, 0.780]
+    hex: "#FAE8C7"
+    accent: [0.851, 0.604, 0.314]
+    accent_hex: "#D99A50"
+    note: "Sampled from CANDIDATE art (art/toaster-alton-card-v3-CANDIDATE.webp): cream coat sampled from the card body; accent is his horn tan sampled from the same card. Pork pie hat and tie on the card are near-black #1D1A11. Stage O.S. — optional soft modulate if ever visible."
