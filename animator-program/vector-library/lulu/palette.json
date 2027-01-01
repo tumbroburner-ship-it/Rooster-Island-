@@ -1,0 +1,50 @@
+{
+  "character": "lulu",
+  "colors": [
+    "#ffffff",
+    "#ffd77e",
+    "#26a738",
+    "#0a0a06",
+    "#fff3ce",
+    "#f1ffe5",
+    "#fbca65",
+    "#4e954a",
+    "#334d24",
+    "#d0c57e",
+    "#f9e7af",
+    "#e2e7b3",
+    "#d0a76d",
+    "#fbf6e5",
+    "#6e512f",
+    "#28872f",
+    "#055618",
+    "#161614"
+  ],
+  "source": [
+    "lulu-turnaround-v1.webp",
+    "lulu-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "shirt",
+      "color": "#28872f",
+      "nearest_palette_dist": 33.3,
+      "nearest_anchor_before": "#26a738",
+      "sampled_from": "weighted median of 7,195-px of part pixels lying >18 from every base palette entry in shirt"
+    },
+    {
+      "part": "shirt",
+      "color": "#055618",
+      "nearest_palette_dist": 48.4,
+      "nearest_anchor_before": "#334d24",
+      "sampled_from": "weighted median of 5,317-px of part pixels lying >18 from every base palette entry in shirt"
+    },
+    {
+      "part": "mouth_half",
+      "color": "#161614",
+      "nearest_palette_dist": 22.0,
+      "nearest_anchor_before": "#0a0a06",
+      "sampled_from": "weighted median of 400-px of part pixels lying >18 from every base palette entry in mouth_half"
+    }
+  ]
+}
