@@ -1,0 +1,68 @@
+{
+  "character": "chey",
+  "colors": [
+    "#ffffff",
+    "#fce3ad",
+    "#a14a10",
+    "#b65d19",
+    "#c14310",
+    "#060905",
+    "#ecb229",
+    "#b06831",
+    "#45230f",
+    "#f8d697",
+    "#feec88",
+    "#febd0e",
+    "#8e461a",
+    "#17150e",
+    "#fcf1aa",
+    "#cb9b39",
+    "#f4cd4a",
+    "#261e16",
+    "#9d582d",
+    "#f8e3c4",
+    "#f3c337",
+    "#962d0d"
+  ],
+  "source": [
+    "chey-turnaround-v1.webp",
+    "chey-face-parts-v1.webp"
+  ],
+  "anchors_added_2026-12-31": [
+    {
+      "part": "torso",
+      "color": "#261e16",
+      "nearest_palette_dist": 19.2,
+      "nearest_anchor_before": "#17150e",
+      "sampled_from": "weighted median of 1,180-px of part pixels lying >18 from every base palette entry in torso"
+    },
+    {
+      "part": "tail",
+      "color": "#9d582d",
+      "nearest_palette_dist": 25.2,
+      "nearest_anchor_before": "#b06831",
+      "sampled_from": "weighted median of 1,129-px of part pixels lying >18 from every base palette entry in tail"
+    },
+    {
+      "part": "thigh_L",
+      "color": "#f8e3c4",
+      "nearest_palette_dist": 23.3,
+      "nearest_anchor_before": "#fce3ad",
+      "sampled_from": "weighted median of 481-px of part pixels lying >18 from every base palette entry in thigh_L"
+    },
+    {
+      "part": "foot_L",
+      "color": "#f3c337",
+      "nearest_palette_dist": 21.5,
+      "nearest_anchor_before": "#f4cd4a",
+      "sampled_from": "weighted median of 463-px of part pixels lying >18 from every base palette entry in foot_L"
+    },
+    {
+      "part": "beak_open",
+      "color": "#962d0d",
+      "nearest_palette_dist": 29.3,
+      "nearest_anchor_before": "#8e461a",
+      "sampled_from": "weighted median of 375-px of part pixels lying >18 from every base palette entry in beak_open"
+    }
+  ]
+}

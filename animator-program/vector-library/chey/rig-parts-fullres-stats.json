@@ -1,0 +1,431 @@
+{
+  "character": "chey",
+  "studio_rig": "chey",
+  "source_package": "fullres-v1",
+  "rig_file": "studio/rigs/chey/fullres-v1/chey.rig.v2.json",
+  "palette_colors": 22,
+  "parts": {
+    "beak_lower": {
+      "source": "studio/rigs/chey/fullres-v1/parts/beak_lower.png",
+      "paths": 5,
+      "unique_fills": 5,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#B65D19",
+        "#F3C337",
+        "#FEBD0E"
+      ],
+      "size_kb": 1.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.953,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.63,
+        "pct_pixels_off_gt16": 10.67
+      }
+    },
+    "beak_upper": {
+      "source": "studio/rigs/chey/fullres-v1/parts/beak_upper.png",
+      "paths": 5,
+      "unique_fills": 4,
+      "fills": [
+        "#17150E",
+        "#261E16",
+        "#ECB229",
+        "#FEBD0E"
+      ],
+      "size_kb": 1.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.958,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.55,
+        "pct_pixels_off_gt16": 11.42
+      }
+    },
+    "comb": {
+      "source": "studio/rigs/chey/fullres-v1/parts/comb.png",
+      "paths": 3,
+      "unique_fills": 3,
+      "fills": [
+        "#060905",
+        "#B06831",
+        "#B65D19"
+      ],
+      "size_kb": 3.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.947,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 5.87,
+        "pct_pixels_off_gt16": 5.21
+      }
+    },
+    "foot_L": {
+      "source": "studio/rigs/chey/fullres-v1/parts/foot_L.png",
+      "paths": 26,
+      "unique_fills": 9,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#45230F",
+        "#CB9B39",
+        "#ECB229",
+        "#F3C337",
+        "#FEBD0E",
+        "#FFFFFF"
+      ],
+      "size_kb": 14.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.947,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 11.64,
+        "pct_pixels_off_gt16": 21.21
+      }
+    },
+    "foot_R": {
+      "source": "studio/rigs/chey/fullres-v1/parts/foot_R.png",
+      "paths": 15,
+      "unique_fills": 7,
+      "fills": [
+        "#17150E",
+        "#261E16",
+        "#ECB229",
+        "#F3C337",
+        "#F8D697",
+        "#FEBD0E",
+        "#FFFFFF"
+      ],
+      "size_kb": 6.2,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.943,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 10.99,
+        "pct_pixels_off_gt16": 23.17
+      }
+    },
+    "forearm_L": {
+      "source": "studio/rigs/chey/fullres-v1/parts/forearm_L.png",
+      "paths": 1,
+      "unique_fills": 1,
+      "fills": [
+        "#C14310"
+      ],
+      "size_kb": 0.4,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.817,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.5,
+        "pct_pixels_off_gt16": 6.15
+      }
+    },
+    "forearm_R": {
+      "source": "studio/rigs/chey/fullres-v1/parts/forearm_R.png",
+      "paths": 7,
+      "unique_fills": 4,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#962D0D",
+        "#C14310"
+      ],
+      "size_kb": 4.5,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.872,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.92,
+        "pct_pixels_off_gt16": 3.61
+      }
+    },
+    "hand_L": {
+      "source": "studio/rigs/chey/fullres-v1/parts/hand_L.png",
+      "paths": 9,
+      "unique_fills": 7,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#9D582D",
+        "#A14A10",
+        "#B06831",
+        "#B65D19",
+        "#C14310"
+      ],
+      "size_kb": 3.5,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.92,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.85,
+        "pct_pixels_off_gt16": 5.91
+      }
+    },
+    "hand_R": {
+      "source": "studio/rigs/chey/fullres-v1/parts/hand_R.png",
+      "paths": 6,
+      "unique_fills": 3,
+      "fills": [
+        "#17150E",
+        "#9D582D",
+        "#C14310"
+      ],
+      "size_kb": 5.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 3.24,
+        "pct_pixels_off_gt16": 9.64
+      }
+    },
+    "head": {
+      "source": "studio/rigs/chey/fullres-v1/parts/head.png",
+      "paths": 36,
+      "unique_fills": 11,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#45230F",
+        "#B06831",
+        "#B65D19",
+        "#C14310",
+        "#F8D697",
+        "#FCF1AA",
+        "#FEBD0E",
+        "#FEEC88"
+      ],
+      "size_kb": 25.1,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.968,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 6.21,
+        "pct_pixels_off_gt16": 10.45
+      }
+    },
+    "shin_L": {
+      "source": "studio/rigs/chey/fullres-v1/parts/shin_L.png",
+      "paths": 8,
+      "unique_fills": 6,
+      "fills": [
+        "#060905",
+        "#261E16",
+        "#ECB229",
+        "#F8E3C4",
+        "#FEBD0E",
+        "#FFFFFF"
+      ],
+      "size_kb": 3.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.34,
+        "pct_pixels_off_gt16": 14.68
+      }
+    },
+    "shin_R": {
+      "source": "studio/rigs/chey/fullres-v1/parts/shin_R.png",
+      "paths": 8,
+      "unique_fills": 7,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#8E461A",
+        "#ECB229",
+        "#F8E3C4",
+        "#FFFFFF"
+      ],
+      "size_kb": 3.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.941,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.42,
+        "pct_pixels_off_gt16": 10.97
+      }
+    },
+    "shirt": {
+      "source": "studio/rigs/chey/fullres-v1/parts/shirt.png",
+      "paths": 16,
+      "unique_fills": 5,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#B06831",
+        "#B65D19",
+        "#C14310"
+      ],
+      "size_kb": 17.3,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.956,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 4.49,
+        "pct_pixels_off_gt16": 5.96
+      }
+    },
+    "tail": {
+      "source": "studio/rigs/chey/fullres-v1/parts/tail.png",
+      "paths": 17,
+      "unique_fills": 9,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#45230F",
+        "#9D582D",
+        "#A14A10",
+        "#B65D19",
+        "#C14310",
+        "#F8E3C4"
+      ],
+      "size_kb": 15.0,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.962,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 8.51,
+        "pct_pixels_off_gt16": 14.12
+      }
+    },
+    "thigh_L": {
+      "source": "studio/rigs/chey/fullres-v1/parts/thigh_L.png",
+      "paths": 9,
+      "unique_fills": 7,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#9D582D",
+        "#B06831",
+        "#B65D19",
+        "#F8E3C4",
+        "#FFFFFF"
+      ],
+      "size_kb": 4.7,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.983,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 9.97,
+        "pct_pixels_off_gt16": 13.21
+      }
+    },
+    "thigh_R": {
+      "source": "studio/rigs/chey/fullres-v1/parts/thigh_R.png",
+      "paths": 12,
+      "unique_fills": 8,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#B06831",
+        "#B65D19",
+        "#F8D697",
+        "#F8E3C4",
+        "#FFFFFF"
+      ],
+      "size_kb": 5.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.982,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 7.64,
+        "pct_pixels_off_gt16": 11.2
+      }
+    },
+    "torso": {
+      "source": "studio/rigs/chey/fullres-v1/parts/torso.png",
+      "paths": 31,
+      "unique_fills": 9,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#8E461A",
+        "#962D0D",
+        "#A14A10",
+        "#B65D19",
+        "#C14310",
+        "#F8E3C4"
+      ],
+      "size_kb": 26.4,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.938,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 2.39,
+        "pct_pixels_off_gt16": 4.98
+      }
+    },
+    "upperarm_L": {
+      "source": "studio/rigs/chey/fullres-v1/parts/upperarm_L.png",
+      "paths": 9,
+      "unique_fills": 5,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#B65D19",
+        "#C14310"
+      ],
+      "size_kb": 4.0,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.927,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.54,
+        "pct_pixels_off_gt16": 3.51
+      }
+    },
+    "upperarm_R": {
+      "source": "studio/rigs/chey/fullres-v1/parts/upperarm_R.png",
+      "paths": 12,
+      "unique_fills": 5,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#B65D19",
+        "#C14310"
+      ],
+      "size_kb": 6.1,
+      "trace_mode": "cutout",
+      "alpha_iou": 0.95,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 1.89,
+        "pct_pixels_off_gt16": 3.9
+      }
+    },
+    "beak_open": {
+      "source": "studio/rigs/chey/fullres-v1/parts/beak_open.png",
+      "paths": 21,
+      "unique_fills": 7,
+      "fills": [
+        "#060905",
+        "#17150E",
+        "#261E16",
+        "#45230F",
+        "#962D0D",
+        "#ECB229",
+        "#FEBD0E"
+      ],
+      "size_kb": 6.9,
+      "trace_mode": "stacked",
+      "alpha_iou": 0.957,
+      "non_palette_fills": [],
+      "fidelity": {
+        "mean_abs_diff": 15.35,
+        "pct_pixels_off_gt16": 27.17
+      }
+    }
+  }
+}
