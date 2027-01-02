@@ -510,6 +510,177 @@
       .hero-banner, .island-spread, .band-spread { grid-template-columns: 1fr; }
       .hero-copy, .hero-art-frame, .arcade-card { transform: none; }
     }
+
+    /* ---------- WORLD STACK: NESTED PORTAL ---------- */
+    .portal-rig { max-width: 1120px; margin: 0 auto; padding: 32px 24px 72px; }
+    .trail-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 18px; }
+    .crumb-btn, .altitude-pill { background: var(--paper); color: var(--ink); border: var(--border); box-shadow: 3px 3px 0 var(--ink); padding: 6px 12px; font-weight: 900; font-size: 0.8rem; text-transform: uppercase; cursor: pointer; font-family: inherit; }
+    .crumb-btn.active { background: var(--gold); }
+    .crumb-btn:disabled { opacity: .45; cursor: default; }
+    .altitude-pill { background: var(--teal); color: var(--paper); cursor: default; }
+    .portal-stage { position: relative; overflow: hidden; background: var(--paper); border: var(--border); box-shadow: 10px 10px 0 var(--ink); padding: 28px; transition: background 0.25s ease, color 0.25s ease; }
+    .portal-stage[data-axis="deep"] { background: #162b30; color: var(--cream); }
+    .portal-stage[data-axis="high"] { background: #fdf3d7; color: var(--ink); }
+    .portal-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 3px solid currentColor; padding-bottom: 14px; margin-bottom: 22px; }
+    .portal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .branch-btn { text-align: left; background: var(--cream); color: var(--ink); border: var(--border); box-shadow: 5px 5px 0 var(--ink); padding: 18px; cursor: pointer; transition: transform 0.14s ease, background 0.14s ease; font-family: inherit; }
+    .branch-btn:hover { transform: translate(-3px, -3px); background: var(--gold); }
+    .branch-dir { display: inline-block; font-size: 0.72rem; font-weight: 900; text-transform: uppercase; background: var(--red); color: var(--paper); padding: 2px 8px; border: 2px solid var(--ink); margin-bottom: 8px; }
+    .branch-title { font-size: 1.15rem; font-weight: 900; text-transform: uppercase; }
+    .branch-note { font-size: 0.88rem; font-weight: 600; margin-top: 6px; }
+
+    .plate-backdrop { position: relative; width: 100%; aspect-ratio: 16 / 9; max-height: 300px; margin-bottom: 20px; border: var(--border); background: var(--teal-dark); overflow: hidden; }
+    .plate-backdrop img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease, filter 0.25s ease; }
+    .portal-stage[data-axis="deep"] .plate-backdrop img { transform: scale(1.05); filter: saturate(0.85) contrast(1.12) brightness(0.72); }
+    .portal-stage[data-axis="high"] .plate-backdrop img { transform: scale(1.02); filter: saturate(1.12) contrast(1.05) brightness(1.03); }
+    .plate-tag { position: absolute; left: 12px; bottom: 12px; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); padding: 4px 10px; font-size: 0.74rem; font-weight: 900; text-transform: uppercase; }
+  /* ---------- RECORD CRATE & STAMPED QUIZ (Gemini share section 6) ---------- */
+    .crate-stamp-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      transform: rotate(-2deg);
+      margin-bottom: 14px;
+    }
+
+    .stamp-verdict {
+      margin: 0 0 18px;
+      padding: 12px 16px;
+      background: var(--paper);
+      color: var(--ink);
+      border: 3px dashed var(--red);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+  /* ---------- JUKEBOX META, REQUEST LINE, PILL FLASH (Gemini share sections 8-12) ---------- */
+    .radio-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .radio-badge {
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+      font-size: 0.9rem;
+    }
+
+    .radio-now {
+      background: var(--paper);
+      color: var(--ink);
+      border: 2px solid var(--gold);
+      padding: 3px 9px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .radio-state {
+      background: var(--teal);
+      color: var(--paper);
+      border: 2px solid var(--cream);
+      padding: 3px 8px;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .radio-state[data-state="playing"] {
+      background: var(--red);
+      color: var(--paper);
+    }
+
+    .medley-badge {
+      background: var(--gold);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      padding: 3px 9px;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      transform: rotate(-1.5deg);
+    }
+
+    .request-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .request-input {
+      width: min(210px, 46vw);
+      background: var(--cream);
+      color: var(--ink);
+      border: 2px solid var(--gold);
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .request-input::placeholder {
+      color: #4b463d;
+    }
+
+    .radio-request-pill {
+      background: var(--paper);
+      color: var(--ink);
+      border: 2px solid var(--red);
+      padding: 3px 8px;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      max-width: 240px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .radio-request-pill {
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+
+    .radio-request-pill:hover {
+      background: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    @keyframes pillCueFlash {
+      0% {
+        background: var(--gold);
+        transform: translateY(-2px) scale(1.06) rotate(-1.5deg);
+        box-shadow: 0 0 0 3px var(--gold), 3px 3px 0 var(--ink);
+      }
+      55% {
+        background: var(--red);
+        color: var(--paper);
+        transform: translateY(-1px) scale(1.03) rotate(1deg);
+      }
+      100% {
+        background: var(--paper);
+        color: var(--ink);
+        transform: none;
+        box-shadow: none;
+      }
+    }
+
+    .radio-request-pill.is-cued {
+      animation: pillCueFlash 460ms cubic-bezier(0.2, 0.85, 0.3, 1);
+    }
+    @media (max-width: 680px) { .portal-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body class="locked">
@@ -528,6 +699,7 @@
     <div class="brand-stamp">Rooster Island</div>
     <div class="nav-pills">
       <a href="#cast">Cast Wall</a>
+      <a href="#world-stack">World Stack</a>
       <a href="#bands">The Bands</a>
       <a href="#map">Island Map</a>
       <a href="#games">Mean Roosters</a>
@@ -562,6 +734,557 @@
     <h2 class="scene-title">The Reacting Cast Wall</h2>
     <div class="cast-wall" id="cast-wall"></div>
   </section>
+
+
+  <!-- WORLD STACK: NESTED CHARACTER PORTALS -->
+  <section id="world-stack" class="portal-rig">
+    <div class="trail-bar" id="trail-bar"></div>
+    <div class="portal-stage" id="portal-stage" data-axis="level">
+      <div class="plate-backdrop" id="plate-backdrop">
+        <img id="plate-img" src="assets/img/plates/boardwalk-2048x1152.png" alt="Rooster Island depth plate" />
+        <span class="plate-tag" id="plate-tag">2048×1152 Plate • Shore</span>
+      </div>
+      <div class="portal-header">
+        <div>
+          <div id="portal-kicker" style="font-size:0.8rem;font-weight:900;text-transform:uppercase;">Layer 0</div>
+          <h2 id="portal-title" style="font-size:clamp(1.6rem,3.5vw,2.4rem);text-transform:uppercase;">Pick a Character</h2>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="crumb-btn" id="copy-link-btn" type="button">Copy Link</button>
+          <button class="crumb-btn" id="back-btn" type="button">&larr; Pull Back</button>
+        </div>
+      </div>
+      <p id="portal-desc" style="font-weight:700;margin-bottom:20px;"></p>
+      <div class="portal-grid" id="portal-grid"></div>
+    </div>
+  </section>
+
+  <script>
+    const ROOSTER_NODES = {
+      root: {
+        title: "Boardwalk Roster",
+        altitude: 0,
+        axis: "level",
+        desc: "Hit any character to crack open 4 routes—some drop deeper under the island, others climb higher up the ridge.",
+        exits: [
+          { label: "Toaster Alton", dir: "Open 4", note: "Galley vents, boiler crawl, roof dish, dock crane.", to: "toaster" },
+          { label: "Zero", dir: "Open 4", note: "Tide tunnels, scrap yard, lookout wire, static shack.", to: "zero" },
+          { label: "Brine", dir: "Open 4", note: "Keel vault, salt cistern, crow's nest, reef buoy.", to: "brine" },
+          { label: "Jackson", dir: "Open 4", note: "Cargo hold, manifest pit, gantry deck, yard tower.", to: "jackson" },
+          { label: "Uncle Punako", dir: "Open 4", note: "Lava cellar, root cistern, banyan porch, ridge shrine.", to: "punako" },
+          { label: "Mina Cowrie", dir: "Open 4", note: "Grotto cache, backroom ledger, lantern ridge, signal bell.", to: "mina" },
+          { label: "Dig", dir: "Open 4", note: "Trench sump, core shaft, spoil heap, survey crow's nest.", to: "dig" },
+          { label: "Mona Puka", dir: "Open 4", note: "Sea cave, tide arch, cliff ledge, starlight blind.", to: "mona" },
+          { label: "Ika Finger", dir: "Open 4", note: "Ink vat, drain sluice, loft rafters, harbor lamp.", to: "ika" },
+          { label: "The Great Manx", dir: "Open 4", note: "Sub-vault, foundry pit, crown parapet, sky bridge.", to: "manx" },
+          { label: "Harmony", dir: "Open 4", note: "Echo cistern, choir cellar, bell loft, wind spire.", to: "harmony" },
+          { label: "Chico", dir: "Open 4", note: "Skiff bilge, bait locker, jib yard, masthead.", to: "chico" },
+          { label: "Medium Rare", dir: "Open 4", note: "Tape bunker, sub-amp room, booth balcony, broadcast dish.", to: "medium_rare" },
+          { label: "Record Crate", dir: "Spin 4", note: "Mastered cuts, YNI Guyz, Gold Stars, Showstopper Medley.", to: "record_crate" },
+          { label: "Stamped Quiz", dir: "Stamp 4", note: "Test your island clearance and earn a dockside mark.", to: "stamped_quiz" }
+        ]
+      },
+
+      // 1. TOASTER ALTON
+      toaster: {
+        title: "Toaster Alton's Threads",
+        altitude: -1,
+        axis: "deep",
+        desc: "Grease-warmed passages behind the diner.",
+        exits: [
+          { label: "Sub-Basement Fryer", dir: "Deeper -2", note: "Where the spare coils hum.", to: "toaster_fryer" },
+          { label: "Pipe Crawl", dir: "Deeper -2", note: "Tight ink corridor to the seawall.", to: "toaster_crawl" },
+          { label: "Grease Hood Catwalk", dir: "Higher +1", note: "Above the fryers with a view of Limu Cove.", to: "toaster_catwalk" },
+          { label: "Radio Mast Perch", dir: "Higher +3", note: "Tune straight into theme.m4a.", to: "toaster_mast", audio: "assets/audio/theme.m4a" }
+        ]
+      },
+      toaster_fryer: { title: "Sub-Basement Fryer", altitude: -3, axis: "deep", desc: "Twin pilot lights and copper manifolds.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Toaster Alton.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      toaster_crawl: { title: "Pipe Crawl", altitude: -3, axis: "deep", desc: "Steam valves rattling under the floorboards.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Toaster Alton.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      toaster_catwalk: { title: "Grease Hood Catwalk", altitude: 1, axis: "high", desc: "Hot steel overlooking the dock apron.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Toaster Alton.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      toaster_mast: { title: "Radio Mast Perch", altitude: 3, axis: "high", desc: "Guy wires singing in the trade wind.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Toaster Alton.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 2. ZERO
+      zero: {
+        title: "Zero's Dead Drops",
+        altitude: -1,
+        axis: "deep",
+        desc: "Half-flooded shortcuts and rooftop relays.",
+        exits: [
+          { label: "Culvert Lock", dir: "Deeper -3", note: "Echoes from the Mean Roosters yard.", to: "zero_culvert" },
+          { label: "Sunken Crate", dir: "Deeper -2", note: "Mastered cuts stashed in wax.", to: "zero_crate", audio: "assets/audio/shipwreckd.mp3" },
+          { label: "Water Tower Rim", dir: "Higher +2", note: "Wind-scoured angle on the cast wall.", to: "zero_rim" },
+          { label: "Beacon Relay", dir: "Higher +4", note: "Highest antenna on the rock.", to: "zero_beacon" }
+        ]
+      },
+      zero_culvert: { title: "Culvert Lock", altitude: -4, axis: "deep", desc: "Iron gates dripping into the basin.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Zero.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      zero_crate: { title: "Sunken Crate", altitude: -3, axis: "deep", desc: "Sealed sleeves waiting for low tide.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Zero.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      zero_rim: { title: "Water Tower Rim", altitude: 2, axis: "high", desc: "Riveted tank edge with zero guardrails.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Zero.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      zero_beacon: { title: "Beacon Relay", altitude: 4, axis: "high", desc: "Strobe lenses sweeping the horizon.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Zero.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 3. BRINE
+      brine: {
+        title: "Brine's Bearings",
+        altitude: -2,
+        axis: "deep",
+        desc: "Salt-crusted drops and masthead lines.",
+        exits: [
+          { label: "Bilge Chamber", dir: "Deeper -4", note: "Bottom of the hull stack.", to: "brine_bilge" },
+          { label: "Kelp Sluice", dir: "Deeper -3", note: "Cold current under the pilings.", to: "brine_sluice", audio: "assets/audio/swashbuckler.mp3" },
+          { label: "Rigging Deck", dir: "Higher +1", note: "Rope ladders between hulls.", to: "brine_rigging" },
+          { label: "Cliff Signal Hut", dir: "Higher +3", note: "Lookout over incoming boats.", to: "brine_hut" }
+        ]
+      },
+      brine_bilge: { title: "Bilge Chamber", altitude: -5, axis: "deep", desc: "Dark timbers and brass pumps.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Brine.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      brine_sluice: { title: "Kelp Sluice", altitude: -4, axis: "deep", desc: "Green surge rushing past barnacles.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Brine.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      brine_rigging: { title: "Rigging Deck", altitude: 1, axis: "high", desc: "Tarred hemp and tensioned stays.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Brine.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      brine_hut: { title: "Cliff Signal Hut", altitude: 3, axis: "high", desc: "Flag lockers and brass spyglasses.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Brine.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 4. JACKSON
+      jackson: {
+        title: "Jackson's Yard",
+        altitude: -1,
+        axis: "deep",
+        desc: "Freight manifests, pallets, and crane towers.",
+        exits: [
+          { label: "Bonded Hold", dir: "Deeper -3", note: "Unclaimed crates under lock.", to: "jackson_hold" },
+          { label: "Scale Pit", dir: "Deeper -2", note: "Under-deck counterweight rails.", to: "jackson_pit" },
+          { label: "Tally Mezzanine", dir: "Higher +1", note: "Clipboards above the forklifts.", to: "jackson_mezz" },
+          { label: "Gantry Cab", dir: "Higher +4", note: "Panoramic view of the berth.", to: "jackson_cab" }
+        ]
+      },
+      jackson_hold: { title: "Bonded Hold", altitude: -4, axis: "deep", desc: "Stenciled wood and damp burlap.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Jackson.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      jackson_pit: { title: "Scale Pit", altitude: -3, axis: "deep", desc: "Greased rollers and iron bearings.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Jackson.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      jackson_mezz: { title: "Tally Mezzanine", altitude: 1, axis: "high", desc: "Dispatch bells and stacked ledgers.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Jackson.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      jackson_cab: { title: "Gantry Cab", altitude: 4, axis: "high", desc: "Glass box swinging over the channel.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Jackson.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 5. UNCLE PUNAKO
+      punako: {
+        title: "Uncle Punako's Grounds",
+        altitude: 0,
+        axis: "level",
+        desc: "Old basalt cellars and high banyan branches.",
+        exits: [
+          { label: "Lava Tube Vault", dir: "Deeper -4", note: "Cool stone where stories keep.", to: "punako_vault" },
+          { label: "Root Cistern", dir: "Deeper -2", note: "Filtered rain beneath the lawn.", to: "punako_cistern" },
+          { label: "Lanai Overlook", dir: "Higher +2", note: "Rocker chairs and harbor breeze.", to: "punako_lanai" },
+          { label: "Ridge Altar", dir: "Higher +4", note: "Highest stone on the old trail.", to: "punako_altar" }
+        ]
+      },
+      punako_vault: { title: "Lava Tube Vault", altitude: -4, axis: "deep", desc: "Echoing archways in black rock.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Uncle Punako.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      punako_cistern: { title: "Root Cistern", altitude: -2, axis: "deep", desc: "Tangled roots dipping into clear water.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Uncle Punako.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      punako_lanai: { title: "Lanai Overlook", altitude: 2, axis: "high", desc: "Shaded veranda with a long memory.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Uncle Punako.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      punako_altar: { title: "Ridge Altar", altitude: 4, axis: "high", desc: "Sun-bleached markers facing west.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Uncle Punako.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 6. MINA COWRIE
+      mina: {
+        title: "Mina Cowrie's Circuit",
+        altitude: 1,
+        axis: "high",
+        desc: "Terrace stalls that drop into hidden coves or climb to the ridge.",
+        exits: [
+          { label: "Shell Cellar", dir: "Deeper -2", note: "Cool stone below the counter.", to: "mina_cellar", audio: "assets/audio/a-love-note.mp3" },
+          { label: "Smuggler Steps", dir: "Deeper -1", note: "Side stairs to the skiffs.", to: "mina_steps" },
+          { label: "Lantern Terrace", dir: "Higher +2", note: "String lights and harbor wind.", to: "mina_terrace" },
+          { label: "Ridge Bell", dir: "Higher +4", note: "Top of Mina's climb.", to: "mina_bell" }
+        ]
+      },
+      mina_cellar: { title: "Shell Cellar", altitude: -3, axis: "deep", desc: "Crates of mother-of-pearl and rumors.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Mina Cowrie.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mina_steps: { title: "Smuggler Steps", altitude: -1, axis: "deep", desc: "Narrow stairs carved in coral.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Mina Cowrie.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mina_terrace: { title: "Lantern Terrace", altitude: 3, axis: "high", desc: "Warm glass bulbs over the promenade.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Mina Cowrie.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mina_bell: { title: "Ridge Bell", altitude: 5, axis: "high", desc: "Bronze clapper waiting for a storm.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Mina Cowrie.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 7. DIG
+      dig: {
+        title: "Dig's Trench",
+        altitude: -2,
+        axis: "deep",
+        desc: "Excavation shafts, core drills, and spoil towers.",
+        exits: [
+          { label: "Core Sump", dir: "Deeper -5", note: "Deepest borehole on the island.", to: "dig_sump" },
+          { label: "Drift Gallery", dir: "Deeper -3", note: "Timbered tunnel under the plaza.", to: "dig_gallery" },
+          { label: "Spoil Ramp", dir: "Higher +1", note: "Cart track climbing out of the pit.", to: "dig_ramp" },
+          { label: "Derrick Crown", dir: "Higher +3", note: "Steel lattice above the dig site.", to: "dig_crown" }
+        ]
+      },
+      dig_sump: { title: "Core Sump", altitude: -6, axis: "deep", desc: "Flooded drill head and cable reels.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Dig.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      dig_gallery: { title: "Drift Gallery", altitude: -4, axis: "deep", desc: "Lantern hooks along a crooked seam.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Dig.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      dig_ramp: { title: "Spoil Ramp", altitude: 1, axis: "high", desc: "Ruts packed with crushed shell.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Dig.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      dig_crown: { title: "Derrick Crown", altitude: 3, axis: "high", desc: "Pulley block swaying in the gusts.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Dig.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 8. MONA PUKA
+      mona: {
+        title: "Mona Puka's Arch",
+        altitude: 0,
+        axis: "level",
+        desc: "Blowholes, sea caves, and cliffside blinds.",
+        exits: [
+          { label: "Grotto Surge", dir: "Deeper -3", note: "Phosphorescent water inside the arch.", to: "mona_grotto" },
+          { label: "Tide Shelf", dir: "Deeper -1", note: "Slick basalt below the spray line.", to: "mona_shelf" },
+          { label: "Puka Ledge", dir: "Higher +2", note: "Framed view through the rock window.", to: "mona_ledge" },
+          { label: "Starlight Blind", dir: "Higher +4", note: "High saddle for night watches.", to: "mona_blind" }
+        ]
+      },
+      mona_grotto: { title: "Grotto Surge", altitude: -4, axis: "deep", desc: "Cavernous echo with every swell.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Mona Puka.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mona_shelf: { title: "Tide Shelf", altitude: -2, axis: "deep", desc: "Pools full of darting damselfish.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Mona Puka.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mona_ledge: { title: "Puka Ledge", altitude: 2, axis: "high", desc: "Natural archway catching the sun.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Mona Puka.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mona_blind: { title: "Starlight Blind", altitude: 4, axis: "high", desc: "Quiet ridge above the surf.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Mona Puka.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 9. IKA FINGER
+      ika: {
+        title: "Ika Finger's Inkworks",
+        altitude: -1,
+        axis: "deep",
+        desc: "Sluices, drying lofts, and harbor lamps.",
+        exits: [
+          { label: "Sepia Vat", dir: "Deeper -3", note: "Deep tanks and stirring paddles.", to: "ika_vat" },
+          { label: "Drain Sluice", dir: "Deeper -2", note: "Runoff channel toward the slip.", to: "ika_sluice" },
+          { label: "Rafter Loft", dir: "Higher +2", note: "Suspended lines of inked sheets.", to: "ika_loft" },
+          { label: "Harbor Lamp", dir: "Higher +3", note: "Glass hood above the pier.", to: "ika_lamp" }
+        ]
+      },
+      ika_vat: { title: "Sepia Vat", altitude: -4, axis: "deep", desc: "Rich black pigment and brass ladles.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Ika Finger.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      ika_sluice: { title: "Drain Sluice", altitude: -3, axis: "deep", desc: "Iron grate humming over the tide.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Ika Finger.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      ika_loft: { title: "Rafter Loft", altitude: 2, axis: "high", desc: "Dry air and stiffened bristol board.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Ika Finger.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      ika_lamp: { title: "Harbor Lamp", altitude: 3, axis: "high", desc: "Warm halo cutting the fog.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Ika Finger.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 10. THE GREAT MANX
+      manx: {
+        title: "The Great Manx's Seat",
+        altitude: 1,
+        axis: "high",
+        desc: "Sub-vaults below the bluff and sky bridges above it.",
+        exits: [
+          { label: "Sub-Vault", dir: "Deeper -4", note: "Heavy doors under the keep.", to: "manx_vault" },
+          { label: "Foundry Pit", dir: "Deeper -2", note: "Slag chutes and anvil blocks.", to: "manx_foundry" },
+          { label: "Crown Parapet", dir: "Higher +3", note: "Battlements facing the open sea.", to: "manx_parapet" },
+          { label: "Sky Bridge", dir: "Higher +5", note: "Highest span on the island.", to: "manx_bridge" }
+        ]
+      },
+      manx_vault: { title: "Sub-Vault", altitude: -4, axis: "deep", desc: "Locked charts and cold iron.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to The Great Manx.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      manx_foundry: { title: "Foundry Pit", altitude: -2, axis: "deep", desc: "Ember glow beneath grated floors.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to The Great Manx.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      manx_parapet: { title: "Crown Parapet", altitude: 4, axis: "high", desc: "Wind-carved stone and pennants.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to The Great Manx.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      manx_bridge: { title: "Sky Bridge", altitude: 6, axis: "high", desc: "Cable span linking the twin peaks.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to The Great Manx.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 11. HARMONY
+      harmony: {
+        title: "Harmony's Chambers",
+        altitude: 1,
+        axis: "high",
+        desc: "Acoustic cisterns and open-air wind spires.",
+        exits: [
+          { label: "Echo Cistern", dir: "Deeper -3", note: "Long reverb off curved stone.", to: "harmony_cistern", audio: "assets/audio/what-is-time-MASTER.mp3" },
+          { label: "Choir Cellar", dir: "Deeper -1", note: "Wood-lined practice room.", to: "harmony_cellar" },
+          { label: "Bell Loft", dir: "Higher +2", note: "Chimes tuned to the harbor.", to: "harmony_loft" },
+          { label: "Wind Spire", dir: "Higher +4", note: "Aeolian wires catching the swell.", to: "harmony_spire" }
+        ]
+      },
+      harmony_cistern: { title: "Echo Cistern", altitude: -3, axis: "deep", desc: "Every note lingers for six seconds.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Harmony.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      harmony_cellar: { title: "Choir Cellar", altitude: -1, axis: "deep", desc: "Sheet stands and warm tubes.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Harmony.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      harmony_loft: { title: "Bell Loft", altitude: 3, axis: "high", desc: "Brass frames and oiled ropes.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Harmony.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      harmony_spire: { title: "Wind Spire", altitude: 5, axis: "high", desc: "High chord above the canopy.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Harmony.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 12. CHICO
+      chico: {
+        title: "Chico's Slip",
+        altitude: 0,
+        axis: "level",
+        desc: "Skiff bilges, bait lockers, and masthead yards.",
+        exits: [
+          { label: "Skiff Bilge", dir: "Deeper -2", note: "Hand pumps and spare oars.", to: "chico_bilge" },
+          { label: "Bait Locker", dir: "Deeper -1", note: "Chilled brine tanks by the ramp.", to: "chico_locker" },
+          { label: "Jib Yard", dir: "Higher +2", note: "Outrigger perch over the water.", to: "chico_yard" },
+          { label: "Masthead", dir: "Higher +3", note: "Quick climb up the ratlines.", to: "chico_mast" }
+        ]
+      },
+      chico_bilge: { title: "Skiff Bilge", altitude: -2, axis: "deep", desc: "Low clearance and salt spray.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Chico.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      chico_locker: { title: "Bait Locker", altitude: -1, axis: "deep", desc: "Crushed ice and tackle trays.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Chico.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      chico_yard: { title: "Jib Yard", altitude: 2, axis: "high", desc: "Spar balanced above the bow.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Chico.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      chico_mast: { title: "Masthead", altitude: 3, axis: "high", desc: "Clear view of the reef channel.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Chico.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // 13. MEDIUM RARE
+      medium_rare: {
+        title: "Medium Rare's Frequency",
+        altitude: 1,
+        axis: "high",
+        desc: "Tape bunkers below the booth and dish arrays above it.",
+        exits: [
+          { label: "Tape Bunker", dir: "Deeper -3", note: "Reel racks and dub plates.", to: "mr_bunker", audio: "assets/audio/roosters-crow.mp3" },
+          { label: "Sub-Amp Room", dir: "Deeper -2", note: "Low-end cabinets vibrating the slab.", to: "mr_amp" },
+          { label: "Booth Balcony", dir: "Higher +2", note: "Turntables looking over the crowd.", to: "mr_balcony", audio: "assets/audio/haole-tourist-MASTER.mp3" },
+          { label: "Broadcast Dish", dir: "Higher +4", note: "Aimed straight at the ionosphere.", to: "mr_dish" }
+        ]
+      },
+      mr_bunker: { title: "Tape Bunker", altitude: -4, axis: "deep", desc: "Labeled canisters from late sessions.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Medium Rare.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mr_amp: { title: "Sub-Amp Room", altitude: -2, axis: "deep", desc: "Warm transformers and patch bays.", exits: [{ label: "Pull Back", dir: "Up", note: "Return to Medium Rare.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mr_balcony: { title: "Booth Balcony", altitude: 3, axis: "high", desc: "Cue headphones and fader dust.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Medium Rare.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+      mr_dish: { title: "Broadcast Dish", altitude: 5, axis: "high", desc: "Dish locked onto Radio Free Rooster.", exits: [{ label: "Pull Back", dir: "Down", note: "Return to Medium Rare.", pop: true }, { label: "Boardwalk", dir: "Shore 0", note: "Back to the roster.", to: "root" }] },
+
+      // RECORD CRATE + DJ MEDIUM RARE DISPATCH (sections 6-7; section 7's record_crate replaces section 6's)
+    record_crate: {
+      title: "Record Crate",
+      altitude: -1,
+      axis: "deep",
+      desc: "Flip through mastered Radio Free Rooster pressings—push deeper into the wax vault or higher to the booth.",
+      exits: [
+        { label: "Wax Vault: Deep Cuts", dir: "Deeper -3", note: "Shipwreck'd, Swashbuckler, and What Is Time.", to: "crate_deep_cuts", audio: "assets/audio/shipwreckd.mp3" },
+        { label: "Sleeve Bin: Crow & Note", dir: "Deeper -2", note: "A Love Note, The Rooster's Crow, and Haole Tourist.", to: "crate_sleeves", audio: "assets/audio/a-love-note.mp3" },
+        { label: "Medley Rack (Jan 25)", dir: "Higher +1", note: "Showstopper Medley — queued for Suno download Jan 25, 2027.", to: "crate_medley" },
+        {
+          label: "DJ Medium Rare Dispatch",
+          dir: "Mixcloud ↗",
+          note: "Open DJ Medium Rare's station mixes on Mixcloud.",
+          url: "https://www.mixcloud.com/ryan-mckenzie/",
+          to: "crate_dispatch"
+        }
+      ]
+    },
+    crate_deep_cuts: {
+      title: "Wax Vault: Deep Cuts",
+      altitude: -3,
+      axis: "deep",
+      desc: "Heavy vinyl pulled from the bottom of the crate.",
+      exits: [
+        { label: "Play Swashbuckler", dir: "Cue", note: "Spin assets/audio/swashbuckler.mp3.", audio: "assets/audio/swashbuckler.mp3" },
+        { label: "Play What Is Time", dir: "Cue", note: "Spin assets/audio/what-is-time-MASTER.mp3.", audio: "assets/audio/what-is-time-MASTER.mp3" },
+        { label: "Back to Crate", dir: "Up", note: "Return to Record Crate.", pop: true },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    },
+    crate_sleeves: {
+      title: "Sleeve Bin: Crow & Note",
+      altitude: -2,
+      axis: "deep",
+      desc: "Paper sleeves marked for YNI Guyz and Gold Stars rotations.",
+      exits: [
+        { label: "Play Rooster's Crow", dir: "Cue", note: "Spin assets/audio/roosters-crow.mp3.", audio: "assets/audio/roosters-crow.mp3" },
+        { label: "Play Haole Tourist", dir: "Cue", note: "Spin assets/audio/haole-tourist-MASTER.mp3.", audio: "assets/audio/haole-tourist-MASTER.mp3" },
+        { label: "Back to Crate", dir: "Up", note: "Return to Record Crate.", pop: true },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    },
+    crate_medley: {
+      title: "Medley Rack • Showstopper",
+      altitude: 1,
+      axis: "high",
+      desc: "Reserved slot for Showstopper Medley (scheduled Suno download: January 25, 2027).",
+      exits: [
+        { label: "Fallback: Theme", dir: "Cue", note: "Play theme.m4a until the medley lands.", audio: "assets/audio/theme.m4a" },
+        { label: "Stamp Check", dir: "Side", note: "Jump straight to the Stamped Quiz.", to: "stamped_quiz" },
+        { label: "Back to Crate", dir: "Down", note: "Return to Record Crate.", pop: true },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    },
+    crate_booth: {
+      title: "Booth Stack: Theme",
+      altitude: 3,
+      axis: "high",
+      desc: "Top of the crate—ready for live transitions.",
+      exits: [
+        { label: "Replay theme.m4a", dir: "Cue", note: "Restart the main broadcast theme.", audio: "assets/audio/theme.m4a" },
+        { label: "Medium Rare's Rig", dir: "Shift", note: "Open Medium Rare's 4-way stack.", to: "medium_rare" },
+        { label: "Back to Crate", dir: "Down", note: "Return to Record Crate.", pop: true },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    },
+    crate_dispatch: {
+      title: "DJ Medium Rare Dispatch",
+      altitude: 3,
+      axis: "high",
+      desc: "External station relay—your Mixcloud mix opens in a new tab while keeping this stack locked.",
+      exits: [
+        { label: "Launch Mixcloud ↗", dir: "Relay", note: "Open DJ Medium Rare mixes in a new tab.", url: "https://www.mixcloud.com/ryan-mckenzie/" },
+        { label: "Booth Stack: Theme", dir: "Cue", note: "Spin theme.m4a locally.", to: "crate_booth", audio: "assets/audio/theme.m4a" },
+        { label: "Back to Crate", dir: "Down", note: "Return to Record Crate.", pop: true },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    },
+
+      // STAMPED QUIZ (section 6)
+    stamped_quiz: {
+      title: "Stamped Quiz • Clearance Q1",
+      altitude: 0,
+      axis: "level",
+      desc: "Q1: Where do you step to cross from the chalk-jump entry into Episode 01? Pick one of the 4 stamps.",
+      exits: [
+        { label: "Stamp A: Chalk Pier", dir: "Stamp +1", note: "Clean ink—counts toward clearance.", to: "quiz_q2", quizPoints: 1, stampTag: "APPROVED • CHALK PIER" },
+        { label: "Stamp B: Sub-Fryer", dir: "Stamp 0", note: "Too greasy for customs.", to: "quiz_q2", quizPoints: 0, stampTag: "SMUDGED • FRYER" },
+        { label: "Stamp C: Sky Bridge", dir: "Stamp 0", note: "High altitude, wrong gate.", to: "quiz_q2", quizPoints: 0, stampTag: "HOLD • SKY BRIDGE" },
+        { label: "Skip to Vault", dir: "Deeper -2", note: "Inspect past stamps.", to: "quiz_vault" }
+      ]
+    },
+    quiz_q2: {
+      title: "Stamped Quiz • Clearance Q2",
+      altitude: 1,
+      axis: "high",
+      desc: "Q2: Who holds down the late-night mixes on Radio Free Rooster?",
+      exits: [
+        { label: "Stamp A: DJ Medium Rare", dir: "Stamp +1", note: "Lock in the booth frequency.", to: "quiz_result", quizPoints: 1, stampTag: "VERIFIED • MEDIUM RARE" },
+        { label: "Stamp B: Toaster Alton", dir: "Stamp 0", note: "He runs the coils, not the faders.", to: "quiz_result", quizPoints: 0, stampTag: "DENIED • GALLEY" },
+        { label: "Stamp C: Zero", dir: "Stamp 0", note: "Static only.", to: "quiz_result", quizPoints: 0, stampTag: "DENIED • STATIC" },
+        { label: "Back to Q1", dir: "Down", note: "Re-stamp Q1.", pop: true }
+      ]
+    },
+    quiz_result: {
+      title: "Stamped Quiz • Ledger Verdict",
+      altitude: 2,
+      axis: "high",
+      desc: "Your passport card is inked. Push deeper into the Stamp Vault or back to the island.",
+      exits: [
+        { label: "Reset & Re-Stamp", dir: "Reset", note: "Clear stamps and start Q1 fresh.", to: "stamped_quiz", resetQuiz: true },
+        { label: "Stamp Vault", dir: "Deeper -3", note: "Archive your clearance score.", to: "quiz_vault" },
+        { label: "Open Record Crate", dir: "Spin", note: "Celebrate with a pressing.", to: "record_crate" },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    },
+    quiz_vault: {
+      title: "Stamp Vault",
+      altitude: -3,
+      axis: "deep",
+      desc: "Official ink archives beneath the harbor office.",
+      exits: [
+        { label: "Start Q1", dir: "Stamp", note: "Take the clearance quiz.", to: "stamped_quiz", resetQuiz: true },
+        { label: "Clearance Verdict", dir: "Higher +3", note: "Check current tally.", to: "quiz_result" },
+        { label: "Pull Back", dir: "Up", note: "Step back one layer.", pop: true },
+        { label: "Boardwalk", dir: "Shore 0", note: "Return to roster.", to: "root" }
+      ]
+    }
+    };
+
+    const DEFAULT_PLATES = {
+      root: "assets/img/plates/boardwalk-2048x1152.png",
+      toaster: "assets/img/plates/toaster-diner-2048x1152.png",
+      zero: "assets/img/plates/zero-yard-2048x1152.png",
+      brine: "assets/img/plates/brine-docks-2048x1152.png",
+      jackson: "assets/img/plates/jackson-freight-2048x1152.png",
+      punako: "assets/img/plates/punako-grounds-2048x1152.png",
+      mina: "assets/img/plates/mina-terrace-2048x1152.png",
+      dig: "assets/img/plates/dig-trench-2048x1152.png",
+      mona: "assets/img/plates/mona-arch-2048x1152.png",
+      ika: "assets/img/plates/ika-inkworks-2048x1152.png",
+      manx: "assets/img/plates/manx-bluff-2048x1152.png",
+      harmony: "assets/img/plates/harmony-spire-2048x1152.png",
+      chico: "assets/img/plates/chico-slip-2048x1152.png",
+      medium_rare: "assets/img/plates/radio-booth-2048x1152.png",
+      record_crate: "assets/img/plates/record-crate-2048x1152.png",
+      stamped_quiz: "assets/img/plates/stamped-quiz-2048x1152.png"
+    };
+    function resolvePlate(nodeId, node) {
+      if (node && node.plate) return node.plate;
+      if (DEFAULT_PLATES[nodeId]) return DEFAULT_PLATES[nodeId];
+      const prefix = nodeId.split("_")[0];
+      return DEFAULT_PLATES[prefix] || `assets/img/plates/${nodeId.replace(/_/g, "-")}-2048x1152.png`;
+    }
+    function parseHashStack() {
+      const raw = (location.hash || "").replace(/^#/, "").trim();
+      if (!raw) return ["root"];
+      const parts = raw.split("/").map(decodeURIComponent).filter(Boolean);
+      const valid = ["root"];
+      for (const part of parts) {
+        if (part === "root") continue;
+        if (ROOSTER_NODES[part]) valid.push(part); else break;
+      }
+      return valid;
+    }
+    function syncHashStack(stack) {
+      const slug = stack.length > 1 ? "#" + stack.slice(1).map(encodeURIComponent).join("/") : "#root";
+      if (location.hash !== slug) { try { history.replaceState(null, "", slug); } catch(e) {} }
+    }
+    const stack = parseHashStack();
+    const stage = document.getElementById("portal-stage");
+    const plateBox = document.getElementById("plate-backdrop");
+    const plateImg = document.getElementById("plate-img");
+    const plateTag = document.getElementById("plate-tag");
+    const trailBar = document.getElementById("trail-bar");
+    const kicker = document.getElementById("portal-kicker");
+    const titleEl = document.getElementById("portal-title");
+    const descEl = document.getElementById("portal-desc");
+    const grid = document.getElementById("portal-grid");
+    const backBtn = document.getElementById("back-btn");
+    const copyBtn = document.getElementById("copy-link-btn");
+    plateImg.addEventListener("error", () => {
+      plateImg.style.display = "none";
+      plateBox.style.background = stage.dataset.axis === "deep"
+        ? "repeating-linear-gradient(45deg, #112328, #112328 16px, #1b3b42 16px, #1b3b42 32px)"
+        : "repeating-linear-gradient(-45deg, #1c7c80, #1c7c80 16px, #e6a817 16px, #e6a817 32px)";
+    });
+    const quizState = { points: 0, stamps: [] };
+    let verdictEl = document.getElementById("stamp-verdict");
+    if (!verdictEl) {
+      verdictEl = document.createElement("div");
+      verdictEl.id = "stamp-verdict";
+      verdictEl.className = "stamp-verdict";
+      stage.insertBefore(verdictEl, grid);
+    }
+
+    function renderStack({ updateHash = true } = {}) {
+      const currentId = stack[stack.length - 1] || "root";
+      const node = ROOSTER_NODES[currentId] || ROOSTER_NODES.root;
+      stage.dataset.axis = node.axis || "level";
+      kicker.textContent = `Layer ${stack.length - 1}`;
+      titleEl.textContent = node.title;
+      descEl.textContent = node.desc;
+      const plateSrc = resolvePlate(currentId, node);
+      plateImg.style.display = "block";
+      plateBox.style.background = "";
+      if (plateImg.getAttribute("src") !== plateSrc) plateImg.src = plateSrc;
+      plateImg.alt = `${node.title} 2048x1152 background plate`;
+      const elevLabel = node.altitude === 0 ? "Elev 0" : node.altitude > 0 ? `Elev +${node.altitude}` : `Depth ${node.altitude}`;
+      plateTag.textContent = `2048×1152 Plate • ${node.title} (${elevLabel})`;
+      const isQuizNode = currentId.startsWith("quiz") || currentId === "stamped_quiz";
+      if (isQuizNode) {
+        verdictEl.style.display = "block";
+        const lastStamp = quizState.stamps[quizState.stamps.length - 1] || "NO STAMP YET";
+        verdictEl.textContent = `Score: ${quizState.points}/2 • Latest Ink: ${lastStamp}`;
+      } else {
+        verdictEl.style.display = "none";
+      }
+      if (updateHash) syncHashStack(stack);
+      trailBar.innerHTML = "";
+      stack.forEach((id, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "crumb-btn" + (idx === stack.length - 1 ? " active" : "");
+        btn.textContent = (ROOSTER_NODES[id] && ROOSTER_NODES[id].title) || id;
+        btn.addEventListener("click", () => {
+          if (exit.resetQuiz) {
+            quizState.points = 0;
+            quizState.stamps = [];
+          }
+          if (typeof exit.quizPoints === "number") {
+            quizState.points = Math.min(2, quizState.points + exit.quizPoints);
+          }
+          if (exit.stampTag) {
+            quizState.stamps.push(exit.stampTag);
+          }
+          if (exit.url) {
+            window.open(exit.url, "_blank", "noopener,noreferrer");
+          }
+          if (exit.audio) {
+            window.cueRadioTrack(exit.audio, true);
+          }
+          if (exit.pop && stack.length > 1) stack.pop();
+          else if (exit.to === "root") stack.splice(0, stack.length, "root");
+          else if (exit.to && ROOSTER_NODES[exit.to]) stack.push(exit.to);
+          renderStack();
+        });
+        grid.appendChild(btn);
+      });
+      backBtn.disabled = stack.length <= 1;
+    }
+    window.openPortalNode = function(id) { if (!ROOSTER_NODES[id]) return; stack.splice(0, stack.length, "root"); if (id !== "root") stack.push(id); renderStack(); document.getElementById("world-stack").scrollIntoView({behavior:"smooth"}); };
+    backBtn.addEventListener("click", () => { if (stack.length > 1) { stack.pop(); renderStack(); } });
+    copyBtn.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(location.href); copyBtn.textContent = "Copied!"; }
+      catch { copyBtn.textContent = location.hash || "#root"; }
+      setTimeout(() => { copyBtn.textContent = "Copy Link"; }, 1400);
+    });
+    window.addEventListener("hashchange", () => {
+      const next = parseHashStack();
+      stack.splice(0, stack.length, ...next);
+      renderStack({ updateHash: false });
+    });
+    renderStack({ updateHash: false });
+  </script>
 
   <!-- 5. THE BANDS -->
   <section id="bands" class="scene-band">
@@ -605,7 +1328,13 @@
 
   <!-- 7. RADIO FREE ROOSTER HARDWARE JUKEBOX -->
   <footer class="jukebox-bar">
-    <div class="radio-badge">📻 Radio Free Rooster — 93.7 KRFT</div>
+    <div class="radio-meta">
+      <div class="radio-badge">📻 Radio Free Rooster — 93.7 KRFT</div>
+      <span class="radio-now" id="radio-now">Main Theme</span>
+      <span class="radio-state" id="radio-state" data-state="paused">PAUSED</span>
+      <button class="radio-request-pill" id="radio-request" type="button" hidden aria-label="Cycle recent radio requests"></button>
+      <span class="medley-badge" title="Scheduled Suno download">Showstopper Medley • Jan 25, 2027</span>
+    </div>
     <div class="radio-controls">
       <select class="track-select" id="track-select" aria-label="Choose track">
         <option value="assets/audio/theme.m4a">Main Theme</option>
@@ -616,7 +1345,11 @@
         <option value="assets/audio/roosters-crow.mp3">The Rooster's Crow</option>
         <option value="assets/audio/swashbuckler.mp3">Swashbuckler</option>
       </select>
-      <button class="radio-btn" id="play-toggle">▶ Play</button>
+      <button class="radio-btn" id="play-toggle" type="button">▶ Play</button>
+      <div class="request-line" role="group" aria-label="Radio request line">
+        <input class="request-input" id="request-input" type="text" maxlength="64" placeholder="Request line (e.g. YNI Guyz)..." />
+        <button class="radio-btn" id="request-send" type="button">Send</button>
+      </div>
       <a class="mixcloud-link" href="https://www.mixcloud.com/ryan-mckenzie/" target="_blank" rel="noopener">DJ Medium Rare on Mixcloud ↗</a>
     </div>
     <audio id="radio-audio" preload="none"></audio>
@@ -661,6 +1394,8 @@
       `;
       const poke = () => {
         card.querySelector('.cast-quip').textContent = `"${c.line}"`;
+        const portalId = { "Zero": "zero", "Brine": "brine", "Toaster Alton": "toaster" }[c.name];
+        if (portalId && window.openPortalNode) window.openPortalNode(portalId);
       };
       card.addEventListener('click', poke);
       card.addEventListener('keydown', (e) => {
@@ -694,42 +1429,190 @@
     });
     mapLog.textContent = spots[0].info;
 
-    // Radio Free Rooster local audio controller — local files only, no embeds
-    const audio = document.getElementById('radio-audio');
-    const select = document.getElementById('track-select');
-    const playBtn = document.getElementById('play-toggle');
+    (function initRadioFreeRooster() {
+      const audio = document.getElementById("radio-audio");
+      const select = document.getElementById("track-select");
+      const playBtn = document.getElementById("play-toggle");
+      const nowEl = document.getElementById("radio-now");
+      const stateEl = document.getElementById("radio-state");
+      if (!audio || !select || !playBtn || !nowEl || !stateEl) return;
 
-    function loadTrack() {
-      audio.src = select.value;
-    }
-    loadTrack();
+      const TRACK_LABELS = {
+        "assets/audio/theme.m4a": "Main Theme",
+        "assets/audio/a-love-note.mp3": "A Love Note",
+        "assets/audio/shipwreckd.mp3": "Shipwreck'd",
+        "assets/audio/haole-tourist-MASTER.mp3": "Haole Tourist",
+        "assets/audio/what-is-time-MASTER.mp3": "What Is Time",
+        "assets/audio/roosters-crow.mp3": "The Rooster's Crow",
+        "assets/audio/swashbuckler.mp3": "Swashbuckler"
+      };
 
-    select.addEventListener('change', () => {
-      loadTrack();
-      audio.play().catch(() => {});
-      playBtn.textContent = '❚❚ Pause';
-    });
-
-    playBtn.addEventListener('click', () => {
-      if (audio.paused) {
-        audio.play().catch(() => {});
-        playBtn.textContent = '❚❚ Pause';
-      } else {
-        audio.pause();
-        playBtn.textContent = '▶ Play';
+      function setStatus(stateKey, text) {
+        stateEl.dataset.state = stateKey;
+        stateEl.textContent = text;
+        playBtn.textContent = stateKey === "playing" ? "❚❚ Pause" : "▶ Play";
       }
-    });
 
-    audio.addEventListener('ended', () => {
-      const next = select.selectedIndex + 1;
-      if (next < select.options.length) {
-        select.selectedIndex = next;
-        loadTrack();
-        audio.play().catch(() => {});
-      } else {
-        playBtn.textContent = '▶ Play';
+      function syncTrackLabel(src) {
+        const opt = Array.from(select.options).find((o) => o.value === src);
+        nowEl.textContent = TRACK_LABELS[src] || (opt ? opt.textContent : src.split("/").pop());
       }
-    });
+
+      window.cueRadioTrack = function cueRadioTrack(src, autoplay = true) {
+        if (!src) return;
+        const match = Array.from(select.options).find((o) => o.value === src);
+        if (match) select.value = src;
+        syncTrackLabel(src);
+        if (audio.getAttribute("src") !== src) {
+          audio.src = src;
+        }
+        if (autoplay) {
+          setStatus("loading", "LOADING");
+          audio.play().catch(() => setStatus("paused", "LOCAL FILE NEEDED"));
+        } else {
+          setStatus("paused", "PAUSED");
+        }
+      };
+
+      window.cueRadioTrack(select.value, false);
+
+      select.addEventListener("change", () => {
+        window.cueRadioTrack(select.value, true);
+      });
+
+      playBtn.addEventListener("click", () => {
+        if (audio.paused) {
+          window.cueRadioTrack(select.value, true);
+        } else {
+          audio.pause();
+        }
+      });
+
+      audio.addEventListener("play", () => setStatus("playing", "PLAYING"));
+      audio.addEventListener("pause", () => {
+        if (stateEl.dataset.state !== "paused") setStatus("paused", "PAUSED");
+      });
+      audio.addEventListener("ended", () => setStatus("paused", "ENDED"));
+      audio.addEventListener("error", () => setStatus("paused", "LOCAL FILE NEEDED"));
+
+      const reqInput = document.getElementById("request-input");
+      const reqBtn = document.getElementById("request-send");
+      const reqPill = document.getElementById("radio-request");
+      const recentRequests = [];
+      let reqIndex = 0;
+
+      function findMatchingTrack(query) {
+        const normalized = (query || "").trim().toLowerCase();
+        if (!normalized) return null;
+
+        return (
+          Array.from(select.options).find((option) => {
+            const label = option.textContent.toLowerCase();
+            const file = option.value.split("/").pop().toLowerCase();
+            return label.includes(normalized) || file.includes(normalized);
+          }) || null
+        );
+      }
+
+      function renderRequestPill() {
+        if (!reqPill) return;
+        if (!recentRequests.length) {
+          reqPill.hidden = true;
+          reqPill.textContent = "";
+          reqPill.title = "";
+          return;
+        }
+
+        const total = recentRequests.length;
+        reqIndex = ((reqIndex % total) + total) % total;
+        const current = recentRequests[reqIndex];
+
+        reqPill.hidden = false;
+        reqPill.textContent =
+          total > 1 ? `REQ ${reqIndex + 1}/${total}: ${current}` : `REQ: ${current}`;
+        const match = findMatchingTrack(current);
+        const cueHint = match ? ` • Dbl-click/Shift-click to cue ${match.textContent}` : "";
+        reqPill.title =
+          `Click to cycle last ${total} request${total > 1 ? "s" : ""}: ` +
+          `${recentRequests.join(" • ")}${cueHint}`;
+      }
+
+      function flashRequestPill() {
+        if (!reqPill) return;
+        reqPill.classList.remove("is-cued");
+        void reqPill.offsetWidth; // force reflow so repeated cues re-flash
+        reqPill.classList.add("is-cued");
+      }
+
+      function cueCurrentRequest() {
+        if (!recentRequests.length || !reqPill) return false;
+        const current = recentRequests[reqIndex];
+        const match = findMatchingTrack(current);
+
+        if (!match) {
+          reqPill.title = `No local audio match for "${current}" • Click to cycle`;
+          return false;
+        }
+
+        flashRequestPill();
+        window.cueRadioTrack(match.value, true);
+        return true;
+      }
+
+      function submitRequest() {
+        if (!reqInput || !reqPill) return;
+        const raw = reqInput.value.trim().replace(/\s+/g, " ");
+        if (!raw) return;
+
+        recentRequests.unshift(raw);
+        if (recentRequests.length > 5) recentRequests.pop();
+        reqIndex = 0;
+        renderRequestPill();
+
+        // Optional instant cue if the listener types a known soundtrack title
+        const match = findMatchingTrack(raw);
+        if (match) {
+          window.cueRadioTrack(match.value, true);
+        }
+
+        reqInput.value = "";
+      }
+
+      let cycleTimer = null;
+
+      if (reqPill) {
+        reqPill.addEventListener("click", (e) => {
+          if (e.shiftKey) {
+            clearTimeout(cycleTimer);
+            cueCurrentRequest();
+            return;
+          }
+          if (recentRequests.length <= 1) return;
+
+          clearTimeout(cycleTimer);
+          cycleTimer = setTimeout(() => {
+            reqIndex = (reqIndex + 1) % recentRequests.length;
+            renderRequestPill();
+          }, 200);
+        });
+
+        reqPill.addEventListener("dblclick", (e) => {
+          e.preventDefault();
+          clearTimeout(cycleTimer);
+          cueCurrentRequest();
+        });
+      }
+
+      if (reqBtn && reqInput) {
+        reqBtn.addEventListener("click", submitRequest);
+        reqInput.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            submitRequest();
+          }
+        });
+      }
+    })();
   </script>
 </body>
 </html>
